@@ -1187,13 +1187,83 @@ def fix_math_escapes(text, stats=None):
     return text
 
 
+_TEXT_MODE_CMDS = {
+    'text', 'texttt', 'textrm', 'textbf', 'textit', 'textsf', 'textnormal',
+    'mbox', 'textup', 'textsl', 'textsc',
+}
+
+
+def _replace_lt_in_math(seg, stats):
+    """Rewrite raw "<" in one math span.
+
+    Outside text-mode commands it becomes \\lt (TeX relation, works in math
+    mode).  Inside \\text{...}/\\texttt{...} it becomes \\textless, because
+    MathJax rejects \\lt in text mode.
+    """
+    out = []
+    stack = []  # True for a brace group opened in text mode
+    i = 0
+    n = len(seg)
+    while i < n:
+        c = seg[i]
+        if c == '\\':
+            j = i + 1
+            while j < n and seg[j].isalpha():
+                j += 1
+            if j > i + 1:
+                cmd = seg[i + 1:j]
+                out.append(seg[i:j])
+                i = j
+                if cmd in _TEXT_MODE_CMDS:
+                    k = i
+                    while k < n and seg[k] in ' \t':
+                        out.append(seg[k])
+                        k += 1
+                    if k < n and seg[k] == '{':
+                        out.append('{')
+                        stack.append(True)
+                        i = k + 1
+                    else:
+                        i = k
+                continue
+            # control symbol such as \\ or \,
+            out.append(seg[i:i + 2])
+            i += 2
+            continue
+        if c == '{':
+            stack.append(False)
+            out.append(c)
+            i += 1
+            continue
+        if c == '}':
+            if stack:
+                stack.pop()
+            out.append(c)
+            i += 1
+            continue
+        if c == '<':
+            stats['math_lt'] += 1
+            if any(stack):
+                out.append('\\textless ')
+            else:
+                nxt = seg[i + 1:i + 2]
+                if nxt and nxt.isascii() and nxt.isalpha():
+                    out.append('\\lt ')
+                else:
+                    out.append('\\lt')
+            i += 1
+            continue
+        out.append(c)
+        i += 1
+    return ''.join(out)
+
+
 def fix_math_less_than(text, stats=None):
-    """Replace raw "<" in math with \\lt.
+    """Replace raw "<" in math so DOMPurify cannot read it as an HTML tag.
 
     GitHub's client sanitizes the formula text with DOMPurify before MathJax
     sees it; "<" followed by a letter (e.g. i<j) starts an HTML tag and the
-    rest of the formula is dropped.  \\lt is the equivalent TeX relation
-    and contains no markup character.
+    rest of the formula is dropped.
     """
     if stats is None:
         stats = collections.Counter()
@@ -1202,15 +1272,7 @@ def fix_math_less_than(text, stats=None):
         old = text[a:b]
         if '<' not in old:
             continue
-
-        def repl(m, seg=old):
-            stats['math_lt'] += 1
-            nxt = seg[m.end():m.end() + 1]
-            if nxt and nxt.isascii() and nxt.isalpha():
-                return '\\lt '
-            return '\\lt'
-
-        new = re.sub('<', repl, old)
+        new = _replace_lt_in_math(old, stats)
         if new != old:
             text = text[:a] + new + text[b:]
     return text
