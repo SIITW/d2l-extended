@@ -151,7 +151,7 @@ $$
 <a id="eq-d47-outwidth"></a>
 
 $$
-    H_{\rm out}=(m-1)s-2b+a+o,\qquad 0\le o<s.
+    H_{\rm out}=(m-1)s-2b+a+o,\qquad 0\le o\lt s.
     \tag{47.S2}
 $$
 

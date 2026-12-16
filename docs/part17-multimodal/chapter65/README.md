@@ -43,7 +43,7 @@ $$
     \begin{aligned}
     h_t &= f_\theta(c,y_1,\ldots,y_{t-1},t),\\
     a_t &= W h_t+b,\qquad
-    q_\theta(y_t=j\mid y_{<t},c)
+    q_\theta(y_t=j\mid y_{\lt t},c)
     =\frac{\exp(a_{tj})}{\sum_{k=1}^{K}\exp(a_{tk})}.
     \end{aligned}
 $$

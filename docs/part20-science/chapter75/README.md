@@ -59,7 +59,7 @@ $$
 $$
     s_{\tau,1}(x)=
     \begin{cases}
-    -\tau-x_2, & u<-\tau,\\
+    -\tau-x_2, & u\lt-\tau,\\
     x_1, & -\tau\le u\le\tau,\\
     \tau-x_2, & u>\tau .
     \end{cases}

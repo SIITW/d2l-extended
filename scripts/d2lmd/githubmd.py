@@ -1187,6 +1187,35 @@ def fix_math_escapes(text, stats=None):
     return text
 
 
+def fix_math_less_than(text, stats=None):
+    """Replace raw "<" in math with \\lt.
+
+    GitHub's client sanitizes the formula text with DOMPurify before MathJax
+    sees it; "<" followed by a letter (e.g. i<j) starts an HTML tag and the
+    rest of the formula is dropped.  \\lt is the equivalent TeX relation
+    and contains no markup character.
+    """
+    if stats is None:
+        stats = collections.Counter()
+    spans = _math_region_spans(text)
+    for a, b in reversed(spans):
+        old = text[a:b]
+        if '<' not in old:
+            continue
+
+        def repl(m, seg=old):
+            stats['math_lt'] += 1
+            nxt = seg[m.end():m.end() + 1]
+            if nxt and nxt.isascii() and nxt.isalpha():
+                return '\\lt '
+            return '\\lt'
+
+        new = re.sub('<', repl, old)
+        if new != old:
+            text = text[:a] + new + text[b:]
+    return text
+
+
 def fix_markdown(text, stats=None):
     if stats is None:
         stats = collections.Counter()
@@ -1198,4 +1227,5 @@ def fix_markdown(text, stats=None):
     text = fix_math_macros(text, stats)
     text = fix_aligned_tags(text, stats)
     text = fix_math_escapes(text, stats)
+    text = fix_math_less_than(text, stats)
     return text

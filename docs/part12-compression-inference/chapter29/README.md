@@ -58,7 +58,7 @@
 
 $$
     t_{\rm final}=5\text{月}14\text{日},\qquad
-    t_{\rm close}\le t_{\rm final}<t_{\rm reopen}.
+    t_{\rm close}\le t_{\rm final}\lt t_{\rm reopen}.
 $$
 
 最后的结论要检验某一天是否落在已经查明的区间内. 这一步需要对记录中的关系作推断. 它说明为何本章先研究单词和句子的表示，再研究如何把一组候选变成可以支持答案的证据.

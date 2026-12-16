@@ -17,7 +17,7 @@
 | 专题文献单元 | 79 |
 | TikZ 图 | 1459 / 1459 |
 | 原书插图（WebP） | 1119 |
-| Markdown 总字节 | 26,946,784 |
+| Markdown 总字节 | 26,953,146 |
 
 ## 未转换 / 降级清单
 
@@ -46,14 +46,14 @@
 - `ch:notation`
 - `bx:stripe-start`
 - `bx:stripe:3A`
-- `version:V32`
-- `version:V31`
-- `version:V33`
-- `version:V46`
 - `version:V45`
 - `version:V19`
 - `version:V20`
+- `version:V33`
 - `version:V50`
+- `version:V32`
+- `version:V31`
+- `version:V46`
 - `bx:stripe:19A`
 - `ch:installation`
 - `version:V03`
@@ -119,6 +119,7 @@
 | aligned 环境内的 \tag 移到 \end{aligned} 之后（否则 MathJax 报错）（`aligned_tag_moved`） | 2129 |
 | 数学中 \|、\{、\}、\, 等反斜杠标点命令加倍，避免被 CommonMark 吞掉（`math_backslash_escape`） | 16200 |
 | 数学中裸 * 转义为 \*，避免被 Markdown 配对成强调（`math_star_escape`） | 1212 |
+| 数学中的 < 改为等价的 \lt，避免 GitHub 客户端当作 HTML 标签吞掉公式（`math_lt`） | 2666 |
 
 ## 质量校验
 

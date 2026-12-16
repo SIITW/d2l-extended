@@ -844,6 +844,7 @@ def build_report(site, data, parts, chmeta, counts, warn, detail,
         ("aligned_tag_moved", "aligned 环境内的 \\tag 移到 \\end{aligned} 之后（否则 MathJax 报错）"),
         ("math_backslash_escape", "数学中 \\|、\\{、\\}、\\, 等反斜杠标点命令加倍，避免被 CommonMark 吞掉"),
         ("math_star_escape", "数学中裸 * 转义为 \\*，避免被 Markdown 配对成强调"),
+        ("math_lt", "数学中的 < 改为等价的 \\lt，避免 GitHub 客户端当作 HTML 标签吞掉公式"),
     ]
     out.append("## GitHub Markdown 兼容修复")
     out.append("")
