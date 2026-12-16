@@ -838,6 +838,9 @@ def build_report(site, data, parts, chmeta, counts, warn, detail,
         ("footnote_math", "含数学的脚注定义改为编号注释段落"),
         ("em_to_i", "行内数学紧邻强调闭合符时改为 <i>"),
         ("em_tag_to_i", "<em> 内含数学时改为 <i>"),
+        ("math_operatorname", "GitHub 禁用的 \\operatorname 改为 \\mathop{\\mathrm{..}}（含带 * 计数）"),
+        ("math_operatorname_star", "带 * 的 \\operatorname* 补 \\limits 以保留上下限位置"),
+        ("math_phantom", "GitHub 禁用的 \\phantom{-} 改为等宽隐形空白 \\hspace{0.777em}"),
     ]
     out.append("## GitHub Markdown 兼容修复")
     out.append("")

@@ -46,7 +46,7 @@
 
 $$
     \begin{aligned}
-    a&=Wx+b,\qquad h=\operatorname{ReLU}(a),\\
+    a&=Wx+b,\qquad h=\mathop{\mathrm{ReLU}}(a),\\
     s&=v^\top h+c,\qquad R=r(s)=\frac{1}{1+\exp(-s)}.
     \end{aligned}
     \tag{86.S1}
@@ -78,7 +78,7 @@ $$
 
 $$
     \begin{aligned}
-    H_X &=\operatorname{ReLU}(XW^\top+\mathbf 1_B b^\top)
+    H_X &=\mathop{\mathrm{ReLU}}(XW^\top+\mathbf 1_B b^\top)
     \in\mathbb R^{B\times 2},\\
     s_X &= H_Xv+\mathbf 1_B c\in\mathbb R^{B}.
     \end{aligned}

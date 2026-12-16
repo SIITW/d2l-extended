@@ -15,6 +15,10 @@ Two problems are repaired here after the LaTeX -> Markdown conversion:
 2. Figure / table blocks that LaTeX placed in the middle of a sentence (the
    "float on the page" layout of the printed book).  The block is moved after
    the sentence continuation and the two text fragments are joined again.
+
+3. TeX macros rejected by GitHub's client-side math renderer (\operatorname,
+   \phantom, \DeclareMathOperator, ...).  They are rewritten to equivalent
+   \mathop{\mathrm{...}} / \hspace constructs inside math regions.
 """
 
 import bisect
@@ -958,6 +962,107 @@ def fix_display_math_blocks(text, stats=None):
     return "\n".join(lines)
 
 
+# ----------------------------------------------------------------------
+# macros rejected by GitHub's client-side MathJax (math-renderer)
+# ----------------------------------------------------------------------
+# The GitHub page renderer refuses a whole formula when its source contains
+# any of these control sequences (it renders "The following macros are not
+# allowed: ...").  Redefine them with ordinary TeX/MathJax primitives:
+#   \operatorname{arg}  -> \mathop{\mathrm{arg}}        (same operator spacing)
+#   \operatorname*{arg} -> \mathop{\mathrm{arg}}\limits (limits under, as intended)
+#   \phantom{-}         -> \hspace{0.777em}             (width of a math minus)
+# The GitHub markdown API does not report this error, so the check is done
+# on the source with the same substring rules as the client script.
+_OPERATORNAME_RE = re.compile(r'\\operatorname(\*)?\s*\{([^{}]*)\}')
+_PHANTOM_RE = re.compile(r'\\phantom\s*\{([^{}]*)\}')
+
+
+def _replace_operatorname(m):
+    star = m.group(1)
+    arg = m.group(2)
+    out = '\\mathop{\\mathrm{' + arg + '}}'
+    if star:
+        out += '\\limits'
+    return out
+
+
+def _replace_phantom(m):
+    arg = m.group(1)
+    if arg == '-':
+        return '\\hspace{0.777em}'
+    # The book only uses \phantom{-}; keep a safe invisible spacer otherwise.
+    return '\\hspace{0.777em}'
+
+
+def _replace_math_macros(s, stats):
+    out = _OPERATORNAME_RE.sub(_replace_operatorname, s)
+    n_op = len(_OPERATORNAME_RE.findall(s))
+    if n_op:
+        stats['math_operatorname'] += n_op
+    n_star = sum(1 for m in _OPERATORNAME_RE.finditer(s) if m.group(1))
+    if n_star:
+        stats['math_operatorname_star'] += n_star
+    n_ph = len(_PHANTOM_RE.findall(out))
+    if n_ph:
+        out = _PHANTOM_RE.sub(_replace_phantom, out)
+        stats['math_phantom'] += n_ph
+    return out
+
+
+def _math_region_spans(s):
+    """Spans of every math construct in *s* (display, inline and code math)."""
+    n = len(s)
+    # Fenced code lines are never math.
+    skip = bytearray(n)
+    lines = s.split('\n')
+    fenced = _fence_flags(lines)
+    off = 0
+    for idx, ln in enumerate(lines):
+        if fenced[idx]:
+            _mark(skip, off, off + len(ln), n)
+        off += len(ln) + 1
+
+    mask, code_math, inline_code, _links = _scan_regions(s)
+    for a, b in inline_code:
+        _mark(skip, a, b, n)
+    for a, b in code_math:
+        _mark(skip, a, b, n)
+
+    spans = []
+    # display math $$...$$
+    i = 0
+    while i < n - 1:
+        if not skip[i] and s[i] == '$' and s[i + 1] == '$':
+            j = i + 2
+            found = -1
+            while j < n - 1:
+                if not skip[j] and s[j] == '$' and s[j + 1] == '$':
+                    found = j
+                    break
+                j += 1
+            if found >= 0:
+                spans.append((i, found + 2))
+                i = found + 2
+                continue
+        i += 1
+    spans.extend(code_math)
+    spans.extend(_inline_spans(s, mask))
+    spans.sort()
+    return spans
+
+
+def fix_math_macros(text, stats=None):
+    if stats is None:
+        stats = collections.Counter()
+    spans = _math_region_spans(text)
+    for a, b in reversed(spans):
+        old = text[a:b]
+        new = _replace_math_macros(old, stats)
+        if new != old:
+            text = text[:a] + new + text[b:]
+    return text
+
+
 def fix_markdown(text, stats=None):
     if stats is None:
         stats = collections.Counter()
@@ -966,4 +1071,5 @@ def fix_markdown(text, stats=None):
     text = fix_list_display_math(text, stats)
     text = fix_display_math_blocks(text, stats)
     text = fix_inline_math(text, stats)
+    text = fix_math_macros(text, stats)
     return text
