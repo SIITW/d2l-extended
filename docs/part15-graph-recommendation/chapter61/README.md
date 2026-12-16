@@ -12,8 +12,8 @@
 
 $$
     \begin{aligned}
-    A=2S+U,\qquad B=A+\tfrac12 V,\qquad X=(A,B). \tag{61.1}
-    \end{aligned}
+    A=2S+U,\qquad B=A+\tfrac12 V,\qquad X=(A,B).
+    \end{aligned} \tag{61.1}
 $$
 
 横向偏一点，纵向也跟着偏. 只要换一批随机数，就能画一张新图. 反过来，已知墨点 $(a,b)$，到底是哪一挡画的？即使掌握了式 [(61.1)](README.md#eq-58-pen)，也未必能肯定.
@@ -64,7 +64,7 @@ $$
 
 $$
     \begin{aligned}
-    \Pr\{W\in G^{-1}(C)\}=\Pr_*\{X\in C\},
+    \Pr\\{W\in G^{-1}(C)\\}=\Pr_\*\\{X\in C\\},
     \end{aligned}
 $$
 

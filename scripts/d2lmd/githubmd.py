@@ -230,7 +230,7 @@ def _emphasis_spans(s, mask):
         runs = []
         i = pa
         while i < pb:
-            if s[i] in "*_" and not mask[i]:
+            if s[i] in "*_" and not mask[i] and not _is_escaped(s, i):
                 j = i
                 while j < pb and s[j] == s[i] and not mask[j]:
                     j += 1
@@ -1009,8 +1009,8 @@ def _replace_math_macros(s, stats):
     return out
 
 
-def _math_region_spans(s):
-    """Spans of every math construct in *s* (display, inline and code math)."""
+def _math_spans_typed(s):
+    """Return (display, inline, code_math) spans of math constructs in *s*."""
     n = len(s)
     # Fenced code lines are never math.
     skip = bytearray(n)
@@ -1028,7 +1028,7 @@ def _math_region_spans(s):
     for a, b in code_math:
         _mark(skip, a, b, n)
 
-    spans = []
+    display = []
     # display math $$...$$
     i = 0
     while i < n - 1:
@@ -1041,12 +1041,18 @@ def _math_region_spans(s):
                     break
                 j += 1
             if found >= 0:
-                spans.append((i, found + 2))
+                display.append((i, found + 2))
                 i = found + 2
                 continue
         i += 1
-    spans.extend(code_math)
-    spans.extend(_inline_spans(s, mask))
+    inline = _inline_spans(s, mask)
+    return display, inline, code_math
+
+
+def _math_region_spans(s):
+    """Spans of every math construct in *s* (display, inline and code math)."""
+    display, inline, code_math = _math_spans_typed(s)
+    spans = display + inline + code_math
     spans.sort()
     return spans
 
@@ -1063,6 +1069,124 @@ def fix_math_macros(text, stats=None):
     return text
 
 
+# ----------------------------------------------------------------------
+# \tag inside \begin{aligned} (MathJax: "\tag not allowed in aligned")
+# ----------------------------------------------------------------------
+_ALIGNED_TOK_RE = re.compile(
+    r'\\(begin|end)\s*\{aligned\}|\\tag\*?\s*\{[^{}]*\}')
+
+
+def _move_aligned_tags(seg):
+    """Move every \tag{..} inside an aligned env to after the outermost end."""
+    stack = []
+    tags = []
+    end_for = {}
+    for m in _ALIGNED_TOK_RE.finditer(seg):
+        tok = m.group(0)
+        if tok.startswith('\\begin'):
+            stack.append(m.start())
+        elif tok.startswith('\\end'):
+            if stack:
+                b = stack.pop()
+                if not stack:
+                    end_for[b] = m.end()
+        elif stack:
+            rs = m.start()
+            while rs > 0 and seg[rs - 1] in ' \t':
+                rs -= 1
+            tags.append((rs, m.end(), stack[0], tok))
+    if not tags:
+        return seg, 0
+    ops = []
+    inserts = {}
+    for ts, te, outer, tag_text in tags:
+        ops.append((ts, 0, te, ''))
+        inserts.setdefault(end_for.get(outer, te), []).append(tag_text)
+    for pos, tag_texts in inserts.items():
+        ops.append((pos, 1, pos, ' ' + ' '.join(tag_texts)))
+    # apply from the end so earlier offsets stay valid
+    ops.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    for pos, kind, end, text in ops:
+        if kind == 0:
+            seg = seg[:pos] + seg[end:]
+        else:
+            seg = seg[:pos] + text + seg[pos:]
+    return seg, len(tags)
+
+
+def fix_aligned_tags(text, stats=None):
+    if stats is None:
+        stats = collections.Counter()
+    spans = _math_region_spans(text)
+    for a, b in reversed(spans):
+        old = text[a:b]
+        new, n = _move_aligned_tags(old)
+        if n:
+            stats['aligned_tag_moved'] += n
+            text = text[:a] + new + text[b:]
+    return text
+
+
+# ----------------------------------------------------------------------
+# protect TeX punctuation / asterisks from the CommonMark layer
+# ----------------------------------------------------------------------
+# GitHub parses Markdown escapes and emphasis inside inline/display math
+# before MathJax sees the TeX.  A single "\," becomes ",", "\{" becomes
+# "{", "\|" becomes "|", "\%" becomes "%", and two "*" pair into
+# emphasis (turning "\pi^*" into "\pi^_").  Doubling the backslash in
+# front of CommonMark punctuation (except a line-break "\\") and
+# escaping bare "*" makes the TeX survive unchanged.  Code-math spans are
+# protected by backticks and are intentionally left alone.
+_MD_PUNCT = set('!"#$%&' + chr(39) + '()+,-./:;<=>?@[]^_' + chr(96) + '{|}~')
+_MD_PUNCT_CLASS = '[' + ''.join(re.escape(c) for c in sorted(_MD_PUNCT)) + ']'
+_BS_PUNCT_RE = re.compile(r'(\\+)(' + _MD_PUNCT_CLASS + ')')
+_STAR_RE = re.compile(r'(?<!\\)\*')
+
+
+def _escape_math_for_github(seg, stats):
+    def bs_repl(m):
+        run = m.group(1)
+        ch = m.group(2)
+        n = len(run)
+        if ch == '[':
+            if n in (1, 2):
+                stats['math_backslash_escape'] += 1
+                return run * 2 + ch
+            return m.group(0)
+        if ch == '_':
+            # keep an odd backslash run so the emphasis scanner (and
+            # CommonMark) sees the underscore as escaped
+            if n == 1:
+                stats['math_backslash_escape'] += 1
+                return run * 3 + ch
+            return m.group(0)
+        if n == 1:
+            stats['math_backslash_escape'] += 1
+            return run * 2 + ch
+        return m.group(0)
+
+    out = _BS_PUNCT_RE.sub(bs_repl, seg)
+
+    def star_repl(m):
+        stats['math_star_escape'] += 1
+        return '\\' + '*'
+
+    return _STAR_RE.sub(star_repl, out)
+
+
+def fix_math_escapes(text, stats=None):
+    if stats is None:
+        stats = collections.Counter()
+    display, inline, _code = _math_spans_typed(text)
+    spans = sorted(display + inline)
+    for a, b in reversed(spans):
+        old = text[a:b]
+        new = _escape_math_for_github(old, stats)
+        if new != old:
+            text = text[:a] + new + text[b:]
+    return text
+
+
 def fix_markdown(text, stats=None):
     if stats is None:
         stats = collections.Counter()
@@ -1072,4 +1196,6 @@ def fix_markdown(text, stats=None):
     text = fix_display_math_blocks(text, stats)
     text = fix_inline_math(text, stats)
     text = fix_math_macros(text, stats)
+    text = fix_aligned_tags(text, stats)
+    text = fix_math_escapes(text, stats)
     return text

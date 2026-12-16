@@ -58,7 +58,7 @@ $$
     s_{ijc}&=\frac{\bar q_{ic}^{\top}R_{j-i}\bar k_{je}}{\sqrt{128}},
     &&0\le j\le i,\\
     o_{ic}&=\sum_{j=0}^{i}
-    \frac{\exp(s_{ijc})}{\sum_{u=0}^{i}\exp(s_{iuc})}\,v_{je}.
+    \frac{\exp(s_{ijc})}{\sum_{u=0}^{i}\exp(s_{iuc})}\\,v_{je}.
     \end{aligned}
     \tag{38.S1}
 $$

@@ -47,7 +47,7 @@
 <a id="eq-d9-stations"></a>
 
 $$
-    f(w)=\frac{\|Xw-y\|_2^2}{2}
+    f(w)=\frac{\\|Xw-y\\|_2^2}{2}
     =\frac12(w_1-1)^2+2(w_2-1)^2.
     \tag{13.S1}
 $$

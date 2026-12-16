@@ -841,6 +841,9 @@ def build_report(site, data, parts, chmeta, counts, warn, detail,
         ("math_operatorname", "GitHub 禁用的 \\operatorname 改为 \\mathop{\\mathrm{..}}（含带 * 计数）"),
         ("math_operatorname_star", "带 * 的 \\operatorname* 补 \\limits 以保留上下限位置"),
         ("math_phantom", "GitHub 禁用的 \\phantom{-} 改为等宽隐形空白 \\hspace{0.777em}"),
+        ("aligned_tag_moved", "aligned 环境内的 \\tag 移到 \\end{aligned} 之后（否则 MathJax 报错）"),
+        ("math_backslash_escape", "数学中 \\|、\\{、\\}、\\, 等反斜杠标点命令加倍，避免被 CommonMark 吞掉"),
+        ("math_star_escape", "数学中裸 * 转义为 \\*，避免被 Markdown 配对成强调"),
     ]
     out.append("## GitHub Markdown 兼容修复")
     out.append("")

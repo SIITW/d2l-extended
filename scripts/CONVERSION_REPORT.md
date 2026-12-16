@@ -17,7 +17,7 @@
 | 专题文献单元 | 79 |
 | TikZ 图 | 1459 / 1459 |
 | 原书插图（WebP） | 1119 |
-| Markdown 总字节 | 26,929,346 |
+| Markdown 总字节 | 26,946,784 |
 
 ## 未转换 / 降级清单
 
@@ -46,14 +46,14 @@
 - `ch:notation`
 - `bx:stripe-start`
 - `bx:stripe:3A`
+- `version:V32`
+- `version:V31`
+- `version:V33`
+- `version:V46`
 - `version:V45`
 - `version:V19`
 - `version:V20`
-- `version:V33`
 - `version:V50`
-- `version:V32`
-- `version:V31`
-- `version:V46`
 - `bx:stripe:19A`
 - `ch:installation`
 - `version:V03`
@@ -66,11 +66,11 @@
 - `route:7`
 - `version:V35`
 - `version:V37`
-- `version:V39`
 - `version:V09`
 - `version:V40`
 - `route:11`
 - `version:V38`
+- `version:V39`
 - `version:V08`
 - `version:V10`
 - `route:13`
@@ -95,8 +95,8 @@
 | 行内数学前补 ASCII 空格（中文/标点紧邻）（`space_before`） | 24063 |
 | 行内数学前后补 ASCII 空格（`space_both`） | 20233 |
 | 链接文本内行内数学改用代码数学（`code_link`） | 7 |
-| 强调范围内的行内数学改用代码数学（`code_em`） | 1172 |
-| 会参与 Markdown 强调配对的行内数学改用代码数学（`code_md_conflict`） | 704 |
+| 强调范围内的行内数学改用代码数学（`code_em`） | 1169 |
+| 会参与 Markdown 强调配对的行内数学改用代码数学（`code_md_conflict`） | 699 |
 | 含 \begin 环境的行内数学改用代码数学（`code_quirk`） | 119 |
 | 闭合后紧接 ASCII 字母/数字的行内数学改用代码数学（`code_close_alnum`） | 83 |
 | 紧贴 ASCII 记号的行内数学改用代码数学（`code_tight_prev`） | 155 |
@@ -116,6 +116,9 @@
 | GitHub 禁用的 \operatorname 改为 \mathop{\mathrm{..}}（含带 * 计数）（`math_operatorname`） | 3185 |
 | 带 * 的 \operatorname* 补 \limits 以保留上下限位置（`math_operatorname_star`） | 46 |
 | GitHub 禁用的 \phantom{-} 改为等宽隐形空白 \hspace{0.777em}（`math_phantom`） | 3 |
+| aligned 环境内的 \tag 移到 \end{aligned} 之后（否则 MathJax 报错）（`aligned_tag_moved`） | 2129 |
+| 数学中 \|、\{、\}、\, 等反斜杠标点命令加倍，避免被 CommonMark 吞掉（`math_backslash_escape`） | 16200 |
+| 数学中裸 * 转义为 \*，避免被 Markdown 配对成强调（`math_star_escape`） | 1212 |
 
 ## 质量校验
 

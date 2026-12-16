@@ -51,8 +51,8 @@
 <a id="eq-d47-patch"></a>
 
 $$
-    u_{a,i,j}=\rho\!\left(b_a+
-    \sum_{r=0}^3\sum_{s=0}^3 W_{a,r,s}\,x_{2i+r-1,2j+s-1}\right).
+    u_{a,i,j}=\rho\\!\left(b_a+
+    \sum_{r=0}^3\sum_{s=0}^3 W_{a,r,s}\\,x_{2i+r-1,2j+s-1}\right).
     \tag{47.S1}
 $$
 
@@ -170,8 +170,8 @@ $$
 <a id="eq-d47-batch"></a>
 
 $$
-    L=\frac1N\sum_{i=1}^N\|\hat x_i-x_i\|^2,\qquad
-    \nabla_{h_i}L=J_g(h_i)^\top\,\frac{2(\hat x_i-x_i)}{N}.
+    L=\frac1N\sum_{i=1}^N\\|\hat x_i-x_i\\|^2,\qquad
+    \nabla_{h_i}L=J_g(h_i)^\top\\,\frac{2(\hat x_i-x_i)}{N}.
     \tag{47.S3}
 $$
 

@@ -67,7 +67,7 @@
 <a id="eq-d87-chain"></a>
 
 $$
-    p(M,R,G\mid x)=p(M\mid x)\,p(R\mid M,x)\,p(G\mid M,R,x).
+    p(M,R,G\mid x)=p(M\mid x)\\,p(R\mid M,x)\\,p(G\mid M,R,x).
     \tag{53.S1}
 $$
 

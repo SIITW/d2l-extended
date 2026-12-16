@@ -56,7 +56,7 @@
 <a id="eq-d83-choice"></a>
 
 $$
-    q_i^\sigma(y,a)=\sum_{h:\,y(h)=y}\mu(h\mid y)g_i^\sigma(h,a).
+    q_i^\sigma(y,a)=\sum_{h:\\,y(h)=y}\mu(h\mid y)g_i^\sigma(h,a).
     \tag{80.S1}
 $$
 

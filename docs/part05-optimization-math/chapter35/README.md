@@ -43,8 +43,8 @@
 设最后的结束词元为 $e$，图中这条回答的条件概率是
 
 $$
-    \pi_\theta(y_1\mid x)\,
-    \pi_\theta(y_2\mid x,y_1)\,
+    \pi_\theta(y_1\mid x)\\,
+    \pi_\theta(y_2\mid x,y_1)\\,
     \pi_\theta(e\mid x,y_1,y_2).
 $$
 
