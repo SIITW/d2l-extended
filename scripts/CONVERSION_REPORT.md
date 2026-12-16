@@ -1,0 +1,122 @@
+# 第二阶段转换报告
+
+本文件由 `scripts/convert_latex_to_md.py` 自动生成，记录本次 LaTeX → Markdown 转换的规模与所有未转换 / 降级项。
+
+## 规模
+
+| 项目 | 数量 |
+|---|---:|
+| 篇 | 21 |
+| 章 | 87 |
+| 单元（Markdown 文件） | 1178 |
+| 章首页 README | 87 |
+| 正文节 | 682 |
+| 数学专题 / 专题节 | 15 / 125 |
+| 习题 / 习题解答 | 40 / 40 |
+| 参考文献单元 | 54 |
+| 专题文献单元 | 79 |
+| TikZ 图 | 1459 / 1459 |
+| 原书插图（WebP） | 1119 |
+| Markdown 总字节 | 26,919,500 |
+
+## 未转换 / 降级清单
+
+| 类型 | 数量 | 说明 |
+|---|---:|---|
+| sourcepage-dropped | 347 | 原书物理页 / 印刷页页码标记（LaTeX 源中的页码命令）在 Markdown 版无对应页码，已丢弃。 |
+| unresolved-ref | 830 | 交叉引用的 label 在解析结果中找不到，已降级为纯文本。 |
+
+### unresolved-ref 按类别分布
+
+| 前缀 | 次数 | 说明 |
+|---|---:|---|
+| `sec:code:` | 631 | 指向前言「代码」一节（`sec:code`）；该节不属于 87 章正文，链接文字（「代码」「代码节」等）保留为纯文本。 |
+| `version:` | 121 | 指向版本记录（`studies/versions.tex`）的条目；不在 87 章正文范围内。 |
+| `route:` | 54 | 篇标题锚点（21 篇的篇首页），Markdown 目录未使用该锚点。 |
+| `bx:` | 19 | 教材（`textbook/guide.tex`）纹带例题的标签，未纳入 87 章正文。 |
+| `bibsource:` | 3 | 文献来源标签（`bibsource:` 前缀），不在 87 章正文内。 |
+| `ch:` | 2 | 前言中的章标签（`ch:notation`、`ch:installation` 等），不在 87 章正文内。 |
+
+### sourcepage-dropped
+
+
+### unresolved-ref
+
+- `sec:code`
+- `ch:notation`
+- `bx:stripe-start`
+- `bx:stripe:3A`
+- `version:V45`
+- `version:V19`
+- `version:V20`
+- `version:V33`
+- `version:V50`
+- `version:V32`
+- `version:V31`
+- `version:V46`
+- `bx:stripe:19A`
+- `ch:installation`
+- `version:V03`
+- `version:V04`
+- `version:V18`
+- `version:V43`
+- `version:V47`
+- `version:V49`
+- `route:6`
+- `route:7`
+- `version:V35`
+- `version:V37`
+- `version:V09`
+- `version:V40`
+- `route:11`
+- `version:V38`
+- `version:V39`
+- `version:V08`
+- `version:V10`
+- `route:13`
+- `version:V53`
+- `version:V54`
+- `bx:case-start`
+- `bx:bridge:project`
+- `version:V21`
+- `version:V22`
+- `version:V23`
+- `route:14`
+
+## GitHub Markdown 兼容修复
+
+转换写盘前自动运行 `d2lmd.githubmd.fix_markdown`，修复 GitHub GFM 渲染问题：
+
+| 修复项 | 次数 |
+|---|---:|
+| **浮动体截断修复（合计）** | **50** |
+| 被图/表浮动体截断的句子重新拼接（直接续写）（`merged`） | 39 |
+| 跨显示公式的浮动体移到续写段之后（`display_moved`） | 11 |
+| 行内数学前补 ASCII 空格（中文/标点紧邻）（`space_before`） | 24063 |
+| 行内数学前后补 ASCII 空格（`space_both`） | 20233 |
+| 链接文本内行内数学改用代码数学（`code_link`） | 7 |
+| 强调范围内的行内数学改用代码数学（`code_em`） | 1172 |
+| 会参与 Markdown 强调配对的行内数学改用代码数学（`code_md_conflict`） | 704 |
+| 含 \begin 环境的行内数学改用代码数学（`code_quirk`） | 119 |
+| 闭合后紧接 ASCII 字母/数字的行内数学改用代码数学（`code_close_alnum`） | 83 |
+| 紧贴 ASCII 记号的行内数学改用代码数学（`code_tight_prev`） | 155 |
+| 含 [..](..) 链接样式的行内数学改用代码数学（`code_linklike`） | 4 |
+| 含 \$ 的行内数学改用代码数学（`code_dollar`） | 2 |
+| 代码数学前为 a/b 时补空格（`code_ab_space`） | 10 |
+| 跨行行内数学合并为单行（`newline_join`） | 5 |
+| 表格行内数学中的竖线改为 \vert/\Vert（`table_pipe`） | 29 |
+| 列表内含行内数学时，缩进块级公式改为行内代码数学（`list_display_inline`） | 342 |
+| 块级 $$ 公式内容缩进 4 空格以避开 Markdown 块级语法（`display_indent`） | 10574 |
+| 块级公式内链接样式方括号改为 \lbrack/\rbrack（`display_linklike`） | 14 |
+| 块级公式内的 LaTeX 反引号引号改为 Unicode 引号（`display_quotes`） | 2 |
+| 数学内含 select/begin 关键字时插入空组（`math_word_break`） | 4 |
+| 含数学的脚注定义改为编号注释段落（`footnote_math`） | 33 |
+| 行内数学紧邻强调闭合符时改为 <i>（`em_to_i`） | 5 |
+| <em> 内含数学时改为 <i>（`em_tag_to_i`） | 1 |
+
+## 质量校验
+
+| 项目 | 结果 |
+|---|---:|
+| TikZ SVG 通过 XML 解析 | 1459 / 1459 |
+| Markdown 图片引用目标缺失 | 0 / 2562 |

@@ -1,9 +1,0 @@
--e .
-jupyterlab
-ipykernel
-safetensors
-torch==2.11.0
-torchvision==0.26.0
-gymnasium[toy-text,classic-control]
-gpytorch
-syne-tune[gpsearchers]

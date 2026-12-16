@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "若使用本非官方中文增订版，请按下列元数据引用，并同时引用原著 Dive into Deep Learning（第二版）。If you use this unofficial Chinese expanded edition, please cite it as below and also cite the original Dive into Deep Learning (2nd ed.)."
+type: book
+title: "动手学深度学习：拓展与前沿"
+version: 1.0.0
+date-released: 2026-12-16
+license: CC-BY-SA-4.0
+abstract: >-
+  非官方中文增订版，改编自 Alexander J. Smola 的 Dive into Deep Learning（第二版，PyTorch 分支，
+  2026.11.26 英文稿）及 smolix/d2l-neu 项目。中文译编与增订：Xianyu Wang & Chatgpt6.3 Astra
+  （据 LaTeX 封面、扉页与 PDF 元数据）；新增章节、数学专题与补充讲解由 Codex 编写（据卷首说明）；
+  AI 辅助译写与校对：Chatgpt6.3 Astra、Codex。本书为非官方版本，未经原著作者或课程团队审定。
+  This is an unofficial Chinese expanded edition translated and adapted from Dive into Deep Learning
+  (2nd edition, PyTorch branch, 2026.11.26) and the smolix/d2l-neu project; it is not endorsed by the
+  original authors or the D2L course team.
+keywords:
+  - deep learning
+  - machine learning
+  - 深度学习
+  - 动手学深度学习
+  - 教材
+  - Chinese textbook
+  - Dive into Deep Learning
+authors:
+  - family-names: Wang
+    given-names: Xianyu
+  - family-names: Smola
+    given-names: Alexander J.
+  - family-names: Zhang
+    given-names: Aston
+  - family-names: Lipton
+    given-names: "Zachary C."
+  - family-names: Li
+    given-names: Mu
