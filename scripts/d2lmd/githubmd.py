@@ -1503,10 +1503,12 @@ def fix_matrix_rowbreak_brace(text, stats=None):
 # inline math whose \text{...} contains nested $...$
 # ----------------------------------------------------------------------
 def fix_inline_text_dollars(text, stats=None):
-    """Move inline math with $...$ inside \text{...} to code math.
+    """Rewrite inline math with $...$ inside \\text{...}.
 
-    GitHub's inline math scanner stops at the nested $, splitting one formula
-    into two broken fragments.  Code math keeps the whole formula intact.
+    GitHub's inline math scanner (and MkDocs' arithmatex) stops at the nested
+    $, splitting one formula into two broken fragments.  Rewrite
+    \\text{...$X$...} as \\text{...}X\\text{...} so the whole formula stays
+    a single inline math span on both renderers.
     """
     if stats is None:
         stats = collections.Counter()
@@ -1515,12 +1517,23 @@ def fix_inline_text_dollars(text, stats=None):
     starts = [a for a, _b in protected]
     pat = re.compile(
         r'(?<!\$)\$([^$\n]*?\\text\{[^{}$\n]*\$[^{}$\n]*\$[^{}$\n]*\}[^$\n]*?)\$(?!\$)')
+    inner_re = re.compile(
+        r'\\text\{([^{}$\n]*)\$([^{}$\n]+)\$([^{}$\n]*)\}')
+
+    def repl_seg(m):
+        def tr(mm):
+            return ('\\text{' + mm.group(1) + '}' + mm.group(2)
+                    + '\\text{' + mm.group(3) + '}')
+        return '$' + inner_re.sub(tr, m.group(1)) + '$'
+
     edits = []
     for m in pat.finditer(text):
         if _contains_matched(starts, m.start(), m.end()):
             continue
-        edits.append((m.start(), m.end(), _code_math(m.group(1))))
-        stats['inline_text_dollar'] += 1
+        new = repl_seg(m)
+        if new != m.group(0):
+            edits.append((m.start(), m.end(), new))
+            stats['inline_text_dollar'] += 1
     for a, b, new in reversed(edits):
         text = text[:a] + new + text[b:]
     return text

@@ -126,7 +126,7 @@
 | 旧写法 aligned 外挂多个 \tag 改为 align，并把标签放回对应行（`multi_aligned_tag_to_align`） | 16 |
 | aligned/align 首行以 [ 开头且没有匹配的 ] 时在环境名后补 {}，避免被 MathJax 当成可选参数报错（`aligned_leading_bracket`） | 5 |
 | 矩阵/分段环境中行分隔符后紧跟 { 组时把 { 移到下一行，避免 CommonMark 把行分隔符转义成 {（`matrix_rowbreak_brace`） | 1 |
-| 行内数学的 \text{...} 内嵌 $...$ 时整段改为代码数学，避免被行内扫描拆成两段（`inline_text_dollar`） | 1 |
+| 行内数学的 \text{...} 内嵌 $...$ 时改写为 \text{...}X\text{...}，避免被行内扫描拆成两段（`inline_text_dollar`） | 1 |
 | 数学中 \|、\{、\}、\, 等反斜杠标点命令加倍，避免被 CommonMark 吞掉（`math_backslash_escape`） | 16088 |
 | 数学换行 \\ 后紧接字母/数字/符号时加倍，避免 GitHub 吞掉换行或粘成未定义宏（`math_row_break_escape`） | 929 |
 | 数学中裸 * 转义为 \*，避免被 Markdown 配对成强调（`math_star_escape`） | 1209 |
