@@ -1185,41 +1185,55 @@ _ALIGNED_TOK_RE = re.compile(
 
 
 def _move_aligned_tags(seg):
-    """Move every \tag{..} inside an aligned env to after the outermost end."""
+    r"""Fix \tag placement in aligned environments.
+
+    A single \tag inside aligned is moved to just after \end{aligned}.
+    When an aligned block carries two or more tags (one per equation row, as
+    produced from LaTeX align with several \label), moving them all after
+    the environment makes MathJax raise "Multiple \tag"; such a block is
+    turned into an align environment instead, where each row keeps its tag.
+    """
     stack = []
-    tags = []
-    end_for = {}
+    envs = []
     for m in _ALIGNED_TOK_RE.finditer(seg):
         tok = m.group(0)
         if tok.startswith('\\begin'):
-            stack.append(m.start())
+            node = {'bs': m.start(), 'be': m.end(), 'es': None, 'ee': None,
+                    'tags': []}
+            stack.append(node)
+            envs.append(node)
         elif tok.startswith('\\end'):
             if stack:
-                b = stack.pop()
-                if not stack:
-                    end_for[b] = m.end()
+                node = stack.pop()
+                node['es'] = m.start()
+                node['ee'] = m.end()
         elif stack:
-            rs = m.start()
-            while rs > 0 and seg[rs - 1] in ' \t':
+            stack[-1]['tags'].append((m.start(), m.end(), tok))
+    edits = []
+    moved = 0
+    to_align = 0
+    for node in envs:
+        if node['es'] is None:
+            continue
+        nt = len(node['tags'])
+        if nt >= 2:
+            edits.append((node['bs'], node['be'], '\\begin{align}'))
+            edits.append((node['es'], node['ee'], '\\end{align}'))
+            to_align += 1
+        elif nt == 1:
+            ts, te, tok = node['tags'][0]
+            rs = ts
+            while rs > node['be'] and seg[rs - 1] in ' \t':
                 rs -= 1
-            tags.append((rs, m.end(), stack[0], tok))
-    if not tags:
-        return seg, 0
-    ops = []
-    inserts = {}
-    for ts, te, outer, tag_text in tags:
-        ops.append((ts, 0, te, ''))
-        inserts.setdefault(end_for.get(outer, te), []).append(tag_text)
-    for pos, tag_texts in inserts.items():
-        ops.append((pos, 1, pos, ' ' + ' '.join(tag_texts)))
-    # apply from the end so earlier offsets stay valid
-    ops.sort(key=lambda x: (x[0], x[1]), reverse=True)
-    for pos, kind, end, text in ops:
-        if kind == 0:
-            seg = seg[:pos] + seg[end:]
-        else:
-            seg = seg[:pos] + text + seg[pos:]
-    return seg, len(tags)
+            edits.append((rs, te, ''))
+            edits.append((node['ee'], node['ee'], ' ' + tok))
+            moved += 1
+    if not edits:
+        return seg, 0, 0
+    edits.sort(key=lambda x: x[0], reverse=True)
+    for s0, e0, new in edits:
+        seg = seg[:s0] + new + seg[e0:]
+    return seg, moved, to_align
 
 
 def fix_aligned_tags(text, stats=None):
@@ -1228,10 +1242,287 @@ def fix_aligned_tags(text, stats=None):
     spans = _math_region_spans(text)
     for a, b in reversed(spans):
         old = text[a:b]
-        new, n = _move_aligned_tags(old)
+        new, n, k = _move_aligned_tags(old)
         if n:
             stats['aligned_tag_moved'] += n
+        if k:
+            stats['aligned_tags_to_align'] += k
+        if new != old:
             text = text[:a] + new + text[b:]
+    return text
+
+
+# ----------------------------------------------------------------------
+# legacy aligned blocks followed by several \tag{...} (Multiple \tag)
+# ----------------------------------------------------------------------
+# Earlier output moved every tag of a multi-row equation after
+# \end{aligned}, producing "Multiple \tag" on GitHub.  Turn such a block
+# into an align environment and put each tag back on its own row.  Most
+# formulas have one tag per row; the few where one tag covers several rows
+# are listed here by tag label -> 0-based row index.
+_MULTI_TAG_ROW_OVERRIDES = {
+    '4A.12': 1, '4A.13': 3,
+    '24.14': 0, '24.15': 2,
+}
+
+
+def _find_env_end(seg, pos, name):
+    r"""Return the start of the \end{name} matching an already opened env."""
+    depth = 1
+    tok_re = re.compile(r'\\(begin|end)\s*\{' + re.escape(name) + r'\}')
+    while True:
+        m = tok_re.search(seg, pos)
+        if not m:
+            return None
+        if m.group(1) == 'begin':
+            depth += 1
+        else:
+            depth -= 1
+            if depth == 0:
+                return m.start()
+        pos = m.end()
+
+
+def _fix_one_multi_aligned(seg, stats):
+    m = re.search(r'\\begin\{aligned\}', seg)
+    if not m:
+        return seg
+    end_start = _find_env_end(seg, m.end(), 'aligned')
+    if end_start is None:
+        return seg
+    end_tok = re.compile(r'\\end\{aligned\}').match(seg, end_start)
+    end_end = end_tok.end()
+    tags = []
+    i = end_end
+    while True:
+        j = i
+        while j < len(seg) and seg[j] in ' \t\r\n':
+            j += 1
+        tag_m = re.match(r'\\tag\*?\s*\{[^{}]*\}', seg[j:])
+        if not tag_m:
+            break
+        tags.append(tag_m.group(0))
+        i = j + tag_m.end()
+    if len(tags) < 2:
+        return seg
+    content = seg[m.end():end_start]
+    lines = content.splitlines(keepends=True)
+    # top-level rows: lines ending in \ outside nested environments
+    rows = []
+    depth = 0
+    row_start = 0
+    for idx, line in enumerate(lines):
+        depth += len(re.findall(r'\\begin\s*\{', line))
+        depth -= len(re.findall(r'\\end\s*\{', line))
+        s = line.rstrip('\r\n')
+        if depth == 0 and s.rstrip().endswith('\\\\'):
+            rows.append((idx, True))
+            row_start = idx + 1
+    last_idx = None
+    for idx in range(len(lines) - 1, row_start - 1, -1):
+        if lines[idx].strip():
+            last_idx = idx
+            break
+    if last_idx is not None:
+        rows.append((last_idx, False))
+    labels = [re.search(r'\{([^{}]*)\}', t).group(1) for t in tags]
+    if len(tags) == len(rows):
+        row_for = list(range(len(tags)))
+    else:
+        row_for = [_MULTI_TAG_ROW_OVERRIDES.get(lbl) for lbl in labels]
+        if (any(x is None for x in row_for)
+                or len(set(row_for)) != len(row_for)
+                or any(x >= len(rows) for x in row_for)):
+            return seg
+    for tag_text, row_idx in zip(tags, row_for):
+        li, has_break = rows[row_idx]
+        line = lines[li]
+        body = line.rstrip('\r\n')
+        nl = line[len(body):]
+        if has_break:
+            base = body.rstrip()[:-2].rstrip()
+            lines[li] = base + ' ' + tag_text + '\\\\' + nl
+        else:
+            lines[li] = body.rstrip() + ' ' + tag_text + nl
+    new_content = ''.join(lines)
+    out = (seg[:m.start()] + '\\begin{align}' + new_content
+           + '\\end{align}' + seg[i:])
+    stats['multi_aligned_tag_to_align'] += 1
+    return out
+
+
+def fix_multi_aligned_tags(text, stats=None):
+    if stats is None:
+        stats = collections.Counter()
+    spans = _math_region_spans(text)
+    for a, b in reversed(spans):
+        old = text[a:b]
+        new = old
+        for _ in range(4):
+            nxt = _fix_one_multi_aligned(new, stats)
+            if nxt == new:
+                break
+            new = nxt
+        if new != old:
+            text = text[:a] + new + text[b:]
+    return text
+
+
+# ----------------------------------------------------------------------
+# aligned/align whose first content starts with "[" (MathJax optional arg)
+# ----------------------------------------------------------------------
+def _fix_aligned_leading_brackets_in(seg, stats):
+    edits = []
+    for m in re.finditer(r'\\begin\{(aligned|align)(\*?)\}', seg):
+        name = m.group(1) + m.group(2)
+        end_start = _find_env_end(seg, m.end(), name)
+        if end_start is None:
+            continue
+        content = seg[m.end():end_start]
+        if re.match(r'\s*\[', content) and ']' not in content:
+            edits.append(m.end())
+    if not edits:
+        return seg
+    for pos in sorted(edits, reverse=True):
+        seg = seg[:pos] + '{}' + seg[pos:]
+        stats['aligned_leading_bracket'] += 1
+    return seg
+
+
+def fix_aligned_leading_bracket(text, stats=None):
+    if stats is None:
+        stats = collections.Counter()
+    spans = _math_region_spans(text)
+    for a, b in reversed(spans):
+        old = text[a:b]
+        new = _fix_aligned_leading_brackets_in(old, stats)
+        if new != old:
+            text = text[:a] + new + text[b:]
+    return text
+
+
+# ----------------------------------------------------------------------
+# matrix row break "\\" followed by a "{...}" group (CommonMark eats it)
+# ----------------------------------------------------------------------
+_MATRIX_ENVS = {
+    'pmatrix', 'bmatrix', 'Bmatrix', 'vmatrix', 'Vmatrix',
+    'matrix', 'smallmatrix', 'cases', 'array', 'subarray',
+}
+
+
+def _fix_matrix_rowbreak_brace_in(seg, stats):
+    stack = []
+    regions = []
+    for m in re.finditer(r'\\(begin|end)\s*\{([A-Za-z*]+)\}', seg):
+        if m.group(1) == 'begin':
+            stack.append((m.group(2), m.end()))
+        elif stack and stack[-1][0] == m.group(2):
+            name, cstart = stack.pop()
+            if name in _MATRIX_ENVS:
+                regions.append((cstart, m.start()))
+    if not regions:
+        return seg
+    edits = []
+    for a, b in regions:
+        i = a
+        while i < b:
+            if seg[i] != '\\':
+                i += 1
+                continue
+            j = i
+            while j < b and seg[j] == '\\':
+                j += 1
+            k = j - i
+            if k == 2 and j < b and seg[j] == '{':
+                # A row break "\\" followed by a braced cell.  A literal
+                # "\{" also appears as two backslashes in the escaped file,
+                # so require the brace group to be a whole cell: the token
+                # before it ends a cell and the group closes into a row end,
+                # alignment mark or environment end.
+                p0 = i - 1
+                while p0 >= a and seg[p0] in ' \t\r\n':
+                    p0 -= 1
+                prev_ok = p0 < a or seg[p0] in '}]&'
+                prev_ok = prev_ok or (seg[p0] == '\\' and p0 > a and seg[p0 - 1] == '\\')
+                depth = 1
+                p = j + 1
+                close = None
+                while p < b and depth:
+                    c = seg[p]
+                    if c == '\\':
+                        q = p
+                        while q < b and seg[q] == '\\':
+                            q += 1
+                        if q < b and seg[q] in '{}':
+                            p = q + 1
+                            continue
+                        p = q
+                        continue
+                    if c == '{':
+                        depth += 1
+                    elif c == '}':
+                        depth -= 1
+                        if depth == 0:
+                            close = p
+                            break
+                    p += 1
+                if close is not None and prev_ok:
+                    q = close + 1
+                    while q < b and seg[q] in ' \t\r\n':
+                        q += 1
+                    rest = seg[q:q + 8]
+                    next_ok = (q >= b or rest.startswith('\\\\')
+                               or rest.startswith('&')
+                               or rest.startswith('\\end')
+                               or rest.startswith('\\cr')
+                               or rest.startswith('\\hline'))
+                    if next_ok:
+                        edits.append(i + 2)
+            i = j if j > i else i + 1
+    if not edits:
+        return seg
+    for pos in sorted(edits, reverse=True):
+        seg = seg[:pos] + '\n    ' + seg[pos:]
+        stats['matrix_rowbreak_brace'] += 1
+    return seg
+
+
+def fix_matrix_rowbreak_brace(text, stats=None):
+    if stats is None:
+        stats = collections.Counter()
+    spans = _math_region_spans(text)
+    for a, b in reversed(spans):
+        old = text[a:b]
+        new = _fix_matrix_rowbreak_brace_in(old, stats)
+        if new != old:
+            text = text[:a] + new + text[b:]
+    return text
+
+
+# ----------------------------------------------------------------------
+# inline math whose \text{...} contains nested $...$
+# ----------------------------------------------------------------------
+def fix_inline_text_dollars(text, stats=None):
+    """Move inline math with $...$ inside \text{...} to code math.
+
+    GitHub's inline math scanner stops at the nested $, splitting one formula
+    into two broken fragments.  Code math keeps the whole formula intact.
+    """
+    if stats is None:
+        stats = collections.Counter()
+    mask, code_math, inline_code, _links = _scan_regions(text)
+    protected = sorted(code_math + inline_code)
+    starts = [a for a, _b in protected]
+    pat = re.compile(
+        r'(?<!\$)\$([^$\n]*?\\text\{[^{}$\n]*\$[^{}$\n]*\$[^{}$\n]*\}[^$\n]*?)\$(?!\$)')
+    edits = []
+    for m in pat.finditer(text):
+        if _contains_matched(starts, m.start(), m.end()):
+            continue
+        edits.append((m.start(), m.end(), _code_math(m.group(1))))
+        stats['inline_text_dollar'] += 1
+    for a, b, new in reversed(edits):
+        text = text[:a] + new + text[b:]
     return text
 
 
@@ -1451,9 +1742,13 @@ def fix_markdown(text, stats=None):
     text = fix_list_code_fences(text, stats)
     text = fix_list_display_math(text, stats)
     text = fix_display_math_blocks(text, stats)
+    text = fix_inline_text_dollars(text, stats)
     text = fix_inline_math(text, stats)
     text = fix_math_macros(text, stats)
     text = fix_aligned_tags(text, stats)
+    text = fix_multi_aligned_tags(text, stats)
     text = fix_math_escapes(text, stats)
+    text = fix_aligned_leading_bracket(text, stats)
+    text = fix_matrix_rowbreak_brace(text, stats)
     text = fix_math_less_than(text, stats)
     return text
