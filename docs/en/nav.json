@@ -1,0 +1,1347 @@
+[
+ {
+  "English Home": "en/index.md"
+ },
+ {
+  "English Contents": "en/contents.md"
+ },
+ {
+  "Preface": [
+   {
+    "Part introduction": "en/chapter_preface/index.md"
+   },
+   {
+    "Installation": [
+     "en/chapter_installation/index.md"
+    ]
+   },
+   {
+    "Notation": [
+     "en/chapter_notation/index.md"
+    ]
+   },
+   {
+    "Introduction": [
+     "en/chapter_introduction/index.md"
+    ]
+   }
+  ]
+ },
+ {
+  "Basics": [
+   {
+    "Part introduction": "en/chapter_basics/index.md"
+   },
+   {
+    "Preliminaries": [
+     "en/chapter_preliminaries/index.md",
+     {
+      "Data Manipulation": "en/chapter_preliminaries/ndarray.md"
+     },
+     {
+      "Data Preprocessing": "en/chapter_preliminaries/pandas.md"
+     },
+     {
+      "Linear Algebra": "en/chapter_preliminaries/linear-algebra.md"
+     },
+     {
+      "Calculus": "en/chapter_preliminaries/calculus.md"
+     },
+     {
+      "Automatic Differentiation": "en/chapter_preliminaries/autograd.md"
+     },
+     {
+      "Probability and Statistics": "en/chapter_preliminaries/probability.md"
+     }
+    ]
+   },
+   {
+    "Linear Regression": [
+     "en/chapter_linear-regression/index.md",
+     {
+      "Linear Regression": "en/chapter_linear-regression/linear-regression.md"
+     },
+     {
+      "Synthetic Data": "en/chapter_linear-regression/synthetic-regression-data.md"
+     },
+     {
+      "Linear Regression Implementation from Scratch": "en/chapter_linear-regression/linear-regression-scratch.md"
+     },
+     {
+      "Object-Oriented Design for Implementation": "en/chapter_linear-regression/oo-design.md"
+     },
+     {
+      "Concise Implementation of Linear Regression": "en/chapter_linear-regression/linear-regression-concise.md"
+     },
+     {
+      "Generalization": "en/chapter_linear-regression/generalization.md"
+     },
+     {
+      "Weight Decay": "en/chapter_linear-regression/weight-decay.md"
+     }
+    ]
+   },
+   {
+    "Linear Classification": [
+     "en/chapter_linear-classification/index.md",
+     {
+      "Softmax Regression": "en/chapter_linear-classification/softmax-regression.md"
+     },
+     {
+      "Image Classification Data": "en/chapter_linear-classification/image-classification-dataset.md"
+     },
+     {
+      "Softmax Regression Implementation": "en/chapter_linear-classification/softmax-regression-scratch.md"
+     },
+     {
+      "Measuring Classifiers": "en/chapter_linear-classification/classification.md"
+     },
+     {
+      "Generalization in Classification": "en/chapter_linear-classification/generalization-classification.md"
+     },
+     {
+      "Environment and Distribution Shift": "en/chapter_linear-classification/environment-and-distribution-shift.md"
+     }
+    ]
+   },
+   {
+    "Multilayer Perceptrons": [
+     "en/chapter_multilayer-perceptrons/index.md",
+     {
+      "Multilayer Perceptrons": "en/chapter_multilayer-perceptrons/mlp.md"
+     },
+     {
+      "Implementation": "en/chapter_multilayer-perceptrons/mlp-implementation.md"
+     },
+     {
+      "Backpropagation": "en/chapter_multilayer-perceptrons/backprop.md"
+     },
+     {
+      "Numerical Stability and Initialization": "en/chapter_multilayer-perceptrons/numerical-stability-and-init.md"
+     },
+     {
+      "Generalization in Deep Learning": "en/chapter_multilayer-perceptrons/generalization-deep.md"
+     },
+     {
+      "Dropout": "en/chapter_multilayer-perceptrons/dropout.md"
+     },
+     {
+      "Predicting House Prices on Kaggle": "en/chapter_multilayer-perceptrons/kaggle-house-price.md"
+     }
+    ]
+   },
+   {
+    "Computation": [
+     "en/chapter_builders-guide/index.md",
+     {
+      "Modules and Model Construction": "en/chapter_builders-guide/model-construction.md"
+     },
+     {
+      "Parameters, State, and Memory": "en/chapter_builders-guide/parameters-state-memory.md"
+     },
+     {
+      "Initialization": "en/chapter_builders-guide/init.md"
+     },
+     {
+      "Custom Layers and Functions": "en/chapter_builders-guide/custom-layers.md"
+     },
+     {
+      "Numerical Formats": "en/chapter_builders-guide/numerics.md"
+     },
+     {
+      "Saving, Loading, and Pretrained Weights": "en/chapter_builders-guide/saving-loading.md"
+     },
+     {
+      "GPUs, Devices, and Memory": "en/chapter_builders-guide/gpus-devices-memory.md"
+     },
+     {
+      "Reproducibility and Inspection": "en/chapter_builders-guide/reproducibility-inspection.md"
+     }
+    ]
+   },
+   {
+    "Convolutional Neural Networks": [
+     "en/chapter_convolutional-neural-networks/index.md",
+     {
+      "From Fully Connected Layers to Convolutions": "en/chapter_convolutional-neural-networks/why-conv.md"
+     },
+     {
+      "Convolutions for Images": "en/chapter_convolutional-neural-networks/conv-layer.md"
+     },
+     {
+      "Padding, Stride, and Dilation": "en/chapter_convolutional-neural-networks/padding-and-strides.md"
+     },
+     {
+      "Multiple Input and Multiple Output Channels": "en/chapter_convolutional-neural-networks/channels.md"
+     },
+     {
+      "Pooling": "en/chapter_convolutional-neural-networks/pooling.md"
+     },
+     {
+      "LeNet": "en/chapter_convolutional-neural-networks/lenet.md"
+     }
+    ]
+   },
+   {
+    "Modern Convolutional Neural Networks": [
+     "en/chapter_convolutional-modern/index.md",
+     {
+      "AlexNet and Learned Image Representations": "en/chapter_convolutional-modern/alexnet.md"
+     },
+     {
+      "Blocks, Bottlenecks, and Branches: VGG, NiN, GoogLeNet": "en/chapter_convolutional-modern/blocks.md"
+     },
+     {
+      "Normalization Layers": "en/chapter_convolutional-modern/batch-norm.md"
+     },
+     {
+      "Residual Networks": "en/chapter_convolutional-modern/resnet.md"
+     },
+     {
+      "Efficient Convnets": "en/chapter_convolutional-modern/efficient-convnets.md"
+     },
+     {
+      "Modern Training Recipes for Convnets": "en/chapter_convolutional-modern/training-recipes.md"
+     },
+     {
+      "ConvNeXt: Modernizing a ResNet Step by Step": "en/chapter_convolutional-modern/convnext.md"
+     },
+     {
+      "Convolutional Network Design Spaces": "en/chapter_convolutional-modern/cnn-design.md"
+     }
+    ]
+   },
+   {
+    "Sequence Models": [
+     "en/chapter_recurrent-neural-networks/index.md",
+     {
+      "Working with Sequences": "en/chapter_recurrent-neural-networks/sequence.md"
+     },
+     {
+      "From Text to Tokens": "en/chapter_recurrent-neural-networks/text-sequence.md"
+     },
+     {
+      "Language Models": "en/chapter_recurrent-neural-networks/language-model.md"
+     },
+     {
+      "Recurrent Neural Networks": "en/chapter_recurrent-neural-networks/rnn.md"
+     },
+     {
+      "Backpropagation Through Time": "en/chapter_recurrent-neural-networks/bptt.md"
+     },
+     {
+      "Decoding and Generation": "en/chapter_recurrent-neural-networks/decoding.md"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Advanced": [
+   {
+    "Part introduction": "en/chapter_advanced/index.md"
+   },
+   {
+    "Optimization Algorithms": [
+     "en/chapter_optimization/index.md",
+     {
+      "Landscapes and Gradient Descent": "en/chapter_optimization/gd.md"
+     },
+     {
+      "Stochastic and Minibatch Gradient Descent": "en/chapter_optimization/sgd.md"
+     },
+     {
+      "Two Test Models": "en/chapter_optimization/test-models.md"
+     },
+     {
+      "Momentum": "en/chapter_optimization/momentum.md"
+     },
+     {
+      "Adam and AdamW": "en/chapter_optimization/adam.md"
+     },
+     {
+      "Muon": "en/chapter_optimization/muon.md"
+     },
+     {
+      "Schedules": "en/chapter_optimization/lr-scheduler.md"
+     },
+     {
+      "Batch Size": "en/chapter_optimization/batch-size.md"
+     },
+     {
+      "Scaling Up": "en/chapter_optimization/scaling.md"
+     },
+     {
+      "Practice": "en/chapter_optimization/practice.md"
+     },
+     {
+      "Further Reading": "en/chapter_optimization/further-reading.md"
+     }
+    ]
+   },
+   {
+    "Attention": [
+     "en/chapter_attention/index.md",
+     {
+      "Queries, Keys, and Values": "en/chapter_attention/queries-keys-values.md"
+     },
+     {
+      "Attention Scoring and Masking": "en/chapter_attention/attention-scoring.md"
+     },
+     {
+      "Self-Attention and Multiple Heads": "en/chapter_attention/multihead-attention.md"
+     },
+     {
+      "Positional Information": "en/chapter_attention/positional-information.md"
+     },
+     {
+      "The Cost of Attention": "en/chapter_attention/attention-at-scale.md"
+     },
+     {
+      "Windowed and Linear Attention": "en/chapter_attention/windowed-linear-attention.md"
+     },
+     {
+      "Attention Circuits": "en/chapter_attention/what-attention-computes.md"
+     },
+     {
+      "Further Reading": "en/chapter_attention/further-reading.md"
+     }
+    ]
+   },
+   {
+    "Transformers": [
+     "en/chapter_transformers/index.md",
+     {
+      "The Transformer Block": "en/chapter_transformers/transformer-block.md"
+     },
+     {
+      "Decoder-Only Language Models (GPT)": "en/chapter_transformers/gpt.md"
+     },
+     {
+      "The KV Cache and Cache Reduction": "en/chapter_transformers/kv-cache.md"
+     },
+     {
+      "Encoders, Decoders, and Cross-Attention": "en/chapter_transformers/encoders-decoders.md"
+     },
+     {
+      "Vision Transformer (ViT)": "en/chapter_transformers/vision-transformer.md"
+     },
+     {
+      "Scaling Laws": "en/chapter_transformers/scaling-laws.md"
+     },
+     {
+      "Mixture of Experts (MoE)": "en/chapter_transformers/moe.md"
+     },
+     {
+      "Further Reading": "en/chapter_transformers/further-reading.md"
+     }
+    ]
+   },
+   {
+    "State Space Models": [
+     "en/chapter_recurrent-modern/index.md",
+     {
+      "Gated Recurrent Networks": "en/chapter_recurrent-modern/lstm.md"
+     },
+     {
+      "Sequence-to-Sequence Learning": "en/chapter_recurrent-modern/seq2seq.md"
+     },
+     {
+      "Linear Recurrences and Parallel Scans": "en/chapter_recurrent-modern/linear-recurrence.md"
+     },
+     {
+      "State Space Models": "en/chapter_recurrent-modern/ssm.md"
+     },
+     {
+      "Selective State Space Models": "en/chapter_recurrent-modern/mamba.md"
+     },
+     {
+      "Matrix-State Recurrences": "en/chapter_recurrent-modern/matrix-state.md"
+     },
+     {
+      "The Delta Rule": "en/chapter_recurrent-modern/deltanet.md"
+     },
+     {
+      "Hybrid Architectures": "en/chapter_recurrent-modern/hybrids.md"
+     },
+     {
+      "Further Reading": "en/chapter_recurrent-modern/further-reading.md"
+     }
+    ]
+   },
+   {
+    "Computational Performance": [
+     "en/chapter_computational-performance/index.md",
+     {
+      "The Performance Model": "en/chapter_computational-performance/performance-model.md"
+     },
+     {
+      "Hardware": "en/chapter_computational-performance/hardware.md"
+     },
+     {
+      "Computation Graphs and Compilation": "en/chapter_computational-performance/compilation.md"
+     },
+     {
+      "Memory and Precision": "en/chapter_computational-performance/memory-precision.md"
+     },
+     {
+      "Multi-GPU from First Principles": "en/chapter_computational-performance/multiple-gpus.md"
+     },
+     {
+      "Data Parallelism in Practice": "en/chapter_computational-performance/multi-gpu-practice.md"
+     },
+     {
+      "Sharding the Training State": "en/chapter_computational-performance/sharding.md"
+     },
+     {
+      "Case Study: Optimizing a Transformer": "en/chapter_computational-performance/fast-transformer.md"
+     },
+     {
+      "Further Reading": "en/chapter_computational-performance/further-reading.md"
+     }
+    ]
+   },
+   {
+    "Reinforcement Learning": [
+     "en/chapter_reinforcement-learning/index.md",
+     {
+      "Markov Decision Processes": "en/chapter_reinforcement-learning/mdp.md"
+     },
+     {
+      "Dynamic Programming": "en/chapter_reinforcement-learning/value-iter.md"
+     },
+     {
+      "Temporal-Difference Learning": "en/chapter_reinforcement-learning/qlearning.md"
+     },
+     {
+      "Exploration": "en/chapter_reinforcement-learning/exploration.md"
+     },
+     {
+      "Learning from Demonstrations": "en/chapter_reinforcement-learning/imitation.md"
+     },
+     {
+      "Optimal Control, LQR, and Model Predictive Control": "en/chapter_reinforcement-learning/optimal-control.md"
+     },
+     {
+      "Policy Gradient": "en/chapter_reinforcement-learning/policy-gradient.md"
+     },
+     {
+      "Baselines and Variance Reduction": "en/chapter_reinforcement-learning/baselines.md"
+     },
+     {
+      "Function Approximation in Reinforcement Learning": "en/chapter_reinforcement-learning/deep-rl.md"
+     }
+    ]
+   },
+   {
+    "Deep Reinforcement Learning": [
+     "en/chapter_deep-reinforcement-learning/index.md",
+     {
+      "Actor-Critic Methods and Multi-Step Returns": "en/chapter_deep-reinforcement-learning/actor-critic.md"
+     },
+     {
+      "Trust Regions and Proximal Policy Optimization": "en/chapter_deep-reinforcement-learning/ppo.md"
+     },
+     {
+      "KL-Regularized Policy Optimization": "en/chapter_deep-reinforcement-learning/regularized.md"
+     },
+     {
+      "Deep Q-Networks": "en/chapter_deep-reinforcement-learning/dqn.md"
+     },
+     {
+      "Soft Actor-Critic": "en/chapter_deep-reinforcement-learning/sac.md"
+     },
+     {
+      "Learned Models and Planning": "en/chapter_deep-reinforcement-learning/model-based.md"
+     },
+     {
+      "Offline Reinforcement Learning": "en/chapter_deep-reinforcement-learning/offline-rl.md"
+     },
+     {
+      "Reinforcement Learning for Sequence Generation": "en/chapter_deep-reinforcement-learning/rl-sequences.md"
+     },
+     {
+      "Further Reading": "en/chapter_deep-reinforcement-learning/further-reading.md"
+     }
+    ]
+   },
+   {
+    "Generative Adversarial Networks": [
+     "en/chapter_generative-adversarial-networks/index.md",
+     {
+      "Generative Adversarial Networks": "en/chapter_generative-adversarial-networks/gan.md"
+     },
+     {
+      "Adversarial Objectives and Divergences": "en/chapter_generative-adversarial-networks/objectives.md"
+     },
+     {
+      "Relativistic Objectives": "en/chapter_generative-adversarial-networks/relativistic.md"
+     },
+     {
+      "Gradient Penalties and Convergence": "en/chapter_generative-adversarial-networks/convergence.md"
+     },
+     {
+      "Adversarial Image Generation": "en/chapter_generative-adversarial-networks/dcgan.md"
+     },
+     {
+      "Conditional Generation": "en/chapter_generative-adversarial-networks/conditional.md"
+     },
+     {
+      "Adversarial Losses Beyond GANs": "en/chapter_generative-adversarial-networks/adversarial-losses.md"
+     },
+     {
+      "Further Reading": "en/chapter_generative-adversarial-networks/further-reading.md"
+     }
+    ]
+   },
+   {
+    "Diffusion Models": [
+     "en/chapter_diffusion-models/index.md",
+     {
+      "Denoising and the Score": "en/chapter_diffusion-models/denoising.md"
+     },
+     {
+      "Gaussian Paths: Diffusion and Flow Matching": "en/chapter_diffusion-models/gaussian-paths.md"
+     },
+     {
+      "Sampling by Integration": "en/chapter_diffusion-models/integration.md"
+     },
+     {
+      "Diffusion for Images": "en/chapter_diffusion-models/image-diffusion.md"
+     },
+     {
+      "Samplers, Inversion and Editing": "en/chapter_diffusion-models/samplers.md"
+     },
+     {
+      "Likelihood, Weighting and the Design Space": "en/chapter_diffusion-models/design-space.md"
+     },
+     {
+      "Latent Diffusion and Transformers": "en/chapter_diffusion-models/latent-diffusion.md"
+     },
+     {
+      "Few-Step Generation": "en/chapter_diffusion-models/few-step.md"
+     },
+     {
+      "Discrete Diffusion": "en/chapter_diffusion-models/discrete-diffusion.md"
+     },
+     {
+      "Further Reading": "en/chapter_diffusion-models/further-reading.md"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Language Models": [
+   {
+    "Part introduction": "en/chapter_language-models/index.md"
+   },
+   {
+    "Natural Language Processing: Pretraining": [
+     "en/chapter_natural-language-processing-pretraining/index.md",
+     {
+      "Word Embedding (word2vec)": "en/chapter_natural-language-processing-pretraining/word2vec.md"
+     },
+     {
+      "Approximate Training": "en/chapter_natural-language-processing-pretraining/approx-training.md"
+     },
+     {
+      "The Dataset for Pretraining Word Embeddings": "en/chapter_natural-language-processing-pretraining/word-embedding-dataset.md"
+     },
+     {
+      "Pretraining word2vec": "en/chapter_natural-language-processing-pretraining/word2vec-pretraining.md"
+     },
+     {
+      "Word Embedding with Global Vectors (GloVe)": "en/chapter_natural-language-processing-pretraining/glove.md"
+     },
+     {
+      "Subword Embedding": "en/chapter_natural-language-processing-pretraining/subword-embedding.md"
+     },
+     {
+      "Word Similarity and Analogy": "en/chapter_natural-language-processing-pretraining/similarity-analogy.md"
+     },
+     {
+      "Bidirectional Encoder Representations from Transformers (BERT)": "en/chapter_natural-language-processing-pretraining/bert.md"
+     },
+     {
+      "The Dataset for Pretraining BERT": "en/chapter_natural-language-processing-pretraining/bert-dataset.md"
+     },
+     {
+      "Pretraining BERT": "en/chapter_natural-language-processing-pretraining/bert-pretraining.md"
+     }
+    ]
+   },
+   {
+    "Natural Language Processing: Applications": [
+     "en/chapter_natural-language-processing-applications/index.md",
+     {
+      "Sentiment Analysis and the Dataset": "en/chapter_natural-language-processing-applications/sentiment-analysis-and-dataset.md"
+     },
+     {
+      "Sentiment Analysis: Using Recurrent Neural Networks": "en/chapter_natural-language-processing-applications/sentiment-analysis-rnn.md"
+     },
+     {
+      "Sentiment Analysis: Using Convolutional Neural Networks": "en/chapter_natural-language-processing-applications/sentiment-analysis-cnn.md"
+     },
+     {
+      "Natural Language Inference and the Dataset": "en/chapter_natural-language-processing-applications/natural-language-inference-and-dataset.md"
+     },
+     {
+      "Natural Language Inference: Using Attention": "en/chapter_natural-language-processing-applications/natural-language-inference-attention.md"
+     },
+     {
+      "Fine-Tuning BERT for Sequence-Level and Token-Level Applications": "en/chapter_natural-language-processing-applications/finetuning-bert.md"
+     },
+     {
+      "Natural Language Inference: Fine-Tuning BERT": "en/chapter_natural-language-processing-applications/natural-language-inference-bert.md"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Language Models — Development Draft (staging)": [
+   {
+    "Working with Pretrained Language Models": [
+     "en/chapter_lm-pretrained/index.md",
+     {
+      "Pretrained Models with Hugging Face": "en/chapter_lm-pretrained/hf-models.md"
+     },
+     {
+      "A Released Checkpoint in the Book's Own Code": "en/chapter_lm-pretrained/d2l-checkpoint.md"
+     },
+     {
+      "Prompting and In-Context Learning": "en/chapter_lm-pretrained/prompting.md"
+     },
+     {
+      "Scoring Language Models": "en/chapter_lm-pretrained/scoring.md"
+     },
+     {
+      "Evaluation Suites, Judges and Error Bars": "en/chapter_lm-pretrained/eval-suites.md"
+     },
+     {
+      "Interpretability": "en/chapter_lm-pretrained/interpretability.md"
+     },
+     {
+      "Models behind an API": "en/chapter_lm-pretrained/api.md"
+     }
+    ]
+   },
+   {
+    "Encoders, Embeddings and Retrieval": [
+     "en/chapter_lm-encoders/index.md",
+     {
+      "Word Embeddings": "en/chapter_lm-encoders/word-embeddings.md"
+     },
+     {
+      "Pretrained Encoders": "en/chapter_lm-encoders/bert.md"
+     },
+     {
+      "Text Embeddings from Contrastive Training": "en/chapter_lm-encoders/text-embeddings.md"
+     },
+     {
+      "Sparse, Dense and Approximate Retrieval": "en/chapter_lm-encoders/retrieval.md"
+     },
+     {
+      "Retrieval-Augmented Generation": "en/chapter_lm-encoders/rag.md"
+     },
+     {
+      "Failures and Fixes in Retrieval-Augmented Generation": "en/chapter_lm-encoders/rag-failures.md"
+     },
+     {
+      "Further Reading": "en/chapter_lm-encoders/further-reading.md"
+     }
+    ]
+   },
+   {
+    "Data for Language Models": [
+     "en/chapter_lm-data/index.md",
+     {
+      "Document Extraction from Web Crawls": "en/chapter_lm-data/crawl.md"
+     },
+     {
+      "Quality Filtering": "en/chapter_lm-data/quality-filtering.md"
+     },
+     {
+      "Deduplication and Decontamination": "en/chapter_lm-data/dedup.md"
+     },
+     {
+      "Data Mixtures": "en/chapter_lm-data/data-mixtures.md"
+     },
+     {
+      "Synthetic and Rephrased Data": "en/chapter_lm-data/synthetic-data.md"
+     },
+     {
+      "Tokenizers at Scale": "en/chapter_lm-data/tokenizers.md"
+     }
+    ]
+   },
+   {
+    "Pretraining": [
+     "en/chapter_lm-pretraining/index.md",
+     {
+      "The Pretraining Data Path": "en/chapter_lm-pretraining/data-path.md"
+     },
+     {
+      "The Reference Pretraining Run": "en/chapter_lm-pretraining/reference-model.md"
+     },
+     {
+      "Low-Precision Training": "en/chapter_lm-pretraining/low-precision.md"
+     },
+     {
+      "Continued Pretraining and Mid-Training": "en/chapter_lm-pretraining/continued-pretraining.md"
+     },
+     {
+      "Long-Context Training": "en/chapter_lm-pretraining/long-context.md"
+     },
+     {
+      "Training Budgets beyond the Compute Optimum": "en/chapter_lm-pretraining/budgets.md"
+     }
+    ]
+   },
+   {
+    "Hardware for Training and Inference": [
+     "en/chapter_lm-hardware/index.md",
+     {
+      "Accelerator Design": "en/chapter_lm-hardware/accelerator-design.md"
+     },
+     {
+      "Kernels, Tiles and Fusion": "en/chapter_lm-hardware/kernels.md"
+     },
+     {
+      "Training, Prefill and Decode Workloads": "en/chapter_lm-hardware/workload-hardware.md"
+     },
+     {
+      "Memory and Storage Tiers": "en/chapter_lm-hardware/memory-tiers.md"
+     },
+     {
+      "Data Paths inside a Server": "en/chapter_lm-hardware/server-paths.md"
+     },
+     {
+      "Scale-Up Domains and Scale-Out Networks": "en/chapter_lm-hardware/networks.md"
+     },
+     {
+      "Collective Communication at Scale": "en/chapter_lm-hardware/collectives.md"
+     },
+     {
+      "Energy, Power and Cost": "en/chapter_lm-hardware/energy-cost.md"
+     }
+    ]
+   },
+   {
+    "Parallelism Beyond One Node": [
+     "en/chapter_lm-parallelism/index.md",
+     {
+      "Multi-Node Jobs and Hang Diagnosis": "en/chapter_lm-parallelism/multinode-jobs.md"
+     },
+     {
+      "Sharded Data Parallelism at Scale": "en/chapter_lm-parallelism/fsdp.md"
+     },
+     {
+      "Tensor and Sequence Parallelism": "en/chapter_lm-parallelism/tensor-parallel.md"
+     },
+     {
+      "Pipeline Parallelism": "en/chapter_lm-parallelism/pipeline-parallel.md"
+     },
+     {
+      "Context Parallelism": "en/chapter_lm-parallelism/context-parallel.md"
+     },
+     {
+      "Expert Parallelism": "en/chapter_lm-parallelism/expert-parallel.md"
+     },
+     {
+      "Composed Parallelism and Topology": "en/chapter_lm-parallelism/composing-parallelism.md"
+     },
+     {
+      "Profiling and Performance Debugging of Distributed Runs": "en/chapter_lm-parallelism/distributed-profiling.md"
+     },
+     {
+      "Checkpoints at Scale": "en/chapter_lm-parallelism/checkpoints.md"
+     },
+     {
+      "Failures, Elasticity and Goodput": "en/chapter_lm-parallelism/long-runs.md"
+     }
+    ]
+   },
+   {
+    "Fine-Tuning": [
+     "en/chapter_lm-finetuning/index.md",
+     {
+      "Full Fine-Tuning": "en/chapter_lm-finetuning/full-finetuning.md"
+     },
+     {
+      "Supervised Instruction Tuning": "en/chapter_lm-finetuning/sft.md"
+     },
+     {
+      "Instruction Data": "en/chapter_lm-finetuning/instruction-data.md"
+     },
+     {
+      "Low-Rank Adaptation": "en/chapter_lm-finetuning/lora.md"
+     },
+     {
+      "Quantized Fine-Tuning": "en/chapter_lm-finetuning/qlora.md"
+     },
+     {
+      "Fine-Tuning at Scale and Toolchains": "en/chapter_lm-finetuning/ft-multi-gpu.md"
+     },
+     {
+      "Merging and Retaining Capabilities": "en/chapter_lm-finetuning/merging.md"
+     }
+    ]
+   },
+   {
+    "Preference Optimization and Reinforcement Learning": [
+     "en/chapter_lm-rl/index.md",
+     {
+      "Reward Models": "en/chapter_lm-rl/reward-models.md"
+     },
+     {
+      "RLHF with PPO at Language-Model Scale": "en/chapter_lm-rl/rlhf-ppo.md"
+     },
+     {
+      "Direct Preference Optimization and Its Variants": "en/chapter_lm-rl/dpo.md"
+     },
+     {
+      "RL with Verifiable Rewards": "en/chapter_lm-rl/rlvr.md"
+     },
+     {
+      "RL Training Systems": "en/chapter_lm-rl/rl-systems.md"
+     },
+     {
+      "Reward Overoptimization": "en/chapter_lm-rl/overoptimization.md"
+     },
+     {
+      "Safety Evaluation and Red-Teaming": "en/chapter_lm-rl/safety.md"
+     },
+     {
+      "Further Reading": "en/chapter_lm-rl/further-reading.md"
+     }
+    ]
+   },
+   {
+    "Distillation and Reasoning": [
+     "en/chapter_lm-reasoning/index.md",
+     {
+      "Knowledge Distillation": "en/chapter_lm-reasoning/distillation.md"
+     },
+     {
+      "On-Policy Distillation": "en/chapter_lm-reasoning/onpolicy-distillation.md"
+     },
+     {
+      "Training Reasoning Models": "en/chapter_lm-reasoning/reasoning-training.md"
+     },
+     {
+      "Verifiers and Process Supervision": "en/chapter_lm-reasoning/verifiers.md"
+     },
+     {
+      "Parallel Test-Time Compute": "en/chapter_lm-reasoning/parallel-tts.md"
+     },
+     {
+      "Sequential and Adaptive Test-Time Compute": "en/chapter_lm-reasoning/sequential-tts.md"
+     }
+    ]
+   },
+   {
+    "Agents and Tool Use": [
+     "en/chapter_lm-agents/index.md",
+     {
+      "Tool Calling": "en/chapter_lm-agents/tool-calling.md"
+     },
+     {
+      "Structured Outputs and Constrained Decoding": "en/chapter_lm-agents/structured-outputs.md"
+     },
+     {
+      "Agent Loops and Harnesses": "en/chapter_lm-agents/agent-loops.md"
+     },
+     {
+      "Training Agents with Reinforcement Learning": "en/chapter_lm-agents/agentic-rl.md"
+     },
+     {
+      "Evaluating and Securing Agents": "en/chapter_lm-agents/agent-eval.md"
+     }
+    ]
+   },
+   {
+    "Model Compression": [
+     "en/chapter_lm-compression/index.md",
+     {
+      "Quantization for Inference": "en/chapter_lm-compression/quant-inference.md"
+     },
+     {
+      "Activation Outliers and Equivalent Rescaling": "en/chapter_lm-compression/outliers.md"
+     },
+     {
+      "Reconstruction-Based Quantization": "en/chapter_lm-compression/gptq.md"
+     },
+     {
+      "Rotations and Incoherence": "en/chapter_lm-compression/rotations.md"
+     },
+     {
+      "Quantization-Aware Training and Native Low-Bit Formats": "en/chapter_lm-compression/qat.md"
+     },
+     {
+      "Pruning and Sparsity": "en/chapter_lm-compression/pruning.md"
+     },
+     {
+      "Further Reading": "en/chapter_lm-compression/further-reading.md"
+     }
+    ]
+   },
+   {
+    "Efficient Inference": [
+     "en/chapter_lm-inference/index.md",
+     {
+      "A Fast Decoder on One GPU": "en/chapter_lm-inference/fast-decoder.md"
+     },
+     {
+      "Decode Attention Kernels": "en/chapter_lm-inference/decode-kernels.md"
+     },
+     {
+      "Deterministic and Batch-Invariant Inference": "en/chapter_lm-inference/deterministic-inference.md"
+     },
+     {
+      "Speculative Decoding": "en/chapter_lm-inference/speculative.md"
+     },
+     {
+      "Drafters and Multi-Token Prediction": "en/chapter_lm-inference/drafters.md"
+     },
+     {
+      "KV-Cache Quantization": "en/chapter_lm-inference/kv-quantization.md"
+     },
+     {
+      "KV-Cache Eviction and Selective Reading": "en/chapter_lm-inference/kv-eviction.md"
+     },
+     {
+      "Inference on CPUs and Devices": "en/chapter_lm-inference/on-device.md"
+     }
+    ]
+   },
+   {
+    "Serving Systems": [
+     "en/chapter_lm-serving/index.md",
+     {
+      "Workloads and Service Objectives": "en/chapter_lm-serving/serving-workloads.md"
+     },
+     {
+      "Continuous Batching and Chunked Prefill": "en/chapter_lm-serving/continuous-batching.md"
+     },
+     {
+      "Paged KV Memory": "en/chapter_lm-serving/paged-kv.md"
+     },
+     {
+      "Prefix Caching and Shared-Prefix Workloads": "en/chapter_lm-serving/prefix-caching.md"
+     },
+     {
+      "Scheduling under Overload": "en/chapter_lm-serving/overload-scheduling.md"
+     },
+     {
+      "KV-Cache Offload, Stores and Prefix-Aware Routing": "en/chapter_lm-serving/kv-stores.md"
+     },
+     {
+      "Tensor and Expert Parallelism for Serving": "en/chapter_lm-serving/distributed-serving.md"
+     },
+     {
+      "Prefill and Decode Disaggregation": "en/chapter_lm-serving/disaggregation.md"
+     },
+     {
+      "Serving Many Adapters": "en/chapter_lm-serving/multi-model-serving.md"
+     }
+    ]
+   },
+   {
+    "Advanced Architectures": [
+     "en/chapter_lm-architectures/index.md",
+     {
+      "Architecture Configurations": "en/chapter_lm-architectures/reading-architectures.md"
+     },
+     {
+      "Mixture-of-Experts Design at Scale": "en/chapter_lm-architectures/moe-design.md"
+     },
+     {
+      "Latent Attention and Cross-Layer KV Sharing": "en/chapter_lm-architectures/mla.md"
+     },
+     {
+      "Softmax Attention Refinements": "en/chapter_lm-architectures/attention-refinements.md"
+     },
+     {
+      "Learned Sparse Attention": "en/chapter_lm-architectures/sparse-attention.md"
+     },
+     {
+      "Hybrid Models at Scale": "en/chapter_lm-architectures/hybrids-at-scale.md"
+     },
+     {
+      "The Residual Stream across Depth": "en/chapter_lm-architectures/residual-stream.md"
+     },
+     {
+      "Further Reading": "en/chapter_lm-architectures/further-reading.md"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Image Models": [
+   {
+    "Part introduction": "en/chapter_image-models/index.md"
+   },
+   {
+    "Computer Vision": [
+     "en/chapter_computer-vision/index.md",
+     {
+      "Image Augmentation": "en/chapter_computer-vision/image-augmentation.md"
+     },
+     {
+      "Fine-Tuning": "en/chapter_computer-vision/fine-tuning.md"
+     },
+     {
+      "Object Detection and Bounding Boxes": "en/chapter_computer-vision/bounding-box.md"
+     },
+     {
+      "Anchor Boxes": "en/chapter_computer-vision/anchor.md"
+     },
+     {
+      "Multiscale Object Detection": "en/chapter_computer-vision/multiscale-object-detection.md"
+     },
+     {
+      "The Object Detection Dataset": "en/chapter_computer-vision/object-detection-dataset.md"
+     },
+     {
+      "Single Shot Multibox Detection": "en/chapter_computer-vision/ssd.md"
+     },
+     {
+      "Region-based CNNs (R-CNNs)": "en/chapter_computer-vision/rcnn.md"
+     },
+     {
+      "Semantic Segmentation and the Dataset": "en/chapter_computer-vision/semantic-segmentation-and-dataset.md"
+     },
+     {
+      "Transposed Convolution": "en/chapter_computer-vision/transposed-conv.md"
+     },
+     {
+      "Fully Convolutional Networks": "en/chapter_computer-vision/fcn.md"
+     },
+     {
+      "Neural Style Transfer": "en/chapter_computer-vision/neural-style.md"
+     },
+     {
+      "Image Classification (CIFAR-10) on Kaggle": "en/chapter_computer-vision/kaggle-cifar10.md"
+     },
+     {
+      "Dog Breed Identification (ImageNet Dogs) on Kaggle": "en/chapter_computer-vision/kaggle-dog.md"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Mathematics for Deep Learning": [
+   {
+    "Part introduction": "en/chapter_mathematics-for-deep-learning/index.md"
+   },
+   {
+    "Linear Algebra": [
+     "en/chapter_mdl-linear-algebra/index.md",
+     {
+      "Vectors, Angles, and Projections": "en/chapter_mdl-linear-algebra/mdl-geometry-linear-algebraic-ops.md"
+     },
+     {
+      "Matrices as Linear Maps": "en/chapter_mdl-linear-algebra/mdl-linear-maps.md"
+     },
+     {
+      "Eigendecompositions": "en/chapter_mdl-linear-algebra/mdl-eigendecomposition.md"
+     },
+     {
+      "Spectra in Practice": "en/chapter_mdl-linear-algebra/mdl-spectra-in-practice.md"
+     },
+     {
+      "Singular Value Decomposition and Low-Rank Approximation": "en/chapter_mdl-linear-algebra/mdl-svd-low-rank.md"
+     },
+     {
+      "Further Reading": "en/chapter_mdl-linear-algebra/further-reading.md"
+     }
+    ]
+   },
+   {
+    "Calculus and Automatic Differentiation": [
+     "en/chapter_mdl-calculus/index.md",
+     {
+      "Single Variable Calculus": "en/chapter_mdl-calculus/mdl-single-variable-calculus.md"
+     },
+     {
+      "Multivariable Calculus": "en/chapter_mdl-calculus/mdl-multivariable-calculus.md"
+     },
+     {
+      "The Chain Rule on Computational Graphs": "en/chapter_mdl-calculus/mdl-chain-rule-graphs.md"
+     },
+     {
+      "Matrix Calculus": "en/chapter_mdl-calculus/mdl-matrix-calculus.md"
+     },
+     {
+      "Automatic Differentiation": "en/chapter_mdl-calculus/mdl-matrix-calculus-autodiff.md"
+     },
+     {
+      "Integral Calculus": "en/chapter_mdl-calculus/mdl-integral-calculus.md"
+     },
+     {
+      "Expectations and Their Gradients": "en/chapter_mdl-calculus/mdl-expectation-gradients.md"
+     },
+     {
+      "Further Reading": "en/chapter_mdl-calculus/further-reading.md"
+     }
+    ]
+   },
+   {
+    "Optimization": [
+     "en/chapter_mdl-optimization/index.md",
+     {
+      "Gradient Descent and Curvature": "en/chapter_mdl-optimization/mdl-gradient-based-optimization.md"
+     },
+     {
+      "Curvature Methods: Newton, Quasi-Newton, and Trust Regions": "en/chapter_mdl-optimization/mdl-curvature-methods.md"
+     },
+     {
+      "Convexity": "en/chapter_mdl-optimization/mdl-convexity.md"
+     },
+     {
+      "Stochastic Gradient Methods": "en/chapter_mdl-optimization/mdl-stochastic-gradient-methods.md"
+     },
+     {
+      "Adaptive Methods": "en/chapter_mdl-optimization/mdl-adaptive-stochastic-methods.md"
+     },
+     {
+      "Constrained Optimization": "en/chapter_mdl-optimization/mdl-constrained-optimization-duality.md"
+     },
+     {
+      "Duality": "en/chapter_mdl-optimization/mdl-lagrangian-duality.md"
+     },
+     {
+      "Numerical Stability and Conditioning": "en/chapter_mdl-optimization/mdl-numerical-stability-conditioning.md"
+     },
+     {
+      "Further Reading": "en/chapter_mdl-optimization/further-reading.md"
+     }
+    ]
+   },
+   {
+    "Probability and Statistical Learning": [
+     "en/chapter_mdl-probability-statistics/index.md",
+     {
+      "Random Variables": "en/chapter_mdl-probability-statistics/mdl-random-variables.md"
+     },
+     {
+      "Joint Distributions and Transformations": "en/chapter_mdl-probability-statistics/mdl-joint-distributions.md"
+     },
+     {
+      "Distributions": "en/chapter_mdl-probability-statistics/mdl-distributions.md"
+     },
+     {
+      "The Exponential Family": "en/chapter_mdl-probability-statistics/mdl-exponential-family.md"
+     },
+     {
+      "Statistics": "en/chapter_mdl-probability-statistics/mdl-statistics.md"
+     },
+     {
+      "Maximum Likelihood": "en/chapter_mdl-probability-statistics/mdl-maximum-likelihood.md"
+     },
+     {
+      "Latent Variables, EM, and the ELBO": "en/chapter_mdl-probability-statistics/mdl-latent-em-elbo.md"
+     },
+     {
+      "Bayesian Computation": "en/chapter_mdl-probability-statistics/mdl-bayesian-computation.md"
+     },
+     {
+      "Concentration Inequalities": "en/chapter_mdl-probability-statistics/mdl-concentration-generalization.md"
+     },
+     {
+      "Uniform Convergence and Generalization": "en/chapter_mdl-probability-statistics/mdl-generalization-bounds.md"
+     },
+     {
+      "Naive Bayes": "en/chapter_mdl-probability-statistics/mdl-naive-bayes.md"
+     },
+     {
+      "Further Reading": "en/chapter_mdl-probability-statistics/further-reading.md"
+     }
+    ]
+   },
+   {
+    "Information Theory and Divergences": [
+     "en/chapter_mdl-information-theory/index.md",
+     {
+      "Entropy, Cross-Entropy, and KL Divergence": "en/chapter_mdl-information-theory/mdl-information-theory.md"
+     },
+     {
+      "Codes, Compression, and Perplexity": "en/chapter_mdl-information-theory/mdl-coding-compression.md"
+     },
+     {
+      "f-Divergences": "en/chapter_mdl-information-theory/mdl-divergences-distances.md"
+     },
+     {
+      "Test Functions and Transport": "en/chapter_mdl-information-theory/mdl-test-functions-transport.md"
+     },
+     {
+      "Score-Based Comparisons": "en/chapter_mdl-information-theory/mdl-scores.md"
+     },
+     {
+      "Mutual Information": "en/chapter_mdl-information-theory/mdl-mutual-information.md"
+     },
+     {
+      "Estimating Mutual Information": "en/chapter_mdl-information-theory/mdl-mi-estimation.md"
+     },
+     {
+      "Further Reading": "en/chapter_mdl-information-theory/further-reading.md"
+     }
+    ]
+   },
+   {
+    "Dynamics: Differential Equations and Generative Flows": [
+     "en/chapter_mdl-dynamics/index.md",
+     {
+      "Ordinary Differential Equations": "en/chapter_mdl-dynamics/mdl-odes-solvers.md"
+     },
+     {
+      "Numerical Solvers": "en/chapter_mdl-dynamics/mdl-numerical-solvers.md"
+     },
+     {
+      "Neural ODEs, Adjoints, and Continuous Flows": "en/chapter_mdl-dynamics/mdl-neural-odes.md"
+     },
+     {
+      "Stochastic Differential Equations": "en/chapter_mdl-dynamics/mdl-sdes.md"
+     },
+     {
+      "The Fokker--Planck Equation and Probability Flow": "en/chapter_mdl-dynamics/mdl-fokker-planck-probability-flow.md"
+     },
+     {
+      "Score Matching and Diffusion Models": "en/chapter_mdl-dynamics/mdl-score-matching-diffusion-flow.md"
+     },
+     {
+      "Flow Matching and Optimal Transport": "en/chapter_mdl-dynamics/mdl-flow-matching-transport.md"
+     },
+     {
+      "Further Reading": "en/chapter_mdl-dynamics/further-reading.md"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Tools for Deep Learning": [
+   {
+    "Part introduction": "en/chapter_tools-for-deep-learning/index.md"
+   },
+   {
+    "Tools for Deep Learning": [
+     "en/chapter_appendix-tools-for-deep-learning/index.md",
+     {
+      "Notebooks": "en/chapter_appendix-tools-for-deep-learning/interactive-development.md"
+     },
+     {
+      "Colab and Kaggle": "en/chapter_appendix-tools-for-deep-learning/hosted-notebooks.md"
+     },
+     {
+      "Cloud Computing": "en/chapter_appendix-tools-for-deep-learning/cloud-instances.md"
+     },
+     {
+      "Hardware": "en/chapter_appendix-tools-for-deep-learning/hardware.md"
+     },
+     {
+      "Ecosystem": "en/chapter_appendix-tools-for-deep-learning/software-ecosystem.md"
+     },
+     {
+      "Distributed Model Training": "en/chapter_appendix-tools-for-deep-learning/training-systems.md"
+     },
+     {
+      "Model Serving": "en/chapter_appendix-tools-for-deep-learning/model-serving.md"
+     },
+     {
+      "Contributor Guide": "en/chapter_appendix-tools-for-deep-learning/developers-guide.md"
+     },
+     {
+      "Utility Functions and Classes": "en/chapter_appendix-tools-for-deep-learning/utils.md"
+     },
+     {
+      "The d2l API Reference": "en/chapter_appendix-tools-for-deep-learning/d2l.md"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Attic": [
+   {
+    "Part introduction": "en/chapter_attic/index.md"
+   },
+   {
+    "Gaussian Processes": [
+     "en/chapter_gaussian-processes/index.md",
+     {
+      "Introduction to Gaussian Processes": "en/chapter_gaussian-processes/gp-intro.md"
+     },
+     {
+      "Gaussian Process Priors": "en/chapter_gaussian-processes/gp-priors.md"
+     },
+     {
+      "Gaussian Process Inference": "en/chapter_gaussian-processes/gp-inference.md"
+     }
+    ]
+   },
+   {
+    "Hyperparameter Optimization": [
+     "en/chapter_hyperparameter-optimization/index.md",
+     {
+      "What Is Hyperparameter Optimization?": "en/chapter_hyperparameter-optimization/hyperopt-intro.md"
+     },
+     {
+      "Hyperparameter Optimization API": "en/chapter_hyperparameter-optimization/hyperopt-api.md"
+     },
+     {
+      "Asynchronous Random Search": "en/chapter_hyperparameter-optimization/rs-async.md"
+     },
+     {
+      "Multi-Fidelity Hyperparameter Optimization": "en/chapter_hyperparameter-optimization/sh-intro.md"
+     },
+     {
+      "Asynchronous Successive Halving": "en/chapter_hyperparameter-optimization/sh-async.md"
+     }
+    ]
+   },
+   {
+    "Recommender Systems": [
+     "en/chapter_recommender-systems/index.md",
+     {
+      "Overview of Recommender Systems": "en/chapter_recommender-systems/recsys-intro.md"
+     },
+     {
+      "The MovieLens Dataset": "en/chapter_recommender-systems/movielens.md"
+     },
+     {
+      "Matrix Factorization": "en/chapter_recommender-systems/mf.md"
+     },
+     {
+      "AutoRec: Rating Prediction with Autoencoders": "en/chapter_recommender-systems/autorec.md"
+     },
+     {
+      "Personalized Ranking for Recommender Systems": "en/chapter_recommender-systems/ranking.md"
+     },
+     {
+      "Neural Collaborative Filtering for Personalized Ranking": "en/chapter_recommender-systems/neumf.md"
+     },
+     {
+      "Sequence-Aware Recommender Systems": "en/chapter_recommender-systems/seqrec.md"
+     },
+     {
+      "Feature-Rich Recommender Systems": "en/chapter_recommender-systems/ctr.md"
+     },
+     {
+      "Factorization Machines": "en/chapter_recommender-systems/fm.md"
+     },
+     {
+      "Deep Factorization Machines": "en/chapter_recommender-systems/deepfm.md"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "English References": "en/references.md"
+ }
+]
