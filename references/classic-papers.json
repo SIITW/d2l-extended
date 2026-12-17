@@ -1,0 +1,8335 @@
+[
+ {
+  "year": 2009,
+  "authors": "Hastie, Tibshirani & Friedman",
+  "title": "The Elements of Statistical Learning (2nd ed.)",
+  "venue": "Springer",
+  "chapters": [
+   1,
+   2,
+   20
+  ],
+  "chapters_titles": [
+   "第 1 章　预备知识",
+   "第 2 章　线性回归",
+   "第 20 章　概率与统计学习"
+  ],
+  "link": "https://hastie.su.domains/ElemStatLearn/"
+ },
+ {
+  "year": 1970,
+  "authors": "Hoerl & Kennard",
+  "title": "Ridge Regression: Biased Estimation for Nonorthogonal Problems",
+  "venue": "Technometrics 12(1), 55–67",
+  "chapters": [
+   2
+  ],
+  "chapters_titles": [
+   "第 2 章　线性回归"
+  ],
+  "link": ""
+ },
+ {
+  "year": 1996,
+  "authors": "Tibshirani",
+  "title": "Regression Shrinkage and Selection via the Lasso",
+  "venue": "JRSS-B 58(1), 267–288",
+  "chapters": [
+   2,
+   58
+  ],
+  "chapters_titles": [
+   "第 2 章　线性回归",
+   "第 58 章　表格数据、不平衡分类与稀有事件"
+  ],
+  "link": "https://doi.org/10.1111/j.2517-6161.1996.tb02080.x"
+ },
+ {
+  "year": 1995,
+  "authors": "Vapnik",
+  "title": "The Nature of Statistical Learning Theory",
+  "venue": "Springer",
+  "chapters": [
+   3,
+   22
+  ],
+  "chapters_titles": [
+   "第 3 章　线性分类",
+   "第 22 章　深度网络的表达、优化与泛化"
+  ],
+  "link": ""
+ },
+ {
+  "year": 1998,
+  "authors": "Cortes & Vapnik",
+  "title": "Support-vector networks",
+  "venue": "Machine Learning 20, 273–297",
+  "chapters": [
+   3
+  ],
+  "chapters_titles": [
+   "第 3 章　线性分类"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2000,
+  "authors": "Hastie & Tibshirani",
+  "title": "Multi-class AdaBoost",
+  "venue": "Statistics and Its Interface 2, 349–360",
+  "chapters": [
+   3
+  ],
+  "chapters_titles": [
+   "第 3 章　线性分类"
+  ],
+  "link": ""
+ },
+ {
+  "year": 1986,
+  "authors": "Rumelhart, Hinton & Williams",
+  "title": "Learning representations by back-propagating errors",
+  "venue": "Nature 323, 533–536",
+  "chapters": [
+   4,
+   5,
+   18
+  ],
+  "chapters_titles": [
+   "第 4 章　多层感知机",
+   "第 5 章　计算",
+   "第 18 章　微积分与自动微分"
+  ],
+  "link": "https://doi.org/10.1038/323533a0"
+ },
+ {
+  "year": 1989,
+  "authors": "Cybenko",
+  "title": "Approximation by superpositions of a sigmoidal function",
+  "venue": "Mathematics of Control, Signals and Systems 2, 303–314",
+  "chapters": [
+   4,
+   22
+  ],
+  "chapters_titles": [
+   "第 4 章　多层感知机",
+   "第 22 章　深度网络的表达、优化与泛化"
+  ],
+  "link": "https://doi.org/10.1007/BF02551274"
+ },
+ {
+  "year": 2010,
+  "authors": "Glorot & Bengio",
+  "title": "Understanding the difficulty of training deep feedforward neural networks",
+  "venue": "AISTATS 2010",
+  "chapters": [
+   4,
+   22
+  ],
+  "chapters_titles": [
+   "第 4 章　多层感知机",
+   "第 22 章　深度网络的表达、优化与泛化"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2012,
+  "authors": "Hinton et al.",
+  "title": "Improving neural networks by preventing co-adaptation of feature detectors",
+  "venue": "arXiv preprint",
+  "chapters": [
+   4,
+   7
+  ],
+  "chapters_titles": [
+   "第 4 章　多层感知机",
+   "第 7 章　现代卷积神经网络"
+  ],
+  "link": "https://arxiv.org/abs/1207.0580"
+ },
+ {
+  "year": 2014,
+  "authors": "Srivastava et al.",
+  "title": "Dropout: A Simple Way to Prevent Neural Networks from Overfitting",
+  "venue": "JMLR 15, 1929–1958",
+  "chapters": [
+   4,
+   7
+  ],
+  "chapters_titles": [
+   "第 4 章　多层感知机",
+   "第 7 章　现代卷积神经网络"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2015,
+  "authors": "He et al.",
+  "title": "Delving Deep into Rectifiers: Surpassing Human-Level Performance on ImageNet Classification",
+  "venue": "ICCV 2015",
+  "chapters": [
+   4,
+   7,
+   22
+  ],
+  "chapters_titles": [
+   "第 4 章　多层感知机",
+   "第 7 章　现代卷积神经网络",
+   "第 22 章　深度网络的表达、优化与泛化"
+  ],
+  "link": "https://arxiv.org/abs/1502.01852"
+ },
+ {
+  "year": 2016,
+  "authors": "Ioffe & Szegedy",
+  "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+  "venue": "ICML 2015",
+  "chapters": [
+   4,
+   7
+  ],
+  "chapters_titles": [
+   "第 4 章　多层感知机",
+   "第 7 章　现代卷积神经网络"
+  ],
+  "link": "https://arxiv.org/abs/1502.03167"
+ },
+ {
+  "year": 1989,
+  "authors": "LeCun et al.",
+  "title": "Backpropagation applied to handwritten zip code recognition",
+  "venue": "Neural Computation 1(4), 541–551",
+  "chapters": [
+   5,
+   6
+  ],
+  "chapters_titles": [
+   "第 5 章　计算",
+   "第 6 章　卷积神经网络"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2016,
+  "authors": "Abadi et al.",
+  "title": "TensorFlow: A System for Large-Scale Machine Learning",
+  "venue": "OSDI 2016",
+  "chapters": [
+   5,
+   15
+  ],
+  "chapters_titles": [
+   "第 5 章　计算",
+   "第 15 章　深度学习工具"
+  ],
+  "link": "https://arxiv.org/abs/1605.08695"
+ },
+ {
+  "year": 2019,
+  "authors": "Paszke et al.",
+  "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+  "venue": "NeurIPS 2019",
+  "chapters": [
+   5,
+   15
+  ],
+  "chapters_titles": [
+   "第 5 章　计算",
+   "第 15 章　深度学习工具"
+  ],
+  "link": "https://arxiv.org/abs/1912.01703"
+ },
+ {
+  "year": 1998,
+  "authors": "LeCun et al.",
+  "title": "Gradient-based learning applied to document recognition",
+  "venue": "Proceedings of the IEEE 86(11), 2278–2324",
+  "chapters": [
+   6,
+   8
+  ],
+  "chapters_titles": [
+   "第 6 章　卷积神经网络",
+   "第 8 章　计算机视觉"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2012,
+  "authors": "Krizhevsky, Sutskever & Hinton",
+  "title": "ImageNet Classification with Deep Convolutional Neural Networks",
+  "venue": "NeurIPS 2012",
+  "chapters": [
+   7
+  ],
+  "chapters_titles": [
+   "第 7 章　现代卷积神经网络"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2014,
+  "authors": "Simonyan & Zisserman",
+  "title": "Very Deep Convolutional Networks for Large-Scale Image Recognition",
+  "venue": "ICLR 2015",
+  "chapters": [
+   7
+  ],
+  "chapters_titles": [
+   "第 7 章　现代卷积神经网络"
+  ],
+  "link": "https://arxiv.org/abs/1409.1556"
+ },
+ {
+  "year": 2015,
+  "authors": "Szegedy et al.",
+  "title": "Going Deeper with Convolutions",
+  "venue": "CVPR 2015",
+  "chapters": [
+   7
+  ],
+  "chapters_titles": [
+   "第 7 章　现代卷积神经网络"
+  ],
+  "link": "https://arxiv.org/abs/1409.4842"
+ },
+ {
+  "year": 2016,
+  "authors": "Huang et al.",
+  "title": "Deep Networks with Stochastic Depth",
+  "venue": "ECCV 2016",
+  "chapters": [
+   7
+  ],
+  "chapters_titles": [
+   "第 7 章　现代卷积神经网络"
+  ],
+  "link": "https://arxiv.org/abs/1603.09382"
+ },
+ {
+  "year": 2016,
+  "authors": "He et al.",
+  "title": "Deep Residual Learning for Image Recognition",
+  "venue": "CVPR 2016",
+  "chapters": [
+   7
+  ],
+  "chapters_titles": [
+   "第 7 章　现代卷积神经网络"
+  ],
+  "link": "https://arxiv.org/abs/1512.03385"
+ },
+ {
+  "year": 2016,
+  "authors": "He et al.",
+  "title": "Identity Mappings in Deep Residual Networks",
+  "venue": "ECCV 2016",
+  "chapters": [
+   7
+  ],
+  "chapters_titles": [
+   "第 7 章　现代卷积神经网络"
+  ],
+  "link": "https://arxiv.org/abs/1603.05027"
+ },
+ {
+  "year": 2017,
+  "authors": "Huang et al.",
+  "title": "Densely Connected Convolutional Networks",
+  "venue": "CVPR 2017",
+  "chapters": [
+   7
+  ],
+  "chapters_titles": [
+   "第 7 章　现代卷积神经网络"
+  ],
+  "link": "https://arxiv.org/abs/1608.06993"
+ },
+ {
+  "year": 2018,
+  "authors": "Santurkar et al.",
+  "title": "How Does Batch Normalization Help Optimization?",
+  "venue": "NeurIPS 2018",
+  "chapters": [
+   7,
+   22
+  ],
+  "chapters_titles": [
+   "第 7 章　现代卷积神经网络",
+   "第 22 章　深度网络的表达、优化与泛化"
+  ],
+  "link": "https://arxiv.org/abs/1805.11604"
+ },
+ {
+  "year": 2014,
+  "authors": "Donahue et al.",
+  "title": "DeCAF: A Deep Convolutional Activation Feature for Generic Visual Recognition",
+  "venue": "ICML 2014",
+  "chapters": [
+   8,
+   49
+  ],
+  "chapters_titles": [
+   "第 8 章　计算机视觉",
+   "第 49 章　迁移学习、领域自适应与领域泛化"
+  ],
+  "link": "https://arxiv.org/abs/1310.1531"
+ },
+ {
+  "year": 2014,
+  "authors": "Zeiler & Fergus",
+  "title": "Visualizing and Understanding Convolutional Networks",
+  "venue": "ECCV 2014",
+  "chapters": [
+   8,
+   73
+  ],
+  "chapters_titles": [
+   "第 8 章　计算机视觉",
+   "第 73 章　可解释性、特征归因与机制分析"
+  ],
+  "link": "https://arxiv.org/abs/1311.2901"
+ },
+ {
+  "year": 2016,
+  "authors": "Gatys, Ecker & Bethge",
+  "title": "Image Style Transfer Using Convolutional Neural Networks",
+  "venue": "CVPR 2016",
+  "chapters": [
+   8
+  ],
+  "chapters_titles": [
+   "第 8 章　计算机视觉"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2016,
+  "authors": "Johnson, Alahi & Fei-Fei",
+  "title": "Perceptual Losses for Real-Time Style Transfer and Super-Resolution",
+  "venue": "ECCV 2016",
+  "chapters": [
+   8,
+   85
+  ],
+  "chapters_titles": [
+   "第 8 章　计算机视觉",
+   "第 85 章　成像逆问题与学习重建"
+  ],
+  "link": "https://arxiv.org/abs/1603.08155"
+ },
+ {
+  "year": 1989,
+  "authors": "Rabiner",
+  "title": "A Tutorial on Hidden Markov Models and Selected Applications in Speech Recognition",
+  "venue": "Proceedings of the IEEE 77(2), 257–286",
+  "chapters": [
+   9,
+   23,
+   70
+  ],
+  "chapters_titles": [
+   "第 9 章　序列模型",
+   "第 23 章　概率图模型与结构化推断",
+   "第 70 章　语音识别、音频表示与合成"
+  ],
+  "link": ""
+ },
+ {
+  "year": 1997,
+  "authors": "Hochreiter & Schmidhuber",
+  "title": "Long Short-Term Memory",
+  "venue": "Neural Computation 9(8), 1735–1780",
+  "chapters": [
+   9
+  ],
+  "chapters_titles": [
+   "第 9 章　序列模型"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2014,
+  "authors": "Cho et al.",
+  "title": "Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation",
+  "venue": "EMNLP 2014",
+  "chapters": [
+   9,
+   52
+  ],
+  "chapters_titles": [
+   "第 9 章　序列模型",
+   "第 52 章　神经机器翻译与多语学习"
+  ],
+  "link": "https://arxiv.org/abs/1406.1078"
+ },
+ {
+  "year": 2014,
+  "authors": "Sutskever, Vinyals & Le",
+  "title": "Sequence to Sequence Learning with Neural Networks",
+  "venue": "NeurIPS 2014",
+  "chapters": [
+   9,
+   52
+  ],
+  "chapters_titles": [
+   "第 9 章　序列模型",
+   "第 52 章　神经机器翻译与多语学习"
+  ],
+  "link": "https://arxiv.org/abs/1409.3215"
+ },
+ {
+  "year": 2015,
+  "authors": "Huang, Xu & Yu",
+  "title": "Bidirectional LSTM-CRF Models for Sequence Tagging",
+  "venue": "arXiv preprint",
+  "chapters": [
+   9,
+   53
+  ],
+  "chapters_titles": [
+   "第 9 章　序列模型",
+   "第 53 章　结构化预测与信息抽取"
+  ],
+  "link": "https://arxiv.org/abs/1508.01991"
+ },
+ {
+  "year": 2017,
+  "authors": "Gehring et al.",
+  "title": "Convolutional Sequence to Sequence Learning",
+  "venue": "ICML 2017",
+  "chapters": [
+   9,
+   52
+  ],
+  "chapters_titles": [
+   "第 9 章　序列模型",
+   "第 52 章　神经机器翻译与多语学习"
+  ],
+  "link": "https://arxiv.org/abs/1705.03122"
+ },
+ {
+  "year": 2015,
+  "authors": "Luong, Pham & Manning",
+  "title": "Effective Approaches to Attention-based Neural Machine Translation",
+  "venue": "EMNLP 2015",
+  "chapters": [
+   10,
+   52
+  ],
+  "chapters_titles": [
+   "第 10 章　注意力",
+   "第 52 章　神经机器翻译与多语学习"
+  ],
+  "link": "https://arxiv.org/abs/1508.04025"
+ },
+ {
+  "year": 2015,
+  "authors": "Bahdanau, Cho & Bengio",
+  "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+  "venue": "ICLR 2015",
+  "chapters": [
+   10,
+   52
+  ],
+  "chapters_titles": [
+   "第 10 章　注意力",
+   "第 52 章　神经机器翻译与多语学习"
+  ],
+  "link": "https://arxiv.org/abs/1409.0473"
+ },
+ {
+  "year": 2017,
+  "authors": "Vaswani et al.",
+  "title": "Attention Is All You Need",
+  "venue": "NeurIPS 2017",
+  "chapters": [
+   10,
+   11
+  ],
+  "chapters_titles": [
+   "第 10 章　注意力",
+   "第 11 章　Transformer"
+  ],
+  "link": "https://arxiv.org/abs/1706.03762"
+ },
+ {
+  "year": 2016,
+  "authors": "Ba, Kiros & Hinton",
+  "title": "Layer Normalization",
+  "venue": "arXiv preprint",
+  "chapters": [
+   11
+  ],
+  "chapters_titles": [
+   "第 11 章　Transformer"
+  ],
+  "link": "https://arxiv.org/abs/1607.06450"
+ },
+ {
+  "year": 2019,
+  "authors": "Dai et al.",
+  "title": "Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context",
+  "venue": "ACL 2019",
+  "chapters": [
+   11,
+   40
+  ],
+  "chapters_titles": [
+   "第 11 章　Transformer",
+   "第 40 章　进阶架构"
+  ],
+  "link": "https://arxiv.org/abs/1901.02860"
+ },
+ {
+  "year": 2020,
+  "authors": "Wang et al.",
+  "title": "Linformer: Self-Attention with Linear Complexity",
+  "venue": "arXiv preprint",
+  "chapters": [
+   11,
+   40
+  ],
+  "chapters_titles": [
+   "第 11 章　Transformer",
+   "第 40 章　进阶架构"
+  ],
+  "link": "https://arxiv.org/abs/2006.04768"
+ },
+ {
+  "year": 2020,
+  "authors": "Beltagy, Peters & Cohan",
+  "title": "Longformer: The Long-Document Transformer",
+  "venue": "arXiv preprint",
+  "chapters": [
+   11,
+   40,
+   42
+  ],
+  "chapters_titles": [
+   "第 11 章　Transformer",
+   "第 40 章　进阶架构",
+   "第 42 章　检索、上下文与长期记忆"
+  ],
+  "link": "https://arxiv.org/abs/2004.05150"
+ },
+ {
+  "year": 2020,
+  "authors": "Choromanski et al.",
+  "title": "Rethinking Attention with Performers",
+  "venue": "ICLR 2021",
+  "chapters": [
+   11,
+   40
+  ],
+  "chapters_titles": [
+   "第 11 章　Transformer",
+   "第 40 章　进阶架构"
+  ],
+  "link": "https://arxiv.org/abs/2009.14794"
+ },
+ {
+  "year": 2021,
+  "authors": "Shazeer",
+  "title": "Fast Transformer Decoding: One Write-Head is All You Need",
+  "venue": "arXiv preprint",
+  "chapters": [
+   11,
+   38
+  ],
+  "chapters_titles": [
+   "第 11 章　Transformer",
+   "第 38 章　高效推理"
+  ],
+  "link": "https://arxiv.org/abs/1911.02150"
+ },
+ {
+  "year": 2021,
+  "authors": "Su et al.",
+  "title": "RoFormer: Enhanced Transformer with Rotary Position Embedding",
+  "venue": "Neurocomputing 2024",
+  "chapters": [
+   11
+  ],
+  "chapters_titles": [
+   "第 11 章　Transformer"
+  ],
+  "link": "https://arxiv.org/abs/2104.09864"
+ },
+ {
+  "year": 2022,
+  "authors": "Dao et al.",
+  "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+  "venue": "NeurIPS 2022",
+  "chapters": [
+   11,
+   32,
+   38
+  ],
+  "chapters_titles": [
+   "第 11 章　Transformer",
+   "第 32 章　训练与推理硬件",
+   "第 38 章　高效推理"
+  ],
+  "link": "https://arxiv.org/abs/2205.14135"
+ },
+ {
+  "year": 2023,
+  "authors": "Dao",
+  "title": "FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning",
+  "venue": "ICLR 2024",
+  "chapters": [
+   11,
+   32
+  ],
+  "chapters_titles": [
+   "第 11 章　Transformer",
+   "第 32 章　训练与推理硬件"
+  ],
+  "link": "https://arxiv.org/abs/2307.08691"
+ },
+ {
+  "year": 2023,
+  "authors": "Ainslie et al.",
+  "title": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints",
+  "venue": "EMNLP 2023",
+  "chapters": [
+   11,
+   38
+  ],
+  "chapters_titles": [
+   "第 11 章　Transformer",
+   "第 38 章　高效推理"
+  ],
+  "link": "https://arxiv.org/abs/2305.13245"
+ },
+ {
+  "year": 2021,
+  "authors": "Gu, Goel & Ré",
+  "title": "Efficiently Modeling Long Sequences with Structured State Spaces",
+  "venue": "ICLR 2022",
+  "chapters": [
+   12,
+   40
+  ],
+  "chapters_titles": [
+   "第 12 章　状态空间模型",
+   "第 40 章　进阶架构"
+  ],
+  "link": "https://arxiv.org/abs/2111.00396"
+ },
+ {
+  "year": 2023,
+  "authors": "Poli et al.",
+  "title": "Hyena Hierarchy: Towards Larger Convolutional Language Models",
+  "venue": "ICML 2023",
+  "chapters": [
+   12,
+   40
+  ],
+  "chapters_titles": [
+   "第 12 章　状态空间模型",
+   "第 40 章　进阶架构"
+  ],
+  "link": "https://arxiv.org/abs/2302.10866"
+ },
+ {
+  "year": 2023,
+  "authors": "Gu & Dao",
+  "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+  "venue": "arXiv preprint",
+  "chapters": [
+   12,
+   40
+  ],
+  "chapters_titles": [
+   "第 12 章　状态空间模型",
+   "第 40 章　进阶架构"
+  ],
+  "link": "https://arxiv.org/abs/2312.00752"
+ },
+ {
+  "year": 2023,
+  "authors": "Peng et al.",
+  "title": "RWKV: Reinventing RNNs for the Transformer Era",
+  "venue": "EMNLP 2023 Findings",
+  "chapters": [
+   12,
+   40
+  ],
+  "chapters_titles": [
+   "第 12 章　状态空间模型",
+   "第 40 章　进阶架构"
+  ],
+  "link": "https://arxiv.org/abs/2305.13048"
+ },
+ {
+  "year": 2023,
+  "authors": "Sun et al.",
+  "title": "Retentive Network: A Successor to Transformer for Large Language Models",
+  "venue": "arXiv preprint",
+  "chapters": [
+   12,
+   40
+  ],
+  "chapters_titles": [
+   "第 12 章　状态空间模型",
+   "第 40 章　进阶架构"
+  ],
+  "link": "https://arxiv.org/abs/2307.08621"
+ },
+ {
+  "year": 1951,
+  "authors": "Robbins & Monro",
+  "title": "A stochastic approximation method",
+  "venue": "Annals of Mathematical Statistics 22(3), 400–407",
+  "chapters": [
+   13,
+   19
+  ],
+  "chapters_titles": [
+   "第 13 章　优化算法",
+   "第 19 章　优化"
+  ],
+  "link": ""
+ },
+ {
+  "year": 1964,
+  "authors": "Polyak",
+  "title": "Some methods of speeding up the convergence of iteration methods",
+  "venue": "USSR Computational Mathematics and Mathematical Physics 4(5), 1–17",
+  "chapters": [
+   13,
+   19
+  ],
+  "chapters_titles": [
+   "第 13 章　优化算法",
+   "第 19 章　优化"
+  ],
+  "link": ""
+ },
+ {
+  "year": 1983,
+  "authors": "Nesterov",
+  "title": "A method of solving a convex programming problem with convergence rate O(1/k^2)",
+  "venue": "Soviet Mathematics Doklady 27, 372–376",
+  "chapters": [
+   13,
+   19
+  ],
+  "chapters_titles": [
+   "第 13 章　优化算法",
+   "第 19 章　优化"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2011,
+  "authors": "Duchi, Hazan & Singer",
+  "title": "Adaptive Subgradient Methods for Online Learning and Stochastic Optimization",
+  "venue": "JMLR 12, 2121–2159",
+  "chapters": [
+   13,
+   19
+  ],
+  "chapters_titles": [
+   "第 13 章　优化算法",
+   "第 19 章　优化"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2013,
+  "authors": "Sutskever et al.",
+  "title": "On the importance of initialization and momentum in deep learning",
+  "venue": "ICML 2013",
+  "chapters": [
+   13
+  ],
+  "chapters_titles": [
+   "第 13 章　优化算法"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2014,
+  "authors": "Kingma & Ba",
+  "title": "Adam: A Method for Stochastic Optimization",
+  "venue": "ICLR 2015",
+  "chapters": [
+   13,
+   19
+  ],
+  "chapters_titles": [
+   "第 13 章　优化算法",
+   "第 19 章　优化"
+  ],
+  "link": "https://arxiv.org/abs/1412.6980"
+ },
+ {
+  "year": 2015,
+  "authors": "Martens & Grosse",
+  "title": "Optimizing Neural Networks with Kronecker-factored Approximate Curvature",
+  "venue": "ICML 2015",
+  "chapters": [
+   13,
+   19
+  ],
+  "chapters_titles": [
+   "第 13 章　优化算法",
+   "第 19 章　优化"
+  ],
+  "link": "https://arxiv.org/abs/1503.05671"
+ },
+ {
+  "year": 2017,
+  "authors": "Loshchilov & Hutter",
+  "title": "Decoupled Weight Decay Regularization",
+  "venue": "ICLR 2019",
+  "chapters": [
+   13,
+   19
+  ],
+  "chapters_titles": [
+   "第 13 章　优化算法",
+   "第 19 章　优化"
+  ],
+  "link": "https://arxiv.org/abs/1711.05101"
+ },
+ {
+  "year": 2017,
+  "authors": "Keskar et al.",
+  "title": "On Large-Batch Training for Deep Learning: Generalization Gap and Sharp Minima",
+  "venue": "ICLR 2017",
+  "chapters": [
+   13,
+   22
+  ],
+  "chapters_titles": [
+   "第 13 章　优化算法",
+   "第 22 章　深度网络的表达、优化与泛化"
+  ],
+  "link": "https://arxiv.org/abs/1609.04836"
+ },
+ {
+  "year": 2018,
+  "authors": "Goyal et al.",
+  "title": "Large Batch Training of Convolutional Networks",
+  "venue": "arXiv preprint",
+  "chapters": [
+   13,
+   33
+  ],
+  "chapters_titles": [
+   "第 13 章　优化算法",
+   "第 33 章　超越单节点的并行"
+  ],
+  "link": "https://arxiv.org/abs/1708.03888"
+ },
+ {
+  "year": 2019,
+  "authors": "You et al.",
+  "title": "Large Batch Optimization for Deep Learning: Training BERT in 76 minutes",
+  "venue": "ICLR 2020",
+  "chapters": [
+   13,
+   33
+  ],
+  "chapters_titles": [
+   "第 13 章　优化算法",
+   "第 33 章　超越单节点的并行"
+  ],
+  "link": "https://arxiv.org/abs/1904.00962"
+ },
+ {
+  "year": 2009,
+  "authors": "Williams, Waterman & Patterson",
+  "title": "Roofline: An Insightful Visual Performance Model for Multicore Architectures",
+  "venue": "Communications of the ACM 52(4)",
+  "chapters": [
+   14,
+   32
+  ],
+  "chapters_titles": [
+   "第 14 章　计算性能",
+   "第 32 章　训练与推理硬件"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2017,
+  "authors": "Goyal et al.",
+  "title": "Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour",
+  "venue": "arXiv preprint",
+  "chapters": [
+   14,
+   33
+  ],
+  "chapters_titles": [
+   "第 14 章　计算性能",
+   "第 33 章　超越单节点的并行"
+  ],
+  "link": "https://arxiv.org/abs/1706.02677"
+ },
+ {
+  "year": 2018,
+  "authors": "Sergeev & Del Balso",
+  "title": "Horovod: fast and easy distributed deep learning in TensorFlow",
+  "venue": "arXiv preprint",
+  "chapters": [
+   14,
+   33
+  ],
+  "chapters_titles": [
+   "第 14 章　计算性能",
+   "第 33 章　超越单节点的并行"
+  ],
+  "link": "https://arxiv.org/abs/1802.05799"
+ },
+ {
+  "year": 2018,
+  "authors": "Chen et al.",
+  "title": "TVM: An Automated End-to-End Optimizing Compiler for Deep Learning",
+  "venue": "OSDI 2018",
+  "chapters": [
+   15,
+   32
+  ],
+  "chapters_titles": [
+   "第 15 章　深度学习工具",
+   "第 32 章　训练与推理硬件"
+  ],
+  "link": "https://arxiv.org/abs/1802.04799"
+ },
+ {
+  "year": 2011,
+  "authors": "Bergstra et al.",
+  "title": "Algorithms for Hyper-Parameter Optimization",
+  "venue": "NeurIPS 2011",
+  "chapters": [
+   16
+  ],
+  "chapters_titles": [
+   "第 16 章　超参数优化"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2012,
+  "authors": "Snoek, Larochelle & Adams",
+  "title": "Practical Bayesian Optimization of Machine Learning Algorithms",
+  "venue": "NeurIPS 2012",
+  "chapters": [
+   16
+  ],
+  "chapters_titles": [
+   "第 16 章　超参数优化"
+  ],
+  "link": "https://arxiv.org/abs/1206.2944"
+ },
+ {
+  "year": 2013,
+  "authors": "Bergstra, Yamins & Cox",
+  "title": "Making a Science of Model Search: Hyperparameter Optimization in Hundreds of Dimensions for Vision Architectures",
+  "venue": "ICML 2013",
+  "chapters": [
+   16
+  ],
+  "chapters_titles": [
+   "第 16 章　超参数优化"
+  ],
+  "link": "https://arxiv.org/abs/1209.5111"
+ },
+ {
+  "year": 2017,
+  "authors": "Li et al.",
+  "title": "Hyperband: A Novel Bandit-Based Approach to Hyperparameter Optimization",
+  "venue": "JMLR 18, 1–52",
+  "chapters": [
+   16
+  ],
+  "chapters_titles": [
+   "第 16 章　超参数优化"
+  ],
+  "link": "https://arxiv.org/abs/1603.06560"
+ },
+ {
+  "year": 2019,
+  "authors": "Akiba et al.",
+  "title": "Optuna: A Next-generation Hyperparameter Optimization Framework",
+  "venue": "KDD 2019",
+  "chapters": [
+   16
+  ],
+  "chapters_titles": [
+   "第 16 章　超参数优化"
+  ],
+  "link": "https://arxiv.org/abs/1907.10902"
+ },
+ {
+  "year": 1997,
+  "authors": "Golub & Van Loan",
+  "title": "Matrix Computations (3rd ed.)",
+  "venue": "Johns Hopkins University Press",
+  "chapters": [
+   17
+  ],
+  "chapters_titles": [
+   "第 17 章　线性代数"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2018,
+  "authors": "Du et al.",
+  "title": "Gradient Descent Finds Global Minima of Deep Neural Networks",
+  "venue": "ICML 2019",
+  "chapters": [
+   19,
+   22
+  ],
+  "chapters_titles": [
+   "第 19 章　优化",
+   "第 22 章　深度网络的表达、优化与泛化"
+  ],
+  "link": "https://arxiv.org/abs/1711.10456"
+ },
+ {
+  "year": 2001,
+  "authors": "Bishop",
+  "title": "Pattern Recognition and Machine Learning",
+  "venue": "Springer",
+  "chapters": [
+   20,
+   23,
+   24
+  ],
+  "chapters_titles": [
+   "第 20 章　概率与统计学习",
+   "第 23 章　概率图模型与结构化推断",
+   "第 24 章　高斯过程"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2012,
+  "authors": "Murphy",
+  "title": "Machine Learning: A Probabilistic Perspective",
+  "venue": "MIT Press",
+  "chapters": [
+   20
+  ],
+  "chapters_titles": [
+   "第 20 章　概率与统计学习"
+  ],
+  "link": ""
+ },
+ {
+  "year": 1996,
+  "authors": "Olshausen & Field",
+  "title": "Emergence of simple-cell receptive field properties by learning a sparse code for natural images",
+  "venue": "Nature 381, 607–609",
+  "chapters": [
+   21,
+   47
+  ],
+  "chapters_titles": [
+   "第 21 章　信息论与散度",
+   "第 47 章　自编码器与表示学习"
+  ],
+  "link": "https://doi.org/10.1038/381607a0"
+ },
+ {
+  "year": 2016,
+  "authors": "Nowozin, Cseke & Tomioka",
+  "title": "f-GAN: Training Generative Neural Samplers using Variational Divergence Minimization",
+  "venue": "NeurIPS 2016",
+  "chapters": [
+   21,
+   63
+  ],
+  "chapters_titles": [
+   "第 21 章　信息论与散度",
+   "第 63 章　生成对抗网络"
+  ],
+  "link": "https://arxiv.org/abs/1606.00709"
+ },
+ {
+  "year": 1991,
+  "authors": "Hornik",
+  "title": "Approximation capabilities of multilayer feedforward networks",
+  "venue": "Neural Networks 4(2), 251–257",
+  "chapters": [
+   22
+  ],
+  "chapters_titles": [
+   "第 22 章　深度网络的表达、优化与泛化"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2016,
+  "authors": "Zhang et al.",
+  "title": "Understanding deep learning requires rethinking generalization",
+  "venue": "ICLR 2017",
+  "chapters": [
+   22
+  ],
+  "chapters_titles": [
+   "第 22 章　深度网络的表达、优化与泛化"
+  ],
+  "link": "https://arxiv.org/abs/1611.03530"
+ },
+ {
+  "year": 2017,
+  "authors": "Dinh et al.",
+  "title": "Sharp Minima Can Generalize For Deep Nets",
+  "venue": "ICML 2017",
+  "chapters": [
+   22
+  ],
+  "chapters_titles": [
+   "第 22 章　深度网络的表达、优化与泛化"
+  ],
+  "link": "https://arxiv.org/abs/1703.04933"
+ },
+ {
+  "year": 2017,
+  "authors": "Lu et al.",
+  "title": "The Expressive Power of Neural Networks: A View from the Width",
+  "venue": "NeurIPS 2017",
+  "chapters": [
+   22
+  ],
+  "chapters_titles": [
+   "第 22 章　深度网络的表达、优化与泛化"
+  ],
+  "link": "https://arxiv.org/abs/1709.02540"
+ },
+ {
+  "year": 2018,
+  "authors": "Jacot, Gabriel & Hongler",
+  "title": "Neural Tangent Kernel: Convergence and Generalization in Neural Networks",
+  "venue": "NeurIPS 2018",
+  "chapters": [
+   22
+  ],
+  "chapters_titles": [
+   "第 22 章　深度网络的表达、优化与泛化"
+  ],
+  "link": "https://arxiv.org/abs/1806.07572"
+ },
+ {
+  "year": 2019,
+  "authors": "Nakkiran et al.",
+  "title": "Deep Double Descent: Where Bigger Models and More Data Hurt",
+  "venue": "ICLR 2020",
+  "chapters": [
+   22
+  ],
+  "chapters_titles": [
+   "第 22 章　深度网络的表达、优化与泛化"
+  ],
+  "link": "https://arxiv.org/abs/1912.02292"
+ },
+ {
+  "year": 2019,
+  "authors": "Li et al.",
+  "title": "Visualizing the Loss Landscape of Neural Nets",
+  "venue": "NeurIPS 2019",
+  "chapters": [
+   22
+  ],
+  "chapters_titles": [
+   "第 22 章　深度网络的表达、优化与泛化"
+  ],
+  "link": "https://arxiv.org/abs/1712.09913"
+ },
+ {
+  "year": 2001,
+  "authors": "Lafferty, McCallum & Pereira",
+  "title": "Conditional Random Fields: Probabilistic Models for Segmenting and Labeling Sequence Data",
+  "venue": "ICML 2001",
+  "chapters": [
+   23,
+   53
+  ],
+  "chapters_titles": [
+   "第 23 章　概率图模型与结构化推断",
+   "第 53 章　结构化预测与信息抽取"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2006,
+  "authors": "Rasmussen & Williams",
+  "title": "Gaussian Processes for Machine Learning",
+  "venue": "MIT Press",
+  "chapters": [
+   24
+  ],
+  "chapters_titles": [
+   "第 24 章　高斯过程"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2012,
+  "authors": "Damianou & Lawrence",
+  "title": "Deep Gaussian Processes",
+  "venue": "AISTATS 2013",
+  "chapters": [
+   24
+  ],
+  "chapters_titles": [
+   "第 24 章　高斯过程"
+  ],
+  "link": "https://arxiv.org/abs/1211.0358"
+ },
+ {
+  "year": 2016,
+  "authors": "Amodei et al.",
+  "title": "Concrete Problems in AI Safety",
+  "venue": "arXiv preprint",
+  "chapters": [
+   25,
+   45
+  ],
+  "chapters_titles": [
+   "第 25 章　预测不确定性与风险决策",
+   "第 45 章　智能体的评估与安全"
+  ],
+  "link": "https://arxiv.org/abs/1606.06565"
+ },
+ {
+  "year": 2016,
+  "authors": "Gal & Ghahramani",
+  "title": "Dropout as a Bayesian Approximation: Representing Model Uncertainty in Deep Learning",
+  "venue": "ICML 2016",
+  "chapters": [
+   25
+  ],
+  "chapters_titles": [
+   "第 25 章　预测不确定性与风险决策"
+  ],
+  "link": "https://arxiv.org/abs/1506.02142"
+ },
+ {
+  "year": 2017,
+  "authors": "Guo et al.",
+  "title": "On Calibration of Modern Neural Networks",
+  "venue": "ICML 2017",
+  "chapters": [
+   25
+  ],
+  "chapters_titles": [
+   "第 25 章　预测不确定性与风险决策"
+  ],
+  "link": "https://arxiv.org/abs/1706.04599"
+ },
+ {
+  "year": 2017,
+  "authors": "Lakshminarayanan, Pritzel & Blundell",
+  "title": "Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles",
+  "venue": "NeurIPS 2017",
+  "chapters": [
+   25
+  ],
+  "chapters_titles": [
+   "第 25 章　预测不确定性与风险决策"
+  ],
+  "link": "https://arxiv.org/abs/1612.01474"
+ },
+ {
+  "year": 2021,
+  "authors": "Angelopoulos & Bates",
+  "title": "A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification",
+  "venue": "arXiv preprint",
+  "chapters": [
+   25
+  ],
+  "chapters_titles": [
+   "第 25 章　预测不确定性与风险决策"
+  ],
+  "link": "https://arxiv.org/abs/2107.07511"
+ },
+ {
+  "year": 1998,
+  "authors": "Sutton & Barto",
+  "title": "Reinforcement Learning: An Introduction",
+  "venue": "MIT Press",
+  "chapters": [
+   26,
+   27
+  ],
+  "chapters_titles": [
+   "第 26 章　强化学习",
+   "第 27 章　深度强化学习"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2013,
+  "authors": "Mnih et al.",
+  "title": "Playing Atari with Deep Reinforcement Learning",
+  "venue": "arXiv preprint",
+  "chapters": [
+   27
+  ],
+  "chapters_titles": [
+   "第 27 章　深度强化学习"
+  ],
+  "link": "https://arxiv.org/abs/1312.5602"
+ },
+ {
+  "year": 2015,
+  "authors": "Lillicrap et al.",
+  "title": "Continuous control with deep reinforcement learning",
+  "venue": "ICLR 2016",
+  "chapters": [
+   27
+  ],
+  "chapters_titles": [
+   "第 27 章　深度强化学习"
+  ],
+  "link": "https://arxiv.org/abs/1509.02971"
+ },
+ {
+  "year": 2015,
+  "authors": "Van Hasselt, Guez & Silver",
+  "title": "Deep Reinforcement Learning with Double Q-learning",
+  "venue": "AAAI 2016",
+  "chapters": [
+   27
+  ],
+  "chapters_titles": [
+   "第 27 章　深度强化学习"
+  ],
+  "link": "https://arxiv.org/abs/1509.06461"
+ },
+ {
+  "year": 2015,
+  "authors": "Mnih et al.",
+  "title": "Human-level control through deep reinforcement learning",
+  "venue": "Nature 518, 529–533",
+  "chapters": [
+   27
+  ],
+  "chapters_titles": [
+   "第 27 章　深度强化学习"
+  ],
+  "link": "https://doi.org/10.1038/nature14236"
+ },
+ {
+  "year": 2015,
+  "authors": "Schulman et al.",
+  "title": "Trust Region Policy Optimization",
+  "venue": "ICML 2015",
+  "chapters": [
+   27,
+   35
+  ],
+  "chapters_titles": [
+   "第 27 章　深度强化学习",
+   "第 35 章　偏好优化与强化学习"
+  ],
+  "link": "https://arxiv.org/abs/1502.05477"
+ },
+ {
+  "year": 2016,
+  "authors": "Mnih et al.",
+  "title": "Asynchronous Methods for Deep Reinforcement Learning",
+  "venue": "ICML 2016",
+  "chapters": [
+   27,
+   35
+  ],
+  "chapters_titles": [
+   "第 27 章　深度强化学习",
+   "第 35 章　偏好优化与强化学习"
+  ],
+  "link": "https://arxiv.org/abs/1602.01783"
+ },
+ {
+  "year": 2016,
+  "authors": "Wang et al.",
+  "title": "Dueling Network Architectures for Deep Reinforcement Learning",
+  "venue": "ICML 2016",
+  "chapters": [
+   27
+  ],
+  "chapters_titles": [
+   "第 27 章　深度强化学习"
+  ],
+  "link": "https://arxiv.org/abs/1511.06581"
+ },
+ {
+  "year": 2016,
+  "authors": "Silver et al.",
+  "title": "Mastering the game of Go with deep neural networks and tree search",
+  "venue": "Nature 529, 484–489",
+  "chapters": [
+   27,
+   80
+  ],
+  "chapters_titles": [
+   "第 27 章　深度强化学习",
+   "第 80 章　从 AlphaGo 到隐藏信息博弈"
+  ],
+  "link": "https://doi.org/10.1038/nature16961"
+ },
+ {
+  "year": 2016,
+  "authors": "Schaul et al.",
+  "title": "Prioritized Experience Replay",
+  "venue": "ICLR 2016",
+  "chapters": [
+   27
+  ],
+  "chapters_titles": [
+   "第 27 章　深度强化学习"
+  ],
+  "link": "https://arxiv.org/abs/1511.05952"
+ },
+ {
+  "year": 2017,
+  "authors": "Schulman et al.",
+  "title": "Proximal Policy Optimization Algorithms",
+  "venue": "arXiv preprint",
+  "chapters": [
+   27,
+   35
+  ],
+  "chapters_titles": [
+   "第 27 章　深度强化学习",
+   "第 35 章　偏好优化与强化学习"
+  ],
+  "link": "https://arxiv.org/abs/1707.06347"
+ },
+ {
+  "year": 2018,
+  "authors": "Haarnoja et al.",
+  "title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+  "venue": "ICML 2018",
+  "chapters": [
+   27
+  ],
+  "chapters_titles": [
+   "第 27 章　深度强化学习"
+  ],
+  "link": "https://arxiv.org/abs/1801.01290"
+ },
+ {
+  "year": 2018,
+  "authors": "Devlin et al.",
+  "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+  "venue": "NAACL 2019",
+  "chapters": [
+   28,
+   29,
+   31
+  ],
+  "chapters_titles": [
+   "第 28 章　使用预训练语言模型",
+   "第 29 章　编码器、嵌入与检索",
+   "第 31 章　预训练"
+  ],
+  "link": "https://arxiv.org/abs/1810.04805"
+ },
+ {
+  "year": 2018,
+  "authors": "Radford et al.",
+  "title": "Improving Language Understanding by Generative Pre-Training",
+  "venue": "OpenAI technical report",
+  "chapters": [
+   28,
+   31
+  ],
+  "chapters_titles": [
+   "第 28 章　使用预训练语言模型",
+   "第 31 章　预训练"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2018,
+  "authors": "Howard & Ruder",
+  "title": "Universal Language Model Fine-tuning for Text Classification",
+  "venue": "ACL 2018",
+  "chapters": [
+   28,
+   34,
+   49
+  ],
+  "chapters_titles": [
+   "第 28 章　使用预训练语言模型",
+   "第 34 章　微调",
+   "第 49 章　迁移学习、领域自适应与领域泛化"
+  ],
+  "link": "https://arxiv.org/abs/1801.06146"
+ },
+ {
+  "year": 2019,
+  "authors": "Raffel et al.",
+  "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+  "venue": "JMLR 21, 1–67",
+  "chapters": [
+   28,
+   31
+  ],
+  "chapters_titles": [
+   "第 28 章　使用预训练语言模型",
+   "第 31 章　预训练"
+  ],
+  "link": "https://arxiv.org/abs/1910.10683"
+ },
+ {
+  "year": 2019,
+  "authors": "Radford et al.",
+  "title": "Language Models are Unsupervised Multitask Learners",
+  "venue": "OpenAI technical report",
+  "chapters": [
+   28,
+   31
+  ],
+  "chapters_titles": [
+   "第 28 章　使用预训练语言模型",
+   "第 31 章　预训练"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2020,
+  "authors": "Brown et al.",
+  "title": "Language Models are Few-Shot Learners",
+  "venue": "NeurIPS 2020",
+  "chapters": [
+   28,
+   31,
+   50
+  ],
+  "chapters_titles": [
+   "第 28 章　使用预训练语言模型",
+   "第 31 章　预训练",
+   "第 50 章　多任务、少样本与元学习"
+  ],
+  "link": "https://arxiv.org/abs/2005.14165"
+ },
+ {
+  "year": 2023,
+  "authors": "OpenAI",
+  "title": "GPT-4 Technical Report",
+  "venue": "arXiv preprint",
+  "chapters": [
+   28
+  ],
+  "chapters_titles": [
+   "第 28 章　使用预训练语言模型"
+  ],
+  "link": "https://arxiv.org/abs/2303.08774"
+ },
+ {
+  "year": 2023,
+  "authors": "Touvron et al.",
+  "title": "LLaMA: Open and Efficient Foundation Language Models",
+  "venue": "arXiv preprint",
+  "chapters": [
+   28,
+   31
+  ],
+  "chapters_titles": [
+   "第 28 章　使用预训练语言模型",
+   "第 31 章　预训练"
+  ],
+  "link": "https://arxiv.org/abs/2302.13971"
+ },
+ {
+  "year": 2023,
+  "authors": "Touvron et al.",
+  "title": "Llama 2: Open Foundation and Fine-Tuned Chat Models",
+  "venue": "arXiv preprint",
+  "chapters": [
+   28,
+   35
+  ],
+  "chapters_titles": [
+   "第 28 章　使用预训练语言模型",
+   "第 35 章　偏好优化与强化学习"
+  ],
+  "link": "https://arxiv.org/abs/2307.09288"
+ },
+ {
+  "year": 2023,
+  "authors": "Jiang et al.",
+  "title": "Mistral 7B",
+  "venue": "arXiv preprint",
+  "chapters": [
+   28,
+   40
+  ],
+  "chapters_titles": [
+   "第 28 章　使用预训练语言模型",
+   "第 40 章　进阶架构"
+  ],
+  "link": "https://arxiv.org/abs/2310.06825"
+ },
+ {
+  "year": 2023,
+  "authors": "Bai et al.",
+  "title": "Qwen Technical Report",
+  "venue": "arXiv preprint",
+  "chapters": [
+   28
+  ],
+  "chapters_titles": [
+   "第 28 章　使用预训练语言模型"
+  ],
+  "link": "https://arxiv.org/abs/2309.16609"
+ },
+ {
+  "year": 2024,
+  "authors": "Gemma Team",
+  "title": "Gemma: Open Models Based on Gemini Research and Technology",
+  "venue": "arXiv preprint",
+  "chapters": [
+   28
+  ],
+  "chapters_titles": [
+   "第 28 章　使用预训练语言模型"
+  ],
+  "link": "https://arxiv.org/abs/2403.08295"
+ },
+ {
+  "year": 2024,
+  "authors": "Dubey et al.",
+  "title": "The Llama 3 Herd of Models",
+  "venue": "arXiv preprint",
+  "chapters": [
+   28,
+   31
+  ],
+  "chapters_titles": [
+   "第 28 章　使用预训练语言模型",
+   "第 31 章　预训练"
+  ],
+  "link": "https://arxiv.org/abs/2407.21783"
+ },
+ {
+  "year": 2025,
+  "authors": "DeepSeek-AI",
+  "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+  "venue": "arXiv preprint",
+  "chapters": [
+   28,
+   46
+  ],
+  "chapters_titles": [
+   "第 28 章　使用预训练语言模型",
+   "第 46 章　数学推理、形式验证与算法发现"
+  ],
+  "link": "https://arxiv.org/abs/2501.12948"
+ },
+ {
+  "year": 2013,
+  "authors": "Mikolov et al.",
+  "title": "Distributed Representations of Words and Phrases and their Compositionality",
+  "venue": "NeurIPS 2013",
+  "chapters": [
+   29
+  ],
+  "chapters_titles": [
+   "第 29 章　编码器、嵌入与检索"
+  ],
+  "link": "https://arxiv.org/abs/1310.4546"
+ },
+ {
+  "year": 2013,
+  "authors": "Mikolov et al.",
+  "title": "Efficient Estimation of Word Representations in Vector Space",
+  "venue": "ICLR 2013 Workshop",
+  "chapters": [
+   29
+  ],
+  "chapters_titles": [
+   "第 29 章　编码器、嵌入与检索"
+  ],
+  "link": "https://arxiv.org/abs/1301.3781"
+ },
+ {
+  "year": 2014,
+  "authors": "Pennington, Socher & Manning",
+  "title": "GloVe: Global Vectors for Word Representation",
+  "venue": "EMNLP 2014",
+  "chapters": [
+   29
+  ],
+  "chapters_titles": [
+   "第 29 章　编码器、嵌入与检索"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2016,
+  "authors": "Sennrich, Haddow & Birch",
+  "title": "Neural Machine Translation of Rare Words with Subword Units",
+  "venue": "ACL 2016",
+  "chapters": [
+   29,
+   52
+  ],
+  "chapters_titles": [
+   "第 29 章　编码器、嵌入与检索",
+   "第 52 章　神经机器翻译与多语学习"
+  ],
+  "link": "https://arxiv.org/abs/1508.07909"
+ },
+ {
+  "year": 2017,
+  "authors": "Johnson, Douze & Jégou",
+  "title": "Billion-scale similarity search with GPUs",
+  "venue": "IEEE Transactions on Big Data 2019",
+  "chapters": [
+   29
+  ],
+  "chapters_titles": [
+   "第 29 章　编码器、嵌入与检索"
+  ],
+  "link": "https://arxiv.org/abs/1702.08734"
+ },
+ {
+  "year": 2017,
+  "authors": "Bojanowski et al.",
+  "title": "Enriching Word Vectors with Subword Information",
+  "venue": "TACL 5, 135–146",
+  "chapters": [
+   29
+  ],
+  "chapters_titles": [
+   "第 29 章　编码器、嵌入与检索"
+  ],
+  "link": "https://arxiv.org/abs/1607.04606"
+ },
+ {
+  "year": 2018,
+  "authors": "Peters et al.",
+  "title": "Deep contextualized word representations",
+  "venue": "NAACL 2018",
+  "chapters": [
+   29
+  ],
+  "chapters_titles": [
+   "第 29 章　编码器、嵌入与检索"
+  ],
+  "link": "https://arxiv.org/abs/1802.05365"
+ },
+ {
+  "year": 2019,
+  "authors": "Reimers & Gurevych",
+  "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+  "venue": "EMNLP 2019",
+  "chapters": [
+   29
+  ],
+  "chapters_titles": [
+   "第 29 章　编码器、嵌入与检索"
+  ],
+  "link": "https://arxiv.org/abs/1908.10084"
+ },
+ {
+  "year": 2020,
+  "authors": "Khattab & Zaharia",
+  "title": "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT",
+  "venue": "SIGIR 2020",
+  "chapters": [
+   29,
+   42
+  ],
+  "chapters_titles": [
+   "第 29 章　编码器、嵌入与检索",
+   "第 42 章　检索、上下文与长期记忆"
+  ],
+  "link": "https://arxiv.org/abs/2004.12832"
+ },
+ {
+  "year": 2020,
+  "authors": "Karpukhin et al.",
+  "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+  "venue": "EMNLP 2020",
+  "chapters": [
+   29,
+   42
+  ],
+  "chapters_titles": [
+   "第 29 章　编码器、嵌入与检索",
+   "第 42 章　检索、上下文与长期记忆"
+  ],
+  "link": "https://arxiv.org/abs/2004.04906"
+ },
+ {
+  "year": 2021,
+  "authors": "Thakur et al.",
+  "title": "BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models",
+  "venue": "NeurIPS 2021 Datasets",
+  "chapters": [
+   29
+  ],
+  "chapters_titles": [
+   "第 29 章　编码器、嵌入与检索"
+  ],
+  "link": "https://arxiv.org/abs/2104.08663"
+ },
+ {
+  "year": 2021,
+  "authors": "Radford et al.",
+  "title": "Learning Transferable Visual Models From Natural Language Supervision",
+  "venue": "ICML 2021",
+  "chapters": [
+   29,
+   71
+  ],
+  "chapters_titles": [
+   "第 29 章　编码器、嵌入与检索",
+   "第 71 章　视觉语言模型与跨模态对齐"
+  ],
+  "link": "https://arxiv.org/abs/2103.00020"
+ },
+ {
+  "year": 2022,
+  "authors": "Muennighoff et al.",
+  "title": "MTEB: Massive Text Embedding Benchmark",
+  "venue": "EACL 2023",
+  "chapters": [
+   29
+  ],
+  "chapters_titles": [
+   "第 29 章　编码器、嵌入与检索"
+  ],
+  "link": "https://arxiv.org/abs/2210.07316"
+ },
+ {
+  "year": 2017,
+  "authors": "Gebru et al.",
+  "title": "Data Statements for Natural Language Processing",
+  "venue": "TACL 2018",
+  "chapters": [
+   30,
+   87
+  ],
+  "chapters_titles": [
+   "第 30 章　语言模型的数据",
+   "第 87 章　从数据质量到上线后的模型维护"
+  ],
+  "link": "https://arxiv.org/abs/1708.08169"
+ },
+ {
+  "year": 2018,
+  "authors": "Gebru et al.",
+  "title": "Datasheets for Datasets",
+  "venue": "Communications of the ACM 2021",
+  "chapters": [
+   30,
+   86,
+   87
+  ],
+  "chapters_titles": [
+   "第 30 章　语言模型的数据",
+   "第 86 章　隐私、联邦学习与群体公平",
+   "第 87 章　从数据质量到上线后的模型维护"
+  ],
+  "link": "https://arxiv.org/abs/1803.09010"
+ },
+ {
+  "year": 2021,
+  "authors": "Lee et al.",
+  "title": "Deduplicating Training Data Makes Language Models Better",
+  "venue": "ACL 2022",
+  "chapters": [
+   30
+  ],
+  "chapters_titles": [
+   "第 30 章　语言模型的数据"
+  ],
+  "link": "https://arxiv.org/abs/2107.06499"
+ },
+ {
+  "year": 2021,
+  "authors": "Gao et al.",
+  "title": "The Pile: An 800GB Dataset of Diverse Text for Language Modeling",
+  "venue": "arXiv preprint",
+  "chapters": [
+   30
+  ],
+  "chapters_titles": [
+   "第 30 章　语言模型的数据"
+  ],
+  "link": "https://arxiv.org/abs/2101.00027"
+ },
+ {
+  "year": 2022,
+  "authors": "Schuhmann et al.",
+  "title": "LAION-5B: An open large-scale dataset for training next generation image-text models",
+  "venue": "NeurIPS 2022 Datasets",
+  "chapters": [
+   30
+  ],
+  "chapters_titles": [
+   "第 30 章　语言模型的数据"
+  ],
+  "link": "https://arxiv.org/abs/2210.08402"
+ },
+ {
+  "year": 2023,
+  "authors": "Gadre et al.",
+  "title": "DataComp: In search of the next generation of multimodal datasets",
+  "venue": "NeurIPS 2023 Datasets",
+  "chapters": [
+   30
+  ],
+  "chapters_titles": [
+   "第 30 章　语言模型的数据"
+  ],
+  "link": "https://arxiv.org/abs/2304.14108"
+ },
+ {
+  "year": 2023,
+  "authors": "Li et al.",
+  "title": "Textbooks Are All You Need",
+  "venue": "arXiv preprint",
+  "chapters": [
+   30,
+   46
+  ],
+  "chapters_titles": [
+   "第 30 章　语言模型的数据",
+   "第 46 章　数学推理、形式验证与算法发现"
+  ],
+  "link": "https://arxiv.org/abs/2306.11644"
+ },
+ {
+  "year": 2023,
+  "authors": "Penedo et al.",
+  "title": "The RefinedWeb Dataset for Falcon LLM",
+  "venue": "NeurIPS 2023",
+  "chapters": [
+   30
+  ],
+  "chapters_titles": [
+   "第 30 章　语言模型的数据"
+  ],
+  "link": "https://arxiv.org/abs/2306.01116"
+ },
+ {
+  "year": 2024,
+  "authors": "Penedo et al.",
+  "title": "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale",
+  "venue": "NeurIPS 2024 Datasets",
+  "chapters": [
+   30
+  ],
+  "chapters_titles": [
+   "第 30 章　语言模型的数据"
+  ],
+  "link": "https://arxiv.org/abs/2406.17557"
+ },
+ {
+  "year": 2019,
+  "authors": "Lan et al.",
+  "title": "ALBERT: A Lite BERT for Self-supervised Learning of Language Representations",
+  "venue": "ICLR 2020",
+  "chapters": [
+   31,
+   37
+  ],
+  "chapters_titles": [
+   "第 31 章　预训练",
+   "第 37 章　模型压缩"
+  ],
+  "link": "https://arxiv.org/abs/1909.11942"
+ },
+ {
+  "year": 2019,
+  "authors": "Lewis et al.",
+  "title": "BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension",
+  "venue": "ACL 2020",
+  "chapters": [
+   31
+  ],
+  "chapters_titles": [
+   "第 31 章　预训练"
+  ],
+  "link": "https://arxiv.org/abs/1910.13461"
+ },
+ {
+  "year": 2019,
+  "authors": "Liu et al.",
+  "title": "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+  "venue": "arXiv preprint",
+  "chapters": [
+   31
+  ],
+  "chapters_titles": [
+   "第 31 章　预训练"
+  ],
+  "link": "https://arxiv.org/abs/1907.11692"
+ },
+ {
+  "year": 2019,
+  "authors": "Yang et al.",
+  "title": "XLNet: Generalized Autoregressive Pretraining for Language Understanding",
+  "venue": "NeurIPS 2019",
+  "chapters": [
+   31
+  ],
+  "chapters_titles": [
+   "第 31 章　预训练"
+  ],
+  "link": "https://arxiv.org/abs/1906.08237"
+ },
+ {
+  "year": 2020,
+  "authors": "He et al.",
+  "title": "DeBERTa: Decoding-enhanced BERT with Disentangled Attention",
+  "venue": "ICLR 2021",
+  "chapters": [
+   31
+  ],
+  "chapters_titles": [
+   "第 31 章　预训练"
+  ],
+  "link": "https://arxiv.org/abs/2006.03654"
+ },
+ {
+  "year": 2020,
+  "authors": "Clark et al.",
+  "title": "ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators",
+  "venue": "ICLR 2020",
+  "chapters": [
+   31
+  ],
+  "chapters_titles": [
+   "第 31 章　预训练"
+  ],
+  "link": "https://arxiv.org/abs/2003.10555"
+ },
+ {
+  "year": 2020,
+  "authors": "Kaplan et al.",
+  "title": "Scaling Laws for Neural Language Models",
+  "venue": "arXiv preprint",
+  "chapters": [
+   31
+  ],
+  "chapters_titles": [
+   "第 31 章　预训练"
+  ],
+  "link": "https://arxiv.org/abs/2001.08361"
+ },
+ {
+  "year": 2021,
+  "authors": "Rae et al.",
+  "title": "Scaling Language Models: Methods, Analysis & Insights from Training Gopher",
+  "venue": "arXiv preprint",
+  "chapters": [
+   31
+  ],
+  "chapters_titles": [
+   "第 31 章　预训练"
+  ],
+  "link": "https://arxiv.org/abs/2112.11446"
+ },
+ {
+  "year": 2022,
+  "authors": "Chowdhery et al.",
+  "title": "PaLM: Scaling Language Modeling with Pathways",
+  "venue": "JMLR 24",
+  "chapters": [
+   31
+  ],
+  "chapters_titles": [
+   "第 31 章　预训练"
+  ],
+  "link": "https://arxiv.org/abs/2204.02311"
+ },
+ {
+  "year": 2022,
+  "authors": "Hoffmann et al.",
+  "title": "Training Compute-Optimal Large Language Models",
+  "venue": "NeurIPS 2022",
+  "chapters": [
+   31
+  ],
+  "chapters_titles": [
+   "第 31 章　预训练"
+  ],
+  "link": "https://arxiv.org/abs/2203.15556"
+ },
+ {
+  "year": 2022,
+  "authors": "Tay et al.",
+  "title": "UL2: Unifying Language Learning Paradigms",
+  "venue": "ICLR 2023",
+  "chapters": [
+   31
+  ],
+  "chapters_titles": [
+   "第 31 章　预训练"
+  ],
+  "link": "https://arxiv.org/abs/2205.05131"
+ },
+ {
+  "year": 2024,
+  "authors": "DeepSeek-AI",
+  "title": "DeepSeek LLM: Scaling Open-Source Language Models with Longtermism",
+  "venue": "arXiv preprint",
+  "chapters": [
+   31
+  ],
+  "chapters_titles": [
+   "第 31 章　预训练"
+  ],
+  "link": "https://arxiv.org/abs/2401.02954"
+ },
+ {
+  "year": 2017,
+  "authors": "Jouppi et al.",
+  "title": "In-Datacenter Performance Analysis of a Tensor Processing Unit",
+  "venue": "ISCA 2017",
+  "chapters": [
+   32
+  ],
+  "chapters_titles": [
+   "第 32 章　训练与推理硬件"
+  ],
+  "link": "https://arxiv.org/abs/1704.04760"
+ },
+ {
+  "year": 2018,
+  "authors": "Jia et al.",
+  "title": "Beyond Data and Model Parallelism for Deep Neural Networks",
+  "venue": "SysML 2019",
+  "chapters": [
+   33
+  ],
+  "chapters_titles": [
+   "第 33 章　超越单节点的并行"
+  ],
+  "link": "https://arxiv.org/abs/1807.03765"
+ },
+ {
+  "year": 2018,
+  "authors": "Huang et al.",
+  "title": "GPipe: Efficient Training of Giant Neural Networks using Pipeline Parallelism",
+  "venue": "NeurIPS 2019",
+  "chapters": [
+   33
+  ],
+  "chapters_titles": [
+   "第 33 章　超越单节点的并行"
+  ],
+  "link": "https://arxiv.org/abs/1811.06965"
+ },
+ {
+  "year": 2019,
+  "authors": "Shoeybi et al.",
+  "title": "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism",
+  "venue": "arXiv preprint",
+  "chapters": [
+   33
+  ],
+  "chapters_titles": [
+   "第 33 章　超越单节点的并行"
+  ],
+  "link": "https://arxiv.org/abs/1909.08053"
+ },
+ {
+  "year": 2019,
+  "authors": "Rajbhandari et al.",
+  "title": "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models",
+  "venue": "SC 2020",
+  "chapters": [
+   33
+  ],
+  "chapters_titles": [
+   "第 33 章　超越单节点的并行"
+  ],
+  "link": "https://arxiv.org/abs/1910.02054"
+ },
+ {
+  "year": 2020,
+  "authors": "Lepikhin et al.",
+  "title": "GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding",
+  "venue": "ICLR 2021",
+  "chapters": [
+   33,
+   40
+  ],
+  "chapters_titles": [
+   "第 33 章　超越单节点的并行",
+   "第 40 章　进阶架构"
+  ],
+  "link": "https://arxiv.org/abs/2006.16668"
+ },
+ {
+  "year": 2021,
+  "authors": "Narayanan et al.",
+  "title": "Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM",
+  "venue": "SC 2021",
+  "chapters": [
+   33
+  ],
+  "chapters_titles": [
+   "第 33 章　超越单节点的并行"
+  ],
+  "link": "https://arxiv.org/abs/2104.04473"
+ },
+ {
+  "year": 2021,
+  "authors": "Fedus, Zoph & Shazeer",
+  "title": "Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity",
+  "venue": "JMLR 23",
+  "chapters": [
+   33,
+   40
+  ],
+  "chapters_titles": [
+   "第 33 章　超越单节点的并行",
+   "第 40 章　进阶架构"
+  ],
+  "link": "https://arxiv.org/abs/2101.03961"
+ },
+ {
+  "year": 2021,
+  "authors": "Rajbhandari et al.",
+  "title": "ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning",
+  "venue": "SC 2021",
+  "chapters": [
+   33
+  ],
+  "chapters_titles": [
+   "第 33 章　超越单节点的并行"
+  ],
+  "link": "https://arxiv.org/abs/2104.07857"
+ },
+ {
+  "year": 2021,
+  "authors": "Ren et al.",
+  "title": "ZeRO-Offload: Democratizing Billion-Scale Model Training",
+  "venue": "USENIX ATC 2021",
+  "chapters": [
+   33
+  ],
+  "chapters_titles": [
+   "第 33 章　超越单节点的并行"
+  ],
+  "link": "https://arxiv.org/abs/2101.06840"
+ },
+ {
+  "year": 2022,
+  "authors": "Zheng et al.",
+  "title": "Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning",
+  "venue": "OSDI 2022",
+  "chapters": [
+   33
+  ],
+  "chapters_titles": [
+   "第 33 章　超越单节点的并行"
+  ],
+  "link": "https://arxiv.org/abs/2201.12023"
+ },
+ {
+  "year": 2022,
+  "authors": "Barham et al.",
+  "title": "Pathways: Asynchronous Distributed Dataflow for ML",
+  "venue": "MLSys 2022",
+  "chapters": [
+   33
+  ],
+  "chapters_titles": [
+   "第 33 章　超越单节点的并行"
+  ],
+  "link": "https://arxiv.org/abs/2203.12533"
+ },
+ {
+  "year": 2023,
+  "authors": "Zhao et al.",
+  "title": "PyTorch FSDP: Experiences on Scaling Fully Sharded Data Parallel",
+  "venue": "VLDB 2023",
+  "chapters": [
+   33
+  ],
+  "chapters_titles": [
+   "第 33 章　超越单节点的并行"
+  ],
+  "link": "https://arxiv.org/abs/2304.11277"
+ },
+ {
+  "year": 2024,
+  "authors": "Jiang et al.",
+  "title": "MegaScale: Scaling Large Language Model Training to More Than 10,000 GPUs",
+  "venue": "NSDI 2024",
+  "chapters": [
+   33
+  ],
+  "chapters_titles": [
+   "第 33 章　超越单节点的并行"
+  ],
+  "link": "https://arxiv.org/abs/2402.15627"
+ },
+ {
+  "year": 2019,
+  "authors": "Houlsby et al.",
+  "title": "Parameter-Efficient Transfer Learning for NLP",
+  "venue": "ICML 2019",
+  "chapters": [
+   34
+  ],
+  "chapters_titles": [
+   "第 34 章　微调"
+  ],
+  "link": "https://arxiv.org/abs/1902.00751"
+ },
+ {
+  "year": 2021,
+  "authors": "Zaken, Goldberg & Ravfogel",
+  "title": "BitFit: Simple Parameter-efficient Fine-tuning for Transformer-based Masked Language-models",
+  "venue": "ACL 2022",
+  "chapters": [
+   34
+  ],
+  "chapters_titles": [
+   "第 34 章　微调"
+  ],
+  "link": "https://arxiv.org/abs/2106.10199"
+ },
+ {
+  "year": 2021,
+  "authors": "Hu et al.",
+  "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+  "venue": "ICLR 2022",
+  "chapters": [
+   34
+  ],
+  "chapters_titles": [
+   "第 34 章　微调"
+  ],
+  "link": "https://arxiv.org/abs/2106.09685"
+ },
+ {
+  "year": 2021,
+  "authors": "Liu et al.",
+  "title": "P-Tuning v2: Prompt Tuning Can Be Comparable to Fine-tuning Universally Across Scales and Tasks",
+  "venue": "ACL 2022",
+  "chapters": [
+   34
+  ],
+  "chapters_titles": [
+   "第 34 章　微调"
+  ],
+  "link": "https://arxiv.org/abs/2110.07602"
+ },
+ {
+  "year": 2021,
+  "authors": "Li & Liang",
+  "title": "Prefix-Tuning: Optimizing Continuous Prompts for Generation",
+  "venue": "ACL 2021",
+  "chapters": [
+   34
+  ],
+  "chapters_titles": [
+   "第 34 章　微调"
+  ],
+  "link": "https://arxiv.org/abs/2101.00190"
+ },
+ {
+  "year": 2021,
+  "authors": "Lester, Al-Rfou & Constant",
+  "title": "The Power of Scale for Parameter-Efficient Prompt Tuning",
+  "venue": "EMNLP 2021",
+  "chapters": [
+   34
+  ],
+  "chapters_titles": [
+   "第 34 章　微调"
+  ],
+  "link": "https://arxiv.org/abs/2104.08691"
+ },
+ {
+  "year": 2022,
+  "authors": "Liu et al.",
+  "title": "Few-Shot Parameter-Efficient Fine-Tuning is Better and Cheaper than In-Context Learning",
+  "venue": "NeurIPS 2022",
+  "chapters": [
+   34
+  ],
+  "chapters_titles": [
+   "第 34 章　微调"
+  ],
+  "link": "https://arxiv.org/abs/2205.05638"
+ },
+ {
+  "year": 2023,
+  "authors": "Dettmers et al.",
+  "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+  "venue": "NeurIPS 2023",
+  "chapters": [
+   34,
+   37
+  ],
+  "chapters_titles": [
+   "第 34 章　微调",
+   "第 37 章　模型压缩"
+  ],
+  "link": "https://arxiv.org/abs/2305.14314"
+ },
+ {
+  "year": 2017,
+  "authors": "Christiano et al.",
+  "title": "Deep reinforcement learning from human preferences",
+  "venue": "NeurIPS 2017",
+  "chapters": [
+   35
+  ],
+  "chapters_titles": [
+   "第 35 章　偏好优化与强化学习"
+  ],
+  "link": "https://arxiv.org/abs/1706.03741"
+ },
+ {
+  "year": 2019,
+  "authors": "Ziegler et al.",
+  "title": "Fine-Tuning Language Models from Human Preferences",
+  "venue": "arXiv preprint",
+  "chapters": [
+   35
+  ],
+  "chapters_titles": [
+   "第 35 章　偏好优化与强化学习"
+  ],
+  "link": "https://arxiv.org/abs/1909.08593"
+ },
+ {
+  "year": 2022,
+  "authors": "Bai et al.",
+  "title": "Constitutional AI: Harmlessness from AI Feedback",
+  "venue": "arXiv preprint",
+  "chapters": [
+   35,
+   45
+  ],
+  "chapters_titles": [
+   "第 35 章　偏好优化与强化学习",
+   "第 45 章　智能体的评估与安全"
+  ],
+  "link": "https://arxiv.org/abs/2212.08073"
+ },
+ {
+  "year": 2022,
+  "authors": "Skalse et al.",
+  "title": "Defining and Characterizing Reward Hacking",
+  "venue": "NeurIPS 2022",
+  "chapters": [
+   35
+  ],
+  "chapters_titles": [
+   "第 35 章　偏好优化与强化学习"
+  ],
+  "link": "https://arxiv.org/abs/2209.13085"
+ },
+ {
+  "year": 2022,
+  "authors": "Ouyang et al.",
+  "title": "Training language models to follow instructions with human feedback",
+  "venue": "NeurIPS 2022",
+  "chapters": [
+   35
+  ],
+  "chapters_titles": [
+   "第 35 章　偏好优化与强化学习"
+  ],
+  "link": "https://arxiv.org/abs/2203.02155"
+ },
+ {
+  "year": 2023,
+  "authors": "Azar et al.",
+  "title": "A General Theoretical Paradigm to Understand Learning from Human Preferences",
+  "venue": "AISTATS 2024",
+  "chapters": [
+   35
+  ],
+  "chapters_titles": [
+   "第 35 章　偏好优化与强化学习"
+  ],
+  "link": "https://arxiv.org/abs/2310.12036"
+ },
+ {
+  "year": 2023,
+  "authors": "Rafailov et al.",
+  "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+  "venue": "NeurIPS 2023",
+  "chapters": [
+   35
+  ],
+  "chapters_titles": [
+   "第 35 章　偏好优化与强化学习"
+  ],
+  "link": "https://arxiv.org/abs/2305.18290"
+ },
+ {
+  "year": 2023,
+  "authors": "Lightman et al.",
+  "title": "Let's Verify Step by Step",
+  "venue": "ICLR 2024",
+  "chapters": [
+   35,
+   46
+  ],
+  "chapters_titles": [
+   "第 35 章　偏好优化与强化学习",
+   "第 46 章　数学推理、形式验证与算法发现"
+  ],
+  "link": "https://arxiv.org/abs/2305.20050"
+ },
+ {
+  "year": 2023,
+  "authors": "Zhao et al.",
+  "title": "SLiC-HF: Sequence Likelihood Calibration with Human Feedback",
+  "venue": "arXiv preprint",
+  "chapters": [
+   35
+  ],
+  "chapters_titles": [
+   "第 35 章　偏好优化与强化学习"
+  ],
+  "link": "https://arxiv.org/abs/2305.10425"
+ },
+ {
+  "year": 2024,
+  "authors": "DeepSeek-AI",
+  "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+  "venue": "arXiv preprint",
+  "chapters": [
+   35,
+   46
+  ],
+  "chapters_titles": [
+   "第 35 章　偏好优化与强化学习",
+   "第 46 章　数学推理、形式验证与算法发现"
+  ],
+  "link": "https://arxiv.org/abs/2402.03300"
+ },
+ {
+  "year": 2024,
+  "authors": "Ethayarajh et al.",
+  "title": "KTO: Model Alignment as Prospect Theoretic Optimization",
+  "venue": "arXiv preprint",
+  "chapters": [
+   35
+  ],
+  "chapters_titles": [
+   "第 35 章　偏好优化与强化学习"
+  ],
+  "link": "https://arxiv.org/abs/2402.01306"
+ },
+ {
+  "year": 2024,
+  "authors": "Hong, Lee & Thorne",
+  "title": "ORPO: Monolithic Preference Optimization without Reference Model",
+  "venue": "EMNLP 2024",
+  "chapters": [
+   35
+  ],
+  "chapters_titles": [
+   "第 35 章　偏好优化与强化学习"
+  ],
+  "link": "https://arxiv.org/abs/2403.07691"
+ },
+ {
+  "year": 2015,
+  "authors": "Hinton, Vinyals & Dean",
+  "title": "Distilling the Knowledge in a Neural Network",
+  "venue": "arXiv preprint",
+  "chapters": [
+   36
+  ],
+  "chapters_titles": [
+   "第 36 章　蒸馏与推理"
+  ],
+  "link": "https://arxiv.org/abs/1503.02531"
+ },
+ {
+  "year": 2016,
+  "authors": "Kim & Rush",
+  "title": "Sequence-Level Knowledge Distillation",
+  "venue": "EMNLP 2016",
+  "chapters": [
+   36,
+   52
+  ],
+  "chapters_titles": [
+   "第 36 章　蒸馏与推理",
+   "第 52 章　神经机器翻译与多语学习"
+  ],
+  "link": "https://arxiv.org/abs/1606.07947"
+ },
+ {
+  "year": 2019,
+  "authors": "Sanh et al.",
+  "title": "DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter",
+  "venue": "arXiv preprint",
+  "chapters": [
+   36
+  ],
+  "chapters_titles": [
+   "第 36 章　蒸馏与推理"
+  ],
+  "link": "https://arxiv.org/abs/1910.01108"
+ },
+ {
+  "year": 2019,
+  "authors": "Jiao et al.",
+  "title": "TinyBERT: Distilling BERT for Natural Language Understanding",
+  "venue": "EMNLP 2020 Findings",
+  "chapters": [
+   36
+  ],
+  "chapters_titles": [
+   "第 36 章　蒸馏与推理"
+  ],
+  "link": "https://arxiv.org/abs/1909.10351"
+ },
+ {
+  "year": 2015,
+  "authors": "Han, Mao & Dally",
+  "title": "Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding",
+  "venue": "ICLR 2016",
+  "chapters": [
+   37
+  ],
+  "chapters_titles": [
+   "第 37 章　模型压缩"
+  ],
+  "link": "https://arxiv.org/abs/1510.00149"
+ },
+ {
+  "year": 2015,
+  "authors": "Han et al.",
+  "title": "Learning both Weights and Connections for Efficient Neural Networks",
+  "venue": "NeurIPS 2015",
+  "chapters": [
+   37
+  ],
+  "chapters_titles": [
+   "第 37 章　模型压缩"
+  ],
+  "link": "https://arxiv.org/abs/1506.02626"
+ },
+ {
+  "year": 2016,
+  "authors": "Li et al.",
+  "title": "Pruning Filters for Efficient ConvNets",
+  "venue": "ICLR 2017",
+  "chapters": [
+   37
+  ],
+  "chapters_titles": [
+   "第 37 章　模型压缩"
+  ],
+  "link": "https://arxiv.org/abs/1608.08710"
+ },
+ {
+  "year": 2017,
+  "authors": "Jacob et al.",
+  "title": "Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference",
+  "venue": "CVPR 2018",
+  "chapters": [
+   37
+  ],
+  "chapters_titles": [
+   "第 37 章　模型压缩"
+  ],
+  "link": "https://arxiv.org/abs/1712.05877"
+ },
+ {
+  "year": 2018,
+  "authors": "Liu et al.",
+  "title": "Rethinking the Value of Network Pruning",
+  "venue": "ICLR 2019",
+  "chapters": [
+   37
+  ],
+  "chapters_titles": [
+   "第 37 章　模型压缩"
+  ],
+  "link": "https://arxiv.org/abs/1810.05270"
+ },
+ {
+  "year": 2018,
+  "authors": "Frankle & Carbin",
+  "title": "The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks",
+  "venue": "ICLR 2019",
+  "chapters": [
+   37
+  ],
+  "chapters_titles": [
+   "第 37 章　模型压缩"
+  ],
+  "link": "https://arxiv.org/abs/1803.03635"
+ },
+ {
+  "year": 2022,
+  "authors": "Frantar et al.",
+  "title": "GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers",
+  "venue": "ICLR 2023",
+  "chapters": [
+   37
+  ],
+  "chapters_titles": [
+   "第 37 章　模型压缩"
+  ],
+  "link": "https://arxiv.org/abs/2210.17323"
+ },
+ {
+  "year": 2022,
+  "authors": "Dettmers et al.",
+  "title": "LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale",
+  "venue": "NeurIPS 2022",
+  "chapters": [
+   37
+  ],
+  "chapters_titles": [
+   "第 37 章　模型压缩"
+  ],
+  "link": "https://arxiv.org/abs/2208.07339"
+ },
+ {
+  "year": 2022,
+  "authors": "Xiao et al.",
+  "title": "SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models",
+  "venue": "ICML 2023",
+  "chapters": [
+   37
+  ],
+  "chapters_titles": [
+   "第 37 章　模型压缩"
+  ],
+  "link": "https://arxiv.org/abs/2211.10438"
+ },
+ {
+  "year": 2023,
+  "authors": "Lin et al.",
+  "title": "AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration",
+  "venue": "MLSys 2024",
+  "chapters": [
+   37
+  ],
+  "chapters_titles": [
+   "第 37 章　模型压缩"
+  ],
+  "link": "https://arxiv.org/abs/2306.00978"
+ },
+ {
+  "year": 2023,
+  "authors": "Frantar & Alistarh",
+  "title": "SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot",
+  "venue": "ICML 2023",
+  "chapters": [
+   37
+  ],
+  "chapters_titles": [
+   "第 37 章　模型压缩"
+  ],
+  "link": "https://arxiv.org/abs/2301.07041"
+ },
+ {
+  "year": 2024,
+  "authors": "Ma et al.",
+  "title": "The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits",
+  "venue": "arXiv preprint",
+  "chapters": [
+   37
+  ],
+  "chapters_titles": [
+   "第 37 章　模型压缩"
+  ],
+  "link": "https://arxiv.org/abs/2402.17764"
+ },
+ {
+  "year": 2022,
+  "authors": "Leviathan, Kalman & Matias",
+  "title": "Fast Inference from Transformers via Speculative Decoding",
+  "venue": "ICML 2023",
+  "chapters": [
+   38
+  ],
+  "chapters_titles": [
+   "第 38 章　高效推理"
+  ],
+  "link": "https://arxiv.org/abs/2211.17192"
+ },
+ {
+  "year": 2023,
+  "authors": "Chen et al.",
+  "title": "Accelerating Large Language Model Decoding with Speculative Sampling",
+  "venue": "arXiv preprint",
+  "chapters": [
+   38
+  ],
+  "chapters_titles": [
+   "第 38 章　高效推理"
+  ],
+  "link": "https://arxiv.org/abs/2302.01318"
+ },
+ {
+  "year": 2023,
+  "authors": "Song et al.",
+  "title": "Consistency Models",
+  "venue": "ICML 2023",
+  "chapters": [
+   38,
+   64
+  ],
+  "chapters_titles": [
+   "第 38 章　高效推理",
+   "第 64 章　扩散模型"
+  ],
+  "link": "https://arxiv.org/abs/2303.01469"
+ },
+ {
+  "year": 2023,
+  "authors": "Kwon et al.",
+  "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+  "venue": "SOSP 2023",
+  "chapters": [
+   38,
+   39
+  ],
+  "chapters_titles": [
+   "第 38 章　高效推理",
+   "第 39 章　推理服务系统"
+  ],
+  "link": "https://arxiv.org/abs/2309.06180"
+ },
+ {
+  "year": 2023,
+  "authors": "Cai et al.",
+  "title": "Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads",
+  "venue": "ICML 2024",
+  "chapters": [
+   38
+  ],
+  "chapters_titles": [
+   "第 38 章　高效推理"
+  ],
+  "link": "https://arxiv.org/abs/2401.10774"
+ },
+ {
+  "year": 2024,
+  "authors": "Li et al.",
+  "title": "EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty",
+  "venue": "ICML 2024",
+  "chapters": [
+   38
+  ],
+  "chapters_titles": [
+   "第 38 章　高效推理"
+  ],
+  "link": "https://arxiv.org/abs/2401.15077"
+ },
+ {
+  "year": 2023,
+  "authors": "Zheng et al.",
+  "title": "SGLang: Efficient Execution of Structured Language Model Programs",
+  "venue": "NeurIPS 2024",
+  "chapters": [
+   39
+  ],
+  "chapters_titles": [
+   "第 39 章　推理服务系统"
+  ],
+  "link": "https://arxiv.org/abs/2312.07104"
+ },
+ {
+  "year": 2023,
+  "authors": "Patel et al.",
+  "title": "Splitwise: Efficient Generative LLM Inference Using Phase Splitting",
+  "venue": "ISCA 2024",
+  "chapters": [
+   39
+  ],
+  "chapters_titles": [
+   "第 39 章　推理服务系统"
+  ],
+  "link": "https://arxiv.org/abs/2311.18677"
+ },
+ {
+  "year": 2024,
+  "authors": "Zhong et al.",
+  "title": "DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving",
+  "venue": "OSDI 2024",
+  "chapters": [
+   39
+  ],
+  "chapters_titles": [
+   "第 39 章　推理服务系统"
+  ],
+  "link": "https://arxiv.org/abs/2401.09670"
+ },
+ {
+  "year": 2024,
+  "authors": "Agrawal et al.",
+  "title": "Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve",
+  "venue": "OSDI 2024",
+  "chapters": [
+   39
+  ],
+  "chapters_titles": [
+   "第 39 章　推理服务系统"
+  ],
+  "link": "https://arxiv.org/abs/2403.02310"
+ },
+ {
+  "year": 2018,
+  "authors": "Dehghani et al.",
+  "title": "Universal Transformers",
+  "venue": "ICLR 2019",
+  "chapters": [
+   40
+  ],
+  "chapters_titles": [
+   "第 40 章　进阶架构"
+  ],
+  "link": "https://arxiv.org/abs/1807.03819"
+ },
+ {
+  "year": 2019,
+  "authors": "Bai, Kolter & Koltun",
+  "title": "Deep Equilibrium Models",
+  "venue": "NeurIPS 2019",
+  "chapters": [
+   40,
+   60
+  ],
+  "chapters_titles": [
+   "第 40 章　进阶架构",
+   "第 60 章　动力学：微分方程与生成流"
+  ],
+  "link": "https://arxiv.org/abs/1909.01377"
+ },
+ {
+  "year": 2021,
+  "authors": "Jaegle et al.",
+  "title": "Perceiver: General Perception with Iterative Attention",
+  "venue": "ICML 2021",
+  "chapters": [
+   40,
+   72
+  ],
+  "chapters_titles": [
+   "第 40 章　进阶架构",
+   "第 72 章　多模态融合、生成与交互"
+  ],
+  "link": "https://arxiv.org/abs/2103.03206"
+ },
+ {
+  "year": 2024,
+  "authors": "DeepSeek-AI",
+  "title": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
+  "venue": "arXiv preprint",
+  "chapters": [
+   40
+  ],
+  "chapters_titles": [
+   "第 40 章　进阶架构"
+  ],
+  "link": "https://arxiv.org/abs/2405.04434"
+ },
+ {
+  "year": 2024,
+  "authors": "DeepSeek-AI",
+  "title": "DeepSeek-V3 Technical Report",
+  "venue": "arXiv preprint",
+  "chapters": [
+   40
+  ],
+  "chapters_titles": [
+   "第 40 章　进阶架构"
+  ],
+  "link": "https://arxiv.org/abs/2412.19437"
+ },
+ {
+  "year": 2024,
+  "authors": "Dai et al.",
+  "title": "DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models",
+  "venue": "ACL 2024",
+  "chapters": [
+   40
+  ],
+  "chapters_titles": [
+   "第 40 章　进阶架构"
+  ],
+  "link": "https://arxiv.org/abs/2401.06066"
+ },
+ {
+  "year": 2024,
+  "authors": "Jiang et al.",
+  "title": "Mixtral of Experts",
+  "venue": "arXiv preprint",
+  "chapters": [
+   40
+  ],
+  "chapters_titles": [
+   "第 40 章　进阶架构"
+  ],
+  "link": "https://arxiv.org/abs/2401.04088"
+ },
+ {
+  "year": 2021,
+  "authors": "Nakano et al.",
+  "title": "WebGPT: Browser-assisted question-answering with human feedback",
+  "venue": "arXiv preprint",
+  "chapters": [
+   41,
+   44
+  ],
+  "chapters_titles": [
+   "第 41 章　智能体与工具使用",
+   "第 44 章　智能体的搜索与自改进"
+  ],
+  "link": "https://arxiv.org/abs/2112.09332"
+ },
+ {
+  "year": 2022,
+  "authors": "Ahn et al.",
+  "title": "Do As I Can, Not As I Say: Grounding Language in Robotic Affordances",
+  "venue": "CoRL 2022",
+  "chapters": [
+   41,
+   79
+  ],
+  "chapters_titles": [
+   "第 41 章　智能体与工具使用",
+   "第 79 章　具身智能与视觉语言动作模型"
+  ],
+  "link": "https://arxiv.org/abs/2204.01691"
+ },
+ {
+  "year": 2022,
+  "authors": "Karpas et al.",
+  "title": "MRKL Systems: A modular, neuro-symbolic architecture that combines large language models, external knowledge sources and discrete reasoning",
+  "venue": "arXiv preprint",
+  "chapters": [
+   41
+  ],
+  "chapters_titles": [
+   "第 41 章　智能体与工具使用"
+  ],
+  "link": "https://arxiv.org/abs/2205.00445"
+ },
+ {
+  "year": 2022,
+  "authors": "Yao et al.",
+  "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+  "venue": "ICLR 2023",
+  "chapters": [
+   41
+  ],
+  "chapters_titles": [
+   "第 41 章　智能体与工具使用"
+  ],
+  "link": "https://arxiv.org/abs/2210.03629"
+ },
+ {
+  "year": 2023,
+  "authors": "Park et al.",
+  "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+  "venue": "UIST 2023",
+  "chapters": [
+   41,
+   42,
+   43
+  ],
+  "chapters_titles": [
+   "第 41 章　智能体与工具使用",
+   "第 42 章　检索、上下文与长期记忆",
+   "第 43 章　多智能体协作"
+  ],
+  "link": "https://arxiv.org/abs/2304.03442"
+ },
+ {
+  "year": 2023,
+  "authors": "Patil et al.",
+  "title": "Gorilla: Large Language Model Connected with Massive APIs",
+  "venue": "NeurIPS 2024",
+  "chapters": [
+   41
+  ],
+  "chapters_titles": [
+   "第 41 章　智能体与工具使用"
+  ],
+  "link": "https://arxiv.org/abs/2305.15334"
+ },
+ {
+  "year": 2023,
+  "authors": "Shinn et al.",
+  "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+  "venue": "NeurIPS 2023",
+  "chapters": [
+   41,
+   44
+  ],
+  "chapters_titles": [
+   "第 41 章　智能体与工具使用",
+   "第 44 章　智能体的搜索与自改进"
+  ],
+  "link": "https://arxiv.org/abs/2303.11366"
+ },
+ {
+  "year": 2023,
+  "authors": "Qin et al.",
+  "title": "ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs",
+  "venue": "ICLR 2024",
+  "chapters": [
+   41
+  ],
+  "chapters_titles": [
+   "第 41 章　智能体与工具使用"
+  ],
+  "link": "https://arxiv.org/abs/2307.16789"
+ },
+ {
+  "year": 2023,
+  "authors": "Schick et al.",
+  "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+  "venue": "NeurIPS 2023",
+  "chapters": [
+   41
+  ],
+  "chapters_titles": [
+   "第 41 章　智能体与工具使用"
+  ],
+  "link": "https://arxiv.org/abs/2302.04761"
+ },
+ {
+  "year": 2023,
+  "authors": "Wang et al.",
+  "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+  "venue": "TMLR 2024",
+  "chapters": [
+   41,
+   44,
+   79
+  ],
+  "chapters_titles": [
+   "第 41 章　智能体与工具使用",
+   "第 44 章　智能体的搜索与自改进",
+   "第 79 章　具身智能与视觉语言动作模型"
+  ],
+  "link": "https://arxiv.org/abs/2305.16291"
+ },
+ {
+  "year": 2024,
+  "authors": "Yang et al.",
+  "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+  "venue": "NeurIPS 2024",
+  "chapters": [
+   41,
+   45
+  ],
+  "chapters_titles": [
+   "第 41 章　智能体与工具使用",
+   "第 45 章　智能体的评估与安全"
+  ],
+  "link": "https://arxiv.org/abs/2405.15793"
+ },
+ {
+  "year": 2020,
+  "authors": "Izacard & Grave",
+  "title": "Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering",
+  "venue": "EACL 2021",
+  "chapters": [
+   42
+  ],
+  "chapters_titles": [
+   "第 42 章　检索、上下文与长期记忆"
+  ],
+  "link": "https://arxiv.org/abs/2007.01282"
+ },
+ {
+  "year": 2020,
+  "authors": "Guu et al.",
+  "title": "REALM: Retrieval-Augmented Language Model Pre-Training",
+  "venue": "ICML 2020",
+  "chapters": [
+   42
+  ],
+  "chapters_titles": [
+   "第 42 章　检索、上下文与长期记忆"
+  ],
+  "link": "https://arxiv.org/abs/2002.08909"
+ },
+ {
+  "year": 2020,
+  "authors": "Lewis et al.",
+  "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+  "venue": "NeurIPS 2020",
+  "chapters": [
+   42
+  ],
+  "chapters_titles": [
+   "第 42 章　检索、上下文与长期记忆"
+  ],
+  "link": "https://arxiv.org/abs/2005.11401"
+ },
+ {
+  "year": 2021,
+  "authors": "Borgeaud et al.",
+  "title": "Improving Language Models by Retrieving from Trillions of Tokens",
+  "venue": "ICML 2022",
+  "chapters": [
+   42
+  ],
+  "chapters_titles": [
+   "第 42 章　检索、上下文与长期记忆"
+  ],
+  "link": "https://arxiv.org/abs/2112.04426"
+ },
+ {
+  "year": 2022,
+  "authors": "Wu et al.",
+  "title": "Memorizing Transformers",
+  "venue": "ICLR 2022",
+  "chapters": [
+   42
+  ],
+  "chapters_titles": [
+   "第 42 章　检索、上下文与长期记忆"
+  ],
+  "link": "https://arxiv.org/abs/2203.08913"
+ },
+ {
+  "year": 2023,
+  "authors": "Liu et al.",
+  "title": "Lost in the Middle: How Language Models Use Long Contexts",
+  "venue": "TACL 2024",
+  "chapters": [
+   42
+  ],
+  "chapters_titles": [
+   "第 42 章　检索、上下文与长期记忆"
+  ],
+  "link": "https://arxiv.org/abs/2307.03172"
+ },
+ {
+  "year": 2023,
+  "authors": "Packer et al.",
+  "title": "MemGPT: Towards LLMs as Operating Systems",
+  "venue": "arXiv preprint",
+  "chapters": [
+   42
+  ],
+  "chapters_titles": [
+   "第 42 章　检索、上下文与长期记忆"
+  ],
+  "link": "https://arxiv.org/abs/2310.08560"
+ },
+ {
+  "year": 2023,
+  "authors": "Asai et al.",
+  "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+  "venue": "ICLR 2024",
+  "chapters": [
+   42
+  ],
+  "chapters_titles": [
+   "第 42 章　检索、上下文与长期记忆"
+  ],
+  "link": "https://arxiv.org/abs/2310.11511"
+ },
+ {
+  "year": 2024,
+  "authors": "Edge et al.",
+  "title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+  "venue": "arXiv preprint",
+  "chapters": [
+   42
+  ],
+  "chapters_titles": [
+   "第 42 章　检索、上下文与长期记忆"
+  ],
+  "link": "https://arxiv.org/abs/2404.16130"
+ },
+ {
+  "year": 2024,
+  "authors": "Sarthi et al.",
+  "title": "RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval",
+  "venue": "ICLR 2024",
+  "chapters": [
+   42
+  ],
+  "chapters_titles": [
+   "第 42 章　检索、上下文与长期记忆"
+  ],
+  "link": "https://arxiv.org/abs/2401.18059"
+ },
+ {
+  "year": 2018,
+  "authors": "Bansal et al.",
+  "title": "Emergent Complexity via Multi-Agent Competition",
+  "venue": "ICLR 2018",
+  "chapters": [
+   43,
+   80
+  ],
+  "chapters_titles": [
+   "第 43 章　多智能体协作",
+   "第 80 章　从 AlphaGo 到隐藏信息博弈"
+  ],
+  "link": "https://arxiv.org/abs/1710.03748"
+ },
+ {
+  "year": 2019,
+  "authors": "Vinyals et al.",
+  "title": "Grandmaster level in StarCraft II using multi-agent reinforcement learning",
+  "venue": "Nature 575, 350–354",
+  "chapters": [
+   43,
+   80
+  ],
+  "chapters_titles": [
+   "第 43 章　多智能体协作",
+   "第 80 章　从 AlphaGo 到隐藏信息博弈"
+  ],
+  "link": "https://doi.org/10.1038/s41586-019-1724-z"
+ },
+ {
+  "year": 2022,
+  "authors": "Meta Fundamental AI Research Diplomacy Team",
+  "title": "Human-level play in the game of Diplomacy by combining language models with strategic reasoning",
+  "venue": "Science 378, 1067–1074",
+  "chapters": [
+   43,
+   80
+  ],
+  "chapters_titles": [
+   "第 43 章　多智能体协作",
+   "第 80 章　从 AlphaGo 到隐藏信息博弈"
+  ],
+  "link": "https://doi.org/10.1126/science.ade9097"
+ },
+ {
+  "year": 2023,
+  "authors": "Wu et al.",
+  "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+  "venue": "arXiv preprint",
+  "chapters": [
+   43
+  ],
+  "chapters_titles": [
+   "第 43 章　多智能体协作"
+  ],
+  "link": "https://arxiv.org/abs/2308.08155"
+ },
+ {
+  "year": 2023,
+  "authors": "Li et al.",
+  "title": "CAMEL: Communicative Agents for Mind Exploration of Large Language Model Society",
+  "venue": "NeurIPS 2023",
+  "chapters": [
+   43
+  ],
+  "chapters_titles": [
+   "第 43 章　多智能体协作"
+  ],
+  "link": "https://arxiv.org/abs/2303.17760"
+ },
+ {
+  "year": 2023,
+  "authors": "Qian et al.",
+  "title": "ChatDev: Communicative Agents for Software Development",
+  "venue": "ACL 2024",
+  "chapters": [
+   43
+  ],
+  "chapters_titles": [
+   "第 43 章　多智能体协作"
+  ],
+  "link": "https://arxiv.org/abs/2307.07924"
+ },
+ {
+  "year": 2023,
+  "authors": "Du et al.",
+  "title": "Improving Factuality and Reasoning in Language Models through Multiagent Debate",
+  "venue": "ICML 2024",
+  "chapters": [
+   43
+  ],
+  "chapters_titles": [
+   "第 43 章　多智能体协作"
+  ],
+  "link": "https://arxiv.org/abs/2305.14325"
+ },
+ {
+  "year": 2023,
+  "authors": "Hong et al.",
+  "title": "MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework",
+  "venue": "ICLR 2024",
+  "chapters": [
+   43
+  ],
+  "chapters_titles": [
+   "第 43 章　多智能体协作"
+  ],
+  "link": "https://arxiv.org/abs/2308.00352"
+ },
+ {
+  "year": 2017,
+  "authors": "Silver et al.",
+  "title": "Mastering the game of Go without human knowledge",
+  "venue": "Nature 550, 354–359",
+  "chapters": [
+   44,
+   80
+  ],
+  "chapters_titles": [
+   "第 44 章　智能体的搜索与自改进",
+   "第 80 章　从 AlphaGo 到隐藏信息博弈"
+  ],
+  "link": "https://doi.org/10.1038/nature24270"
+ },
+ {
+  "year": 2022,
+  "authors": "Fawzi et al.",
+  "title": "Discovering faster matrix multiplication algorithms with reinforcement learning",
+  "venue": "Nature 610, 47–53",
+  "chapters": [
+   44,
+   80
+  ],
+  "chapters_titles": [
+   "第 44 章　智能体的搜索与自改进",
+   "第 80 章　从 AlphaGo 到隐藏信息博弈"
+  ],
+  "link": "https://doi.org/10.1038/s41586-022-05165-3"
+ },
+ {
+  "year": 2023,
+  "authors": "Yao et al.",
+  "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+  "venue": "NeurIPS 2023",
+  "chapters": [
+   44,
+   46
+  ],
+  "chapters_titles": [
+   "第 44 章　智能体的搜索与自改进",
+   "第 46 章　数学推理、形式验证与算法发现"
+  ],
+  "link": "https://arxiv.org/abs/2305.10601"
+ },
+ {
+  "year": 2024,
+  "authors": "Romera-Paredes et al.",
+  "title": "Mathematical discoveries from program search with large language models",
+  "venue": "Nature 625, 468–475",
+  "chapters": [
+   44,
+   46
+  ],
+  "chapters_titles": [
+   "第 44 章　智能体的搜索与自改进",
+   "第 46 章　数学推理、形式验证与算法发现"
+  ],
+  "link": "https://doi.org/10.1038/s41586-023-06924-6"
+ },
+ {
+  "year": 2020,
+  "authors": "Polu & Sutskever",
+  "title": "Generative Language Modeling for Automated Theorem Proving",
+  "venue": "arXiv preprint",
+  "chapters": [
+   46
+  ],
+  "chapters_titles": [
+   "第 46 章　数学推理、形式验证与算法发现"
+  ],
+  "link": "https://arxiv.org/abs/2009.03393"
+ },
+ {
+  "year": 2021,
+  "authors": "Zheng, Han & Polu",
+  "title": "MiniF2F: a cross-system benchmark for formal Olympiad-level mathematics",
+  "venue": "ICLR 2022",
+  "chapters": [
+   46
+  ],
+  "chapters_titles": [
+   "第 46 章　数学推理、形式验证与算法发现"
+  ],
+  "link": "https://arxiv.org/abs/2109.00187"
+ },
+ {
+  "year": 2022,
+  "authors": "Wei et al.",
+  "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+  "venue": "NeurIPS 2022",
+  "chapters": [
+   46
+  ],
+  "chapters_titles": [
+   "第 46 章　数学推理、形式验证与算法发现"
+  ],
+  "link": "https://arxiv.org/abs/2201.11903"
+ },
+ {
+  "year": 2022,
+  "authors": "Wang et al.",
+  "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+  "venue": "ICLR 2023",
+  "chapters": [
+   46
+  ],
+  "chapters_titles": [
+   "第 46 章　数学推理、形式验证与算法发现"
+  ],
+  "link": "https://arxiv.org/abs/2203.11171"
+ },
+ {
+  "year": 2023,
+  "authors": "Polu et al.",
+  "title": "Draft, Sketch, and Prove: Guiding Formal Theorem Provers with Informal Proofs",
+  "venue": "ICLR 2023",
+  "chapters": [
+   46
+  ],
+  "chapters_titles": [
+   "第 46 章　数学推理、形式验证与算法发现"
+  ],
+  "link": "https://arxiv.org/abs/2210.12283"
+ },
+ {
+  "year": 2023,
+  "authors": "Gao et al.",
+  "title": "PAL: Program-aided Language Models",
+  "venue": "ICML 2023",
+  "chapters": [
+   46
+  ],
+  "chapters_titles": [
+   "第 46 章　数学推理、形式验证与算法发现"
+  ],
+  "link": "https://arxiv.org/abs/2211.10435"
+ },
+ {
+  "year": 2023,
+  "authors": "Chen et al.",
+  "title": "Program of Thoughts Prompting: Disentangling Computation from Reasoning for Numerical Reasoning Tasks",
+  "venue": "TMLR 2023",
+  "chapters": [
+   46
+  ],
+  "chapters_titles": [
+   "第 46 章　数学推理、形式验证与算法发现"
+  ],
+  "link": "https://arxiv.org/abs/2211.12588"
+ },
+ {
+  "year": 2024,
+  "authors": "Ren et al.",
+  "title": "DeepSeek-Prover: Advancing Theorem Proving in LLMs through Large-Scale Synthetic Data",
+  "venue": "arXiv preprint",
+  "chapters": [
+   46
+  ],
+  "chapters_titles": [
+   "第 46 章　数学推理、形式验证与算法发现"
+  ],
+  "link": "https://arxiv.org/abs/2405.14333"
+ },
+ {
+  "year": 2024,
+  "authors": "Trinh et al.",
+  "title": "Solving olympiad geometry without human demonstrations",
+  "venue": "Nature 625, 476–482",
+  "chapters": [
+   46
+  ],
+  "chapters_titles": [
+   "第 46 章　数学推理、形式验证与算法发现"
+  ],
+  "link": "https://doi.org/10.1038/s41586-023-06747-5"
+ },
+ {
+  "year": 2006,
+  "authors": "Hinton & Salakhutdinov",
+  "title": "Reducing the Dimensionality of Data with Neural Networks",
+  "venue": "Science 313, 504–507",
+  "chapters": [
+   47
+  ],
+  "chapters_titles": [
+   "第 47 章　自编码器与表示学习"
+  ],
+  "link": "https://doi.org/10.1126/science.1127647"
+ },
+ {
+  "year": 2008,
+  "authors": "Vincent et al.",
+  "title": "Extracting and Composing Robust Features with Denoising Autoencoders",
+  "venue": "ICML 2008",
+  "chapters": [
+   47
+  ],
+  "chapters_titles": [
+   "第 47 章　自编码器与表示学习"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2010,
+  "authors": "Vincent et al.",
+  "title": "Stacked Denoising Autoencoders: Learning Useful Representations in a Deep Network with a Local Denoising Criterion",
+  "venue": "JMLR 11, 3371–3408",
+  "chapters": [
+   47
+  ],
+  "chapters_titles": [
+   "第 47 章　自编码器与表示学习"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2013,
+  "authors": "Makhzani & Frey",
+  "title": "k-Sparse Autoencoders",
+  "venue": "ICLR 2014",
+  "chapters": [
+   47
+  ],
+  "chapters_titles": [
+   "第 47 章　自编码器与表示学习"
+  ],
+  "link": "https://arxiv.org/abs/1312.5663"
+ },
+ {
+  "year": 2014,
+  "authors": "Kingma & Welling",
+  "title": "Auto-Encoding Variational Bayes",
+  "venue": "ICLR 2014",
+  "chapters": [
+   47,
+   61
+  ],
+  "chapters_titles": [
+   "第 47 章　自编码器与表示学习",
+   "第 61 章　隐变量生成模型、可逆流与能量模型"
+  ],
+  "link": "https://arxiv.org/abs/1312.6114"
+ },
+ {
+  "year": 2019,
+  "authors": "Berthelot et al.",
+  "title": "MixMatch: A Holistic Approach to Semi-Supervised Learning",
+  "venue": "NeurIPS 2019",
+  "chapters": [
+   48
+  ],
+  "chapters_titles": [
+   "第 48 章　自监督预训练与半监督学习"
+  ],
+  "link": "https://arxiv.org/abs/1905.02249"
+ },
+ {
+  "year": 2019,
+  "authors": "He et al.",
+  "title": "Momentum Contrast for Unsupervised Visual Representation Learning",
+  "venue": "CVPR 2020",
+  "chapters": [
+   48
+  ],
+  "chapters_titles": [
+   "第 48 章　自监督预训练与半监督学习"
+  ],
+  "link": "https://arxiv.org/abs/1911.05722"
+ },
+ {
+  "year": 2019,
+  "authors": "Xie et al.",
+  "title": "Self-training with Noisy Student improves ImageNet classification",
+  "venue": "CVPR 2020",
+  "chapters": [
+   48
+  ],
+  "chapters_titles": [
+   "第 48 章　自监督预训练与半监督学习"
+  ],
+  "link": "https://arxiv.org/abs/1911.04252"
+ },
+ {
+  "year": 2020,
+  "authors": "Chen et al.",
+  "title": "A Simple Framework for Contrastive Learning of Visual Representations",
+  "venue": "ICML 2020",
+  "chapters": [
+   48
+  ],
+  "chapters_titles": [
+   "第 48 章　自监督预训练与半监督学习"
+  ],
+  "link": "https://arxiv.org/abs/2002.05709"
+ },
+ {
+  "year": 2020,
+  "authors": "Grill et al.",
+  "title": "Bootstrap Your Own Latent: A New Approach to Self-Supervised Learning",
+  "venue": "NeurIPS 2020",
+  "chapters": [
+   48
+  ],
+  "chapters_titles": [
+   "第 48 章　自监督预训练与半监督学习"
+  ],
+  "link": "https://arxiv.org/abs/2006.07733"
+ },
+ {
+  "year": 2020,
+  "authors": "Sohn et al.",
+  "title": "FixMatch: Simplifying Semi-Supervised Learning with Consistency and Confidence",
+  "venue": "NeurIPS 2020",
+  "chapters": [
+   48
+  ],
+  "chapters_titles": [
+   "第 48 章　自监督预训练与半监督学习"
+  ],
+  "link": "https://arxiv.org/abs/2001.07685"
+ },
+ {
+  "year": 2020,
+  "authors": "Baevski et al.",
+  "title": "wav2vec 2.0: A Framework for Self-Supervised Learning of Speech Representations",
+  "venue": "NeurIPS 2020",
+  "chapters": [
+   48,
+   70
+  ],
+  "chapters_titles": [
+   "第 48 章　自监督预训练与半监督学习",
+   "第 70 章　语音识别、音频表示与合成"
+  ],
+  "link": "https://arxiv.org/abs/2006.11477"
+ },
+ {
+  "year": 2021,
+  "authors": "Bao et al.",
+  "title": "BEiT: BERT Pre-Training of Image Transformers",
+  "venue": "ICLR 2022",
+  "chapters": [
+   48
+  ],
+  "chapters_titles": [
+   "第 48 章　自监督预训练与半监督学习"
+  ],
+  "link": "https://arxiv.org/abs/2106.08254"
+ },
+ {
+  "year": 2021,
+  "authors": "Zbontar et al.",
+  "title": "Barlow Twins: Self-Supervised Learning via Redundancy Reduction",
+  "venue": "ICML 2021",
+  "chapters": [
+   48
+  ],
+  "chapters_titles": [
+   "第 48 章　自监督预训练与半监督学习"
+  ],
+  "link": "https://arxiv.org/abs/2103.03230"
+ },
+ {
+  "year": 2021,
+  "authors": "Caron et al.",
+  "title": "Emerging Properties in Self-Supervised Vision Transformers",
+  "venue": "ICCV 2021",
+  "chapters": [
+   48
+  ],
+  "chapters_titles": [
+   "第 48 章　自监督预训练与半监督学习"
+  ],
+  "link": "https://arxiv.org/abs/2104.14294"
+ },
+ {
+  "year": 2021,
+  "authors": "Chen & He",
+  "title": "Exploring Simple Siamese Representation Learning",
+  "venue": "CVPR 2021",
+  "chapters": [
+   48
+  ],
+  "chapters_titles": [
+   "第 48 章　自监督预训练与半监督学习"
+  ],
+  "link": "https://arxiv.org/abs/2011.10566"
+ },
+ {
+  "year": 2021,
+  "authors": "Hsu et al.",
+  "title": "HuBERT: Self-Supervised Speech Representation Learning by Masked Prediction of Hidden Units",
+  "venue": "IEEE/ACM TASLP 2021",
+  "chapters": [
+   48,
+   70
+  ],
+  "chapters_titles": [
+   "第 48 章　自监督预训练与半监督学习",
+   "第 70 章　语音识别、音频表示与合成"
+  ],
+  "link": "https://arxiv.org/abs/2106.07447"
+ },
+ {
+  "year": 2021,
+  "authors": "He et al.",
+  "title": "Masked Autoencoders Are Scalable Vision Learners",
+  "venue": "CVPR 2022",
+  "chapters": [
+   48
+  ],
+  "chapters_titles": [
+   "第 48 章　自监督预训练与半监督学习"
+  ],
+  "link": "https://arxiv.org/abs/2111.06377"
+ },
+ {
+  "year": 2021,
+  "authors": "Chen et al.",
+  "title": "WavLM: Large-Scale Self-Supervised Pre-Training for Full Stack Speech Processing",
+  "venue": "IEEE JSTSP 2022",
+  "chapters": [
+   48,
+   70
+  ],
+  "chapters_titles": [
+   "第 48 章　自监督预训练与半监督学习",
+   "第 70 章　语音识别、音频表示与合成"
+  ],
+  "link": "https://arxiv.org/abs/2110.13900"
+ },
+ {
+  "year": 2022,
+  "authors": "Tong et al.",
+  "title": "VideoMAE: Masked Autoencoders are Data-Efficient Learners for Self-Supervised Video Pre-Training",
+  "venue": "NeurIPS 2022",
+  "chapters": [
+   48,
+   69
+  ],
+  "chapters_titles": [
+   "第 48 章　自监督预训练与半监督学习",
+   "第 69 章　视频理解与视频生成"
+  ],
+  "link": "https://arxiv.org/abs/2203.12602"
+ },
+ {
+  "year": 2023,
+  "authors": "Assran et al.",
+  "title": "Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture",
+  "venue": "CVPR 2023",
+  "chapters": [
+   48,
+   76
+  ],
+  "chapters_titles": [
+   "第 48 章　自监督预训练与半监督学习",
+   "第 76 章　世界模型（一）从观测学习潜在动力学"
+  ],
+  "link": "https://arxiv.org/abs/2301.08243"
+ },
+ {
+  "year": 2024,
+  "authors": "Bardes et al.",
+  "title": "Revisiting Feature Prediction for Learning Visual Representations from Video",
+  "venue": "TMLR 2024",
+  "chapters": [
+   48,
+   76
+  ],
+  "chapters_titles": [
+   "第 48 章　自监督预训练与半监督学习",
+   "第 76 章　世界模型（一）从观测学习潜在动力学"
+  ],
+  "link": "https://arxiv.org/abs/2404.13501"
+ },
+ {
+  "year": 2014,
+  "authors": "Yosinski et al.",
+  "title": "How transferable are features in deep neural networks?",
+  "venue": "NeurIPS 2014",
+  "chapters": [
+   49
+  ],
+  "chapters_titles": [
+   "第 49 章　迁移学习、领域自适应与领域泛化"
+  ],
+  "link": "https://arxiv.org/abs/1411.1792"
+ },
+ {
+  "year": 2014,
+  "authors": "Ganin & Lempitsky",
+  "title": "Unsupervised Domain Adaptation by Backpropagation",
+  "venue": "ICML 2015",
+  "chapters": [
+   49
+  ],
+  "chapters_titles": [
+   "第 49 章　迁移学习、领域自适应与领域泛化"
+  ],
+  "link": "https://arxiv.org/abs/1409.7495"
+ },
+ {
+  "year": 2016,
+  "authors": "Ganin et al.",
+  "title": "Domain-Adversarial Training of Neural Networks",
+  "venue": "JMLR 17, 1–35",
+  "chapters": [
+   49
+  ],
+  "chapters_titles": [
+   "第 49 章　迁移学习、领域自适应与领域泛化"
+  ],
+  "link": "https://arxiv.org/abs/1505.07818"
+ },
+ {
+  "year": 2019,
+  "authors": "Arjovsky et al.",
+  "title": "Invariant Risk Minimization",
+  "venue": "arXiv preprint",
+  "chapters": [
+   49
+  ],
+  "chapters_titles": [
+   "第 49 章　迁移学习、领域自适应与领域泛化"
+  ],
+  "link": "https://arxiv.org/abs/1907.02893"
+ },
+ {
+  "year": 2020,
+  "authors": "Gulrajani & Lopez-Paz",
+  "title": "In Search of Lost Domain Generalization",
+  "venue": "ICLR 2021",
+  "chapters": [
+   49
+  ],
+  "chapters_titles": [
+   "第 49 章　迁移学习、领域自适应与领域泛化"
+  ],
+  "link": "https://arxiv.org/abs/2007.01434"
+ },
+ {
+  "year": 2020,
+  "authors": "Goyal et al.",
+  "title": "Test-Time Training with Self-Supervision for Generalization under Distribution Shifts",
+  "venue": "ICML 2020",
+  "chapters": [
+   49
+  ],
+  "chapters_titles": [
+   "第 49 章　迁移学习、领域自适应与领域泛化"
+  ],
+  "link": "https://arxiv.org/abs/1909.13231"
+ },
+ {
+  "year": 2016,
+  "authors": "Andrychowicz et al.",
+  "title": "Learning to learn by gradient descent by gradient descent",
+  "venue": "NeurIPS 2016",
+  "chapters": [
+   50
+  ],
+  "chapters_titles": [
+   "第 50 章　多任务、少样本与元学习"
+  ],
+  "link": "https://arxiv.org/abs/1606.04474"
+ },
+ {
+  "year": 2016,
+  "authors": "Vinyals et al.",
+  "title": "Matching Networks for One Shot Learning",
+  "venue": "NeurIPS 2016",
+  "chapters": [
+   50
+  ],
+  "chapters_titles": [
+   "第 50 章　多任务、少样本与元学习"
+  ],
+  "link": "https://arxiv.org/abs/1606.04080"
+ },
+ {
+  "year": 2016,
+  "authors": "Santoro et al.",
+  "title": "Meta-Learning with Memory-Augmented Neural Networks",
+  "venue": "ICML 2016",
+  "chapters": [
+   50
+  ],
+  "chapters_titles": [
+   "第 50 章　多任务、少样本与元学习"
+  ],
+  "link": "https://arxiv.org/abs/1605.06065"
+ },
+ {
+  "year": 2017,
+  "authors": "Finn, Abbeel & Levine",
+  "title": "Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks",
+  "venue": "ICML 2017",
+  "chapters": [
+   50
+  ],
+  "chapters_titles": [
+   "第 50 章　多任务、少样本与元学习"
+  ],
+  "link": "https://arxiv.org/abs/1703.03400"
+ },
+ {
+  "year": 2017,
+  "authors": "Snell, Swersky & Zemel",
+  "title": "Prototypical Networks for Few-shot Learning",
+  "venue": "NeurIPS 2017",
+  "chapters": [
+   50
+  ],
+  "chapters_titles": [
+   "第 50 章　多任务、少样本与元学习"
+  ],
+  "link": "https://arxiv.org/abs/1703.05175"
+ },
+ {
+  "year": 2018,
+  "authors": "Nichol, Achiam & Schulman",
+  "title": "On First-Order Meta-Learning Algorithms",
+  "venue": "arXiv preprint",
+  "chapters": [
+   50
+  ],
+  "chapters_titles": [
+   "第 50 章　多任务、少样本与元学习"
+  ],
+  "link": "https://arxiv.org/abs/1803.02999"
+ },
+ {
+  "year": 2022,
+  "authors": "Alayrac et al.",
+  "title": "Flamingo: a Visual Language Model for Few-Shot Learning",
+  "venue": "NeurIPS 2022",
+  "chapters": [
+   50,
+   71
+  ],
+  "chapters_titles": [
+   "第 50 章　多任务、少样本与元学习",
+   "第 71 章　视觉语言模型与跨模态对齐"
+  ],
+  "link": "https://arxiv.org/abs/2204.14198"
+ },
+ {
+  "year": 2013,
+  "authors": "Goodfellow et al.",
+  "title": "An Empirical Investigation of Catastrophic Forgetting in Gradient-Based Neural Networks",
+  "venue": "ICLR 2014",
+  "chapters": [
+   51
+  ],
+  "chapters_titles": [
+   "第 51 章　持续学习、能力保持与数据遗忘"
+  ],
+  "link": "https://arxiv.org/abs/1312.6211"
+ },
+ {
+  "year": 2016,
+  "authors": "Li & Hoiem",
+  "title": "Learning without Forgetting",
+  "venue": "ECCV 2016",
+  "chapters": [
+   51
+  ],
+  "chapters_titles": [
+   "第 51 章　持续学习、能力保持与数据遗忘"
+  ],
+  "link": "https://arxiv.org/abs/1606.09282"
+ },
+ {
+  "year": 2016,
+  "authors": "Kirkpatrick et al.",
+  "title": "Overcoming catastrophic forgetting in neural networks",
+  "venue": "PNAS 114(13), 3521–3526",
+  "chapters": [
+   51
+  ],
+  "chapters_titles": [
+   "第 51 章　持续学习、能力保持与数据遗忘"
+  ],
+  "link": "https://arxiv.org/abs/1612.00796"
+ },
+ {
+  "year": 2016,
+  "authors": "Rusu et al.",
+  "title": "Progressive Neural Networks",
+  "venue": "arXiv preprint",
+  "chapters": [
+   51
+  ],
+  "chapters_titles": [
+   "第 51 章　持续学习、能力保持与数据遗忘"
+  ],
+  "link": "https://arxiv.org/abs/1606.04671"
+ },
+ {
+  "year": 2017,
+  "authors": "Shin et al.",
+  "title": "Continual Learning with Deep Generative Replay",
+  "venue": "NeurIPS 2017",
+  "chapters": [
+   51
+  ],
+  "chapters_titles": [
+   "第 51 章　持续学习、能力保持与数据遗忘"
+  ],
+  "link": "https://arxiv.org/abs/1705.08690"
+ },
+ {
+  "year": 2017,
+  "authors": "Lopez-Paz & Ranzato",
+  "title": "Gradient Episodic Memory for Continual Learning",
+  "venue": "NeurIPS 2017",
+  "chapters": [
+   51
+  ],
+  "chapters_titles": [
+   "第 51 章　持续学习、能力保持与数据遗忘"
+  ],
+  "link": "https://arxiv.org/abs/1706.08840"
+ },
+ {
+  "year": 2019,
+  "authors": "Rolnick et al.",
+  "title": "Experience Replay for Continual Learning",
+  "venue": "NeurIPS 2019",
+  "chapters": [
+   51
+  ],
+  "chapters_titles": [
+   "第 51 章　持续学习、能力保持与数据遗忘"
+  ],
+  "link": "https://arxiv.org/abs/1811.11682"
+ },
+ {
+  "year": 2023,
+  "authors": "Eldan & Russinovich",
+  "title": "Who's Harry Potter? Approximate Unlearning in LLMs",
+  "venue": "arXiv preprint",
+  "chapters": [
+   51
+  ],
+  "chapters_titles": [
+   "第 51 章　持续学习、能力保持与数据遗忘"
+  ],
+  "link": "https://arxiv.org/abs/2310.02238"
+ },
+ {
+  "year": 2024,
+  "authors": "Maini et al.",
+  "title": "TOFU: A Task of Fictitious Unlearning for LLMs",
+  "venue": "arXiv preprint",
+  "chapters": [
+   51
+  ],
+  "chapters_titles": [
+   "第 51 章　持续学习、能力保持与数据遗忘"
+  ],
+  "link": "https://arxiv.org/abs/2401.06121"
+ },
+ {
+  "year": 2015,
+  "authors": "Sennrich, Haddow & Birch",
+  "title": "Improving Neural Machine Translation Models with Monolingual Data",
+  "venue": "ACL 2016",
+  "chapters": [
+   52
+  ],
+  "chapters_titles": [
+   "第 52 章　神经机器翻译与多语学习"
+  ],
+  "link": "https://arxiv.org/abs/1511.06709"
+ },
+ {
+  "year": 2016,
+  "authors": "Johnson et al.",
+  "title": "Google's Multilingual Neural Machine Translation System: Enabling Zero-Shot Translation",
+  "venue": "TACL 2017",
+  "chapters": [
+   52
+  ],
+  "chapters_titles": [
+   "第 52 章　神经机器翻译与多语学习"
+  ],
+  "link": "https://arxiv.org/abs/1611.04558"
+ },
+ {
+  "year": 2016,
+  "authors": "Wu et al.",
+  "title": "Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation",
+  "venue": "arXiv preprint",
+  "chapters": [
+   52
+  ],
+  "chapters_titles": [
+   "第 52 章　神经机器翻译与多语学习"
+  ],
+  "link": "https://arxiv.org/abs/1609.08144"
+ },
+ {
+  "year": 2019,
+  "authors": "Conneau & Lample",
+  "title": "Cross-lingual Language Model Pretraining",
+  "venue": "NeurIPS 2019",
+  "chapters": [
+   52
+  ],
+  "chapters_titles": [
+   "第 52 章　神经机器翻译与多语学习"
+  ],
+  "link": "https://arxiv.org/abs/1901.07291"
+ },
+ {
+  "year": 2019,
+  "authors": "Conneau et al.",
+  "title": "Unsupervised Cross-lingual Representation Learning at Scale",
+  "venue": "ACL 2020",
+  "chapters": [
+   52
+  ],
+  "chapters_titles": [
+   "第 52 章　神经机器翻译与多语学习"
+  ],
+  "link": "https://arxiv.org/abs/1911.02116"
+ },
+ {
+  "year": 2020,
+  "authors": "Xue et al.",
+  "title": "mT5: A massively multilingual pre-trained text-to-text transformer",
+  "venue": "NAACL 2021",
+  "chapters": [
+   52
+  ],
+  "chapters_titles": [
+   "第 52 章　神经机器翻译与多语学习"
+  ],
+  "link": "https://arxiv.org/abs/2010.11934"
+ },
+ {
+  "year": 2016,
+  "authors": "Ma & Hovy",
+  "title": "End-to-end Sequence Labeling via Bi-directional LSTM-CNNs-CRF",
+  "venue": "ACL 2016",
+  "chapters": [
+   53
+  ],
+  "chapters_titles": [
+   "第 53 章　结构化预测与信息抽取"
+  ],
+  "link": "https://arxiv.org/abs/1603.01354"
+ },
+ {
+  "year": 2016,
+  "authors": "Lample et al.",
+  "title": "Neural Architectures for Named Entity Recognition",
+  "venue": "NAACL 2016",
+  "chapters": [
+   53
+  ],
+  "chapters_titles": [
+   "第 53 章　结构化预测与信息抽取"
+  ],
+  "link": "https://arxiv.org/abs/1603.01360"
+ },
+ {
+  "year": 2019,
+  "authors": "Xu et al.",
+  "title": "LayoutLM: Pre-training of Text and Layout for Document Image Understanding",
+  "venue": "KDD 2020",
+  "chapters": [
+   53
+  ],
+  "chapters_titles": [
+   "第 53 章　结构化预测与信息抽取"
+  ],
+  "link": "https://arxiv.org/abs/1912.13318"
+ },
+ {
+  "year": 2021,
+  "authors": "Kim et al.",
+  "title": "Donut: Document Understanding Transformer without OCR",
+  "venue": "ECCV 2022",
+  "chapters": [
+   53
+  ],
+  "chapters_titles": [
+   "第 53 章　结构化预测与信息抽取"
+  ],
+  "link": "https://arxiv.org/abs/2111.15664"
+ },
+ {
+  "year": 2022,
+  "authors": "Xu et al.",
+  "title": "LayoutLMv3: Pre-training for Document AI with Unified Text and Image Masking",
+  "venue": "ACM MM 2022",
+  "chapters": [
+   53
+  ],
+  "chapters_titles": [
+   "第 53 章　结构化预测与信息抽取"
+  ],
+  "link": "https://arxiv.org/abs/2204.08387"
+ },
+ {
+  "year": 2014,
+  "authors": "Perozzi, Al-Rfou & Skiena",
+  "title": "DeepWalk: Online Learning of Social Representations",
+  "venue": "KDD 2014",
+  "chapters": [
+   54
+  ],
+  "chapters_titles": [
+   "第 54 章　图神经网络与关系学习"
+  ],
+  "link": "https://arxiv.org/abs/1403.6652"
+ },
+ {
+  "year": 2016,
+  "authors": "Kipf & Welling",
+  "title": "Semi-Supervised Classification with Graph Convolutional Networks",
+  "venue": "ICLR 2017",
+  "chapters": [
+   54
+  ],
+  "chapters_titles": [
+   "第 54 章　图神经网络与关系学习"
+  ],
+  "link": "https://arxiv.org/abs/1609.02907"
+ },
+ {
+  "year": 2016,
+  "authors": "Grover & Leskovec",
+  "title": "node2vec: Scalable Feature Learning for Networks",
+  "venue": "KDD 2016",
+  "chapters": [
+   54
+  ],
+  "chapters_titles": [
+   "第 54 章　图神经网络与关系学习"
+  ],
+  "link": "https://arxiv.org/abs/1607.00653"
+ },
+ {
+  "year": 2017,
+  "authors": "Veličković et al.",
+  "title": "Graph Attention Networks",
+  "venue": "ICLR 2018",
+  "chapters": [
+   54
+  ],
+  "chapters_titles": [
+   "第 54 章　图神经网络与关系学习"
+  ],
+  "link": "https://arxiv.org/abs/1710.10903"
+ },
+ {
+  "year": 2017,
+  "authors": "Hamilton, Ying & Leskovec",
+  "title": "Inductive Representation Learning on Large Graphs",
+  "venue": "NeurIPS 2017",
+  "chapters": [
+   54
+  ],
+  "chapters_titles": [
+   "第 54 章　图神经网络与关系学习"
+  ],
+  "link": "https://arxiv.org/abs/1706.02216"
+ },
+ {
+  "year": 2017,
+  "authors": "Gilmer et al.",
+  "title": "Neural Message Passing for Quantum Chemistry",
+  "venue": "ICML 2017",
+  "chapters": [
+   54,
+   82
+  ],
+  "chapters_titles": [
+   "第 54 章　图神经网络与关系学习",
+   "第 82 章　分子与材料的几何表示学习"
+  ],
+  "link": "https://arxiv.org/abs/1704.01212"
+ },
+ {
+  "year": 2018,
+  "authors": "Ying et al.",
+  "title": "Graph Convolutional Neural Networks for Web-Scale Recommender Systems",
+  "venue": "KDD 2018",
+  "chapters": [
+   54,
+   56
+  ],
+  "chapters_titles": [
+   "第 54 章　图神经网络与关系学习",
+   "第 56 章　推荐系统"
+  ],
+  "link": "https://arxiv.org/abs/1806.01973"
+ },
+ {
+  "year": 2018,
+  "authors": "Xu et al.",
+  "title": "How Powerful are Graph Neural Networks?",
+  "venue": "ICLR 2019",
+  "chapters": [
+   54
+  ],
+  "chapters_titles": [
+   "第 54 章　图神经网络与关系学习"
+  ],
+  "link": "https://arxiv.org/abs/1810.00826"
+ },
+ {
+  "year": 2020,
+  "authors": "Pfaff et al.",
+  "title": "Learning Mesh-Based Simulation with Graph Networks",
+  "venue": "ICLR 2021",
+  "chapters": [
+   54,
+   81
+  ],
+  "chapters_titles": [
+   "第 54 章　图神经网络与关系学习",
+   "第 81 章　科学机器学习与神经算子"
+  ],
+  "link": "https://arxiv.org/abs/2010.03409"
+ },
+ {
+  "year": 2021,
+  "authors": "Ying et al.",
+  "title": "Do Transformers Really Perform Bad for Graph Representation?",
+  "venue": "NeurIPS 2021",
+  "chapters": [
+   54
+  ],
+  "chapters_titles": [
+   "第 54 章　图神经网络与关系学习"
+  ],
+  "link": "https://arxiv.org/abs/2106.05234"
+ },
+ {
+  "year": 2016,
+  "authors": "Cohen & Welling",
+  "title": "Group Equivariant Convolutional Networks",
+  "venue": "ICML 2016",
+  "chapters": [
+   55
+  ],
+  "chapters_titles": [
+   "第 55 章　几何深度学习与等变网络"
+  ],
+  "link": "https://arxiv.org/abs/1602.07576"
+ },
+ {
+  "year": 2018,
+  "authors": "Cohen et al.",
+  "title": "Spherical CNNs",
+  "venue": "ICLR 2018",
+  "chapters": [
+   55
+  ],
+  "chapters_titles": [
+   "第 55 章　几何深度学习与等变网络"
+  ],
+  "link": "https://arxiv.org/abs/1801.10130"
+ },
+ {
+  "year": 2018,
+  "authors": "Thomas et al.",
+  "title": "Tensor field networks: Rotation- and translation-equivariant neural networks for 3D point clouds",
+  "venue": "arXiv preprint",
+  "chapters": [
+   55,
+   82
+  ],
+  "chapters_titles": [
+   "第 55 章　几何深度学习与等变网络",
+   "第 82 章　分子与材料的几何表示学习"
+  ],
+  "link": "https://arxiv.org/abs/1802.08219"
+ },
+ {
+  "year": 2020,
+  "authors": "Fuchs et al.",
+  "title": "SE(3)-Transformers: 3D Roto-Translation Equivariant Attention Networks",
+  "venue": "NeurIPS 2020",
+  "chapters": [
+   55
+  ],
+  "chapters_titles": [
+   "第 55 章　几何深度学习与等变网络"
+  ],
+  "link": "https://arxiv.org/abs/2006.10503"
+ },
+ {
+  "year": 2021,
+  "authors": "Satorras, Hoogeboom & Welling",
+  "title": "E(n) Equivariant Graph Neural Networks",
+  "venue": "ICML 2021",
+  "chapters": [
+   55,
+   82
+  ],
+  "chapters_titles": [
+   "第 55 章　几何深度学习与等变网络",
+   "第 82 章　分子与材料的几何表示学习"
+  ],
+  "link": "https://arxiv.org/abs/2102.09844"
+ },
+ {
+  "year": 2021,
+  "authors": "Bronstein et al.",
+  "title": "Geometric Deep Learning: Grids, Groups, Graphs, Geodesics, and Gauges",
+  "venue": "arXiv preprint",
+  "chapters": [
+   55
+  ],
+  "chapters_titles": [
+   "第 55 章　几何深度学习与等变网络"
+  ],
+  "link": "https://arxiv.org/abs/2104.13478"
+ },
+ {
+  "year": 2007,
+  "authors": "Salakhutdinov, Mnih & Hinton",
+  "title": "Restricted Boltzmann Machines for Collaborative Filtering",
+  "venue": "ICML 2007",
+  "chapters": [
+   56,
+   62
+  ],
+  "chapters_titles": [
+   "第 56 章　推荐系统",
+   "第 62 章　联想记忆、玻尔兹曼机与深度信念网络"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2009,
+  "authors": "Koren, Bell & Volinsky",
+  "title": "Matrix Factorization Techniques for Recommender Systems",
+  "venue": "IEEE Computer 42(8), 30–37",
+  "chapters": [
+   56
+  ],
+  "chapters_titles": [
+   "第 56 章　推荐系统"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2012,
+  "authors": "Rendle et al.",
+  "title": "BPR: Bayesian Personalized Ranking from Implicit Feedback",
+  "venue": "UAI 2009",
+  "chapters": [
+   56
+  ],
+  "chapters_titles": [
+   "第 56 章　推荐系统"
+  ],
+  "link": "https://arxiv.org/abs/1205.2618"
+ },
+ {
+  "year": 2016,
+  "authors": "Covington, Adams & Sargin",
+  "title": "Deep Neural Networks for YouTube Recommendations",
+  "venue": "RecSys 2016",
+  "chapters": [
+   56
+  ],
+  "chapters_titles": [
+   "第 56 章　推荐系统"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2016,
+  "authors": "Cheng et al.",
+  "title": "Wide & Deep Learning for Recommender Systems",
+  "venue": "DLRS 2016",
+  "chapters": [
+   56
+  ],
+  "chapters_titles": [
+   "第 56 章　推荐系统"
+  ],
+  "link": "https://arxiv.org/abs/1606.07792"
+ },
+ {
+  "year": 2017,
+  "authors": "Zhou et al.",
+  "title": "Deep Interest Network for Click-Through Rate Prediction",
+  "venue": "KDD 2018",
+  "chapters": [
+   56
+  ],
+  "chapters_titles": [
+   "第 56 章　推荐系统"
+  ],
+  "link": "https://arxiv.org/abs/1706.06978"
+ },
+ {
+  "year": 2017,
+  "authors": "Guo et al.",
+  "title": "DeepFM: A Factorization-Machine based Neural Network for CTR Prediction",
+  "venue": "IJCAI 2017",
+  "chapters": [
+   56
+  ],
+  "chapters_titles": [
+   "第 56 章　推荐系统"
+  ],
+  "link": "https://arxiv.org/abs/1703.04247"
+ },
+ {
+  "year": 2018,
+  "authors": "Zhou et al.",
+  "title": "Deep Interest Evolution Network for Click-Through Rate Prediction",
+  "venue": "AAAI 2019",
+  "chapters": [
+   56
+  ],
+  "chapters_titles": [
+   "第 56 章　推荐系统"
+  ],
+  "link": "https://arxiv.org/abs/1809.03672"
+ },
+ {
+  "year": 2018,
+  "authors": "Kang & McAuley",
+  "title": "Self-Attentive Sequential Recommendation",
+  "venue": "ICDM 2018",
+  "chapters": [
+   56
+  ],
+  "chapters_titles": [
+   "第 56 章　推荐系统"
+  ],
+  "link": "https://arxiv.org/abs/1808.09781"
+ },
+ {
+  "year": 2019,
+  "authors": "Sun et al.",
+  "title": "BERT4Rec: Sequential Recommendation with Bidirectional Encoder Representations from Transformer",
+  "venue": "CIKM 2019",
+  "chapters": [
+   56
+  ],
+  "chapters_titles": [
+   "第 56 章　推荐系统"
+  ],
+  "link": "https://arxiv.org/abs/1904.09066"
+ },
+ {
+  "year": 2019,
+  "authors": "Wang et al.",
+  "title": "Neural Graph Collaborative Filtering",
+  "venue": "SIGIR 2019",
+  "chapters": [
+   56
+  ],
+  "chapters_titles": [
+   "第 56 章　推荐系统"
+  ],
+  "link": "https://arxiv.org/abs/1905.08108"
+ },
+ {
+  "year": 2020,
+  "authors": "He et al.",
+  "title": "LightGCN: Simplifying and Powering Graph Convolution Network for Recommendation",
+  "venue": "SIGIR 2020",
+  "chapters": [
+   56
+  ],
+  "chapters_titles": [
+   "第 56 章　推荐系统"
+  ],
+  "link": "https://arxiv.org/abs/2002.02126"
+ },
+ {
+  "year": 2022,
+  "authors": "Geng et al.",
+  "title": "Recommendation as Language Processing (RLP): A Unified Pretrain, Personalized Prompt & Predict Paradigm (P5)",
+  "venue": "RecSys 2022",
+  "chapters": [
+   57
+  ],
+  "chapters_titles": [
+   "第 57 章　现代推荐、排序与生成式检索"
+  ],
+  "link": "https://arxiv.org/abs/2203.07460"
+ },
+ {
+  "year": 2023,
+  "authors": "Rajput et al.",
+  "title": "Recommender Systems with Generative Retrieval",
+  "venue": "NeurIPS 2023",
+  "chapters": [
+   57
+  ],
+  "chapters_titles": [
+   "第 57 章　现代推荐、排序与生成式检索"
+  ],
+  "link": "https://arxiv.org/abs/2305.05065"
+ },
+ {
+  "year": 2024,
+  "authors": "Zhai et al.",
+  "title": "Actions Speak Louder than Words: Trillion-Parameter Sequential Transducers for Generative Recommendations",
+  "venue": "ICML 2024",
+  "chapters": [
+   57
+  ],
+  "chapters_titles": [
+   "第 57 章　现代推荐、排序与生成式检索"
+  ],
+  "link": "https://arxiv.org/abs/2402.17152"
+ },
+ {
+  "year": 2002,
+  "authors": "Chawla et al.",
+  "title": "SMOTE: Synthetic Minority Over-sampling Technique",
+  "venue": "JAIR 16, 321–357",
+  "chapters": [
+   58
+  ],
+  "chapters_titles": [
+   "第 58 章　表格数据、不平衡分类与稀有事件"
+  ],
+  "link": "https://arxiv.org/abs/1106.1813"
+ },
+ {
+  "year": 2016,
+  "authors": "Chen & Guestrin",
+  "title": "XGBoost: A Scalable Tree Boosting System",
+  "venue": "KDD 2016",
+  "chapters": [
+   58
+  ],
+  "chapters_titles": [
+   "第 58 章　表格数据、不平衡分类与稀有事件"
+  ],
+  "link": "https://arxiv.org/abs/1603.02754"
+ },
+ {
+  "year": 2017,
+  "authors": "Prokhorenkova et al.",
+  "title": "CatBoost: unbiased boosting with categorical features",
+  "venue": "NeurIPS 2018",
+  "chapters": [
+   58
+  ],
+  "chapters_titles": [
+   "第 58 章　表格数据、不平衡分类与稀有事件"
+  ],
+  "link": "https://arxiv.org/abs/1706.09516"
+ },
+ {
+  "year": 2017,
+  "authors": "Lin et al.",
+  "title": "Focal Loss for Dense Object Detection",
+  "venue": "ICCV 2017",
+  "chapters": [
+   58,
+   67
+  ],
+  "chapters_titles": [
+   "第 58 章　表格数据、不平衡分类与稀有事件",
+   "第 67 章　现代目标检测与可提示分割"
+  ],
+  "link": "https://arxiv.org/abs/1708.02002"
+ },
+ {
+  "year": 2017,
+  "authors": "Ke et al.",
+  "title": "LightGBM: A Highly Efficient Gradient Boosting Decision Tree",
+  "venue": "NeurIPS 2017",
+  "chapters": [
+   58
+  ],
+  "chapters_titles": [
+   "第 58 章　表格数据、不平衡分类与稀有事件"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2019,
+  "authors": "Cui et al.",
+  "title": "Class-Balanced Loss Based on Effective Number of Samples",
+  "venue": "CVPR 2019",
+  "chapters": [
+   58
+  ],
+  "chapters_titles": [
+   "第 58 章　表格数据、不平衡分类与稀有事件"
+  ],
+  "link": "https://arxiv.org/abs/1901.05555"
+ },
+ {
+  "year": 2019,
+  "authors": "Arik & Pfister",
+  "title": "TabNet: Attentive Interpretable Tabular Learning",
+  "venue": "AAAI 2021",
+  "chapters": [
+   58
+  ],
+  "chapters_titles": [
+   "第 58 章　表格数据、不平衡分类与稀有事件"
+  ],
+  "link": "https://arxiv.org/abs/1908.07442"
+ },
+ {
+  "year": 2021,
+  "authors": "Gorishniy et al.",
+  "title": "Revisiting Deep Learning Models for Tabular Data",
+  "venue": "NeurIPS 2021",
+  "chapters": [
+   58
+  ],
+  "chapters_titles": [
+   "第 58 章　表格数据、不平衡分类与稀有事件"
+  ],
+  "link": "https://arxiv.org/abs/2106.11959"
+ },
+ {
+  "year": 2017,
+  "authors": "Salinas et al.",
+  "title": "DeepAR: Probabilistic Forecasting with Autoregressive Recurrent Networks",
+  "venue": "International Journal of Forecasting 2020",
+  "chapters": [
+   59
+  ],
+  "chapters_titles": [
+   "第 59 章　时间序列预测、插补与异常检测"
+  ],
+  "link": "https://arxiv.org/abs/1704.04110"
+ },
+ {
+  "year": 2018,
+  "authors": "Bai, Kolter & Koltun",
+  "title": "An Empirical Evaluation of Generic Convolutional and Recurrent Networks for Sequence Modeling",
+  "venue": "arXiv preprint",
+  "chapters": [
+   59
+  ],
+  "chapters_titles": [
+   "第 59 章　时间序列预测、插补与异常检测"
+  ],
+  "link": "https://arxiv.org/abs/1803.01271"
+ },
+ {
+  "year": 2019,
+  "authors": "Rubanova et al.",
+  "title": "Latent Ordinary Differential Equations for Irregularly-Sampled Time Series",
+  "venue": "NeurIPS 2019",
+  "chapters": [
+   59,
+   60
+  ],
+  "chapters_titles": [
+   "第 59 章　时间序列预测、插补与异常检测",
+   "第 60 章　动力学：微分方程与生成流"
+  ],
+  "link": "https://arxiv.org/abs/1907.03907"
+ },
+ {
+  "year": 2019,
+  "authors": "Oreshkin et al.",
+  "title": "N-BEATS: Neural basis expansion analysis for interpretable time series forecasting",
+  "venue": "ICLR 2020",
+  "chapters": [
+   59
+  ],
+  "chapters_titles": [
+   "第 59 章　时间序列预测、插补与异常检测"
+  ],
+  "link": "https://arxiv.org/abs/1905.10437"
+ },
+ {
+  "year": 2020,
+  "authors": "Zhou et al.",
+  "title": "Informer: Beyond Efficient Transformer for Long Sequence Time-Series Forecasting",
+  "venue": "AAAI 2021",
+  "chapters": [
+   59
+  ],
+  "chapters_titles": [
+   "第 59 章　时间序列预测、插补与异常检测"
+  ],
+  "link": "https://arxiv.org/abs/2012.07436"
+ },
+ {
+  "year": 2021,
+  "authors": "Wu et al.",
+  "title": "Autoformer: Decomposition Transformers with Auto-Correlation for Long-Term Series Forecasting",
+  "venue": "NeurIPS 2021",
+  "chapters": [
+   59
+  ],
+  "chapters_titles": [
+   "第 59 章　时间序列预测、插补与异常检测"
+  ],
+  "link": "https://arxiv.org/abs/2106.13008"
+ },
+ {
+  "year": 2022,
+  "authors": "Zhou et al.",
+  "title": "FEDformer: Frequency Enhanced Decomposed Transformer for Long-term Series Forecasting",
+  "venue": "ICML 2022",
+  "chapters": [
+   59
+  ],
+  "chapters_titles": [
+   "第 59 章　时间序列预测、插补与异常检测"
+  ],
+  "link": "https://arxiv.org/abs/2201.12740"
+ },
+ {
+  "year": 2023,
+  "authors": "Das et al.",
+  "title": "A Decoder-Only Foundation Model for Time-Series Forecasting",
+  "venue": "ICML 2024",
+  "chapters": [
+   59
+  ],
+  "chapters_titles": [
+   "第 59 章　时间序列预测、插补与异常检测"
+  ],
+  "link": "https://arxiv.org/abs/2310.10688"
+ },
+ {
+  "year": 2023,
+  "authors": "Nie et al.",
+  "title": "A Time Series is Worth 64 Words: Long-term Forecasting with Transformers",
+  "venue": "ICLR 2023",
+  "chapters": [
+   59
+  ],
+  "chapters_titles": [
+   "第 59 章　时间序列预测、插补与异常检测"
+  ],
+  "link": "https://arxiv.org/abs/2211.14730"
+ },
+ {
+  "year": 2024,
+  "authors": "Ansari et al.",
+  "title": "Chronos: Learning the Language of Time Series",
+  "venue": "TMLR 2024",
+  "chapters": [
+   59
+  ],
+  "chapters_titles": [
+   "第 59 章　时间序列预测、插补与异常检测"
+  ],
+  "link": "https://arxiv.org/abs/2403.07815"
+ },
+ {
+  "year": 2024,
+  "authors": "Goswami et al.",
+  "title": "MOMENT: A Family of Open Time-series Foundation Models",
+  "venue": "ICML 2024",
+  "chapters": [
+   59
+  ],
+  "chapters_titles": [
+   "第 59 章　时间序列预测、插补与异常检测"
+  ],
+  "link": "https://arxiv.org/abs/2402.03885"
+ },
+ {
+  "year": 2018,
+  "authors": "Grathwohl et al.",
+  "title": "FFJORD: Free-form Continuous Dynamics for Scalable Reversible Generative Models",
+  "venue": "ICLR 2019",
+  "chapters": [
+   60,
+   61
+  ],
+  "chapters_titles": [
+   "第 60 章　动力学：微分方程与生成流",
+   "第 61 章　隐变量生成模型、可逆流与能量模型"
+  ],
+  "link": "https://arxiv.org/abs/1810.01392"
+ },
+ {
+  "year": 2018,
+  "authors": "Chen et al.",
+  "title": "Neural Ordinary Differential Equations",
+  "venue": "NeurIPS 2018",
+  "chapters": [
+   60
+  ],
+  "chapters_titles": [
+   "第 60 章　动力学：微分方程与生成流"
+  ],
+  "link": "https://arxiv.org/abs/1806.07366"
+ },
+ {
+  "year": 2019,
+  "authors": "Greydanus, Dzamba & Yosinski",
+  "title": "Hamiltonian Neural Networks",
+  "venue": "NeurIPS 2019",
+  "chapters": [
+   60,
+   76
+  ],
+  "chapters_titles": [
+   "第 60 章　动力学：微分方程与生成流",
+   "第 76 章　世界模型（一）从观测学习潜在动力学"
+  ],
+  "link": "https://arxiv.org/abs/1906.01563"
+ },
+ {
+  "year": 2020,
+  "authors": "Song et al.",
+  "title": "Score-Based Generative Modeling through Stochastic Differential Equations",
+  "venue": "ICLR 2021",
+  "chapters": [
+   60,
+   64
+  ],
+  "chapters_titles": [
+   "第 60 章　动力学：微分方程与生成流",
+   "第 64 章　扩散模型"
+  ],
+  "link": "https://arxiv.org/abs/2011.13456"
+ },
+ {
+  "year": 2022,
+  "authors": "Albergo & Vanden-Eijnden",
+  "title": "Building Normalizing Flows with Stochastic Interpolants",
+  "venue": "ICLR 2023",
+  "chapters": [
+   60
+  ],
+  "chapters_titles": [
+   "第 60 章　动力学：微分方程与生成流"
+  ],
+  "link": "https://arxiv.org/abs/2209.15571"
+ },
+ {
+  "year": 2022,
+  "authors": "Lipman et al.",
+  "title": "Flow Matching for Generative Modeling",
+  "venue": "ICLR 2023",
+  "chapters": [
+   60,
+   66
+  ],
+  "chapters_titles": [
+   "第 60 章　动力学：微分方程与生成流",
+   "第 66 章　自回归扩散与分块生成"
+  ],
+  "link": "https://arxiv.org/abs/2210.02747"
+ },
+ {
+  "year": 2022,
+  "authors": "Liu, Gong & Liu",
+  "title": "Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow",
+  "venue": "ICLR 2023",
+  "chapters": [
+   60,
+   66
+  ],
+  "chapters_titles": [
+   "第 60 章　动力学：微分方程与生成流",
+   "第 66 章　自回归扩散与分块生成"
+  ],
+  "link": "https://arxiv.org/abs/2209.14577"
+ },
+ {
+  "year": 2024,
+  "authors": "Black et al.",
+  "title": "π0: A Vision-Language-Action Flow Model for General Robot Control",
+  "venue": "arXiv preprint",
+  "chapters": [
+   60,
+   79
+  ],
+  "chapters_titles": [
+   "第 60 章　动力学：微分方程与生成流",
+   "第 79 章　具身智能与视觉语言动作模型"
+  ],
+  "link": "https://arxiv.org/abs/2410.24164"
+ },
+ {
+  "year": 2014,
+  "authors": "Dinh, Krueger & Bengio",
+  "title": "NICE: Non-linear Independent Components Estimation",
+  "venue": "ICLR 2015 Workshop",
+  "chapters": [
+   61
+  ],
+  "chapters_titles": [
+   "第 61 章　隐变量生成模型、可逆流与能量模型"
+  ],
+  "link": "https://arxiv.org/abs/1410.8516"
+ },
+ {
+  "year": 2016,
+  "authors": "Dinh, Sohl-Dickstein & Bengio",
+  "title": "Density estimation using Real NVP",
+  "venue": "ICLR 2017",
+  "chapters": [
+   61
+  ],
+  "chapters_titles": [
+   "第 61 章　隐变量生成模型、可逆流与能量模型"
+  ],
+  "link": "https://arxiv.org/abs/1605.08803"
+ },
+ {
+  "year": 2017,
+  "authors": "Papamakarios, Pavlakou & Murray",
+  "title": "Masked Autoregressive Flow for Density Estimation",
+  "venue": "NeurIPS 2017",
+  "chapters": [
+   61
+  ],
+  "chapters_titles": [
+   "第 61 章　隐变量生成模型、可逆流与能量模型"
+  ],
+  "link": "https://arxiv.org/abs/1705.07057"
+ },
+ {
+  "year": 2017,
+  "authors": "van den Oord, Vinyals & Kavukcuoglu",
+  "title": "Neural Discrete Representation Learning",
+  "venue": "NeurIPS 2017",
+  "chapters": [
+   61
+  ],
+  "chapters_titles": [
+   "第 61 章　隐变量生成模型、可逆流与能量模型"
+  ],
+  "link": "https://arxiv.org/abs/1711.00937"
+ },
+ {
+  "year": 2017,
+  "authors": "Higgins et al.",
+  "title": "beta-VAE: Learning Basic Visual Concepts with a Constrained Variational Framework",
+  "venue": "ICLR 2017",
+  "chapters": [
+   61
+  ],
+  "chapters_titles": [
+   "第 61 章　隐变量生成模型、可逆流与能量模型"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2018,
+  "authors": "Kingma & Dhariwal",
+  "title": "Glow: Generative Flow with Invertible 1x1 Convolutions",
+  "venue": "NeurIPS 2018",
+  "chapters": [
+   61
+  ],
+  "chapters_titles": [
+   "第 61 章　隐变量生成模型、可逆流与能量模型"
+  ],
+  "link": "https://arxiv.org/abs/1807.09251"
+ },
+ {
+  "year": 2019,
+  "authors": "Razavi, van den Oord & Vinyals",
+  "title": "Generating Diverse High-Fidelity Images with VQ-VAE-2",
+  "venue": "NeurIPS 2019",
+  "chapters": [
+   61
+  ],
+  "chapters_titles": [
+   "第 61 章　隐变量生成模型、可逆流与能量模型"
+  ],
+  "link": "https://arxiv.org/abs/1906.00446"
+ },
+ {
+  "year": 2019,
+  "authors": "Grathwohl et al.",
+  "title": "Your Classifier is Secretly an Energy Based Model and You Should Treat it Like One",
+  "venue": "ICLR 2020",
+  "chapters": [
+   61
+  ],
+  "chapters_titles": [
+   "第 61 章　隐变量生成模型、可逆流与能量模型"
+  ],
+  "link": "https://arxiv.org/abs/1912.03263"
+ },
+ {
+  "year": 1982,
+  "authors": "Hopfield",
+  "title": "Neural networks and physical processes with emergent collective computational abilities",
+  "venue": "PNAS 79(8), 2554–2558",
+  "chapters": [
+   62
+  ],
+  "chapters_titles": [
+   "第 62 章　联想记忆、玻尔兹曼机与深度信念网络"
+  ],
+  "link": "https://doi.org/10.1073/pnas.79.8.2554"
+ },
+ {
+  "year": 1985,
+  "authors": "Hinton & Sejnowski",
+  "title": "A Learning Algorithm for Boltzmann Machines",
+  "venue": "Cognitive Science 9(1), 147–169",
+  "chapters": [
+   62
+  ],
+  "chapters_titles": [
+   "第 62 章　联想记忆、玻尔兹曼机与深度信念网络"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2002,
+  "authors": "Hinton",
+  "title": "Training Products of Experts by Minimizing Contrastive Divergence",
+  "venue": "Neural Computation 14(8), 1771–1800",
+  "chapters": [
+   62
+  ],
+  "chapters_titles": [
+   "第 62 章　联想记忆、玻尔兹曼机与深度信念网络"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2006,
+  "authors": "Hinton, Osindero & Teh",
+  "title": "A Fast Learning Algorithm for Deep Belief Nets",
+  "venue": "Neural Computation 18(7), 1527–1554",
+  "chapters": [
+   62
+  ],
+  "chapters_titles": [
+   "第 62 章　联想记忆、玻尔兹曼机与深度信念网络"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2009,
+  "authors": "Salakhutdinov & Hinton",
+  "title": "Deep Boltzmann Machines",
+  "venue": "AISTATS 2009",
+  "chapters": [
+   62
+  ],
+  "chapters_titles": [
+   "第 62 章　联想记忆、玻尔兹曼机与深度信念网络"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2020,
+  "authors": "Ramsauer et al.",
+  "title": "Hopfield Networks is All You Need",
+  "venue": "ICLR 2021",
+  "chapters": [
+   62,
+   73
+  ],
+  "chapters_titles": [
+   "第 62 章　联想记忆、玻尔兹曼机与深度信念网络",
+   "第 73 章　可解释性、特征归因与机制分析"
+  ],
+  "link": "https://arxiv.org/abs/2008.02217"
+ },
+ {
+  "year": 2014,
+  "authors": "Mirza & Osindero",
+  "title": "Conditional Generative Adversarial Nets",
+  "venue": "arXiv preprint",
+  "chapters": [
+   63
+  ],
+  "chapters_titles": [
+   "第 63 章　生成对抗网络"
+  ],
+  "link": "https://arxiv.org/abs/1411.1784"
+ },
+ {
+  "year": 2014,
+  "authors": "Goodfellow et al.",
+  "title": "Generative Adversarial Nets",
+  "venue": "NeurIPS 2014",
+  "chapters": [
+   63
+  ],
+  "chapters_titles": [
+   "第 63 章　生成对抗网络"
+  ],
+  "link": "https://arxiv.org/abs/1406.2661"
+ },
+ {
+  "year": 2015,
+  "authors": "Radford, Metz & Chintala",
+  "title": "Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks",
+  "venue": "ICLR 2016",
+  "chapters": [
+   63
+  ],
+  "chapters_titles": [
+   "第 63 章　生成对抗网络"
+  ],
+  "link": "https://arxiv.org/abs/1511.06434"
+ },
+ {
+  "year": 2016,
+  "authors": "Isola et al.",
+  "title": "Image-to-Image Translation with Conditional Adversarial Networks",
+  "venue": "CVPR 2017",
+  "chapters": [
+   63,
+   85
+  ],
+  "chapters_titles": [
+   "第 63 章　生成对抗网络",
+   "第 85 章　成像逆问题与学习重建"
+  ],
+  "link": "https://arxiv.org/abs/1611.07004"
+ },
+ {
+  "year": 2016,
+  "authors": "Salimans et al.",
+  "title": "Improved Techniques for Training GANs",
+  "venue": "NeurIPS 2016",
+  "chapters": [
+   63
+  ],
+  "chapters_titles": [
+   "第 63 章　生成对抗网络"
+  ],
+  "link": "https://arxiv.org/abs/1606.03498"
+ },
+ {
+  "year": 2016,
+  "authors": "Chen et al.",
+  "title": "InfoGAN: Interpretable Representation Learning by Information Maximizing Generative Adversarial Nets",
+  "venue": "NeurIPS 2016",
+  "chapters": [
+   63
+  ],
+  "chapters_titles": [
+   "第 63 章　生成对抗网络"
+  ],
+  "link": "https://arxiv.org/abs/1606.03657"
+ },
+ {
+  "year": 2017,
+  "authors": "Gulrajani et al.",
+  "title": "Improved Training of Wasserstein GANs",
+  "venue": "NeurIPS 2017",
+  "chapters": [
+   63
+  ],
+  "chapters_titles": [
+   "第 63 章　生成对抗网络"
+  ],
+  "link": "https://arxiv.org/abs/1704.00028"
+ },
+ {
+  "year": 2017,
+  "authors": "Miyato et al.",
+  "title": "Spectral Normalization for Generative Adversarial Networks",
+  "venue": "ICLR 2018",
+  "chapters": [
+   63
+  ],
+  "chapters_titles": [
+   "第 63 章　生成对抗网络"
+  ],
+  "link": "https://arxiv.org/abs/1802.05957"
+ },
+ {
+  "year": 2017,
+  "authors": "Zhu et al.",
+  "title": "Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks",
+  "venue": "ICCV 2017",
+  "chapters": [
+   63,
+   85
+  ],
+  "chapters_titles": [
+   "第 63 章　生成对抗网络",
+   "第 85 章　成像逆问题与学习重建"
+  ],
+  "link": "https://arxiv.org/abs/1703.10593"
+ },
+ {
+  "year": 2017,
+  "authors": "Arjovsky, Chintala & Bottou",
+  "title": "Wasserstein GAN",
+  "venue": "arXiv preprint",
+  "chapters": [
+   63
+  ],
+  "chapters_titles": [
+   "第 63 章　生成对抗网络"
+  ],
+  "link": "https://arxiv.org/abs/1701.07875"
+ },
+ {
+  "year": 2018,
+  "authors": "Karras, Laine & Aila",
+  "title": "A Style-Based Generator Architecture for Generative Adversarial Networks",
+  "venue": "CVPR 2019",
+  "chapters": [
+   63
+  ],
+  "chapters_titles": [
+   "第 63 章　生成对抗网络"
+  ],
+  "link": "https://arxiv.org/abs/1812.04948"
+ },
+ {
+  "year": 2018,
+  "authors": "Brock, Donahue & Simonyan",
+  "title": "Large Scale GAN Training for High Fidelity Natural Image Synthesis",
+  "venue": "ICLR 2019",
+  "chapters": [
+   63
+  ],
+  "chapters_titles": [
+   "第 63 章　生成对抗网络"
+  ],
+  "link": "https://arxiv.org/abs/1809.11096"
+ },
+ {
+  "year": 2018,
+  "authors": "Karras et al.",
+  "title": "Progressive Growing of GANs for Improved Quality, Stability, and Variation",
+  "venue": "ICLR 2018",
+  "chapters": [
+   63
+  ],
+  "chapters_titles": [
+   "第 63 章　生成对抗网络"
+  ],
+  "link": "https://arxiv.org/abs/1710.10196"
+ },
+ {
+  "year": 2018,
+  "authors": "Zhang et al.",
+  "title": "Self-Attention Generative Adversarial Networks",
+  "venue": "ICML 2019",
+  "chapters": [
+   63
+  ],
+  "chapters_titles": [
+   "第 63 章　生成对抗网络"
+  ],
+  "link": "https://arxiv.org/abs/1805.08318"
+ },
+ {
+  "year": 2019,
+  "authors": "Karras et al.",
+  "title": "Analyzing and Improving the Image Quality of StyleGAN",
+  "venue": "CVPR 2020",
+  "chapters": [
+   63
+  ],
+  "chapters_titles": [
+   "第 63 章　生成对抗网络"
+  ],
+  "link": "https://arxiv.org/abs/1912.04958"
+ },
+ {
+  "year": 2019,
+  "authors": "Park et al.",
+  "title": "Semantic Image Synthesis with Spatially-Adaptive Normalization",
+  "venue": "CVPR 2019",
+  "chapters": [
+   63
+  ],
+  "chapters_titles": [
+   "第 63 章　生成对抗网络"
+  ],
+  "link": "https://arxiv.org/abs/1903.07291"
+ },
+ {
+  "year": 2021,
+  "authors": "Karras et al.",
+  "title": "Alias-Free Generative Adversarial Networks",
+  "venue": "NeurIPS 2021",
+  "chapters": [
+   63
+  ],
+  "chapters_titles": [
+   "第 63 章　生成对抗网络"
+  ],
+  "link": "https://arxiv.org/abs/2106.12423"
+ },
+ {
+  "year": 2023,
+  "authors": "Kang et al.",
+  "title": "Scaling up GANs for Text-to-Image Synthesis",
+  "venue": "CVPR 2023",
+  "chapters": [
+   63
+  ],
+  "chapters_titles": [
+   "第 63 章　生成对抗网络"
+  ],
+  "link": "https://arxiv.org/abs/2303.05511"
+ },
+ {
+  "year": 2020,
+  "authors": "Ho, Jain & Abbeel",
+  "title": "Denoising Diffusion Probabilistic Models",
+  "venue": "NeurIPS 2020",
+  "chapters": [
+   64
+  ],
+  "chapters_titles": [
+   "第 64 章　扩散模型"
+  ],
+  "link": "https://arxiv.org/abs/2006.11239"
+ },
+ {
+  "year": 2021,
+  "authors": "Song, Meng & Ermon",
+  "title": "Denoising Diffusion Implicit Models",
+  "venue": "ICLR 2021",
+  "chapters": [
+   64
+  ],
+  "chapters_titles": [
+   "第 64 章　扩散模型"
+  ],
+  "link": "https://arxiv.org/abs/2010.02502"
+ },
+ {
+  "year": 2021,
+  "authors": "Dhariwal & Nichol",
+  "title": "Diffusion Models Beat GANs on Image Synthesis",
+  "venue": "NeurIPS 2021",
+  "chapters": [
+   64
+  ],
+  "chapters_titles": [
+   "第 64 章　扩散模型"
+  ],
+  "link": "https://arxiv.org/abs/2105.05233"
+ },
+ {
+  "year": 2021,
+  "authors": "Nichol & Dhariwal",
+  "title": "Improved Denoising Diffusion Probabilistic Models",
+  "venue": "ICML 2021",
+  "chapters": [
+   64
+  ],
+  "chapters_titles": [
+   "第 64 章　扩散模型"
+  ],
+  "link": "https://arxiv.org/abs/2102.09672"
+ },
+ {
+  "year": 2022,
+  "authors": "Ho & Salimans",
+  "title": "Classifier-Free Diffusion Guidance",
+  "venue": "arXiv preprint",
+  "chapters": [
+   64
+  ],
+  "chapters_titles": [
+   "第 64 章　扩散模型"
+  ],
+  "link": "https://arxiv.org/abs/2207.12598"
+ },
+ {
+  "year": 2022,
+  "authors": "Lu et al.",
+  "title": "DPM-Solver: A Fast ODE Solver for Diffusion Probabilistic Model Sampling in Around 10 Steps",
+  "venue": "NeurIPS 2022",
+  "chapters": [
+   64
+  ],
+  "chapters_titles": [
+   "第 64 章　扩散模型"
+  ],
+  "link": "https://arxiv.org/abs/2206.00927"
+ },
+ {
+  "year": 2022,
+  "authors": "Karras et al.",
+  "title": "Elucidating the Design Space of Diffusion-Based Generative Models",
+  "venue": "NeurIPS 2022",
+  "chapters": [
+   64
+  ],
+  "chapters_titles": [
+   "第 64 章　扩散模型"
+  ],
+  "link": "https://arxiv.org/abs/2206.00364"
+ },
+ {
+  "year": 2022,
+  "authors": "Ramesh et al.",
+  "title": "Hierarchical Text-Conditional Image Generation with CLIP Latents",
+  "venue": "arXiv preprint",
+  "chapters": [
+   64,
+   71
+  ],
+  "chapters_titles": [
+   "第 64 章　扩散模型",
+   "第 71 章　视觉语言模型与跨模态对齐"
+  ],
+  "link": "https://arxiv.org/abs/2204.06125"
+ },
+ {
+  "year": 2022,
+  "authors": "Rombach et al.",
+  "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+  "venue": "CVPR 2022",
+  "chapters": [
+   64
+  ],
+  "chapters_titles": [
+   "第 64 章　扩散模型"
+  ],
+  "link": "https://arxiv.org/abs/2112.10752"
+ },
+ {
+  "year": 2022,
+  "authors": "Saharia et al.",
+  "title": "Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding",
+  "venue": "NeurIPS 2022",
+  "chapters": [
+   64
+  ],
+  "chapters_titles": [
+   "第 64 章　扩散模型"
+  ],
+  "link": "https://arxiv.org/abs/2205.11487"
+ },
+ {
+  "year": 2022,
+  "authors": "Chung & Ye",
+  "title": "Score-based diffusion models for accelerated MRI",
+  "venue": "Medical Image Analysis 2022",
+  "chapters": [
+   64,
+   85
+  ],
+  "chapters_titles": [
+   "第 64 章　扩散模型",
+   "第 85 章　成像逆问题与学习重建"
+  ],
+  "link": "https://arxiv.org/abs/2110.05243"
+ },
+ {
+  "year": 2023,
+  "authors": "Zhang, Rao & Agrawala",
+  "title": "Adding Conditional Control to Text-to-Image Diffusion Models",
+  "venue": "ICCV 2023",
+  "chapters": [
+   64
+  ],
+  "chapters_titles": [
+   "第 64 章　扩散模型"
+  ],
+  "link": "https://arxiv.org/abs/2302.05543"
+ },
+ {
+  "year": 2023,
+  "authors": "Price et al.",
+  "title": "GenCast: Diffusion-based ensemble forecasting for medium-range weather",
+  "venue": "Nature 2024",
+  "chapters": [
+   64,
+   84
+  ],
+  "chapters_titles": [
+   "第 64 章　扩散模型",
+   "第 84 章　全球天气预报与地球系统建模"
+  ],
+  "link": "https://arxiv.org/abs/2312.15796"
+ },
+ {
+  "year": 2023,
+  "authors": "Podell et al.",
+  "title": "SDXL: Improving Latent Diffusion Models for High-Resolution Image Synthesis",
+  "venue": "ICLR 2024",
+  "chapters": [
+   64
+  ],
+  "chapters_titles": [
+   "第 64 章　扩散模型"
+  ],
+  "link": "https://arxiv.org/abs/2307.01952"
+ },
+ {
+  "year": 2024,
+  "authors": "Esser et al.",
+  "title": "Scaling Rectified Flow Transformers for High-Resolution Image Synthesis",
+  "venue": "ICML 2024",
+  "chapters": [
+   64,
+   66
+  ],
+  "chapters_titles": [
+   "第 64 章　扩散模型",
+   "第 66 章　自回归扩散与分块生成"
+  ],
+  "link": "https://arxiv.org/abs/2403.03206"
+ },
+ {
+  "year": 2016,
+  "authors": "van den Oord et al.",
+  "title": "Pixel Recurrent Neural Networks",
+  "venue": "ICML 2016",
+  "chapters": [
+   65
+  ],
+  "chapters_titles": [
+   "第 65 章　图像与声音的自回归生成"
+  ],
+  "link": "https://arxiv.org/abs/1601.06759"
+ },
+ {
+  "year": 2016,
+  "authors": "Mehri et al.",
+  "title": "SampleRNN: An Unconditional End-to-End Neural Audio Generation Model",
+  "venue": "ICLR 2017",
+  "chapters": [
+   65
+  ],
+  "chapters_titles": [
+   "第 65 章　图像与声音的自回归生成"
+  ],
+  "link": "https://arxiv.org/abs/1612.00005"
+ },
+ {
+  "year": 2016,
+  "authors": "van den Oord et al.",
+  "title": "WaveNet: A Generative Model for Raw Audio",
+  "venue": "arXiv preprint",
+  "chapters": [
+   65,
+   70
+  ],
+  "chapters_titles": [
+   "第 65 章　图像与声音的自回归生成",
+   "第 70 章　语音识别、音频表示与合成"
+  ],
+  "link": "https://arxiv.org/abs/1609.03499"
+ },
+ {
+  "year": 2017,
+  "authors": "van den Oord et al.",
+  "title": "Parallel WaveNet: Fast High-Fidelity Speech Synthesis",
+  "venue": "ICML 2018",
+  "chapters": [
+   65,
+   70
+  ],
+  "chapters_titles": [
+   "第 65 章　图像与声音的自回归生成",
+   "第 70 章　语音识别、音频表示与合成"
+  ],
+  "link": "https://arxiv.org/abs/1711.10433"
+ },
+ {
+  "year": 2017,
+  "authors": "Salimans et al.",
+  "title": "PixelCNN++: Improving the PixelCNN with Discretized Logistic Mixture Likelihood and Other Modifications",
+  "venue": "ICLR 2017",
+  "chapters": [
+   65
+  ],
+  "chapters_titles": [
+   "第 65 章　图像与声音的自回归生成"
+  ],
+  "link": "https://arxiv.org/abs/1701.05517"
+ },
+ {
+  "year": 2017,
+  "authors": "Wang et al.",
+  "title": "Tacotron: Towards End-to-End Speech Synthesis",
+  "venue": "Interspeech 2017",
+  "chapters": [
+   65,
+   70
+  ],
+  "chapters_titles": [
+   "第 65 章　图像与声音的自回归生成",
+   "第 70 章　语音识别、音频表示与合成"
+  ],
+  "link": "https://arxiv.org/abs/1703.10135"
+ },
+ {
+  "year": 2020,
+  "authors": "Kong, Kim & Bae",
+  "title": "HiFi-GAN: Generative Adversarial Networks for Efficient and High Fidelity Speech Synthesis",
+  "venue": "NeurIPS 2020",
+  "chapters": [
+   65,
+   70
+  ],
+  "chapters_titles": [
+   "第 65 章　图像与声音的自回归生成",
+   "第 70 章　语音识别、音频表示与合成"
+  ],
+  "link": "https://arxiv.org/abs/2010.05646"
+ },
+ {
+  "year": 2021,
+  "authors": "Ramesh et al.",
+  "title": "Zero-Shot Text-to-Image Generation",
+  "venue": "ICML 2021",
+  "chapters": [
+   65,
+   71
+  ],
+  "chapters_titles": [
+   "第 65 章　图像与声音的自回归生成",
+   "第 71 章　视觉语言模型与跨模态对齐"
+  ],
+  "link": "https://arxiv.org/abs/2102.12092"
+ },
+ {
+  "year": 2022,
+  "authors": "Borsos et al.",
+  "title": "AudioLM: a Language Modeling Approach to Audio Generation",
+  "venue": "IEEE/ACM TASLP 2023",
+  "chapters": [
+   65,
+   70
+  ],
+  "chapters_titles": [
+   "第 65 章　图像与声音的自回归生成",
+   "第 70 章　语音识别、音频表示与合成"
+  ],
+  "link": "https://arxiv.org/abs/2209.03143"
+ },
+ {
+  "year": 2023,
+  "authors": "Agostinelli et al.",
+  "title": "MusicLM: Generating Music From Text",
+  "venue": "arXiv preprint",
+  "chapters": [
+   65,
+   70
+  ],
+  "chapters_titles": [
+   "第 65 章　图像与声音的自回归生成",
+   "第 70 章　语音识别、音频表示与合成"
+  ],
+  "link": "https://arxiv.org/abs/2301.11325"
+ },
+ {
+  "year": 2021,
+  "authors": "Hoogeboom, Gritsenko & Cohen",
+  "title": "Autoregressive Diffusion Models",
+  "venue": "ICLR 2022",
+  "chapters": [
+   66
+  ],
+  "chapters_titles": [
+   "第 66 章　自回归扩散与分块生成"
+  ],
+  "link": "https://arxiv.org/abs/2110.02096"
+ },
+ {
+  "year": 2022,
+  "authors": "Chang et al.",
+  "title": "MaskGIT: Masked Generative Image Transformer",
+  "venue": "CVPR 2022",
+  "chapters": [
+   66
+  ],
+  "chapters_titles": [
+   "第 66 章　自回归扩散与分块生成"
+  ],
+  "link": "https://arxiv.org/abs/2202.04200"
+ },
+ {
+  "year": 2023,
+  "authors": "Chang et al.",
+  "title": "Muse: Text-To-Image Generation via Masked Generative Transformers",
+  "venue": "ICML 2023",
+  "chapters": [
+   66
+  ],
+  "chapters_titles": [
+   "第 66 章　自回归扩散与分块生成"
+  ],
+  "link": "https://arxiv.org/abs/2301.00704"
+ },
+ {
+  "year": 2024,
+  "authors": "Li et al.",
+  "title": "Autoregressive Image Generation without Vector Quantization",
+  "venue": "NeurIPS 2024",
+  "chapters": [
+   66
+  ],
+  "chapters_titles": [
+   "第 66 章　自回归扩散与分块生成"
+  ],
+  "link": "https://arxiv.org/abs/2406.11831"
+ },
+ {
+  "year": 2024,
+  "authors": "Chameleon Team",
+  "title": "Chameleon: Mixed-Modal Early-Fusion Foundation Models",
+  "venue": "arXiv preprint",
+  "chapters": [
+   66,
+   72
+  ],
+  "chapters_titles": [
+   "第 66 章　自回归扩散与分块生成",
+   "第 72 章　多模态融合、生成与交互"
+  ],
+  "link": "https://arxiv.org/abs/2405.09818"
+ },
+ {
+  "year": 2024,
+  "authors": "Wang et al.",
+  "title": "Emu3: Next-Token Prediction is All You Need",
+  "venue": "arXiv preprint",
+  "chapters": [
+   66,
+   72
+  ],
+  "chapters_titles": [
+   "第 66 章　自回归扩散与分块生成",
+   "第 72 章　多模态融合、生成与交互"
+  ],
+  "link": "https://arxiv.org/abs/2409.18869"
+ },
+ {
+  "year": 2024,
+  "authors": "Xie et al.",
+  "title": "Show-o: One Single Transformer to Unify Multimodal Understanding and Generation",
+  "venue": "ICLR 2025",
+  "chapters": [
+   66,
+   72
+  ],
+  "chapters_titles": [
+   "第 66 章　自回归扩散与分块生成",
+   "第 72 章　多模态融合、生成与交互"
+  ],
+  "link": "https://arxiv.org/abs/2408.12528"
+ },
+ {
+  "year": 2024,
+  "authors": "Zhou et al.",
+  "title": "Transfusion: Predict the Next Token and Diffuse Images with One Multi-Modal Model",
+  "venue": "arXiv preprint",
+  "chapters": [
+   66,
+   72
+  ],
+  "chapters_titles": [
+   "第 66 章　自回归扩散与分块生成",
+   "第 72 章　多模态融合、生成与交互"
+  ],
+  "link": "https://arxiv.org/abs/2408.11039"
+ },
+ {
+  "year": 2013,
+  "authors": "Girshick et al.",
+  "title": "Rich feature hierarchies for accurate object detection and semantic segmentation",
+  "venue": "CVPR 2014",
+  "chapters": [
+   67
+  ],
+  "chapters_titles": [
+   "第 67 章　现代目标检测与可提示分割"
+  ],
+  "link": "https://arxiv.org/abs/1311.2524"
+ },
+ {
+  "year": 2014,
+  "authors": "Long et al.",
+  "title": "Fully Convolutional Networks for Semantic Segmentation",
+  "venue": "CVPR 2015",
+  "chapters": [
+   67
+  ],
+  "chapters_titles": [
+   "第 67 章　现代目标检测与可提示分割"
+  ],
+  "link": "https://arxiv.org/abs/1411.4038"
+ },
+ {
+  "year": 2015,
+  "authors": "Girshick",
+  "title": "Fast R-CNN",
+  "venue": "ICCV 2015",
+  "chapters": [
+   67
+  ],
+  "chapters_titles": [
+   "第 67 章　现代目标检测与可提示分割"
+  ],
+  "link": "https://arxiv.org/abs/1504.08083"
+ },
+ {
+  "year": 2015,
+  "authors": "Ren et al.",
+  "title": "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks",
+  "venue": "NeurIPS 2015",
+  "chapters": [
+   67
+  ],
+  "chapters_titles": [
+   "第 67 章　现代目标检测与可提示分割"
+  ],
+  "link": "https://arxiv.org/abs/1506.01497"
+ },
+ {
+  "year": 2015,
+  "authors": "Liu et al.",
+  "title": "SSD: Single Shot MultiBox Detector",
+  "venue": "ECCV 2016",
+  "chapters": [
+   67
+  ],
+  "chapters_titles": [
+   "第 67 章　现代目标检测与可提示分割"
+  ],
+  "link": "https://arxiv.org/abs/1512.02325"
+ },
+ {
+  "year": 2015,
+  "authors": "Ronneberger, Fischer & Brox",
+  "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+  "venue": "MICCAI 2015",
+  "chapters": [
+   67,
+   85
+  ],
+  "chapters_titles": [
+   "第 67 章　现代目标检测与可提示分割",
+   "第 85 章　成像逆问题与学习重建"
+  ],
+  "link": "https://arxiv.org/abs/1505.04597"
+ },
+ {
+  "year": 2015,
+  "authors": "Redmon et al.",
+  "title": "You Only Look Once: Unified, Real-Time Object Detection",
+  "venue": "CVPR 2016",
+  "chapters": [
+   67
+  ],
+  "chapters_titles": [
+   "第 67 章　现代目标检测与可提示分割"
+  ],
+  "link": "https://arxiv.org/abs/1506.02640"
+ },
+ {
+  "year": 2016,
+  "authors": "Lin et al.",
+  "title": "Feature Pyramid Networks for Object Detection",
+  "venue": "CVPR 2017",
+  "chapters": [
+   67
+  ],
+  "chapters_titles": [
+   "第 67 章　现代目标检测与可提示分割"
+  ],
+  "link": "https://arxiv.org/abs/1612.03144"
+ },
+ {
+  "year": 2017,
+  "authors": "Cai & Vasconcelos",
+  "title": "Cascade R-CNN: Delving into High Quality Object Detection",
+  "venue": "CVPR 2018",
+  "chapters": [
+   67
+  ],
+  "chapters_titles": [
+   "第 67 章　现代目标检测与可提示分割"
+  ],
+  "link": "https://arxiv.org/abs/1712.00726"
+ },
+ {
+  "year": 2017,
+  "authors": "He et al.",
+  "title": "Mask R-CNN",
+  "venue": "ICCV 2017",
+  "chapters": [
+   67
+  ],
+  "chapters_titles": [
+   "第 67 章　现代目标检测与可提示分割"
+  ],
+  "link": "https://arxiv.org/abs/1703.06870"
+ },
+ {
+  "year": 2017,
+  "authors": "Chen et al.",
+  "title": "Rethinking Atrous Convolution for Semantic Image Segmentation",
+  "venue": "arXiv preprint",
+  "chapters": [
+   67
+  ],
+  "chapters_titles": [
+   "第 67 章　现代目标检测与可提示分割"
+  ],
+  "link": "https://arxiv.org/abs/1706.05587"
+ },
+ {
+  "year": 2017,
+  "authors": "Redmon & Farhadi",
+  "title": "YOLOv3: An Incremental Improvement",
+  "venue": "arXiv preprint",
+  "chapters": [
+   67
+  ],
+  "chapters_titles": [
+   "第 67 章　现代目标检测与可提示分割"
+  ],
+  "link": "https://arxiv.org/abs/1804.02767"
+ },
+ {
+  "year": 2018,
+  "authors": "Chen et al.",
+  "title": "Encoder-Decoder with Atrous Separable Convolution for Semantic Image Segmentation",
+  "venue": "ECCV 2018",
+  "chapters": [
+   67
+  ],
+  "chapters_titles": [
+   "第 67 章　现代目标检测与可提示分割"
+  ],
+  "link": "https://arxiv.org/abs/1802.02611"
+ },
+ {
+  "year": 2019,
+  "authors": "Kirillov et al.",
+  "title": "Panoptic Segmentation",
+  "venue": "CVPR 2019",
+  "chapters": [
+   67
+  ],
+  "chapters_titles": [
+   "第 67 章　现代目标检测与可提示分割"
+  ],
+  "link": "https://arxiv.org/abs/1801.04381"
+ },
+ {
+  "year": 2020,
+  "authors": "Zhu et al.",
+  "title": "Deformable DETR: Deformable Transformers for End-to-End Object Detection",
+  "venue": "ICLR 2021",
+  "chapters": [
+   67
+  ],
+  "chapters_titles": [
+   "第 67 章　现代目标检测与可提示分割"
+  ],
+  "link": "https://arxiv.org/abs/2010.04159"
+ },
+ {
+  "year": 2020,
+  "authors": "Carion et al.",
+  "title": "End-to-End Object Detection with Transformers",
+  "venue": "ECCV 2020",
+  "chapters": [
+   67
+  ],
+  "chapters_titles": [
+   "第 67 章　现代目标检测与可提示分割"
+  ],
+  "link": "https://arxiv.org/abs/2005.12872"
+ },
+ {
+  "year": 2021,
+  "authors": "Li et al.",
+  "title": "Grounded Language-Image Pre-training",
+  "venue": "CVPR 2022",
+  "chapters": [
+   67,
+   71
+  ],
+  "chapters_titles": [
+   "第 67 章　现代目标检测与可提示分割",
+   "第 71 章　视觉语言模型与跨模态对齐"
+  ],
+  "link": "https://arxiv.org/abs/2112.03857"
+ },
+ {
+  "year": 2021,
+  "authors": "Cheng et al.",
+  "title": "Masked-attention Mask Transformer for Universal Image Segmentation",
+  "venue": "CVPR 2022",
+  "chapters": [
+   67
+  ],
+  "chapters_titles": [
+   "第 67 章　现代目标检测与可提示分割"
+  ],
+  "link": "https://arxiv.org/abs/2112.01527"
+ },
+ {
+  "year": 2022,
+  "authors": "Zhang et al.",
+  "title": "DINO: DETR with Improved DeNoising Anchor Boxes for End-to-End Object Detection",
+  "venue": "ICLR 2023",
+  "chapters": [
+   67
+  ],
+  "chapters_titles": [
+   "第 67 章　现代目标检测与可提示分割"
+  ],
+  "link": "https://arxiv.org/abs/2203.03605"
+ },
+ {
+  "year": 2023,
+  "authors": "Li et al.",
+  "title": "Grounding DINO: Marrying DINO with Grounded Pre-Training for Open-Set Object Detection",
+  "venue": "ECCV 2024",
+  "chapters": [
+   67
+  ],
+  "chapters_titles": [
+   "第 67 章　现代目标检测与可提示分割"
+  ],
+  "link": "https://arxiv.org/abs/2303.05499"
+ },
+ {
+  "year": 2023,
+  "authors": "Kirillov et al.",
+  "title": "Segment Anything",
+  "venue": "ICCV 2023",
+  "chapters": [
+   67
+  ],
+  "chapters_titles": [
+   "第 67 章　现代目标检测与可提示分割"
+  ],
+  "link": "https://arxiv.org/abs/2304.02643"
+ },
+ {
+  "year": 2024,
+  "authors": "Ravi et al.",
+  "title": "SAM 2: Segment Anything in Images and Videos",
+  "venue": "ICLR 2025",
+  "chapters": [
+   67,
+   69
+  ],
+  "chapters_titles": [
+   "第 67 章　现代目标检测与可提示分割",
+   "第 69 章　视频理解与视频生成"
+  ],
+  "link": "https://arxiv.org/abs/2408.00714"
+ },
+ {
+  "year": 2018,
+  "authors": "Yao et al.",
+  "title": "MVSNet: Depth Inference for Unstructured Multi-view Stereo",
+  "venue": "ECCV 2018",
+  "chapters": [
+   68
+  ],
+  "chapters_titles": [
+   "第 68 章　三维视觉与神经渲染"
+  ],
+  "link": "https://arxiv.org/abs/1803.02579"
+ },
+ {
+  "year": 2020,
+  "authors": "Mildenhall et al.",
+  "title": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",
+  "venue": "ECCV 2020",
+  "chapters": [
+   68
+  ],
+  "chapters_titles": [
+   "第 68 章　三维视觉与神经渲染"
+  ],
+  "link": "https://arxiv.org/abs/2003.08934"
+ },
+ {
+  "year": 2021,
+  "authors": "Barron et al.",
+  "title": "Mip-NeRF 360: Unbounded Anti-Aliased Neural Radiance Fields",
+  "venue": "CVPR 2022",
+  "chapters": [
+   68
+  ],
+  "chapters_titles": [
+   "第 68 章　三维视觉与神经渲染"
+  ],
+  "link": "https://arxiv.org/abs/2111.12077"
+ },
+ {
+  "year": 2021,
+  "authors": "Wang et al.",
+  "title": "NeuS: Learning Neural Implicit Surfaces by Volume Rendering for Multi-view Reconstruction",
+  "venue": "NeurIPS 2021",
+  "chapters": [
+   68
+  ],
+  "chapters_titles": [
+   "第 68 章　三维视觉与神经渲染"
+  ],
+  "link": "https://arxiv.org/abs/2106.10689"
+ },
+ {
+  "year": 2022,
+  "authors": "Müller et al.",
+  "title": "Instant Neural Graphics Primitives with a Multiresolution Hash Encoding",
+  "venue": "ACM TOG 2022",
+  "chapters": [
+   68
+  ],
+  "chapters_titles": [
+   "第 68 章　三维视觉与神经渲染"
+  ],
+  "link": "https://arxiv.org/abs/2201.05989"
+ },
+ {
+  "year": 2023,
+  "authors": "Kerbl et al.",
+  "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+  "venue": "ACM TOG 2023",
+  "chapters": [
+   68
+  ],
+  "chapters_titles": [
+   "第 68 章　三维视觉与神经渲染"
+  ],
+  "link": "https://arxiv.org/abs/2308.04079"
+ },
+ {
+  "year": 2023,
+  "authors": "Wang et al.",
+  "title": "DUSt3R: Geometric 3D Vision Made Easy",
+  "venue": "CVPR 2024",
+  "chapters": [
+   68
+  ],
+  "chapters_titles": [
+   "第 68 章　三维视觉与神经渲染"
+  ],
+  "link": "https://arxiv.org/abs/2312.14132"
+ },
+ {
+  "year": 2024,
+  "authors": "Yang et al.",
+  "title": "Depth Anything V2",
+  "venue": "NeurIPS 2024",
+  "chapters": [
+   68
+  ],
+  "chapters_titles": [
+   "第 68 章　三维视觉与神经渲染"
+  ],
+  "link": "https://arxiv.org/abs/2406.09414"
+ },
+ {
+  "year": 2024,
+  "authors": "Yang et al.",
+  "title": "Depth Anything: Unleashing the Power of Large-Scale Unlabeled Data",
+  "venue": "CVPR 2024",
+  "chapters": [
+   68
+  ],
+  "chapters_titles": [
+   "第 68 章　三维视觉与神经渲染"
+  ],
+  "link": "https://arxiv.org/abs/2401.10891"
+ },
+ {
+  "year": 2018,
+  "authors": "Wang et al.",
+  "title": "Non-local Neural Networks",
+  "venue": "CVPR 2018",
+  "chapters": [
+   69
+  ],
+  "chapters_titles": [
+   "第 69 章　视频理解与视频生成"
+  ],
+  "link": "https://arxiv.org/abs/1711.07971"
+ },
+ {
+  "year": 2019,
+  "authors": "Feichtenhofer et al.",
+  "title": "SlowFast Networks for Video Recognition",
+  "venue": "ICCV 2019",
+  "chapters": [
+   69
+  ],
+  "chapters_titles": [
+   "第 69 章　视频理解与视频生成"
+  ],
+  "link": "https://arxiv.org/abs/1812.03982"
+ },
+ {
+  "year": 2021,
+  "authors": "Bertasius, Wang & Torresani",
+  "title": "Is Space-Time Attention All You Need for Video Understanding?",
+  "venue": "ICML 2021",
+  "chapters": [
+   69
+  ],
+  "chapters_titles": [
+   "第 69 章　视频理解与视频生成"
+  ],
+  "link": "https://arxiv.org/abs/2102.05095"
+ },
+ {
+  "year": 2021,
+  "authors": "Liu et al.",
+  "title": "Video Swin Transformer",
+  "venue": "CVPR 2022",
+  "chapters": [
+   69
+  ],
+  "chapters_titles": [
+   "第 69 章　视频理解与视频生成"
+  ],
+  "link": "https://arxiv.org/abs/2106.13230"
+ },
+ {
+  "year": 2022,
+  "authors": "Hong et al.",
+  "title": "CogVideo: Large-scale Pretraining for Text-to-Video Generation via Transformers",
+  "venue": "ICLR 2023",
+  "chapters": [
+   69
+  ],
+  "chapters_titles": [
+   "第 69 章　视频理解与视频生成"
+  ],
+  "link": "https://arxiv.org/abs/2205.15868"
+ },
+ {
+  "year": 2022,
+  "authors": "Ho et al.",
+  "title": "Imagen Video: High Definition Video Generation with Diffusion Models",
+  "venue": "arXiv preprint",
+  "chapters": [
+   69
+  ],
+  "chapters_titles": [
+   "第 69 章　视频理解与视频生成"
+  ],
+  "link": "https://arxiv.org/abs/2210.02303"
+ },
+ {
+  "year": 2022,
+  "authors": "Singer et al.",
+  "title": "Make-A-Video: Text-to-Video Generation without Text-Video Data",
+  "venue": "ICLR 2023",
+  "chapters": [
+   69
+  ],
+  "chapters_titles": [
+   "第 69 章　视频理解与视频生成"
+  ],
+  "link": "https://arxiv.org/abs/2209.14792"
+ },
+ {
+  "year": 2022,
+  "authors": "Ho et al.",
+  "title": "Video Diffusion Models",
+  "venue": "NeurIPS 2022",
+  "chapters": [
+   69
+  ],
+  "chapters_titles": [
+   "第 69 章　视频理解与视频生成"
+  ],
+  "link": "https://arxiv.org/abs/2204.03458"
+ },
+ {
+  "year": 2023,
+  "authors": "Blattmann et al.",
+  "title": "Stable Video Diffusion: Scaling Latent Video Diffusion Models to Large Datasets",
+  "venue": "arXiv preprint",
+  "chapters": [
+   69
+  ],
+  "chapters_titles": [
+   "第 69 章　视频理解与视频生成"
+  ],
+  "link": "https://arxiv.org/abs/2311.10705"
+ },
+ {
+  "year": 2023,
+  "authors": "Lin et al.",
+  "title": "Video-LLaVA: Learning United Visual Representation by Alignment Before Projection",
+  "venue": "EMNLP 2024",
+  "chapters": [
+   69,
+   72
+  ],
+  "chapters_titles": [
+   "第 69 章　视频理解与视频生成",
+   "第 72 章　多模态融合、生成与交互"
+  ],
+  "link": "https://arxiv.org/abs/2311.10122"
+ },
+ {
+  "year": 2015,
+  "authors": "Amodei et al.",
+  "title": "Deep Speech 2: End-to-End Speech Recognition in English and Mandarin",
+  "venue": "ICML 2016",
+  "chapters": [
+   70
+  ],
+  "chapters_titles": [
+   "第 70 章　语音识别、音频表示与合成"
+  ],
+  "link": "https://arxiv.org/abs/1512.02595"
+ },
+ {
+  "year": 2015,
+  "authors": "Chan et al.",
+  "title": "Listen, Attend and Spell",
+  "venue": "ICASSP 2016",
+  "chapters": [
+   70
+  ],
+  "chapters_titles": [
+   "第 70 章　语音识别、音频表示与合成"
+  ],
+  "link": "https://arxiv.org/abs/1508.01211"
+ },
+ {
+  "year": 2017,
+  "authors": "Shen et al.",
+  "title": "Natural TTS Synthesis by Conditioning WaveNet on Mel Spectrogram Predictions",
+  "venue": "ICASSP 2018",
+  "chapters": [
+   70
+  ],
+  "chapters_titles": [
+   "第 70 章　语音识别、音频表示与合成"
+  ],
+  "link": "https://arxiv.org/abs/1712.05884"
+ },
+ {
+  "year": 2018,
+  "authors": "Prenger, Valle & Catanzaro",
+  "title": "WaveGlow: A Flow-based Generative Network for Speech Synthesis",
+  "venue": "ICASSP 2019",
+  "chapters": [
+   70
+  ],
+  "chapters_titles": [
+   "第 70 章　语音识别、音频表示与合成"
+  ],
+  "link": "https://arxiv.org/abs/1811.00002"
+ },
+ {
+  "year": 2018,
+  "authors": "Schneider et al.",
+  "title": "wav2vec: Unsupervised Pre-training for Speech Recognition",
+  "venue": "Interspeech 2019",
+  "chapters": [
+   70
+  ],
+  "chapters_titles": [
+   "第 70 章　语音识别、音频表示与合成"
+  ],
+  "link": "https://arxiv.org/abs/1803.09017"
+ },
+ {
+  "year": 2020,
+  "authors": "Gulati et al.",
+  "title": "Conformer: Convolution-augmented Transformer for Speech Recognition",
+  "venue": "Interspeech 2020",
+  "chapters": [
+   70
+  ],
+  "chapters_titles": [
+   "第 70 章　语音识别、音频表示与合成"
+  ],
+  "link": "https://arxiv.org/abs/2005.08100"
+ },
+ {
+  "year": 2021,
+  "authors": "Gong, Chung & Glass",
+  "title": "AST: Audio Spectrogram Transformer",
+  "venue": "Interspeech 2021",
+  "chapters": [
+   70
+  ],
+  "chapters_titles": [
+   "第 70 章　语音识别、音频表示与合成"
+  ],
+  "link": "https://arxiv.org/abs/2104.01778"
+ },
+ {
+  "year": 2021,
+  "authors": "Kim, Kong & Son",
+  "title": "Conditional Variational Autoencoder with Adversarial Learning for End-to-End Text-to-Speech",
+  "venue": "ICML 2021",
+  "chapters": [
+   70
+  ],
+  "chapters_titles": [
+   "第 70 章　语音识别、音频表示与合成"
+  ],
+  "link": "https://arxiv.org/abs/2106.06103"
+ },
+ {
+  "year": 2022,
+  "authors": "Radford et al.",
+  "title": "Robust Speech Recognition via Large-Scale Weak Supervision",
+  "venue": "ICML 2023",
+  "chapters": [
+   70
+  ],
+  "chapters_titles": [
+   "第 70 章　语音识别、音频表示与合成"
+  ],
+  "link": "https://arxiv.org/abs/2212.04356"
+ },
+ {
+  "year": 2023,
+  "authors": "Lin et al.",
+  "title": "SpeechGPT: Empowering Large Language Models with Intrinsic Cross-Modal Conversational Abilities",
+  "venue": "EMNLP 2023 Findings",
+  "chapters": [
+   70,
+   72
+  ],
+  "chapters_titles": [
+   "第 70 章　语音识别、音频表示与合成",
+   "第 72 章　多模态融合、生成与交互"
+  ],
+  "link": "https://arxiv.org/abs/2305.11000"
+ },
+ {
+  "year": 2019,
+  "authors": "Tan & Bansal",
+  "title": "LXMERT: Learning Cross-Modality Encoder Representations from Transformers",
+  "venue": "EMNLP 2019",
+  "chapters": [
+   71
+  ],
+  "chapters_titles": [
+   "第 71 章　视觉语言模型与跨模态对齐"
+  ],
+  "link": "https://arxiv.org/abs/1908.07490"
+ },
+ {
+  "year": 2019,
+  "authors": "Chen et al.",
+  "title": "UNITER: UNiversal Image-TExt Representation Learning",
+  "venue": "ECCV 2020",
+  "chapters": [
+   71
+  ],
+  "chapters_titles": [
+   "第 71 章　视觉语言模型与跨模态对齐"
+  ],
+  "link": "https://arxiv.org/abs/1906.06725"
+ },
+ {
+  "year": 2019,
+  "authors": "Lu et al.",
+  "title": "ViLBERT: Pretraining Task-Agnostic Visiolinguistic Representations for Vision-and-Language Tasks",
+  "venue": "NeurIPS 2019",
+  "chapters": [
+   71
+  ],
+  "chapters_titles": [
+   "第 71 章　视觉语言模型与跨模态对齐"
+  ],
+  "link": "https://arxiv.org/abs/1908.02265"
+ },
+ {
+  "year": 2021,
+  "authors": "Jia et al.",
+  "title": "Scaling Up Visual and Vision-Language Representation Learning With Noisy Text Supervision",
+  "venue": "ICML 2021",
+  "chapters": [
+   71
+  ],
+  "chapters_titles": [
+   "第 71 章　视觉语言模型与跨模态对齐"
+  ],
+  "link": "https://arxiv.org/abs/2102.05918"
+ },
+ {
+  "year": 2022,
+  "authors": "Li et al.",
+  "title": "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation",
+  "venue": "ICML 2022",
+  "chapters": [
+   71
+  ],
+  "chapters_titles": [
+   "第 71 章　视觉语言模型与跨模态对齐"
+  ],
+  "link": "https://arxiv.org/abs/2201.12086"
+ },
+ {
+  "year": 2022,
+  "authors": "Cherti et al.",
+  "title": "Reproducible scaling laws for contrastive language-image learning",
+  "venue": "CVPR 2023",
+  "chapters": [
+   71
+  ],
+  "chapters_titles": [
+   "第 71 章　视觉语言模型与跨模态对齐"
+  ],
+  "link": "https://arxiv.org/abs/2212.07143"
+ },
+ {
+  "year": 2023,
+  "authors": "Li et al.",
+  "title": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+  "venue": "ICML 2023",
+  "chapters": [
+   71
+  ],
+  "chapters_titles": [
+   "第 71 章　视觉语言模型与跨模态对齐"
+  ],
+  "link": "https://arxiv.org/abs/2301.12597"
+ },
+ {
+  "year": 2023,
+  "authors": "Driess et al.",
+  "title": "PaLM-E: An Embodied Multimodal Language Model",
+  "venue": "ICML 2023",
+  "chapters": [
+   71,
+   79
+  ],
+  "chapters_titles": [
+   "第 71 章　视觉语言模型与跨模态对齐",
+   "第 79 章　具身智能与视觉语言动作模型"
+  ],
+  "link": "https://arxiv.org/abs/2303.03378"
+ },
+ {
+  "year": 2023,
+  "authors": "Bai et al.",
+  "title": "Qwen-VL: A Versatile Vision-Language Model for Understanding, Localization, Text Reading, and Beyond",
+  "venue": "arXiv preprint",
+  "chapters": [
+   71
+  ],
+  "chapters_titles": [
+   "第 71 章　视觉语言模型与跨模态对齐"
+  ],
+  "link": "https://arxiv.org/abs/2308.12966"
+ },
+ {
+  "year": 2023,
+  "authors": "Zhai et al.",
+  "title": "Sigmoid Loss for Language Image Pre-Training",
+  "venue": "ICCV 2023",
+  "chapters": [
+   71
+  ],
+  "chapters_titles": [
+   "第 71 章　视觉语言模型与跨模态对齐"
+  ],
+  "link": "https://arxiv.org/abs/2303.15343"
+ },
+ {
+  "year": 2023,
+  "authors": "Liu et al.",
+  "title": "Visual Instruction Tuning",
+  "venue": "NeurIPS 2023",
+  "chapters": [
+   71
+  ],
+  "chapters_titles": [
+   "第 71 章　视觉语言模型与跨模态对齐"
+  ],
+  "link": "https://arxiv.org/abs/2304.08485"
+ },
+ {
+  "year": 2022,
+  "authors": "Lu et al.",
+  "title": "Unified-IO: A Unified Model for Vision, Language, and Multi-Modal Tasks",
+  "venue": "ICLR 2023",
+  "chapters": [
+   72
+  ],
+  "chapters_titles": [
+   "第 72 章　多模态融合、生成与交互"
+  ],
+  "link": "https://arxiv.org/abs/2206.08916"
+ },
+ {
+  "year": 2023,
+  "authors": "Dai et al.",
+  "title": "Emu: Enhancing Image Generation Models Using Photogenic Needles in a Haystack",
+  "venue": "arXiv preprint",
+  "chapters": [
+   72
+  ],
+  "chapters_titles": [
+   "第 72 章　多模态融合、生成与交互"
+  ],
+  "link": "https://arxiv.org/abs/2307.05222"
+ },
+ {
+  "year": 2023,
+  "authors": "Girdhar et al.",
+  "title": "ImageBind: One Embedding Space To Bind Them All",
+  "venue": "CVPR 2023",
+  "chapters": [
+   72
+  ],
+  "chapters_titles": [
+   "第 72 章　多模态融合、生成与交互"
+  ],
+  "link": "https://arxiv.org/abs/2305.05665"
+ },
+ {
+  "year": 2023,
+  "authors": "Wu et al.",
+  "title": "NExT-GPT: Any-to-Any Multimodal LLM",
+  "venue": "ICML 2024",
+  "chapters": [
+   72
+  ],
+  "chapters_titles": [
+   "第 72 章　多模态融合、生成与交互"
+  ],
+  "link": "https://arxiv.org/abs/2309.05519"
+ },
+ {
+  "year": 2024,
+  "authors": "Zhan et al.",
+  "title": "AnyGPT: Unified Multimodal LLM with Discrete Sequence Modeling",
+  "venue": "ACL 2024",
+  "chapters": [
+   72
+  ],
+  "chapters_titles": [
+   "第 72 章　多模态融合、生成与交互"
+  ],
+  "link": "https://arxiv.org/abs/2402.12226"
+ },
+ {
+  "year": 2013,
+  "authors": "Simonyan, Vedaldi & Zisserman",
+  "title": "Deep Inside Convolutional Networks: Visualising Image Classification Models and Saliency Maps",
+  "venue": "ICLR 2014 Workshop",
+  "chapters": [
+   73
+  ],
+  "chapters_titles": [
+   "第 73 章　可解释性、特征归因与机制分析"
+  ],
+  "link": "https://arxiv.org/abs/1312.6034"
+ },
+ {
+  "year": 2016,
+  "authors": "Selvaraju et al.",
+  "title": "Grad-CAM: Visual Explanations from Deep Networks via Gradient-based Localization",
+  "venue": "ICCV 2017",
+  "chapters": [
+   73
+  ],
+  "chapters_titles": [
+   "第 73 章　可解释性、特征归因与机制分析"
+  ],
+  "link": "https://arxiv.org/abs/1610.02391"
+ },
+ {
+  "year": 2016,
+  "authors": "Ribeiro et al.",
+  "title": "Why Should I Trust You?: Explaining the Predictions of Any Classifier",
+  "venue": "KDD 2016",
+  "chapters": [
+   73
+  ],
+  "chapters_titles": [
+   "第 73 章　可解释性、特征归因与机制分析"
+  ],
+  "link": "https://arxiv.org/abs/1602.04938"
+ },
+ {
+  "year": 2017,
+  "authors": "Lundberg & Lee",
+  "title": "A Unified Approach to Interpreting Model Predictions",
+  "venue": "NeurIPS 2017",
+  "chapters": [
+   73
+  ],
+  "chapters_titles": [
+   "第 73 章　可解释性、特征归因与机制分析"
+  ],
+  "link": "https://arxiv.org/abs/1705.07874"
+ },
+ {
+  "year": 2017,
+  "authors": "Sundararajan, Taly & Yan",
+  "title": "Axiomatic Attribution for Deep Networks",
+  "venue": "ICML 2017",
+  "chapters": [
+   73
+  ],
+  "chapters_titles": [
+   "第 73 章　可解释性、特征归因与机制分析"
+  ],
+  "link": "https://arxiv.org/abs/1703.01365"
+ },
+ {
+  "year": 2017,
+  "authors": "Wachter, Mittelstadt & Russell",
+  "title": "Counterfactual Explanations without Opening the Black Box: Automated Decisions and the GDPR",
+  "venue": "Harvard Journal of Law & Technology 31(2), 2018",
+  "chapters": [
+   73,
+   74
+  ],
+  "chapters_titles": [
+   "第 73 章　可解释性、特征归因与机制分析",
+   "第 74 章　因果推断与因果表示学习"
+  ],
+  "link": "https://arxiv.org/abs/1711.00399"
+ },
+ {
+  "year": 2017,
+  "authors": "Kim et al.",
+  "title": "Interpretability Beyond Feature Attribution: Quantitative Testing with Concept Activation Vectors (TCAV)",
+  "venue": "ICML 2018",
+  "chapters": [
+   73
+  ],
+  "chapters_titles": [
+   "第 73 章　可解释性、特征归因与机制分析"
+  ],
+  "link": "https://arxiv.org/abs/1711.11279"
+ },
+ {
+  "year": 2017,
+  "authors": "Smilkov et al.",
+  "title": "SmoothGrad: removing noise by adding noise",
+  "venue": "arXiv preprint",
+  "chapters": [
+   73
+  ],
+  "chapters_titles": [
+   "第 73 章　可解释性、特征归因与机制分析"
+  ],
+  "link": "https://arxiv.org/abs/1706.03825"
+ },
+ {
+  "year": 2019,
+  "authors": "Jain & Wallace",
+  "title": "Attention is not Explanation",
+  "venue": "NAACL 2019",
+  "chapters": [
+   73
+  ],
+  "chapters_titles": [
+   "第 73 章　可解释性、特征归因与机制分析"
+  ],
+  "link": "https://arxiv.org/abs/1902.10186"
+ },
+ {
+  "year": 2019,
+  "authors": "Tenney, Das & Pavlick",
+  "title": "BERT Rediscovers the Classical NLP Pipeline",
+  "venue": "ACL 2019",
+  "chapters": [
+   73
+  ],
+  "chapters_titles": [
+   "第 73 章　可解释性、特征归因与机制分析"
+  ],
+  "link": "https://arxiv.org/abs/1905.05950"
+ },
+ {
+  "year": 2020,
+  "authors": "Koh et al.",
+  "title": "Concept Bottleneck Models",
+  "venue": "ICML 2020",
+  "chapters": [
+   73
+  ],
+  "chapters_titles": [
+   "第 73 章　可解释性、特征归因与机制分析"
+  ],
+  "link": "https://arxiv.org/abs/2007.04612"
+ },
+ {
+  "year": 2022,
+  "authors": "Olsson et al.",
+  "title": "In-context Learning and Induction Heads",
+  "venue": "Transformer Circuits Thread",
+  "chapters": [
+   73
+  ],
+  "chapters_titles": [
+   "第 73 章　可解释性、特征归因与机制分析"
+  ],
+  "link": "https://arxiv.org/abs/2209.11895"
+ },
+ {
+  "year": 2022,
+  "authors": "Meng et al.",
+  "title": "Locating and Editing Factual Associations in GPT",
+  "venue": "NeurIPS 2022",
+  "chapters": [
+   73
+  ],
+  "chapters_titles": [
+   "第 73 章　可解释性、特征归因与机制分析"
+  ],
+  "link": "https://arxiv.org/abs/2202.05262"
+ },
+ {
+  "year": 2022,
+  "authors": "Elhage et al.",
+  "title": "Toy Models of Superposition",
+  "venue": "Transformer Circuits Thread",
+  "chapters": [
+   73
+  ],
+  "chapters_titles": [
+   "第 73 章　可解释性、特征归因与机制分析"
+  ],
+  "link": "https://arxiv.org/abs/2209.10652"
+ },
+ {
+  "year": 2023,
+  "authors": "Cunningham et al.",
+  "title": "Sparse Autoencoders Find Highly Interpretable Features in Language Models",
+  "venue": "ICLR 2024",
+  "chapters": [
+   73
+  ],
+  "chapters_titles": [
+   "第 73 章　可解释性、特征归因与机制分析"
+  ],
+  "link": "https://arxiv.org/abs/2309.08600"
+ },
+ {
+  "year": 2009,
+  "authors": "Pearl",
+  "title": "Causal inference in statistics: An overview",
+  "venue": "Statistics Surveys 3, 96–146",
+  "chapters": [
+   74
+  ],
+  "chapters_titles": [
+   "第 74 章　因果推断与因果表示学习"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2015,
+  "authors": "Peters, Bühlmann & Meinshausen",
+  "title": "Causal Inference by Using Invariant Prediction: Identification and Confidence Intervals",
+  "venue": "JRSS-B 2016",
+  "chapters": [
+   74
+  ],
+  "chapters_titles": [
+   "第 74 章　因果推断与因果表示学习"
+  ],
+  "link": "https://arxiv.org/abs/1502.05082"
+ },
+ {
+  "year": 2016,
+  "authors": "Chernozhukov et al.",
+  "title": "Double/Debiased Machine Learning for Treatment and Structural Parameters",
+  "venue": "The Econometrics Journal 21(1), 2018",
+  "chapters": [
+   74
+  ],
+  "chapters_titles": [
+   "第 74 章　因果推断与因果表示学习"
+  ],
+  "link": "https://arxiv.org/abs/1608.00060"
+ },
+ {
+  "year": 2017,
+  "authors": "Louizos et al.",
+  "title": "Causal Effect Inference with Deep Latent-Variable Models",
+  "venue": "NeurIPS 2017",
+  "chapters": [
+   74
+  ],
+  "chapters_titles": [
+   "第 74 章　因果推断与因果表示学习"
+  ],
+  "link": "https://arxiv.org/abs/1705.08821"
+ },
+ {
+  "year": 2017,
+  "authors": "Kusner et al.",
+  "title": "Counterfactual Fairness",
+  "venue": "NeurIPS 2017",
+  "chapters": [
+   74,
+   86
+  ],
+  "chapters_titles": [
+   "第 74 章　因果推断与因果表示学习",
+   "第 86 章　隐私、联邦学习与群体公平"
+  ],
+  "link": "https://arxiv.org/abs/1703.06856"
+ },
+ {
+  "year": 2017,
+  "authors": "Künzel et al.",
+  "title": "Metalearners for Estimating Heterogeneous Treatment Effects using Machine Learning",
+  "venue": "PNAS 2019",
+  "chapters": [
+   74
+  ],
+  "chapters_titles": [
+   "第 74 章　因果推断与因果表示学习"
+  ],
+  "link": "https://arxiv.org/abs/1706.03461"
+ },
+ {
+  "year": 2019,
+  "authors": "Athey, Tibshirani & Wager",
+  "title": "Generalized Random Forests",
+  "venue": "Annals of Statistics 47(2), 2019",
+  "chapters": [
+   74
+  ],
+  "chapters_titles": [
+   "第 74 章　因果推断与因果表示学习"
+  ],
+  "link": "https://arxiv.org/abs/1610.01271"
+ },
+ {
+  "year": 2020,
+  "authors": "Yang et al.",
+  "title": "CausalVAE: Disentangled Representation Learning via Neural Structural Causal Models",
+  "venue": "CVPR 2021",
+  "chapters": [
+   74
+  ],
+  "chapters_titles": [
+   "第 74 章　因果推断与因果表示学习"
+  ],
+  "link": "https://arxiv.org/abs/2004.08697"
+ },
+ {
+  "year": 2020,
+  "authors": "Schölkopf et al.",
+  "title": "Towards Causal Representation Learning",
+  "venue": "Proceedings of the IEEE 109(5), 2021",
+  "chapters": [
+   74
+  ],
+  "chapters_titles": [
+   "第 74 章　因果推断与因果表示学习"
+  ],
+  "link": "https://arxiv.org/abs/2102.11107"
+ },
+ {
+  "year": 2013,
+  "authors": "Szegedy et al.",
+  "title": "Intriguing properties of neural networks",
+  "venue": "ICLR 2014",
+  "chapters": [
+   75
+  ],
+  "chapters_titles": [
+   "第 75 章　对抗鲁棒性与模型失效分析"
+  ],
+  "link": "https://arxiv.org/abs/1312.6199"
+ },
+ {
+  "year": 2014,
+  "authors": "Goodfellow, Shlens & Szegedy",
+  "title": "Explaining and Harnessing Adversarial Examples",
+  "venue": "ICLR 2015",
+  "chapters": [
+   75
+  ],
+  "chapters_titles": [
+   "第 75 章　对抗鲁棒性与模型失效分析"
+  ],
+  "link": "https://arxiv.org/abs/1412.6572"
+ },
+ {
+  "year": 2015,
+  "authors": "Papernot et al.",
+  "title": "The Limitations of Deep Learning in Adversarial Settings",
+  "venue": "IEEE EuroS&P 2016",
+  "chapters": [
+   75
+  ],
+  "chapters_titles": [
+   "第 75 章　对抗鲁棒性与模型失效分析"
+  ],
+  "link": "https://arxiv.org/abs/1511.07528"
+ },
+ {
+  "year": 2016,
+  "authors": "Hendrycks & Gimpel",
+  "title": "A Baseline for Detecting Misclassified and Out-of-Distribution Examples in Neural Networks",
+  "venue": "ICLR 2017",
+  "chapters": [
+   75
+  ],
+  "chapters_titles": [
+   "第 75 章　对抗鲁棒性与模型失效分析"
+  ],
+  "link": "https://arxiv.org/abs/1610.02136"
+ },
+ {
+  "year": 2016,
+  "authors": "Carlini & Wagner",
+  "title": "Towards Evaluating the Robustness of Neural Networks",
+  "venue": "IEEE S&P 2017",
+  "chapters": [
+   75
+  ],
+  "chapters_titles": [
+   "第 75 章　对抗鲁棒性与模型失效分析"
+  ],
+  "link": "https://arxiv.org/abs/1608.04644"
+ },
+ {
+  "year": 2017,
+  "authors": "Brown et al.",
+  "title": "Adversarial Patch",
+  "venue": "arXiv preprint",
+  "chapters": [
+   75
+  ],
+  "chapters_titles": [
+   "第 75 章　对抗鲁棒性与模型失效分析"
+  ],
+  "link": "https://arxiv.org/abs/1712.09665"
+ },
+ {
+  "year": 2017,
+  "authors": "Madry et al.",
+  "title": "Towards Deep Learning Models Resistant to Adversarial Attacks",
+  "venue": "ICLR 2018",
+  "chapters": [
+   75
+  ],
+  "chapters_titles": [
+   "第 75 章　对抗鲁棒性与模型失效分析"
+  ],
+  "link": "https://arxiv.org/abs/1706.06083"
+ },
+ {
+  "year": 2019,
+  "authors": "Cohen, Rosenfeld & Kolter",
+  "title": "Certified Adversarial Robustness via Randomized Smoothing",
+  "venue": "ICML 2019",
+  "chapters": [
+   75
+  ],
+  "chapters_titles": [
+   "第 75 章　对抗鲁棒性与模型失效分析"
+  ],
+  "link": "https://arxiv.org/abs/1902.02918"
+ },
+ {
+  "year": 2019,
+  "authors": "Sagawa et al.",
+  "title": "Distributionally Robust Neural Networks for Group Shifts: On the Importance of Regularization for Worst-Case Generalization",
+  "venue": "ICLR 2020",
+  "chapters": [
+   75
+  ],
+  "chapters_titles": [
+   "第 75 章　对抗鲁棒性与模型失效分析"
+  ],
+  "link": "https://arxiv.org/abs/1911.08731"
+ },
+ {
+  "year": 2020,
+  "authors": "Croce et al.",
+  "title": "RobustBench: a standardized adversarial robustness benchmark",
+  "venue": "NeurIPS 2021 Datasets",
+  "chapters": [
+   75
+  ],
+  "chapters_titles": [
+   "第 75 章　对抗鲁棒性与模型失效分析"
+  ],
+  "link": "https://arxiv.org/abs/2010.09670"
+ },
+ {
+  "year": 2018,
+  "authors": "Ha & Schmidhuber",
+  "title": "World Models",
+  "venue": "NeurIPS 2018",
+  "chapters": [
+   76
+  ],
+  "chapters_titles": [
+   "第 76 章　世界模型（一）从观测学习潜在动力学"
+  ],
+  "link": "https://arxiv.org/abs/1803.10122"
+ },
+ {
+  "year": 2019,
+  "authors": "Hafner et al.",
+  "title": "Dream to Control: Learning Behaviors by Latent Imagination",
+  "venue": "ICLR 2020",
+  "chapters": [
+   76,
+   77
+  ],
+  "chapters_titles": [
+   "第 76 章　世界模型（一）从观测学习潜在动力学",
+   "第 77 章　世界模型（二）想象、搜索与长程决策"
+  ],
+  "link": "https://arxiv.org/abs/1912.01603"
+ },
+ {
+  "year": 2019,
+  "authors": "Hafner et al.",
+  "title": "Learning Latent Dynamics for Planning from Pixels",
+  "venue": "ICML 2019",
+  "chapters": [
+   76,
+   77
+  ],
+  "chapters_titles": [
+   "第 76 章　世界模型（一）从观测学习潜在动力学",
+   "第 77 章　世界模型（二）想象、搜索与长程决策"
+  ],
+  "link": "https://arxiv.org/abs/1811.04551"
+ },
+ {
+  "year": 2020,
+  "authors": "Hafner et al.",
+  "title": "Mastering Atari with Discrete World Models",
+  "venue": "ICLR 2021",
+  "chapters": [
+   76,
+   77
+  ],
+  "chapters_titles": [
+   "第 76 章　世界模型（一）从观测学习潜在动力学",
+   "第 77 章　世界模型（二）想象、搜索与长程决策"
+  ],
+  "link": "https://arxiv.org/abs/2010.02193"
+ },
+ {
+  "year": 2023,
+  "authors": "LeCun",
+  "title": "A Path Towards Autonomous Machine Intelligence",
+  "venue": "OpenReview",
+  "chapters": [
+   76,
+   79
+  ],
+  "chapters_titles": [
+   "第 76 章　世界模型（一）从观测学习潜在动力学",
+   "第 79 章　具身智能与视觉语言动作模型"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2023,
+  "authors": "Hafner et al.",
+  "title": "Mastering Diverse Domains through World Models",
+  "venue": "arXiv preprint",
+  "chapters": [
+   76,
+   77
+  ],
+  "chapters_titles": [
+   "第 76 章　世界模型（一）从观测学习潜在动力学",
+   "第 77 章　世界模型（二）想象、搜索与长程决策"
+  ],
+  "link": "https://arxiv.org/abs/2301.04104"
+ },
+ {
+  "year": 2019,
+  "authors": "Schrittwieser et al.",
+  "title": "Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model",
+  "venue": "Nature 588, 604–609",
+  "chapters": [
+   77,
+   80
+  ],
+  "chapters_titles": [
+   "第 77 章　世界模型（二）想象、搜索与长程决策",
+   "第 80 章　从 AlphaGo 到隐藏信息博弈"
+  ],
+  "link": "https://arxiv.org/abs/1911.08265"
+ },
+ {
+  "year": 2022,
+  "authors": "Micheli, Alonso & Fleuret",
+  "title": "Transformers are Sample-Efficient World Models",
+  "venue": "ICLR 2023",
+  "chapters": [
+   77,
+   78
+  ],
+  "chapters_titles": [
+   "第 77 章　世界模型（二）想象、搜索与长程决策",
+   "第 78 章　世界模型（三）可交互视频与模拟环境"
+  ],
+  "link": "https://arxiv.org/abs/2209.00588"
+ },
+ {
+  "year": 2024,
+  "authors": "Valevski et al.",
+  "title": "Diffusion for World Modeling: Visual Details Matter in Atari",
+  "venue": "NeurIPS 2024",
+  "chapters": [
+   77,
+   78
+  ],
+  "chapters_titles": [
+   "第 77 章　世界模型（二）想象、搜索与长程决策",
+   "第 78 章　世界模型（三）可交互视频与模拟环境"
+  ],
+  "link": "https://arxiv.org/abs/2405.12399"
+ },
+ {
+  "year": 2023,
+  "authors": "Wu et al.",
+  "title": "UniSim: A Neural Closed-Loop Sensor Simulator",
+  "venue": "CVPR 2023",
+  "chapters": [
+   78
+  ],
+  "chapters_titles": [
+   "第 78 章　世界模型（三）可交互视频与模拟环境"
+  ],
+  "link": "https://arxiv.org/abs/2308.01898"
+ },
+ {
+  "year": 2024,
+  "authors": "Bruce et al.",
+  "title": "Genie: Generative Interactive Environments",
+  "venue": "ICML 2024",
+  "chapters": [
+   78
+  ],
+  "chapters_titles": [
+   "第 78 章　世界模型（三）可交互视频与模拟环境"
+  ],
+  "link": "https://arxiv.org/abs/2402.15391"
+ },
+ {
+  "year": 2019,
+  "authors": "Savva et al.",
+  "title": "Habitat: A Platform for Embodied AI Research",
+  "venue": "ICCV 2019",
+  "chapters": [
+   79
+  ],
+  "chapters_titles": [
+   "第 79 章　具身智能与视觉语言动作模型"
+  ],
+  "link": "https://arxiv.org/abs/1904.01201"
+ },
+ {
+  "year": 2021,
+  "authors": "Shridhar, Manuelli & Fox",
+  "title": "CLIPort: What and Where Pathways for Robotic Manipulation",
+  "venue": "CoRL 2021",
+  "chapters": [
+   79
+  ],
+  "chapters_titles": [
+   "第 79 章　具身智能与视觉语言动作模型"
+  ],
+  "link": "https://arxiv.org/abs/2109.12098"
+ },
+ {
+  "year": 2022,
+  "authors": "Brohan et al.",
+  "title": "RT-1: Robotics Transformer for Real-World Control at Scale",
+  "venue": "RSS 2023",
+  "chapters": [
+   79
+  ],
+  "chapters_titles": [
+   "第 79 章　具身智能与视觉语言动作模型"
+  ],
+  "link": "https://arxiv.org/abs/2212.06817"
+ },
+ {
+  "year": 2023,
+  "authors": "Chi et al.",
+  "title": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
+  "venue": "RSS 2023",
+  "chapters": [
+   79
+  ],
+  "chapters_titles": [
+   "第 79 章　具身智能与视觉语言动作模型"
+  ],
+  "link": "https://arxiv.org/abs/2303.04137"
+ },
+ {
+  "year": 2023,
+  "authors": "Zhao et al.",
+  "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+  "venue": "RSS 2023",
+  "chapters": [
+   79
+  ],
+  "chapters_titles": [
+   "第 79 章　具身智能与视觉语言动作模型"
+  ],
+  "link": "https://arxiv.org/abs/2304.13705"
+ },
+ {
+  "year": 2023,
+  "authors": "Brohan et al.",
+  "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+  "venue": "CoRL 2023",
+  "chapters": [
+   79
+  ],
+  "chapters_titles": [
+   "第 79 章　具身智能与视觉语言动作模型"
+  ],
+  "link": "https://arxiv.org/abs/2307.15818"
+ },
+ {
+  "year": 2024,
+  "authors": "Ghosh et al.",
+  "title": "Octo: An Open-Source Generalist Robot Policy",
+  "venue": "RSS 2024",
+  "chapters": [
+   79
+  ],
+  "chapters_titles": [
+   "第 79 章　具身智能与视觉语言动作模型"
+  ],
+  "link": "https://arxiv.org/abs/2405.12213"
+ },
+ {
+  "year": 2024,
+  "authors": "Kim et al.",
+  "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+  "venue": "CoRL 2024",
+  "chapters": [
+   79
+  ],
+  "chapters_titles": [
+   "第 79 章　具身智能与视觉语言动作模型"
+  ],
+  "link": "https://arxiv.org/abs/2406.09246"
+ },
+ {
+  "year": 2017,
+  "authors": "Moravčík et al.",
+  "title": "DeepStack: Expert-Level Artificial Intelligence in Heads-Up No-Limit Poker",
+  "venue": "Science 356, 508–513",
+  "chapters": [
+   80
+  ],
+  "chapters_titles": [
+   "第 80 章　从 AlphaGo 到隐藏信息博弈"
+  ],
+  "link": "https://arxiv.org/abs/1701.01724"
+ },
+ {
+  "year": 2018,
+  "authors": "Silver et al.",
+  "title": "A general reinforcement learning algorithm that masters chess, shogi, and Go through self-play",
+  "venue": "Science 362, 1140–1144",
+  "chapters": [
+   80
+  ],
+  "chapters_titles": [
+   "第 80 章　从 AlphaGo 到隐藏信息博弈"
+  ],
+  "link": "https://doi.org/10.1126/science.aar6404"
+ },
+ {
+  "year": 2019,
+  "authors": "Brown & Sandholm",
+  "title": "Superhuman AI for multiplayer poker",
+  "venue": "Science 365, 885–890",
+  "chapters": [
+   80
+  ],
+  "chapters_titles": [
+   "第 80 章　从 AlphaGo 到隐藏信息博弈"
+  ],
+  "link": "https://doi.org/10.1126/science.aay2400"
+ },
+ {
+  "year": 2017,
+  "authors": "Raissi, Perdikaris & Karniadakis",
+  "title": "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations",
+  "venue": "Journal of Computational Physics 378, 686–707",
+  "chapters": [
+   81
+  ],
+  "chapters_titles": [
+   "第 81 章　科学机器学习与神经算子"
+  ],
+  "link": "https://arxiv.org/abs/1711.10561"
+ },
+ {
+  "year": 2019,
+  "authors": "Lu et al.",
+  "title": "DeepONet: Learning nonlinear operators for identifying differential equations based on the universal approximation theorem of operators",
+  "venue": "Nature Machine Intelligence 2021",
+  "chapters": [
+   81
+  ],
+  "chapters_titles": [
+   "第 81 章　科学机器学习与神经算子"
+  ],
+  "link": "https://arxiv.org/abs/1910.03193"
+ },
+ {
+  "year": 2020,
+  "authors": "Li et al.",
+  "title": "Fourier Neural Operator for Parametric Partial Differential Equations",
+  "venue": "ICLR 2021",
+  "chapters": [
+   81
+  ],
+  "chapters_titles": [
+   "第 81 章　科学机器学习与神经算子"
+  ],
+  "link": "https://arxiv.org/abs/2010.08895"
+ },
+ {
+  "year": 2020,
+  "authors": "Li et al.",
+  "title": "Neural Operator: Graph Kernel Network for Partial Differential Equations",
+  "venue": "ICLR 2021 Workshop",
+  "chapters": [
+   81
+  ],
+  "chapters_titles": [
+   "第 81 章　科学机器学习与神经算子"
+  ],
+  "link": "https://arxiv.org/abs/2003.03485"
+ },
+ {
+  "year": 2022,
+  "authors": "Lam et al.",
+  "title": "GraphCast: Learning skillful medium-range global weather forecasting",
+  "venue": "Science 2023",
+  "chapters": [
+   81,
+   84
+  ],
+  "chapters_titles": [
+   "第 81 章　科学机器学习与神经算子",
+   "第 84 章　全球天气预报与地球系统建模"
+  ],
+  "link": "https://arxiv.org/abs/2212.07677"
+ },
+ {
+  "year": 2023,
+  "authors": "Bi et al.",
+  "title": "Accurate medium-range global weather forecasting with 3D neural networks",
+  "venue": "Nature 619, 533–538",
+  "chapters": [
+   81,
+   84
+  ],
+  "chapters_titles": [
+   "第 81 章　科学机器学习与神经算子",
+   "第 84 章　全球天气预报与地球系统建模"
+  ],
+  "link": "https://doi.org/10.1038/s41586-023-06185-3"
+ },
+ {
+  "year": 2023,
+  "authors": "Kochkov et al.",
+  "title": "Neural general circulation models for weather and climate",
+  "venue": "Nature 632, 1060–1066",
+  "chapters": [
+   81,
+   84
+  ],
+  "chapters_titles": [
+   "第 81 章　科学机器学习与神经算子",
+   "第 84 章　全球天气预报与地球系统建模"
+  ],
+  "link": "https://arxiv.org/abs/2311.07222"
+ },
+ {
+  "year": 2017,
+  "authors": "Xie & Grossman",
+  "title": "Crystal Graph Convolutional Neural Networks for an Accurate and Interpretable Prediction of Material Properties",
+  "venue": "Physical Review Letters 2018",
+  "chapters": [
+   82
+  ],
+  "chapters_titles": [
+   "第 82 章　分子与材料的几何表示学习"
+  ],
+  "link": "https://arxiv.org/abs/1710.10324"
+ },
+ {
+  "year": 2017,
+  "authors": "Schütt et al.",
+  "title": "SchNet: A continuous-filter convolutional neural network for modeling quantum interactions",
+  "venue": "NeurIPS 2017",
+  "chapters": [
+   82
+  ],
+  "chapters_titles": [
+   "第 82 章　分子与材料的几何表示学习"
+  ],
+  "link": "https://arxiv.org/abs/1706.08566"
+ },
+ {
+  "year": 2018,
+  "authors": "Chen et al.",
+  "title": "Graph Networks as a Universal Machine Learning Framework for Molecules and Crystals",
+  "venue": "Chemistry of Materials 2019",
+  "chapters": [
+   82
+  ],
+  "chapters_titles": [
+   "第 82 章　分子与材料的几何表示学习"
+  ],
+  "link": "https://arxiv.org/abs/1812.03904"
+ },
+ {
+  "year": 2020,
+  "authors": "Klicpera, Groß & Günnemann",
+  "title": "Directional Message Passing for Molecular Graphs",
+  "venue": "ICLR 2020",
+  "chapters": [
+   82
+  ],
+  "chapters_titles": [
+   "第 82 章　分子与材料的几何表示学习"
+  ],
+  "link": "https://arxiv.org/abs/2003.03123"
+ },
+ {
+  "year": 2021,
+  "authors": "Batzner et al.",
+  "title": "E(3)-equivariant graph neural networks for data-efficient and accurate interatomic potentials",
+  "venue": "Nature Communications 2022",
+  "chapters": [
+   82
+  ],
+  "chapters_titles": [
+   "第 82 章　分子与材料的几何表示学习"
+  ],
+  "link": "https://arxiv.org/abs/2101.03164"
+ },
+ {
+  "year": 2022,
+  "authors": "Liao & Smidt",
+  "title": "Equiformer: Equivariant Graph Attention Transformer for 3D Atomistic Graphs",
+  "venue": "ICLR 2023",
+  "chapters": [
+   82
+  ],
+  "chapters_titles": [
+   "第 82 章　分子与材料的几何表示学习"
+  ],
+  "link": "https://arxiv.org/abs/2206.01191"
+ },
+ {
+  "year": 2022,
+  "authors": "Batatia et al.",
+  "title": "MACE: Higher Order Equivariant Message Passing Neural Networks for Fast and Accurate Force Fields",
+  "venue": "NeurIPS 2022",
+  "chapters": [
+   82
+  ],
+  "chapters_titles": [
+   "第 82 章　分子与材料的几何表示学习"
+  ],
+  "link": "https://arxiv.org/abs/2206.07697"
+ },
+ {
+  "year": 2022,
+  "authors": "Dauparas et al.",
+  "title": "Robust deep learning-based protein sequence design using ProteinMPNN",
+  "venue": "Science 378, 49–56",
+  "chapters": [
+   82,
+   83
+  ],
+  "chapters_titles": [
+   "第 82 章　分子与材料的几何表示学习",
+   "第 83 章　AlphaFold 与蛋白质结构预测"
+  ],
+  "link": "https://doi.org/10.1126/science.add2187"
+ },
+ {
+  "year": 2020,
+  "authors": "Senior et al.",
+  "title": "Improved protein structure prediction using potentials from deep learning",
+  "venue": "Nature 577, 706–710",
+  "chapters": [
+   83
+  ],
+  "chapters_titles": [
+   "第 83 章　AlphaFold 与蛋白质结构预测"
+  ],
+  "link": "https://doi.org/10.1038/s41586-019-1923-7"
+ },
+ {
+  "year": 2021,
+  "authors": "Baek et al.",
+  "title": "Accurate prediction of protein structures and interactions using a three-track neural network",
+  "venue": "Science 373, 871–876",
+  "chapters": [
+   83
+  ],
+  "chapters_titles": [
+   "第 83 章　AlphaFold 与蛋白质结构预测"
+  ],
+  "link": "https://doi.org/10.1126/science.abj8754"
+ },
+ {
+  "year": 2021,
+  "authors": "Mirdita et al.",
+  "title": "ColabFold: making protein folding accessible to all",
+  "venue": "Nature Methods 19, 679–682",
+  "chapters": [
+   83
+  ],
+  "chapters_titles": [
+   "第 83 章　AlphaFold 与蛋白质结构预测"
+  ],
+  "link": "https://arxiv.org/abs/2110.15214"
+ },
+ {
+  "year": 2021,
+  "authors": "Jumper et al.",
+  "title": "Highly accurate protein structure prediction with AlphaFold",
+  "venue": "Nature 596, 583–589",
+  "chapters": [
+   83
+  ],
+  "chapters_titles": [
+   "第 83 章　AlphaFold 与蛋白质结构预测"
+  ],
+  "link": "https://doi.org/10.1038/s41586-021-03819-2"
+ },
+ {
+  "year": 2022,
+  "authors": "Ahdritz et al.",
+  "title": "OpenFold: Retraining AlphaFold2 yields new insights into its learning mechanisms and capacity for generalization",
+  "venue": "Nature Methods 2024",
+  "chapters": [
+   83
+  ],
+  "chapters_titles": [
+   "第 83 章　AlphaFold 与蛋白质结构预测"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2023,
+  "authors": "Watson et al.",
+  "title": "De novo design of protein structure and function with RFdiffusion",
+  "venue": "Nature 620, 1089–1100",
+  "chapters": [
+   83
+  ],
+  "chapters_titles": [
+   "第 83 章　AlphaFold 与蛋白质结构预测"
+  ],
+  "link": "https://doi.org/10.1038/s41586-023-06415-8"
+ },
+ {
+  "year": 2023,
+  "authors": "Lin et al.",
+  "title": "Evolutionary-scale prediction of atomic-level protein structure with a language model",
+  "venue": "Science 379, 1123–1130",
+  "chapters": [
+   83
+  ],
+  "chapters_titles": [
+   "第 83 章　AlphaFold 与蛋白质结构预测"
+  ],
+  "link": "https://doi.org/10.1126/science.ade2574"
+ },
+ {
+  "year": 2024,
+  "authors": "Abramson et al.",
+  "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+  "venue": "Nature 630, 493–500",
+  "chapters": [
+   83
+  ],
+  "chapters_titles": [
+   "第 83 章　AlphaFold 与蛋白质结构预测"
+  ],
+  "link": "https://doi.org/10.1038/s41586-024-07487-w"
+ },
+ {
+  "year": 2022,
+  "authors": "Pathak et al.",
+  "title": "FourCastNet: A Global Data-driven High-resolution Weather Model using Adaptive Fourier Neural Operators",
+  "venue": "arXiv preprint",
+  "chapters": [
+   84
+  ],
+  "chapters_titles": [
+   "第 84 章　全球天气预报与地球系统建模"
+  ],
+  "link": "https://arxiv.org/abs/2202.11214"
+ },
+ {
+  "year": 2023,
+  "authors": "Bodnar et al.",
+  "title": "A Foundation Model for the Earth System",
+  "venue": "Nature 2025",
+  "chapters": [
+   84
+  ],
+  "chapters_titles": [
+   "第 84 章　全球天气预报与地球系统建模"
+  ],
+  "link": "https://arxiv.org/abs/2405.13063"
+ },
+ {
+  "year": 2023,
+  "authors": "Chen et al.",
+  "title": "FengWu: Pushing the Skillful Global Medium-range Weather Forecast beyond 10 Days Lead",
+  "venue": "arXiv preprint",
+  "chapters": [
+   84
+  ],
+  "chapters_titles": [
+   "第 84 章　全球天气预报与地球系统建模"
+  ],
+  "link": "https://arxiv.org/abs/2304.02948"
+ },
+ {
+  "year": 2023,
+  "authors": "Rasp et al.",
+  "title": "WeatherBench 2: A benchmark for the next generation of data-driven global weather models",
+  "venue": "JAMES 2024",
+  "chapters": [
+   84
+  ],
+  "chapters_titles": [
+   "第 84 章　全球天气预报与地球系统建模"
+  ],
+  "link": "https://arxiv.org/abs/2308.15560"
+ },
+ {
+  "year": 2017,
+  "authors": "Jin et al.",
+  "title": "Deep Convolutional Neural Network for Inverse Problems in Imaging",
+  "venue": "IEEE Transactions on Image Processing 2017",
+  "chapters": [
+   85
+  ],
+  "chapters_titles": [
+   "第 85 章　成像逆问题与学习重建"
+  ],
+  "link": "https://arxiv.org/abs/1611.03673"
+ },
+ {
+  "year": 2017,
+  "authors": "Ulyanov, Vedaldi & Lempitsky",
+  "title": "Deep Image Prior",
+  "venue": "CVPR 2018",
+  "chapters": [
+   85
+  ],
+  "chapters_titles": [
+   "第 85 章　成像逆问题与学习重建"
+  ],
+  "link": "https://arxiv.org/abs/1711.10925"
+ },
+ {
+  "year": 2018,
+  "authors": "Adler & Öktem",
+  "title": "Learned Primal-Dual Reconstruction",
+  "venue": "IEEE Transactions on Medical Imaging 2018",
+  "chapters": [
+   85
+  ],
+  "chapters_titles": [
+   "第 85 章　成像逆问题与学习重建"
+  ],
+  "link": "https://arxiv.org/abs/1707.06474"
+ },
+ {
+  "year": 2018,
+  "authors": "Lehtinen et al.",
+  "title": "Noise2Noise: Learning Image Restoration without Clean Data",
+  "venue": "ICML 2018",
+  "chapters": [
+   85
+  ],
+  "chapters_titles": [
+   "第 85 章　成像逆问题与学习重建"
+  ],
+  "link": "https://arxiv.org/abs/1803.04189"
+ },
+ {
+  "year": 2018,
+  "authors": "Krull, Buchholz & Jug",
+  "title": "Noise2Void - Learning Denoising from Single Noisy Images",
+  "venue": "CVPR 2019",
+  "chapters": [
+   85
+  ],
+  "chapters_titles": [
+   "第 85 章　成像逆问题与学习重建"
+  ],
+  "link": "https://arxiv.org/abs/1811.10980"
+ },
+ {
+  "year": 2018,
+  "authors": "Zbontar et al.",
+  "title": "fastMRI: An Open Dataset and Benchmarks for Accelerated MRI",
+  "venue": "arXiv preprint",
+  "chapters": [
+   85
+  ],
+  "chapters_titles": [
+   "第 85 章　成像逆问题与学习重建"
+  ],
+  "link": "https://arxiv.org/abs/1811.08839"
+ },
+ {
+  "year": 2020,
+  "authors": "Zhong et al.",
+  "title": "CryoDRGN: Reconstruction of heterogeneous cryo-EM structures using neural networks",
+  "venue": "Nature Methods 2021",
+  "chapters": [
+   85
+  ],
+  "chapters_titles": [
+   "第 85 章　成像逆问题与学习重建"
+  ],
+  "link": "https://arxiv.org/abs/2003.13977"
+ },
+ {
+  "year": 2012,
+  "authors": "Dwork et al.",
+  "title": "Fairness Through Awareness",
+  "venue": "ITCS 2012",
+  "chapters": [
+   86
+  ],
+  "chapters_titles": [
+   "第 86 章　隐私、联邦学习与群体公平"
+  ],
+  "link": "https://arxiv.org/abs/1102.3917"
+ },
+ {
+  "year": 2016,
+  "authors": "Abadi et al.",
+  "title": "Deep Learning with Differential Privacy",
+  "venue": "ACM CCS 2016",
+  "chapters": [
+   86
+  ],
+  "chapters_titles": [
+   "第 86 章　隐私、联邦学习与群体公平"
+  ],
+  "link": "https://arxiv.org/abs/1607.00133"
+ },
+ {
+  "year": 2016,
+  "authors": "Hardt, Price & Srebro",
+  "title": "Equality of Opportunity in Supervised Learning",
+  "venue": "NeurIPS 2016",
+  "chapters": [
+   86
+  ],
+  "chapters_titles": [
+   "第 86 章　隐私、联邦学习与群体公平"
+  ],
+  "link": "https://arxiv.org/abs/1610.02413"
+ },
+ {
+  "year": 2016,
+  "authors": "Bolukbasi et al.",
+  "title": "Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings",
+  "venue": "NeurIPS 2016",
+  "chapters": [
+   86
+  ],
+  "chapters_titles": [
+   "第 86 章　隐私、联邦学习与群体公平"
+  ],
+  "link": "https://arxiv.org/abs/1607.06520"
+ },
+ {
+  "year": 2016,
+  "authors": "Shokri, Stronati, Song & Shmatikov",
+  "title": "Membership Inference Attacks Against Machine Learning Models",
+  "venue": "IEEE S&P 2017",
+  "chapters": [
+   86
+  ],
+  "chapters_titles": [
+   "第 86 章　隐私、联邦学习与群体公平"
+  ],
+  "link": "https://arxiv.org/abs/1610.05820"
+ },
+ {
+  "year": 2017,
+  "authors": "McMahan et al.",
+  "title": "Communication-Efficient Learning of Deep Networks from Decentralized Data",
+  "venue": "AISTATS 2017",
+  "chapters": [
+   86
+  ],
+  "chapters_titles": [
+   "第 86 章　隐私、联邦学习与群体公平"
+  ],
+  "link": "https://arxiv.org/abs/1602.05629"
+ },
+ {
+  "year": 2018,
+  "authors": "Mitchell et al.",
+  "title": "Model Cards for Model Reporting",
+  "venue": "FAT* 2019",
+  "chapters": [
+   86,
+   87
+  ],
+  "chapters_titles": [
+   "第 86 章　隐私、联邦学习与群体公平",
+   "第 87 章　从数据质量到上线后的模型维护"
+  ],
+  "link": "https://arxiv.org/abs/1810.03993"
+ },
+ {
+  "year": 2020,
+  "authors": "Carlini et al.",
+  "title": "Extracting Training Data from Large Language Models",
+  "venue": "USENIX Security 2021",
+  "chapters": [
+   86
+  ],
+  "chapters_titles": [
+   "第 86 章　隐私、联邦学习与群体公平"
+  ],
+  "link": "https://arxiv.org/abs/2012.07805"
+ },
+ {
+  "year": 2021,
+  "authors": "Bender et al.",
+  "title": "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?",
+  "venue": "FAccT 2021",
+  "chapters": [
+   86,
+   87
+  ],
+  "chapters_titles": [
+   "第 86 章　隐私、联邦学习与群体公平",
+   "第 87 章　从数据质量到上线后的模型维护"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2022,
+  "authors": "Carlini et al.",
+  "title": "Membership Inference Attacks From First Principles",
+  "venue": "IEEE S&P 2022",
+  "chapters": [
+   86
+  ],
+  "chapters_titles": [
+   "第 86 章　隐私、联邦学习与群体公平"
+  ],
+  "link": "https://arxiv.org/abs/2112.03570"
+ },
+ {
+  "year": 2010,
+  "authors": "Gama et al.",
+  "title": "A Survey on Concept Drift Adaptation",
+  "venue": "ACM Computing Surveys 2014",
+  "chapters": [
+   87
+  ],
+  "chapters_titles": [
+   "第 87 章　从数据质量到上线后的模型维护"
+  ],
+  "link": "https://arxiv.org/abs/1010.4784"
+ },
+ {
+  "year": 2015,
+  "authors": "Sculley et al.",
+  "title": "Hidden Technical Debt in Machine Learning Systems",
+  "venue": "NeurIPS 2015",
+  "chapters": [
+   87
+  ],
+  "chapters_titles": [
+   "第 87 章　从数据质量到上线后的模型维护"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2018,
+  "authors": "Rabanser, Günnemann & Lipton",
+  "title": "Failing Loudly: An Empirical Study of Methods for Detecting Dataset Shift",
+  "venue": "NeurIPS 2019",
+  "chapters": [
+   87
+  ],
+  "chapters_titles": [
+   "第 87 章　从数据质量到上线后的模型维护"
+  ],
+  "link": "https://arxiv.org/abs/1810.11953"
+ },
+ {
+  "year": 2021,
+  "authors": "Sambasivan et al.",
+  "title": "Everyone wants to do the model work, not the data work: Data Cascades in High-Stakes AI",
+  "venue": "CHI 2021",
+  "chapters": [
+   87
+  ],
+  "chapters_titles": [
+   "第 87 章　从数据质量到上线后的模型维护"
+  ],
+  "link": ""
+ },
+ {
+  "year": 2021,
+  "authors": "Northcutt, Athalye & Mueller",
+  "title": "Pervasive Label Errors in Test Sets Destabilize Machine Learning Benchmarks",
+  "venue": "NeurIPS 2021 Datasets",
+  "chapters": [
+   87
+  ],
+  "chapters_titles": [
+   "第 87 章　从数据质量到上线后的模型维护"
+  ],
+  "link": "https://arxiv.org/abs/2103.14749"
+ }
+]
