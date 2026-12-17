@@ -807,6 +807,55 @@ def fix_split_floats(text, stats=None):
     return out
 
 
+_FENCE_OPEN_RE = re.compile(r'^([ \t]*)(\x60{3,}|~{3,})(.*)$')
+_FENCE_CLOSE_RE = re.compile(r'^([ \t]*)(\x60{3,}|~{3,})\s*$')
+
+
+def fix_list_code_fences(text, stats=None):
+    """Indent code fences that sit inside a list item.
+
+    The converter resolves block placeholders after Pandoc has indented the
+    placeholder line, so an opening fence inside a list gets the list
+    indentation while the code lines and closing fence stay at column 0.
+    GitHub ends the list at that closing fence and treats the following
+    indented paragraphs or display formulas as an indented code block.
+    """
+    if stats is None:
+        stats = collections.Counter()
+    lines = text.split("\n")
+    n = len(lines)
+    i = 0
+    while i < n:
+        m = _FENCE_OPEN_RE.match(lines[i])
+        if not m:
+            i += 1
+            continue
+        ind = len(m.group(1))
+        fence = m.group(2)
+        j = i + 1
+        while j < n:
+            mc = _FENCE_CLOSE_RE.match(lines[j])
+            if mc and mc.group(2)[0] == fence[0] and len(mc.group(2)) >= len(fence):
+                break
+            j += 1
+        if j >= n:
+            break
+        if ind > 0:
+            cind = len(_FENCE_CLOSE_RE.match(lines[j]).group(1))
+            body_ind = [len(ln) - len(ln.lstrip(" "))
+                        for ln in lines[i + 1:j] if ln.strip()]
+            min_body = min(body_ind) if body_ind else ind
+            if cind < ind or min_body < ind:
+                pad = " " * ind
+                for k in range(i + 1, j):
+                    if lines[k].strip():
+                        lines[k] = pad + lines[k]
+                lines[j] = pad + lines[j].lstrip(" ")
+                stats["list_code_indent"] += 1
+        i = j + 1
+    return "\n".join(lines)
+
+
 def fix_list_display_math(text, stats=None):
     """Avoid GitHub's list + inline-math vs display-math conflict.
 
@@ -820,6 +869,49 @@ def fix_list_display_math(text, stats=None):
     n = len(lines)
     fenced = _fence_flags(lines)
     list_re = re.compile(r'^(\s*)(?:\d+\.|[-*+])\s')
+
+    # First repair display blocks left at column 0 inside a list item.  The
+    # converter emits $$ blocks unindented; inside a list such a block ends
+    # the list, so the display formula is pulled out and the following
+    # indented list text becomes an indented code block (GitHub shows the
+    # "<a id>" and the inline math as literal code).  Rewrite the block as a
+    # code-math paragraph at the item's content column, which GitHub renders
+    # inside a list even when the item contains other inline math.
+    orphans = []
+    q = 0
+    while q < n:
+        if fenced[q] or lines[q].strip() != "$$":
+            q += 1
+            continue
+        r = q + 1
+        while r < n and (fenced[r] or lines[r].strip() != "$$"):
+            r += 1
+        if r >= n:
+            break
+        if lines[q][:1] not in (" ", "\t"):
+            p = q - 1
+            while p >= 0 and not lines[p].strip():
+                p -= 1
+            if p >= 0 and not fenced[p]:
+                pt = lines[p].strip()
+                ind = len(lines[p]) - len(lines[p].lstrip(" "))
+                if ind > 0 and pt.startswith("<a id=") and pt.endswith("</a>"):
+                    orphans.append((p, q, r, ind))
+        q = r + 1
+    # Repair top to bottom: a nested item may contain several such blocks, and
+    # converting an earlier one to an indented paragraph lets the walk-back
+    # for the next block reach the actual list marker.
+    shift = 0
+    for p, q, r, indent in orphans:
+        cq, cr = q - shift, r - shift
+        content = " ".join(t.strip() for t in lines[cq + 1:cr] if t.strip())
+        if not content:
+            continue
+        lines[cq:cr + 1] = [" " * indent + _code_math(content)]
+        shift += r - q
+        stats["list_display_orphan"] += 1
+    if orphans:
+        n = len(lines)
 
     ranges = []
     i = 0
@@ -1283,6 +1375,7 @@ def fix_markdown(text, stats=None):
         stats = collections.Counter()
     text = fix_footnotes(text, stats)
     text = fix_split_floats(text, stats)
+    text = fix_list_code_fences(text, stats)
     text = fix_list_display_math(text, stats)
     text = fix_display_math_blocks(text, stats)
     text = fix_inline_math(text, stats)

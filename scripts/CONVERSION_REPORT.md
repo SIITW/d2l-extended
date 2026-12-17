@@ -17,7 +17,7 @@
 | 专题文献单元 | 79 |
 | TikZ 图 | 1459 / 1459 |
 | 原书插图（WebP） | 1119 |
-| Markdown 总字节 | 26,953,152 |
+| Markdown 总字节 | 26,951,975 |
 
 ## 未转换 / 降级清单
 
@@ -106,7 +106,9 @@
 | 跨行行内数学合并为单行（`newline_join`） | 5 |
 | 表格行内数学中的竖线改为 \vert/\Vert（`table_pipe`） | 29 |
 | 列表内含行内数学时，缩进块级公式改为行内代码数学（`list_display_inline`） | 342 |
-| 块级 $$ 公式内容缩进 4 空格以避开 Markdown 块级语法（`display_indent`） | 10574 |
+| 列表项内掉到行首的 $$ 块改回列表缩进的代码数学，避免正文变成缩进代码块（`list_display_orphan`） | 145 |
+| 列表项内代码块的内容与结束围栏补上列表缩进，避免列表提前结束（`list_code_indent`） | 7 |
+| 块级 $$ 公式内容缩进 4 空格以避开 Markdown 块级语法（`display_indent`） | 10429 |
 | 块级公式内链接样式方括号改为 \lbrack/\rbrack（`display_linklike`） | 14 |
 | 块级公式内的 LaTeX 反引号引号改为 Unicode 引号（`display_quotes`） | 2 |
 | 数学内含 select/begin 关键字时插入空组（`math_word_break`） | 4 |
@@ -117,8 +119,8 @@
 | 带 * 的 \operatorname* 补 \limits 以保留上下限位置（`math_operatorname_star`） | 46 |
 | GitHub 禁用的 \phantom{-} 改为等宽隐形空白 \hspace{0.777em}（`math_phantom`） | 3 |
 | aligned 环境内的 \tag 移到 \end{aligned} 之后（否则 MathJax 报错）（`aligned_tag_moved`） | 2129 |
-| 数学中 \|、\{、\}、\, 等反斜杠标点命令加倍，避免被 CommonMark 吞掉（`math_backslash_escape`） | 16200 |
-| 数学中裸 * 转义为 \*，避免被 Markdown 配对成强调（`math_star_escape`） | 1212 |
+| 数学中 \|、\{、\}、\, 等反斜杠标点命令加倍，避免被 CommonMark 吞掉（`math_backslash_escape`） | 16088 |
+| 数学中裸 * 转义为 \*，避免被 Markdown 配对成强调（`math_star_escape`） | 1209 |
 | 数学中的 < 改为 \lt（文本模式用 \textless），避免 GitHub 客户端当作 HTML 标签吞掉公式（`math_lt`） | 2666 |
 
 ## 质量校验
