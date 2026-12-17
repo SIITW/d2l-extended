@@ -1,7 +1,7 @@
 # 章节独立下载与离线阅读
 
-除在线阅读外，本书支持多种**按章获取**的方式。原始 LaTeX 源码与整书 PDF 不进入 Git 仓库，
-通过 GitHub Releases 提供；仓库内只保存由未分发的 LaTeX 生成的 Markdown 与资源文件。
+除在线阅读外，本书支持多种**按章获取**的方式。原始 LaTeX 源码与整书 PDF 不进入 Git 仓库：
+整书 PDF 通过 GitHub Releases 提供，仓库内只保存由未分发的 LaTeX 生成的 Markdown 与资源文件。
 
 ## 方式一：在线按章阅读（推荐）
 
@@ -40,11 +40,11 @@ python3 scripts/export_chapter.py --all
 - 章内指向其他章的链接会原样保留，若只解压单章 ZIP，这些跨章链接会失效——需要全量离线时请使用方式二整仓克隆；
 - 每个 ZIP 根目录附带 `README.txt`，说明来源、许可与路径约定。
 
-## 方式四：整书 PDF 与 LaTeX 原始工程
+## 方式四：整书 PDF
 
-整书 PDF 与 LaTeX 原始工程体积较大，**不纳入 Git 历史**，请从 GitHub Releases 获取：
-[v1.0.0 发行版](https://github.com/SIITW/d2l-extended/releases/tag/v1.0.0)（`D2L-Extended-v1.0.0-zh.pdf` 与 `D2L-Extended-v1.0.0-LaTeX.zip`）。
-在线 Markdown 版可能与本地 PDF 在排版、页码与后续修正上存在差异，引用时请注明版本或访问日期。
+整书 PDF 体积较大，**不纳入 Git 历史**，请从 GitHub Releases 下载：
+[v1.0.0 发行版](https://github.com/SIITW/d2l-extended/releases/tag/v1.0.0)（`D2L-Extended-v1.0.0-zh.pdf`，附 `SHA256SUMS` 校验文件）。
+原始 LaTeX 工程源码不随本仓库或 Releases 分发。在线 Markdown 版可能与本地 PDF 在排版、页码与后续修正上存在差异，引用时请注明版本或访问日期。
 
 ## 方式五：配套 Notebook
 
@@ -52,12 +52,6 @@ python3 scripts/export_chapter.py --all
 例如第 11 章对应 `notebooks/part03-sequences-attention/chapter11.ipynb`。索引与已知限制见
 [notebooks/README.md](https://github.com/SIITW/d2l-extended/blob/main/notebooks/README.md)。
 Notebook 由正文代码块自动生成、**未执行**，部分单元是依赖上下文的片段；运行前请安装 PyTorch 与 `d2l`，并准备相应数据集/GPU。
-
-## 方式六：英文阅读版
-
-英文版位于 [English Edition](en/index.md)，同时提供
-[英文完整目录](en/contents.md) 与 [英文参考文献](en/references.md)。英文版镜像上游英文阅读版，
-**不包含**中文增订章节的英文翻译。
 
 ## 各章导出命令索引
 

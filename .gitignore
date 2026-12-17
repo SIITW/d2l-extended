@@ -7,10 +7,9 @@
 /releases/**/*.7z
 /releases/**/*.tar.gz
 
-# The LaTeX project is the single source of truth but is NOT published in this
-# repository: the working copy and the released ZIP (D2L-Extended-v1.0.0-
-# LaTeX.zip, 197 MiB) live in GitHub Releases.  Only the generated Markdown
-# (docs/) and the converted figures (assets/) are tracked here.
+# The LaTeX project is the source of the Markdown but is NOT published in this
+# repository or in GitHub Releases; only the generated Markdown (docs/) and the
+# converted figures (assets/) are tracked here.
 /latex/
 
 # Intermediate files of scripts/convert_latex_to_md.py (TikZ compilation)

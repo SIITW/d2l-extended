@@ -17,18 +17,15 @@
 - [数学公式速查](math-cheatsheet.md) — 线性代数、微积分、优化、概率、信息论与深度学习核心公式。
 - [章节独立下载](downloads.md) — 在线按章阅读、Markdown 下载、按章 ZIP 打包与 Releases 说明。
 - [社区勘误与版本记录](errata.md) — 如何提交勘误、处理流程、已知转换遗留与版本记录。
-- [English Edition](en/index.md) — 英文阅读版（上游 release 章 + staging 语言模型开发稿，共 402 页）；[English README](../README.en.md)。
 - [参考文献](references.md) — 全书引用的文献条目，可点击定位。
 - [配套 Notebook](https://github.com/SIITW/d2l-extended/blob/main/notebooks/README.md) — 87 章 Jupyter Notebook（自动生成、未执行，含已知限制）。
 - [项目首页](../README.md) — 关于本书、本书特色、内容规模、发布物、署名与许可。
 
 ## 第四阶段新增资源
 
-- **英文版**：`docs/en/`，由上游 `smolix/d2l-neu` 英文阅读版转换，共 402 页（含 Language Models 开发稿）。英文版是上游英文材料的镜像，**不包含**中文增订章节的翻译。入口：[English Edition](en/index.md)。
 - **配套 Notebook**：`notebooks/`，87 章各一个 `.ipynb`（共 4920 个代码单元），由中文正文代码块自动抽取，**尚未运行**；部分单元为依赖上下文的片段。索引与说明：[notebooks/README.md](https://github.com/SIITW/d2l-extended/blob/main/notebooks/README.md)。
 - **学习与查阅页面**：学习路线、知识图谱、架构图索引、经典论文对应表、数学公式速查、章节独立下载、社区勘误（见上方文档导航）；机器可读数据位于 `references/*.json`。
 - **章节独立下载**：`scripts/export_chapter.py` 可按章打包 Markdown 与引用资源为 ZIP（输出到 `dist/chapters/`，不纳入 Git）。
-- **中英文切换**：在线阅读站点导航中的「English Edition」分组直达英文版；英文版首页提供返回中文版的链接，中文首页提供进入英文版的入口。
 
 ## 章节目录
 
@@ -129,7 +126,7 @@
 | 第一阶段 | LaTeX 工程入库、README、封面 Banner、完整目录、版权署名、Releases 准备 | 已完成 |
 | 第二阶段 | 87 章正文转为 GitHub Markdown（保留公式、图片、交叉引用） | 已完成 |
 | 第三阶段 | MkDocs Material + GitHub Pages 在线阅读网站 | 已完成 |
-| 第四阶段 | 英文版（402 页）、87 章 Notebook、学习路线/知识图谱/架构图索引/经典论文表/公式速查、章节独立下载、社区勘误页 | 已完成（Notebook 未执行；英文版为上游英文版镜像；详见 CHANGELOG.md） |
+| 第四阶段 | 87 章 Notebook、学习路线/知识图谱/架构图索引/经典论文表/公式速查、章节独立下载、社区勘误页 | 已完成（Notebook 未执行；详见 CHANGELOG.md） |
 
 ## 目录规范
 
@@ -145,13 +142,12 @@ docs/
 ├── math-cheatsheet.md      # 数学公式速查（脚本生成）
 ├── errata.md               # 社区勘误与版本记录（脚本生成）
 ├── downloads.md            # 章节独立下载说明（脚本生成）
-├── en/                     # 英文阅读版（402 页 + index/contents/references/nav.json）
 ├── javascripts/            # MathJax 与 Mermaid 初始化
 └── part01-foundations/ ... # 21 篇；每章一个目录
     └── chapterNN/           # README.md 章首页 + 逐单元 Markdown
 ~~~
 
-> 约定：`docs/` 下的正文由 `scripts/convert_latex_to_md.py` 自未分发的 LaTeX 源生成；第四阶段的 `docs/en/`、`notebooks/`、导读页面与 `references/*.json` 分别由 `scripts/build_en_docs.py`、`scripts/build_notebooks.py`、`scripts/build_guides.py` 生成。发现错误请按 [社区勘误与版本记录](errata.md) 提交 Issue 或修改对应 Markdown/脚本。
+> 约定：`docs/` 下的正文由 `scripts/convert_latex_to_md.py` 自未分发的 LaTeX 源生成；第四阶段的 `notebooks/`、导读页面与 `references/*.json` 分别由 `scripts/build_notebooks.py`、`scripts/build_guides.py` 生成。发现错误请按 [社区勘误与版本记录](errata.md) 提交 Issue 或修改对应 Markdown/脚本。
 
 ## 版权与署名
 
