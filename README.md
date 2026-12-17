@@ -8,7 +8,7 @@
 
 **21 篇 · 87 章 · 807 节 · 9,203 页**
 
-[📖 在线阅读](https://siitw.github.io/d2l-extended/)　|　[📥 PDF 下载](#发布物与下载)　|　[📚 完整目录](docs/contents.md)　|　[🐛 提交勘误](.github/ISSUE_TEMPLATE/erratum.yml)　|　[English](README.en.md)
+[📖 在线阅读](https://siitw.github.io/d2l-extended/)　|　[📥 PDF 下载](https://github.com/SIITW/d2l-extended/releases)　|　[📚 完整目录](docs/contents.md)　|　[🧭 学习路线](docs/learning-paths.md)　|　[🐛 提交勘误](https://github.com/SIITW/d2l-extended/issues/new?template=erratum.yml)　|　[English Edition](docs/en/index.md)
 
 </div>
 
@@ -54,7 +54,7 @@
 
 ### 发布物与下载
 
-第一版发行号 `v1.0.0`。本书已公开在 GitHub 仓库 [SIITW/d2l-extended](https://github.com/SIITW/d2l-extended)；发布物（中文版 PDF 与完整 LaTeX 工程压缩包）准备放在该仓库的 GitHub Releases（**尚未上传，链接待补**）。
+第一版发行号 `v1.0.0`。本书已公开在 GitHub 仓库 [SIITW/d2l-extended](https://github.com/SIITW/d2l-extended)；发布物（中文版 PDF 与完整 LaTeX 工程压缩包）见该仓库的 [GitHub Releases](https://github.com/SIITW/d2l-extended/releases)（原始 LaTeX 源码不进入 Git 仓库）。
 
 | 文件 | 内容 | 大小 |
 |---|---|---:|
@@ -80,6 +80,19 @@ cd releases/v1.0.0 && shasum -a 256 -c SHA256SUMS
 
 **在线阅读站点**：<https://siitw.github.io/d2l-extended/>（MkDocs Material + GitHub Pages），支持按 21 篇 / 87 章 / 807 节导航、全文搜索、深浅色模式、MathJax 公式渲染、代码高亮、TikZ SVG 与 WebP 插图、章节间上一页 / 下一页。站点配置见 [`mkdocs.yml`](mkdocs.yml)，部署工作流见 [`.github/workflows/deploy-docs.yml`](.github/workflows/deploy-docs.yml)。
 
+### 第四阶段：英文版、Notebook 与导读资源
+
+- **英文阅读版**（[docs/en/index.md](docs/en/index.md)）：由上游 `smolix/d2l-neu` 英文阅读版转换的 402 页（7 个 release 篇 + staging 语言模型开发稿），含英文目录与英文参考文献；**不包含**中文增订章节的翻译。
+- **配套 Notebook**（[notebooks/README.md](notebooks/README.md)）：87 章各一个 `.ipynb`（共 4,920 个代码单元、12,066 个 Markdown 单元），由中文正文代码块自动抽取，**尚未执行**；958 个代码单元是依赖上下文的片段，不能单独通过语法解析。生成脚本 `scripts/build_notebooks.py`，检查脚本 `scripts/check_notebooks.py`。
+- **按研究方向划分的学习路线**（[docs/learning-paths.md](docs/learning-paths.md)）：7 条路线（大模型全栈、视觉与多模态、强化学习/世界模型/具身、大模型系统、数学理论、科学智能、可信与上线维护），附 Mermaid 阶段流程图。
+- **知识图谱与先修关系**（[docs/knowledge-graph.md](docs/knowledge-graph.md)）：87 章、201 条推荐先修边的 Mermaid 图与逐章先修/后继表；数据见 [references/knowledge-graph.json](references/knowledge-graph.json)。
+- **模型架构图索引**（[docs/architecture-index.md](docs/architecture-index.md)）：按题注关键词从 1,459 幅 TikZ 图中抽取的架构/结构/流程图片索引。
+- **经典论文与章节对应表**（[docs/classic-papers.md](docs/classic-papers.md)）：613 篇（项）经典论文/代表性工作与全部 87 章的对应表；数据见 [references/classic-papers.json](references/classic-papers.json)。
+- **数学公式速查**（[docs/math-cheatsheet.md](docs/math-cheatsheet.md)）：线性代数、微积分与自动微分、优化、概率统计、信息论、深度学习核心公式与复杂度速查。
+- **章节独立下载**（[docs/downloads.md](docs/downloads.md)）：`python3 scripts/export_chapter.py --chapter N` 或 `--all` 生成 `dist/chapters/d2l-extended-chapterNN.zip`（含本章 Markdown 与引用图片，ZIP 不纳入 Git）。
+- **社区勘误与版本记录**（[docs/errata.md](docs/errata.md)）：勘误提交入口、处理流程、已知转换遗留（830 处交叉引用降级、347 处页码标记丢弃等）与版本记录。
+- **中英文切换**：在线阅读站点导航顶部有「导读与工具」与「English Edition」分组；英文首页有返回中文版的链接，中文首页有进入英文版的入口。
+
 ### 仓库结构
 
 ```text
@@ -96,18 +109,22 @@ d2l-extended/
 │   ├── index.md                  # 文档入口
 │   ├── contents.md               # 21 篇 / 87 章 / 807 节完整目录
 │   ├── references.md             # 参考文献
-│   ├── javascripts/              # MathJax 配置
+│   ├── learning-paths.md / knowledge-graph.md / architecture-index.md
+│   ├── classic-papers.md / math-cheatsheet.md / errata.md / downloads.md
+│   ├── en/                       # 英文阅读版（402 页 + index/contents/references/nav.json）
+│   ├── javascripts/              # MathJax 与 Mermaid 配置
 │   ├── stylesheets/              # 在线站点补充样式
 │   └── part01-foundations/ …     # 21 篇；每章一个目录（README.md + 逐单元 Markdown）
 ├── assets/
 │   ├── banner/                   # 横向封面 Banner（1600×480 PNG/WebP）
 │   ├── cover/                    # 竖版封面缩略图（1050×1500 PNG）
 │   ├── figures/                  # 原书插图（WebP，由 LaTeX 源码转换）
-│   └── tikz/                     # TikZ 架构图（SVG，由 LaTeX 源码编译）
-├── code/                         # 教材配套代码（占位）
-├── notebooks/                    # Jupyter 教程（占位）
-├── references/                   # 论文与参考文献（占位）
-├── scripts/                      # LaTeX → Markdown 转换脚本、转换报告与 MkDocs 钩子
+│   ├── tikz/                     # TikZ 架构图（SVG，由 LaTeX 源码编译）
+│   └── en/img/                   # 英文阅读版引用的图片（620 张）
+├── code/                         # 教材配套代码（占位说明）
+├── notebooks/                    # 87 章 Jupyter Notebook（自动生成、未执行）+ 索引 README.md
+├── references/                   # knowledge-graph.json / learning-paths.json / classic-papers.json
+├── scripts/                      # 转换、英文版/Notebook/导读生成、章节打包脚本与 MkDocs 钩子
 ├── releases/                     # 本地离线发布物 v1.0.0（不纳入 Git）
 └── .github/
     ├── ISSUE_TEMPLATE/           # 勘误 Issue 表单
@@ -115,7 +132,7 @@ d2l-extended/
     └── workflows/                # GitHub Actions：MkDocs 构建并部署 GitHub Pages
 ```
 
-> `latex/` 是本书正文的**唯一维护来源**，但**不纳入本仓库**：完整 LaTeX 工程（11,219 个文件）随 `D2L-Extended-v1.0.0-LaTeX.zip` 放在 GitHub Releases。`docs/` 与 `assets/figures/`、`assets/tikz/` 全部由 `scripts/convert_latex_to_md.py` 从该工程生成，请勿手工编辑。
+> 原始 LaTeX 工程**不纳入本仓库**：完整工程（11,219 个文件）随 `D2L-Extended-v1.0.0-LaTeX.zip` 放在 GitHub Releases。`docs/` 正文与 `assets/figures/`、`assets/tikz/` 由 `scripts/convert_latex_to_md.py` 从该工程生成；第四阶段的 `docs/en/`、`notebooks/`、导读页面与 `references/*.json` 分别由 `scripts/build_en_docs.py`、`scripts/build_notebooks.py`、`scripts/build_guides.py` 生成。发现错误请提交勘误 Issue 或修改对应 Markdown/脚本。
 
 ### 本地构建 LaTeX
 
@@ -154,4 +171,4 @@ bash tools/build.sh full     # 输出 build/main.pdf；完整流程调用 XeLaTe
 
 ### 参与贡献
 
-欢迎提交勘误与改进建议：请使用 [勘误 Issue 模板](.github/ISSUE_TEMPLATE/erratum.yml)，并先阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。LaTeX 正文是内容维护的唯一来源（不随本仓库分发），`docs/` 下的 Markdown 与后续阶段的网站由脚本生成，请勿手工维护多份正文。
+欢迎提交勘误与改进建议：请使用 [勘误 Issue 模板](.github/ISSUE_TEMPLATE/erratum.yml)，并先阅读 [CONTRIBUTING.md](CONTRIBUTING.md) 与 [社区勘误与版本记录](docs/errata.md)。原始 LaTeX 源码不随本仓库分发；`docs/` 下的 Markdown 与站点资源是公开维护版本，`scripts/` 中的脚本负责生成与校验。

@@ -35,3 +35,6 @@ Thumbs.db
 *.swp
 .idea/
 .vscode/
+
+# Per-chapter ZIP exports (phase 4, scripts/export_chapter.py)
+/dist/
