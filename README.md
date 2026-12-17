@@ -12,13 +12,15 @@
 
 </div>
 
-![《动手学深度学习：拓展与前沿》横向封面 Banner](assets/banner/banner.png)
+<picture><source srcset="assets/banner/banner.webp" type="image/webp"><img src="assets/banner/banner.png" alt="《动手学深度学习：拓展与前沿》横向封面 Banner"></picture>
 
 <p align="center"><sub>非官方中文增订版 · 改编自 smolix/d2l-neu 与《动手学深度学习》第二版 · 教材许可 CC BY-SA 4.0 · v1.0.0</sub></p>
 
 ### 关于本书
 
-本书以 Alexander J. Smola 的《Dive into Deep Learning》第二版（PyTorch 分支 2026.11.26 英文稿）为基础，对深度学习的数学基础、经典模型、现代架构与前沿研究进行了系统性的中文翻译、整理和扩充；第 21、22 章译自作者仓库 `smolix/d2l-neu` 的开发稿。
+<img src="assets/cover/cover.png" alt="竖版封面缩略图" width="150" align="right">
+
+本书以 Alexander J. Smola 的《Dive into Deep Learning》第二版（PyTorch 分支 2026.11.26 英文稿）为基础，对深度学习的数学基础、经典模型、现代架构与前沿研究进行了系统性的中文翻译、整理和扩充；第 31、32 章译自作者仓库 `smolix/d2l-neu` 的开发稿。
 
 从线性回归与自动微分出发，逐步深入大语言模型、生成式人工智能、智能体、世界模型、具身智能以及科学机器学习。
 
@@ -55,7 +57,7 @@
 
 ### 发布物与下载
 
-第一版发行号 `v1.0.0`，已通过 [GitHub Releases](https://github.com/SIITW/d2l-extended/releases/tag/v1.0.0) 发布：
+第一版发行号 `v1.0.0`，已通过 [GitHub Releases](https://github.com/SIITW/d2l-extended/releases/tag/v1.0.0) 发布。Release 的 `v1.0.0` 标签已指向当前 `main` 的收尾提交（源码归档与仓库现状一致；PDF 资产未改动，校验和不变）：
 
 | 文件 | 内容 | 大小 |
 |---|---|---:|
@@ -79,11 +81,13 @@ shasum -a 256 -c SHA256SUMS
 - [docs/contents.md](docs/contents.md)：**21 篇 / 87 章 / 807 节** 完整目录，每一条都链接到对应的 Markdown 文件；
 - [docs/part01-foundations/chapter01/README.md](docs/part01-foundations/chapter01/README.md)：章首页示例（每章一个目录，含 `README.md` 章首页与逐单元 Markdown）。
 
+> **覆盖范围**：在线阅读版与 `docs/` 仅覆盖 **87 章正文**（含各章数学专题、习题与参考文献汇总 `docs/references.md`）；PDF 另有卷首「版本与编写说明」「课程版使用说明」、安装、符号表、导论，以及后置附录与索引（约第 8,683–9,203 页），这些内容不在在线版与 `docs/` 中。
+
 正文中的公式使用 MathJax，TikZ 架构图是 SVG 矢量图，原书插图是 WebP，交叉引用与参考文献可点击跳转，习题解答收进可折叠区块。转换脚本在 [`scripts/`](scripts/)，用法见 [scripts/README.md](scripts/README.md)，最近一次转换的规模与降级清单见 [scripts/CONVERSION_REPORT.md](scripts/CONVERSION_REPORT.md)。
 
 ### 配套 Notebook 与导读资源
 
-- **配套 Notebook**（[notebooks/README.md](notebooks/README.md)）：87 章各一个 `.ipynb`（共 4,920 个代码单元、12,066 个 Markdown 单元），由中文正文代码块自动抽取，**尚未执行**；958 个代码单元是依赖上下文的片段，不能单独通过语法解析。生成脚本 `scripts/build_notebooks.py`，检查脚本 `scripts/check_notebooks.py`。
+- **配套 Notebook**（[notebooks/README.md](notebooks/README.md)）：87 章各一个 `.ipynb`（共 5,131 个代码单元、12,066 个 Markdown 单元），由中文正文代码块自动抽取，**尚未执行**；958 个代码单元是依赖上下文的片段，不能单独通过语法解析。生成脚本 `scripts/build_notebooks.py`，检查脚本 `scripts/check_notebooks.py`。
 - **按研究方向划分的学习路线**（[docs/learning-paths.md](docs/learning-paths.md)）：7 条路线（大模型全栈、视觉与多模态、强化学习/世界模型/具身、大模型系统、数学理论、科学智能、可信与上线维护），附 Mermaid 阶段流程图。
 - **知识图谱与先修关系**（[docs/knowledge-graph.md](docs/knowledge-graph.md)）：87 章、201 条推荐先修边的 Mermaid 图与逐章先修/后继表；数据见 [references/knowledge-graph.json](references/knowledge-graph.json)。
 - **模型架构图索引**（[docs/architecture-index.md](docs/architecture-index.md)）：按题注关键词从 1,459 幅 TikZ 图中筛选出的 280 幅架构/结构/流程图片，覆盖 77 章。
@@ -109,7 +113,7 @@ d2l-extended/
 │   ├── references.md             # 参考文献
 │   ├── learning-paths.md / knowledge-graph.md / architecture-index.md
 │   ├── classic-papers.md / math-cheatsheet.md / errata.md / downloads.md
-│   ├── javascripts/              # MathJax 与 Mermaid 配置
+│   ├── javascripts/              # MathJax 配置（Mermaid 由 Material 内置支持）
 │   ├── stylesheets/              # 在线站点补充样式
 │   └── part01-foundations/ …     # 21 篇；每章一个目录（README.md + 逐单元 Markdown）
 ├── assets/
@@ -144,6 +148,9 @@ rm -rf docs/assets && cp -a assets docs/assets
 
 mkdocs serve                       # 本地预览 http://127.0.0.1:8000/
 mkdocs build --clean               # 或生成静态站点到 site/（已加入 .gitignore）
+mkdocs build --strict              # CI 使用：站内坏链/锚点警告视为失败
+python3 scripts/audit_content.py   # 内容与结构自检（无需构建）
+python3 scripts/audit_site.py      # 构建产物自检（需先构建 site/）
 ```
 
 ### 转换与生成脚本
@@ -154,7 +161,8 @@ mkdocs build --clean               # 或生成静态站点到 site/（已加入 
 | `scripts/build_notebooks.py` / `scripts/check_notebooks.py` | 从 `docs/` 抽取生成 87 章 Notebook 并检查结构 |
 | `scripts/build_guides.py` | 生成学习路线、知识图谱、架构图索引、经典论文表、公式速查、`docs/errata.md`、`docs/downloads.md` 与 `references/*.json` |
 | `scripts/export_chapter.py` | `--chapter N` / `--all` 按章打包 Markdown 与引用图片为 ZIP（输出到 `dist/chapters/`） |
-| `scripts/mkdocs_hooks.py` | MkDocs 钩子：由 `docs/contents.md` 生成 21 篇 / 87 章 / 807 节导航，改写资源路径与内联公式 |
+| `scripts/mkdocs_hooks.py` | MkDocs 钩子：由 `docs/contents.md` 生成 21 篇 / 87 章 / 807 节导航，改写资源路径与内联公式，构建后写出旧 URL 跳转页并压缩搜索索引 |
+| `scripts/audit_content.py` / `scripts/audit_site.py` | 内容结构审计（篇—章映射、目录、链接、禁用文件等）与构建产物审计（锚点、重定向、robots/sitemap、公式残留等），CI 会运行 |
 
 ### 署名与许可
 
@@ -166,7 +174,7 @@ mkdocs build --clean               # 或生成静态站点到 site/（已加入 
 | 第一版作者 | Aston Zhang、Zachary C. Lipton、Mu Li、Alexander J. Smola |
 | 中文译编与增订 | Xianyu Wang & Chatgpt6.3 Astra |
 | AI 辅助译写与校对 | Chatgpt6.3 Astra（封面、扉页、PDF 元数据）；Codex（卷首说明） |
-| 原始项目 | smolix/d2l-neu（第 21、22 章译自其 e1227f2 版） |
+| 原始项目 | smolix/d2l-neu（第 31、32 章译自其 e1227f2 版） |
 | 教材许可 | CC BY-SA 4.0 |
 
 说明：
