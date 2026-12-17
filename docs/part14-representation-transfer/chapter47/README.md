@@ -14,7 +14,7 @@
 
 **图 47.1**　训练时比较两端，使用时可以从中间取数. 上方的原图只交给损失函数，下方的判断不参与这次重建训练.
 
-沿图 [47.1](README.md#fig-47-paths)上方走一圈，先看两端交的是什么. [第 64.7 节](../../part17-multimodal/chapter64/64-07.md#sec-17-7)为了让扩散模型在较小的空间里工作，压缩后要能还原图像的感知细节. [第 28.6 节](../../part12-compression-inference/chapter28/28-07.md#sec-18-6)用稀疏特征解释模型，想从少数激活的特征重建一层网络的内部活动. [第 56.4 节](../../part06-probability-statistics/chapter56/56-04.md#sec-42-4)中的 AutoRec 则要还原评分向量，训练时只有已观测的评分可供核对. 换了核对的对象，保留什么才划算就跟着变了. 现在我们能把图上两条路分开问了. 一幅图像能被重建，是否意味着编码器学到了可迁移的结构？
+沿图 [47.1](README.md#fig-47-paths)上方走一圈，先看两端交的是什么. [第 64.7 节](../../part16-dynamics-generation/chapter64/64-07.md#sec-17-7)为了让扩散模型在较小的空间里工作，压缩后要能还原图像的感知细节. [第 28.6 节](../../part09-language-models/chapter28/28-07.md#sec-18-6)用稀疏特征解释模型，想从少数激活的特征重建一层网络的内部活动. [第 56.4 节](../../part15-graph-recommendation/chapter56/56-04.md#sec-42-4)中的 AutoRec 则要还原评分向量，训练时只有已观测的评分可供核对. 换了核对的对象，保留什么才划算就跟着变了. 现在我们能把图上两条路分开问了. 一幅图像能被重建，是否意味着编码器学到了可迁移的结构？
 
 
 
@@ -301,4 +301,4 @@ def check_scan_layout():
 
 ---
 
-[上一章：第 84 章 全球天气预报与地球系统建模](../../part13-agents-reasoning/chapter84/README.md) · [下一章：第 48 章 自监督预训练与半监督学习](../chapter48/README.md) · [返回目录](../../contents.md) · [文档首页](../../index.md)
+[上一章：第 84 章 全球天气预报与地球系统建模](../../part20-science/chapter84/README.md) · [下一章：第 48 章 自监督预训练与半监督学习](../chapter48/README.md) · [返回目录](../../contents.md) · [文档首页](../../index.md)

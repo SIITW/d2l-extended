@@ -30,7 +30,7 @@
 **建议节奏**：建议 16–24 周（视基础可跳过前半段）
 
 ~~~mermaid
-flowchart LR
+flowchart TB
     S1["基础数学与神经网络<br/>第1章 第17章 第18章 第2章…"]
     S2["序列、注意力与 Transformer<br/>第9章 第10章 第11章 第12章…"]
     S1 --> S2
@@ -51,8 +51,8 @@ flowchart LR
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
 | 1 | [1 预备知识](part01-foundations/chapter01/README.md) | 张量运算、自动微分、概率与优化；把线性回归、softmax 与 MLP 的训练闭环写一遍。 |
-| 17 | [17 线性代数](part16-dynamics-generation/chapter17/README.md) | 张量运算、自动微分、概率与优化；把线性回归、softmax 与 MLP 的训练闭环写一遍。 |
-| 18 | [18 微积分与自动微分](part09-language-models/chapter18/README.md) | 张量运算、自动微分、概率与优化；把线性回归、softmax 与 MLP 的训练闭环写一遍。 |
+| 17 | [17 线性代数](part05-optimization-math/chapter17/README.md) | 张量运算、自动微分、概率与优化；把线性回归、softmax 与 MLP 的训练闭环写一遍。 |
+| 18 | [18 微积分与自动微分](part05-optimization-math/chapter18/README.md) | 张量运算、自动微分、概率与优化；把线性回归、softmax 与 MLP 的训练闭环写一遍。 |
 | 2 | [2 线性回归](part01-foundations/chapter02/README.md) | 张量运算、自动微分、概率与优化；把线性回归、softmax 与 MLP 的训练闭环写一遍。 |
 | 3 | [3 线性分类](part01-foundations/chapter03/README.md) | 张量运算、自动微分、概率与优化；把线性回归、softmax 与 MLP 的训练闭环写一遍。 |
 | 4 | [4 多层感知机](part01-foundations/chapter04/README.md) | 张量运算、自动微分、概率与优化；把线性回归、softmax 与 MLP 的训练闭环写一遍。 |
@@ -64,11 +64,11 @@ flowchart LR
 
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
-| 9 | [9 序列模型](part04-training-performance/chapter09/README.md) | 从自回归序列建模走到注意力、Transformer 与状态空间/进阶架构。 |
+| 9 | [9 序列模型](part03-sequences-attention/chapter09/README.md) | 从自回归序列建模走到注意力、Transformer 与状态空间/进阶架构。 |
 | 10 | [10 注意力](part03-sequences-attention/chapter10/README.md) | 从自回归序列建模走到注意力、Transformer 与状态空间/进阶架构。 |
 | 11 | [11 Transformer](part03-sequences-attention/chapter11/README.md) | 从自回归序列建模走到注意力、Transformer 与状态空间/进阶架构。 |
 | 12 | [12 状态空间模型](part03-sequences-attention/chapter12/README.md) | 从自回归序列建模走到注意力、Transformer 与状态空间/进阶架构。 |
-| 40 | [40 进阶架构](part07-structured-inference/chapter40/README.md) | 从自回归序列建模走到注意力、Transformer 与状态空间/进阶架构。 |
+| 40 | [40 进阶架构](part12-compression-inference/chapter40/README.md) | 从自回归序列建模走到注意力、Transformer 与状态空间/进阶架构。 |
 
 ### 阶段 3　语言模型数据与预训练
 
@@ -76,10 +76,10 @@ flowchart LR
 
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
-| 28 | [28 使用预训练语言模型](part12-compression-inference/chapter28/README.md) | 分词与数据混合、编码器表示、预训练目标与扩展规律。 |
-| 29 | [29 编码器、嵌入与检索](part12-compression-inference/chapter29/README.md) | 分词与数据混合、编码器表示、预训练目标与扩展规律。 |
-| 30 | [30 语言模型的数据](part12-compression-inference/chapter30/README.md) | 分词与数据混合、编码器表示、预训练目标与扩展规律。 |
-| 31 | [31 预训练](part12-compression-inference/chapter31/README.md) | 分词与数据混合、编码器表示、预训练目标与扩展规律。 |
+| 28 | [28 使用预训练语言模型](part09-language-models/chapter28/README.md) | 分词与数据混合、编码器表示、预训练目标与扩展规律。 |
+| 29 | [29 编码器、嵌入与检索](part09-language-models/chapter29/README.md) | 分词与数据混合、编码器表示、预训练目标与扩展规律。 |
+| 30 | [30 语言模型的数据](part09-language-models/chapter30/README.md) | 分词与数据混合、编码器表示、预训练目标与扩展规律。 |
+| 31 | [31 预训练](part09-language-models/chapter31/README.md) | 分词与数据混合、编码器表示、预训练目标与扩展规律。 |
 
 ### 阶段 4　微调、偏好对齐与推理
 
@@ -87,8 +87,8 @@ flowchart LR
 
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
-| 34 | [34 微调](part05-optimization-math/chapter34/README.md) | 参数高效微调、RLHF/DPO 偏好优化、推理模型与验证器。 |
-| 35 | [35 偏好优化与强化学习](part05-optimization-math/chapter35/README.md) | 参数高效微调、RLHF/DPO 偏好优化、推理模型与验证器。 |
+| 34 | [34 微调](part11-preference-verification/chapter34/README.md) | 参数高效微调、RLHF/DPO 偏好优化、推理模型与验证器。 |
+| 35 | [35 偏好优化与强化学习](part11-preference-verification/chapter35/README.md) | 参数高效微调、RLHF/DPO 偏好优化、推理模型与验证器。 |
 | 46 | [46 数学推理、形式验证与算法发现](part13-agents-reasoning/chapter46/README.md) | 参数高效微调、RLHF/DPO 偏好优化、推理模型与验证器。 |
 
 ### 阶段 5　训练系统与高效推理
@@ -97,13 +97,13 @@ flowchart LR
 
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
-| 14 | [14 计算性能](part08-reinforcement-control/chapter14/README.md) | 硬件与并行、蒸馏压缩、KV 缓存/投机解码与推理服务。 |
-| 32 | [32 训练与推理硬件](part02-vision/chapter32/README.md) | 硬件与并行、蒸馏压缩、KV 缓存/投机解码与推理服务。 |
-| 33 | [33 超越单节点的并行](part05-optimization-math/chapter33/README.md) | 硬件与并行、蒸馏压缩、KV 缓存/投机解码与推理服务。 |
-| 36 | [36 蒸馏与推理](part06-probability-statistics/chapter36/README.md) | 硬件与并行、蒸馏压缩、KV 缓存/投机解码与推理服务。 |
-| 37 | [37 模型压缩](part06-probability-statistics/chapter37/README.md) | 硬件与并行、蒸馏压缩、KV 缓存/投机解码与推理服务。 |
-| 38 | [38 高效推理](part16-dynamics-generation/chapter38/README.md) | 硬件与并行、蒸馏压缩、KV 缓存/投机解码与推理服务。 |
-| 39 | [39 推理服务系统](part04-training-performance/chapter39/README.md) | 硬件与并行、蒸馏压缩、KV 缓存/投机解码与推理服务。 |
+| 14 | [14 计算性能](part04-training-performance/chapter14/README.md) | 硬件与并行、蒸馏压缩、KV 缓存/投机解码与推理服务。 |
+| 32 | [32 训练与推理硬件](part10-hardware-parallel/chapter32/README.md) | 硬件与并行、蒸馏压缩、KV 缓存/投机解码与推理服务。 |
+| 33 | [33 超越单节点的并行](part10-hardware-parallel/chapter33/README.md) | 硬件与并行、蒸馏压缩、KV 缓存/投机解码与推理服务。 |
+| 36 | [36 蒸馏与推理](part11-preference-verification/chapter36/README.md) | 硬件与并行、蒸馏压缩、KV 缓存/投机解码与推理服务。 |
+| 37 | [37 模型压缩](part12-compression-inference/chapter37/README.md) | 硬件与并行、蒸馏压缩、KV 缓存/投机解码与推理服务。 |
+| 38 | [38 高效推理](part12-compression-inference/chapter38/README.md) | 硬件与并行、蒸馏压缩、KV 缓存/投机解码与推理服务。 |
+| 39 | [39 推理服务系统](part12-compression-inference/chapter39/README.md) | 硬件与并行、蒸馏压缩、KV 缓存/投机解码与推理服务。 |
 
 ### 阶段 6　智能体、记忆与工具
 
@@ -111,8 +111,8 @@ flowchart LR
 
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
-| 41 | [41 智能体与工具使用](part04-training-performance/chapter41/README.md) | 工具调用、检索与长期记忆、多智能体协作、自我改进与评估安全。 |
-| 42 | [42 检索、上下文与长期记忆](part15-graph-recommendation/chapter42/README.md) | 工具调用、检索与长期记忆、多智能体协作、自我改进与评估安全。 |
+| 41 | [41 智能体与工具使用](part13-agents-reasoning/chapter41/README.md) | 工具调用、检索与长期记忆、多智能体协作、自我改进与评估安全。 |
+| 42 | [42 检索、上下文与长期记忆](part13-agents-reasoning/chapter42/README.md) | 工具调用、检索与长期记忆、多智能体协作、自我改进与评估安全。 |
 | 43 | [43 多智能体协作](part13-agents-reasoning/chapter43/README.md) | 工具调用、检索与长期记忆、多智能体协作、自我改进与评估安全。 |
 | 44 | [44 智能体的搜索与自改进](part13-agents-reasoning/chapter44/README.md) | 工具调用、检索与长期记忆、多智能体协作、自我改进与评估安全。 |
 | 45 | [45 智能体的评估与安全](part13-agents-reasoning/chapter45/README.md) | 工具调用、检索与长期记忆、多智能体协作、自我改进与评估安全。 |
@@ -128,7 +128,7 @@ flowchart LR
 **建议节奏**：建议 14–20 周
 
 ~~~mermaid
-flowchart LR
+flowchart TB
     S1["基础与卷积网络<br/>第1章 第2章 第3章 第4章…"]
     S2["注意力与 Transformer 视觉<br/>第10章 第11章 第12章 第48章…"]
     S1 --> S2
@@ -153,7 +153,7 @@ flowchart LR
 | 5 | [5 计算](part01-foundations/chapter05/README.md) | 反向传播与优化基础，卷积、现代骨干与经典视觉任务。 |
 | 6 | [6 卷积神经网络](part02-vision/chapter06/README.md) | 反向传播与优化基础，卷积、现代骨干与经典视觉任务。 |
 | 7 | [7 现代卷积神经网络](part02-vision/chapter07/README.md) | 反向传播与优化基础，卷积、现代骨干与经典视觉任务。 |
-| 8 | [8 计算机视觉](part03-sequences-attention/chapter08/README.md) | 反向传播与优化基础，卷积、现代骨干与经典视觉任务。 |
+| 8 | [8 计算机视觉](part02-vision/chapter08/README.md) | 反向传播与优化基础，卷积、现代骨干与经典视觉任务。 |
 
 ### 阶段 2　注意力与 Transformer 视觉
 
@@ -184,12 +184,12 @@ flowchart LR
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
 | 47 | [47 自编码器与表示学习](part14-representation-transfer/chapter47/README.md) | 自编码器、扩散/流匹配、自回归生成与混合生成范式。 |
-| 60 | [60 动力学：微分方程与生成流](part15-graph-recommendation/chapter60/README.md) | 自编码器、扩散/流匹配、自回归生成与混合生成范式。 |
-| 61 | [61 隐变量生成模型、可逆流与能量模型](part15-graph-recommendation/chapter61/README.md) | 自编码器、扩散/流匹配、自回归生成与混合生成范式。 |
-| 63 | [63 生成对抗网络](part15-graph-recommendation/chapter63/README.md) | 自编码器、扩散/流匹配、自回归生成与混合生成范式。 |
-| 64 | [64 扩散模型](part17-multimodal/chapter64/README.md) | 自编码器、扩散/流匹配、自回归生成与混合生成范式。 |
-| 65 | [65 图像与声音的自回归生成](part17-multimodal/chapter65/README.md) | 自编码器、扩散/流匹配、自回归生成与混合生成范式。 |
-| 66 | [66 自回归扩散与分块生成](part17-multimodal/chapter66/README.md) | 自编码器、扩散/流匹配、自回归生成与混合生成范式。 |
+| 60 | [60 动力学：微分方程与生成流](part16-dynamics-generation/chapter60/README.md) | 自编码器、扩散/流匹配、自回归生成与混合生成范式。 |
+| 61 | [61 隐变量生成模型、可逆流与能量模型](part16-dynamics-generation/chapter61/README.md) | 自编码器、扩散/流匹配、自回归生成与混合生成范式。 |
+| 63 | [63 生成对抗网络](part16-dynamics-generation/chapter63/README.md) | 自编码器、扩散/流匹配、自回归生成与混合生成范式。 |
+| 64 | [64 扩散模型](part16-dynamics-generation/chapter64/README.md) | 自编码器、扩散/流匹配、自回归生成与混合生成范式。 |
+| 65 | [65 图像与声音的自回归生成](part16-dynamics-generation/chapter65/README.md) | 自编码器、扩散/流匹配、自回归生成与混合生成范式。 |
+| 66 | [66 自回归扩散与分块生成](part16-dynamics-generation/chapter66/README.md) | 自编码器、扩散/流匹配、自回归生成与混合生成范式。 |
 
 ### 阶段 5　语音、语言-视觉与应用
 
@@ -197,10 +197,10 @@ flowchart LR
 
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
-| 70 | [70 语音识别、音频表示与合成](part19-world-models-embodied/chapter70/README.md) | 语音与音频表示、跨模态对齐、融合生成与成像逆问题。 |
-| 71 | [71 视觉语言模型与跨模态对齐](part19-world-models-embodied/chapter71/README.md) | 语音与音频表示、跨模态对齐、融合生成与成像逆问题。 |
-| 72 | [72 多模态融合、生成与交互](part19-world-models-embodied/chapter72/README.md) | 语音与音频表示、跨模态对齐、融合生成与成像逆问题。 |
-| 85 | [85 成像逆问题与学习重建](part15-graph-recommendation/chapter85/README.md) | 语音与音频表示、跨模态对齐、融合生成与成像逆问题。 |
+| 70 | [70 语音识别、音频表示与合成](part17-multimodal/chapter70/README.md) | 语音与音频表示、跨模态对齐、融合生成与成像逆问题。 |
+| 71 | [71 视觉语言模型与跨模态对齐](part17-multimodal/chapter71/README.md) | 语音与音频表示、跨模态对齐、融合生成与成像逆问题。 |
+| 72 | [72 多模态融合、生成与交互](part17-multimodal/chapter72/README.md) | 语音与音频表示、跨模态对齐、融合生成与成像逆问题。 |
+| 85 | [85 成像逆问题与学习重建](part20-science/chapter85/README.md) | 语音与音频表示、跨模态对齐、融合生成与成像逆问题。 |
 
 <a id="rl"></a>
 
@@ -213,7 +213,7 @@ flowchart LR
 **建议节奏**：建议 14–20 周
 
 ~~~mermaid
-flowchart LR
+flowchart TB
     S1["数学与学习基础<br/>第1章 第2章 第4章 第18章…"]
     S2["强化学习基础<br/>第26章 第27章 第13章"]
     S1 --> S2
@@ -234,9 +234,9 @@ flowchart LR
 | 1 | [1 预备知识](part01-foundations/chapter01/README.md) | 概率、期望、梯度与优化，为 Bellman 方程和策略梯度做准备。 |
 | 2 | [2 线性回归](part01-foundations/chapter02/README.md) | 概率、期望、梯度与优化，为 Bellman 方程和策略梯度做准备。 |
 | 4 | [4 多层感知机](part01-foundations/chapter04/README.md) | 概率、期望、梯度与优化，为 Bellman 方程和策略梯度做准备。 |
-| 18 | [18 微积分与自动微分](part09-language-models/chapter18/README.md) | 概率、期望、梯度与优化，为 Bellman 方程和策略梯度做准备。 |
-| 19 | [19 优化](part09-language-models/chapter19/README.md) | 概率、期望、梯度与优化，为 Bellman 方程和策略梯度做准备。 |
-| 20 | [20 概率与统计学习](part09-language-models/chapter20/README.md) | 概率、期望、梯度与优化，为 Bellman 方程和策略梯度做准备。 |
+| 18 | [18 微积分与自动微分](part05-optimization-math/chapter18/README.md) | 概率、期望、梯度与优化，为 Bellman 方程和策略梯度做准备。 |
+| 19 | [19 优化](part05-optimization-math/chapter19/README.md) | 概率、期望、梯度与优化，为 Bellman 方程和策略梯度做准备。 |
+| 20 | [20 概率与统计学习](part06-probability-statistics/chapter20/README.md) | 概率、期望、梯度与优化，为 Bellman 方程和策略梯度做准备。 |
 
 ### 阶段 2　强化学习基础
 
@@ -244,8 +244,8 @@ MDP、值函数/策略梯度、DQN/PPO 等深度强化学习算法。
 
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
-| 26 | [26 强化学习](part11-preference-verification/chapter26/README.md) | MDP、值函数/策略梯度、DQN/PPO 等深度强化学习算法。 |
-| 27 | [27 深度强化学习](part13-agents-reasoning/chapter27/README.md) | MDP、值函数/策略梯度、DQN/PPO 等深度强化学习算法。 |
+| 26 | [26 强化学习](part08-reinforcement-control/chapter26/README.md) | MDP、值函数/策略梯度、DQN/PPO 等深度强化学习算法。 |
+| 27 | [27 深度强化学习](part08-reinforcement-control/chapter27/README.md) | MDP、值函数/策略梯度、DQN/PPO 等深度强化学习算法。 |
 | 13 | [13 优化算法](part04-training-performance/chapter13/README.md) | MDP、值函数/策略梯度、DQN/PPO 等深度强化学习算法。 |
 
 ### 阶段 3　偏好优化与智能体
@@ -254,8 +254,8 @@ RLHF/DPO、工具使用、多智能体、搜索与自我改进。
 
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
-| 35 | [35 偏好优化与强化学习](part05-optimization-math/chapter35/README.md) | RLHF/DPO、工具使用、多智能体、搜索与自我改进。 |
-| 41 | [41 智能体与工具使用](part04-training-performance/chapter41/README.md) | RLHF/DPO、工具使用、多智能体、搜索与自我改进。 |
+| 35 | [35 偏好优化与强化学习](part11-preference-verification/chapter35/README.md) | RLHF/DPO、工具使用、多智能体、搜索与自我改进。 |
+| 41 | [41 智能体与工具使用](part13-agents-reasoning/chapter41/README.md) | RLHF/DPO、工具使用、多智能体、搜索与自我改进。 |
 | 43 | [43 多智能体协作](part13-agents-reasoning/chapter43/README.md) | RLHF/DPO、工具使用、多智能体、搜索与自我改进。 |
 | 44 | [44 智能体的搜索与自改进](part13-agents-reasoning/chapter44/README.md) | RLHF/DPO、工具使用、多智能体、搜索与自我改进。 |
 | 45 | [45 智能体的评估与安全](part13-agents-reasoning/chapter45/README.md) | RLHF/DPO、工具使用、多智能体、搜索与自我改进。 |
@@ -266,10 +266,10 @@ ODE/SDE 与生成流；从潜在动力学到想象、搜索和可交互模拟。
 
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
-| 60 | [60 动力学：微分方程与生成流](part15-graph-recommendation/chapter60/README.md) | ODE/SDE 与生成流；从潜在动力学到想象、搜索和可交互模拟。 |
-| 76 | [76 世界模型（一）从观测学习潜在动力学](part21-privacy-fairness/chapter76/README.md) | ODE/SDE 与生成流；从潜在动力学到想象、搜索和可交互模拟。 |
-| 77 | [77 世界模型（二）想象、搜索与长程决策](part16-dynamics-generation/chapter77/README.md) | ODE/SDE 与生成流；从潜在动力学到想象、搜索和可交互模拟。 |
-| 78 | [78 世界模型（三）可交互视频与模拟环境](part16-dynamics-generation/chapter78/README.md) | ODE/SDE 与生成流；从潜在动力学到想象、搜索和可交互模拟。 |
+| 60 | [60 动力学：微分方程与生成流](part16-dynamics-generation/chapter60/README.md) | ODE/SDE 与生成流；从潜在动力学到想象、搜索和可交互模拟。 |
+| 76 | [76 世界模型（一）从观测学习潜在动力学](part19-world-models-embodied/chapter76/README.md) | ODE/SDE 与生成流；从潜在动力学到想象、搜索和可交互模拟。 |
+| 77 | [77 世界模型（二）想象、搜索与长程决策](part19-world-models-embodied/chapter77/README.md) | ODE/SDE 与生成流；从潜在动力学到想象、搜索和可交互模拟。 |
+| 78 | [78 世界模型（三）可交互视频与模拟环境](part19-world-models-embodied/chapter78/README.md) | ODE/SDE 与生成流；从潜在动力学到想象、搜索和可交互模拟。 |
 
 ### 阶段 5　具身智能与博弈
 
@@ -277,9 +277,9 @@ ODE/SDE 与生成流；从潜在动力学到想象、搜索和可交互模拟。
 
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
-| 71 | [71 视觉语言模型与跨模态对齐](part19-world-models-embodied/chapter71/README.md) | 视觉语言动作模型、具身智能以及 AlphaGo 到隐藏信息博弈。 |
-| 79 | [79 具身智能与视觉语言动作模型](part16-dynamics-generation/chapter79/README.md) | 视觉语言动作模型、具身智能以及 AlphaGo 到隐藏信息博弈。 |
-| 80 | [80 从 AlphaGo 到隐藏信息博弈](part20-science/chapter80/README.md) | 视觉语言动作模型、具身智能以及 AlphaGo 到隐藏信息博弈。 |
+| 71 | [71 视觉语言模型与跨模态对齐](part17-multimodal/chapter71/README.md) | 视觉语言动作模型、具身智能以及 AlphaGo 到隐藏信息博弈。 |
+| 79 | [79 具身智能与视觉语言动作模型](part19-world-models-embodied/chapter79/README.md) | 视觉语言动作模型、具身智能以及 AlphaGo 到隐藏信息博弈。 |
+| 80 | [80 从 AlphaGo 到隐藏信息博弈](part19-world-models-embodied/chapter80/README.md) | 视觉语言动作模型、具身智能以及 AlphaGo 到隐藏信息博弈。 |
 
 <a id="systems"></a>
 
@@ -292,7 +292,7 @@ ODE/SDE 与生成流；从潜在动力学到想象、搜索和可交互模拟。
 **建议节奏**：建议 12–18 周
 
 ~~~mermaid
-flowchart LR
+flowchart TB
     S1["系统预备<br/>第1章 第4章 第5章 第14章…"]
     S2["硬件与单机内存<br/>第32章 第13章 第20章"]
     S1 --> S2
@@ -313,11 +313,11 @@ flowchart LR
 | 1 | [1 预备知识](part01-foundations/chapter01/README.md) | 张量/计算图、框架机制、数值分析、性能剖析与优化基础。 |
 | 4 | [4 多层感知机](part01-foundations/chapter04/README.md) | 张量/计算图、框架机制、数值分析、性能剖析与优化基础。 |
 | 5 | [5 计算](part01-foundations/chapter05/README.md) | 张量/计算图、框架机制、数值分析、性能剖析与优化基础。 |
-| 14 | [14 计算性能](part08-reinforcement-control/chapter14/README.md) | 张量/计算图、框架机制、数值分析、性能剖析与优化基础。 |
-| 15 | [15 深度学习工具](part08-reinforcement-control/chapter15/README.md) | 张量/计算图、框架机制、数值分析、性能剖析与优化基础。 |
-| 17 | [17 线性代数](part16-dynamics-generation/chapter17/README.md) | 张量/计算图、框架机制、数值分析、性能剖析与优化基础。 |
-| 18 | [18 微积分与自动微分](part09-language-models/chapter18/README.md) | 张量/计算图、框架机制、数值分析、性能剖析与优化基础。 |
-| 19 | [19 优化](part09-language-models/chapter19/README.md) | 张量/计算图、框架机制、数值分析、性能剖析与优化基础。 |
+| 14 | [14 计算性能](part04-training-performance/chapter14/README.md) | 张量/计算图、框架机制、数值分析、性能剖析与优化基础。 |
+| 15 | [15 深度学习工具](part04-training-performance/chapter15/README.md) | 张量/计算图、框架机制、数值分析、性能剖析与优化基础。 |
+| 17 | [17 线性代数](part05-optimization-math/chapter17/README.md) | 张量/计算图、框架机制、数值分析、性能剖析与优化基础。 |
+| 18 | [18 微积分与自动微分](part05-optimization-math/chapter18/README.md) | 张量/计算图、框架机制、数值分析、性能剖析与优化基础。 |
+| 19 | [19 优化](part05-optimization-math/chapter19/README.md) | 张量/计算图、框架机制、数值分析、性能剖析与优化基础。 |
 
 ### 阶段 2　硬件与单机内存
 
@@ -325,9 +325,9 @@ flowchart LR
 
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
-| 32 | [32 训练与推理硬件](part02-vision/chapter32/README.md) | 加速器、内存层级、roofline 与数值精度。 |
+| 32 | [32 训练与推理硬件](part10-hardware-parallel/chapter32/README.md) | 加速器、内存层级、roofline 与数值精度。 |
 | 13 | [13 优化算法](part04-training-performance/chapter13/README.md) | 加速器、内存层级、roofline 与数值精度。 |
-| 20 | [20 概率与统计学习](part09-language-models/chapter20/README.md) | 加速器、内存层级、roofline 与数值精度。 |
+| 20 | [20 概率与统计学习](part06-probability-statistics/chapter20/README.md) | 加速器、内存层级、roofline 与数值精度。 |
 
 ### 阶段 3　分布式并行训练
 
@@ -335,7 +335,7 @@ flowchart LR
 
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
-| 33 | [33 超越单节点的并行](part05-optimization-math/chapter33/README.md) | 数据/张量/流水线/专家并行与通信拓扑。 |
+| 33 | [33 超越单节点的并行](part10-hardware-parallel/chapter33/README.md) | 数据/张量/流水线/专家并行与通信拓扑。 |
 
 ### 阶段 4　压缩与高效推理
 
@@ -343,9 +343,9 @@ flowchart LR
 
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
-| 37 | [37 模型压缩](part06-probability-statistics/chapter37/README.md) | 量化/剪枝、蒸馏、KV 缓存管理、投机解码与批处理。 |
-| 36 | [36 蒸馏与推理](part06-probability-statistics/chapter36/README.md) | 量化/剪枝、蒸馏、KV 缓存管理、投机解码与批处理。 |
-| 38 | [38 高效推理](part16-dynamics-generation/chapter38/README.md) | 量化/剪枝、蒸馏、KV 缓存管理、投机解码与批处理。 |
+| 37 | [37 模型压缩](part12-compression-inference/chapter37/README.md) | 量化/剪枝、蒸馏、KV 缓存管理、投机解码与批处理。 |
+| 36 | [36 蒸馏与推理](part11-preference-verification/chapter36/README.md) | 量化/剪枝、蒸馏、KV 缓存管理、投机解码与批处理。 |
+| 38 | [38 高效推理](part12-compression-inference/chapter38/README.md) | 量化/剪枝、蒸馏、KV 缓存管理、投机解码与批处理。 |
 
 ### 阶段 5　推理服务与微调部署
 
@@ -353,9 +353,9 @@ flowchart LR
 
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
-| 39 | [39 推理服务系统](part04-training-performance/chapter39/README.md) | 调度与 PagedAttention 式服务、微调与对齐的工程化。 |
-| 34 | [34 微调](part05-optimization-math/chapter34/README.md) | 调度与 PagedAttention 式服务、微调与对齐的工程化。 |
-| 35 | [35 偏好优化与强化学习](part05-optimization-math/chapter35/README.md) | 调度与 PagedAttention 式服务、微调与对齐的工程化。 |
+| 39 | [39 推理服务系统](part12-compression-inference/chapter39/README.md) | 调度与 PagedAttention 式服务、微调与对齐的工程化。 |
+| 34 | [34 微调](part11-preference-verification/chapter34/README.md) | 调度与 PagedAttention 式服务、微调与对齐的工程化。 |
+| 35 | [35 偏好优化与强化学习](part11-preference-verification/chapter35/README.md) | 调度与 PagedAttention 式服务、微调与对齐的工程化。 |
 
 <a id="math"></a>
 
@@ -368,7 +368,7 @@ flowchart LR
 **建议节奏**：建议 12–16 周（可与任何应用路线并行）
 
 ~~~mermaid
-flowchart LR
+flowchart TB
     S1["线性代数与微积分<br/>第17章 第18章"]
     S2["优化理论<br/>第19章 第22章"]
     S1 --> S2
@@ -386,8 +386,8 @@ flowchart LR
 
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
-| 17 | [17 线性代数](part16-dynamics-generation/chapter17/README.md) | 矩阵分解、谱理论、SVD、梯度/Jacobian/Hessian 与反向模式自动微分。 |
-| 18 | [18 微积分与自动微分](part09-language-models/chapter18/README.md) | 矩阵分解、谱理论、SVD、梯度/Jacobian/Hessian 与反向模式自动微分。 |
+| 17 | [17 线性代数](part05-optimization-math/chapter17/README.md) | 矩阵分解、谱理论、SVD、梯度/Jacobian/Hessian 与反向模式自动微分。 |
+| 18 | [18 微积分与自动微分](part05-optimization-math/chapter18/README.md) | 矩阵分解、谱理论、SVD、梯度/Jacobian/Hessian 与反向模式自动微分。 |
 
 ### 阶段 2　优化理论
 
@@ -395,8 +395,8 @@ flowchart LR
 
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
-| 19 | [19 优化](part09-language-models/chapter19/README.md) | 凸性、光滑/强凸、条件数、动量/二阶方法与随机优化收敛。 |
-| 22 | [22 深度网络的表达、优化与泛化](part10-hardware-parallel/chapter22/README.md) | 凸性、光滑/强凸、条件数、动量/二阶方法与随机优化收敛。 |
+| 19 | [19 优化](part05-optimization-math/chapter19/README.md) | 凸性、光滑/强凸、条件数、动量/二阶方法与随机优化收敛。 |
+| 22 | [22 深度网络的表达、优化与泛化](part06-probability-statistics/chapter22/README.md) | 凸性、光滑/强凸、条件数、动量/二阶方法与随机优化收敛。 |
 
 ### 阶段 3　概率统计与信息论
 
@@ -404,11 +404,11 @@ flowchart LR
 
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
-| 20 | [20 概率与统计学习](part09-language-models/chapter20/README.md) | 指数族、集中不等式、MLE/MAP、熵/KL/f-散度、互信息与风险决策。 |
-| 21 | [21 信息论与散度](part09-language-models/chapter21/README.md) | 指数族、集中不等式、MLE/MAP、熵/KL/f-散度、互信息与风险决策。 |
-| 23 | [23 概率图模型与结构化推断](part10-hardware-parallel/chapter23/README.md) | 指数族、集中不等式、MLE/MAP、熵/KL/f-散度、互信息与风险决策。 |
-| 24 | [24 高斯过程](part11-preference-verification/chapter24/README.md) | 指数族、集中不等式、MLE/MAP、熵/KL/f-散度、互信息与风险决策。 |
-| 25 | [25 预测不确定性与风险决策](part11-preference-verification/chapter25/README.md) | 指数族、集中不等式、MLE/MAP、熵/KL/f-散度、互信息与风险决策。 |
+| 20 | [20 概率与统计学习](part06-probability-statistics/chapter20/README.md) | 指数族、集中不等式、MLE/MAP、熵/KL/f-散度、互信息与风险决策。 |
+| 21 | [21 信息论与散度](part06-probability-statistics/chapter21/README.md) | 指数族、集中不等式、MLE/MAP、熵/KL/f-散度、互信息与风险决策。 |
+| 23 | [23 概率图模型与结构化推断](part07-structured-inference/chapter23/README.md) | 指数族、集中不等式、MLE/MAP、熵/KL/f-散度、互信息与风险决策。 |
+| 24 | [24 高斯过程](part07-structured-inference/chapter24/README.md) | 指数族、集中不等式、MLE/MAP、熵/KL/f-散度、互信息与风险决策。 |
+| 25 | [25 预测不确定性与风险决策](part07-structured-inference/chapter25/README.md) | 指数族、集中不等式、MLE/MAP、熵/KL/f-散度、互信息与风险决策。 |
 
 ### 阶段 4　动力学、流与扩散
 
@@ -416,7 +416,7 @@ ODE/SDE、连续性方程、score 与概率流。
 
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
-| 60 | [60 动力学：微分方程与生成流](part15-graph-recommendation/chapter60/README.md) | ODE/SDE、连续性方程、score 与概率流。 |
+| 60 | [60 动力学：微分方程与生成流](part16-dynamics-generation/chapter60/README.md) | ODE/SDE、连续性方程、score 与概率流。 |
 
 ### 阶段 5　理论应用与科学计算
 
@@ -441,7 +441,7 @@ ODE/SDE、连续性方程、score 与概率流。
 **建议节奏**：建议 14–18 周
 
 ~~~mermaid
-flowchart LR
+flowchart TB
     S1["基础与表示<br/>第1章 第2章 第3章 第4章…"]
     S2["图与几何深度学习<br/>第54章 第55章 第82章"]
     S1 --> S2
@@ -464,9 +464,9 @@ flowchart LR
 | 3 | [3 线性分类](part01-foundations/chapter03/README.md) | 微积分、概率、优化与自编码器基础。 |
 | 4 | [4 多层感知机](part01-foundations/chapter04/README.md) | 微积分、概率、优化与自编码器基础。 |
 | 5 | [5 计算](part01-foundations/chapter05/README.md) | 微积分、概率、优化与自编码器基础。 |
-| 17 | [17 线性代数](part16-dynamics-generation/chapter17/README.md) | 微积分、概率、优化与自编码器基础。 |
-| 18 | [18 微积分与自动微分](part09-language-models/chapter18/README.md) | 微积分、概率、优化与自编码器基础。 |
-| 20 | [20 概率与统计学习](part09-language-models/chapter20/README.md) | 微积分、概率、优化与自编码器基础。 |
+| 17 | [17 线性代数](part05-optimization-math/chapter17/README.md) | 微积分、概率、优化与自编码器基础。 |
+| 18 | [18 微积分与自动微分](part05-optimization-math/chapter18/README.md) | 微积分、概率、优化与自编码器基础。 |
+| 20 | [20 概率与统计学习](part06-probability-statistics/chapter20/README.md) | 微积分、概率、优化与自编码器基础。 |
 | 47 | [47 自编码器与表示学习](part14-representation-transfer/chapter47/README.md) | 微积分、概率、优化与自编码器基础。 |
 
 ### 阶段 2　图与几何深度学习
@@ -475,8 +475,8 @@ flowchart LR
 
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
-| 54 | [54 图神经网络与关系学习](part07-structured-inference/chapter54/README.md) | 图神经网络、等变网络与分子/材料几何表示。 |
-| 55 | [55 几何深度学习与等变网络](part21-privacy-fairness/chapter55/README.md) | 图神经网络、等变网络与分子/材料几何表示。 |
+| 54 | [54 图神经网络与关系学习](part15-graph-recommendation/chapter54/README.md) | 图神经网络、等变网络与分子/材料几何表示。 |
+| 55 | [55 几何深度学习与等变网络](part15-graph-recommendation/chapter55/README.md) | 图神经网络、等变网络与分子/材料几何表示。 |
 | 82 | [82 分子与材料的几何表示学习](part20-science/chapter82/README.md) | 图神经网络、等变网络与分子/材料几何表示。 |
 
 ### 阶段 3　动力学与生成
@@ -485,9 +485,9 @@ SDE/流匹配、扩散模型与成像逆问题。
 
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
-| 60 | [60 动力学：微分方程与生成流](part15-graph-recommendation/chapter60/README.md) | SDE/流匹配、扩散模型与成像逆问题。 |
-| 64 | [64 扩散模型](part17-multimodal/chapter64/README.md) | SDE/流匹配、扩散模型与成像逆问题。 |
-| 85 | [85 成像逆问题与学习重建](part15-graph-recommendation/chapter85/README.md) | SDE/流匹配、扩散模型与成像逆问题。 |
+| 60 | [60 动力学：微分方程与生成流](part16-dynamics-generation/chapter60/README.md) | SDE/流匹配、扩散模型与成像逆问题。 |
+| 64 | [64 扩散模型](part16-dynamics-generation/chapter64/README.md) | SDE/流匹配、扩散模型与成像逆问题。 |
+| 85 | [85 成像逆问题与学习重建](part20-science/chapter85/README.md) | SDE/流匹配、扩散模型与成像逆问题。 |
 
 ### 阶段 4　科学应用
 
@@ -496,9 +496,9 @@ SDE/流匹配、扩散模型与成像逆问题。
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
 | 81 | [81 科学机器学习与神经算子](part20-science/chapter81/README.md) | 神经算子、AlphaFold 与蛋白质结构、天气/地球系统与声学信号。 |
-| 83 | [83 AlphaFold 与蛋白质结构预测](part19-world-models-embodied/chapter83/README.md) | 神经算子、AlphaFold 与蛋白质结构、天气/地球系统与声学信号。 |
-| 84 | [84 全球天气预报与地球系统建模](part13-agents-reasoning/chapter84/README.md) | 神经算子、AlphaFold 与蛋白质结构、天气/地球系统与声学信号。 |
-| 70 | [70 语音识别、音频表示与合成](part19-world-models-embodied/chapter70/README.md) | 神经算子、AlphaFold 与蛋白质结构、天气/地球系统与声学信号。 |
+| 83 | [83 AlphaFold 与蛋白质结构预测](part20-science/chapter83/README.md) | 神经算子、AlphaFold 与蛋白质结构、天气/地球系统与声学信号。 |
+| 84 | [84 全球天气预报与地球系统建模](part20-science/chapter84/README.md) | 神经算子、AlphaFold 与蛋白质结构、天气/地球系统与声学信号。 |
+| 70 | [70 语音识别、音频表示与合成](part17-multimodal/chapter70/README.md) | 神经算子、AlphaFold 与蛋白质结构、天气/地球系统与声学信号。 |
 
 ### 阶段 5　信号与数据基础
 
@@ -506,8 +506,8 @@ SDE/流匹配、扩散模型与成像逆问题。
 
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
-| 59 | [59 时间序列预测、插补与异常检测](part18-interpretability-failure/chapter59/README.md) | 时间序列、表格与稀有事件处理。 |
-| 58 | [58 表格数据、不平衡分类与稀有事件](part16-dynamics-generation/chapter58/README.md) | 时间序列、表格与稀有事件处理。 |
+| 59 | [59 时间序列预测、插补与异常检测](part15-graph-recommendation/chapter59/README.md) | 时间序列、表格与稀有事件处理。 |
+| 58 | [58 表格数据、不平衡分类与稀有事件](part15-graph-recommendation/chapter58/README.md) | 时间序列、表格与稀有事件处理。 |
 
 <a id="trust"></a>
 
@@ -520,7 +520,7 @@ SDE/流匹配、扩散模型与成像逆问题。
 **建议节奏**：建议 10–14 周
 
 ~~~mermaid
-flowchart LR
+flowchart TB
     S1["基础与风险意识<br/>第3章 第4章 第20章 第25章"]
     S2["对齐、评估与安全<br/>第34章 第35章 第41章 第43章…"]
     S1 --> S2
@@ -540,8 +540,8 @@ flowchart LR
 |---:|---|---|
 | 3 | [3 线性分类](part01-foundations/chapter03/README.md) | 分类损失、泛化、概率统计与风险决策。 |
 | 4 | [4 多层感知机](part01-foundations/chapter04/README.md) | 分类损失、泛化、概率统计与风险决策。 |
-| 20 | [20 概率与统计学习](part09-language-models/chapter20/README.md) | 分类损失、泛化、概率统计与风险决策。 |
-| 25 | [25 预测不确定性与风险决策](part11-preference-verification/chapter25/README.md) | 分类损失、泛化、概率统计与风险决策。 |
+| 20 | [20 概率与统计学习](part06-probability-statistics/chapter20/README.md) | 分类损失、泛化、概率统计与风险决策。 |
+| 25 | [25 预测不确定性与风险决策](part07-structured-inference/chapter25/README.md) | 分类损失、泛化、概率统计与风险决策。 |
 
 ### 阶段 2　对齐、评估与安全
 
@@ -549,9 +549,9 @@ flowchart LR
 
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
-| 34 | [34 微调](part05-optimization-math/chapter34/README.md) | 微调、偏好优化、智能体评估与安全。 |
-| 35 | [35 偏好优化与强化学习](part05-optimization-math/chapter35/README.md) | 微调、偏好优化、智能体评估与安全。 |
-| 41 | [41 智能体与工具使用](part04-training-performance/chapter41/README.md) | 微调、偏好优化、智能体评估与安全。 |
+| 34 | [34 微调](part11-preference-verification/chapter34/README.md) | 微调、偏好优化、智能体评估与安全。 |
+| 35 | [35 偏好优化与强化学习](part11-preference-verification/chapter35/README.md) | 微调、偏好优化、智能体评估与安全。 |
+| 41 | [41 智能体与工具使用](part13-agents-reasoning/chapter41/README.md) | 微调、偏好优化、智能体评估与安全。 |
 | 43 | [43 多智能体协作](part13-agents-reasoning/chapter43/README.md) | 微调、偏好优化、智能体评估与安全。 |
 | 44 | [44 智能体的搜索与自改进](part13-agents-reasoning/chapter44/README.md) | 微调、偏好优化、智能体评估与安全。 |
 | 45 | [45 智能体的评估与安全](part13-agents-reasoning/chapter45/README.md) | 微调、偏好优化、智能体评估与安全。 |
@@ -562,9 +562,9 @@ flowchart LR
 
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
-| 73 | [73 可解释性、特征归因与机制分析](part19-world-models-embodied/chapter73/README.md) | 特征归因与机制分析、因果推断、对抗鲁棒与失效分析。 |
-| 74 | [74 因果推断与因果表示学习](part20-science/chapter74/README.md) | 特征归因与机制分析、因果推断、对抗鲁棒与失效分析。 |
-| 75 | [75 对抗鲁棒性与模型失效分析](part20-science/chapter75/README.md) | 特征归因与机制分析、因果推断、对抗鲁棒与失效分析。 |
+| 73 | [73 可解释性、特征归因与机制分析](part18-interpretability-failure/chapter73/README.md) | 特征归因与机制分析、因果推断、对抗鲁棒与失效分析。 |
+| 74 | [74 因果推断与因果表示学习](part18-interpretability-failure/chapter74/README.md) | 特征归因与机制分析、因果推断、对抗鲁棒与失效分析。 |
+| 75 | [75 对抗鲁棒性与模型失效分析](part18-interpretability-failure/chapter75/README.md) | 特征归因与机制分析、因果推断、对抗鲁棒与失效分析。 |
 
 ### 阶段 4　迁移、持续学习与隐私公平
 
@@ -575,7 +575,7 @@ flowchart LR
 | 49 | [49 迁移学习、领域自适应与领域泛化](part14-representation-transfer/chapter49/README.md) | 领域适应、元学习、遗忘与持续学习、联邦学习与公平。 |
 | 50 | [50 多任务、少样本与元学习](part14-representation-transfer/chapter50/README.md) | 领域适应、元学习、遗忘与持续学习、联邦学习与公平。 |
 | 51 | [51 持续学习、能力保持与数据遗忘](part14-representation-transfer/chapter51/README.md) | 领域适应、元学习、遗忘与持续学习、联邦学习与公平。 |
-| 86 | [86 隐私、联邦学习与群体公平](part14-representation-transfer/chapter86/README.md) | 领域适应、元学习、遗忘与持续学习、联邦学习与公平。 |
+| 86 | [86 隐私、联邦学习与群体公平](part21-privacy-fairness/chapter86/README.md) | 领域适应、元学习、遗忘与持续学习、联邦学习与公平。 |
 
 ### 阶段 5　上线后的模型维护
 
@@ -583,7 +583,7 @@ flowchart LR
 
 | 章 | 标题 | 在路线中的作用 |
 |---:|---|---|
-| 87 | [87 从数据质量到上线后的模型维护](part14-representation-transfer/chapter87/README.md) | 数据质量、监控、漂移与回滚。 |
+| 87 | [87 从数据质量到上线后的模型维护](part21-privacy-fairness/chapter87/README.md) | 数据质量、监控、漂移与回滚。 |
 
 ## 如何组合路线
 

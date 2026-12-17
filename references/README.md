@@ -10,5 +10,5 @@
 
 - 以上 JSON 由 `scripts/build_guides.py` 生成，重新生成会覆盖这些文件。
 - 全书参考文献见 [docs/references.md](../docs/references.md)。
-- 原始 LaTeX 工程与 `.bib` 书目**不随本仓库分发**；数学专题所参考的「科学空间」文章对应关系记录在未分发的 `latex/course/metadata/科学空间与正文.tsv` 中。
+- 原始 LaTeX 工程与 `.bib` 书目**不随本仓库分发**；数学专题所参考的「科学空间」文章对应关系记录在交付工程（未分发）的 `course/metadata/科学空间与正文.tsv` 中。
 - 论文插图、表格的第三方授权仍需单独核查（参见 `NOTICE.md`）。

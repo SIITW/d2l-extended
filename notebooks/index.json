@@ -9,7 +9,7 @@
      "chapter": 1,
      "title": "第 1 章　预备知识",
      "notebook": "part01-foundations/chapter01.ipynb",
-     "code_cells": 110,
+     "code_cells": 124,
      "markdown_cells": 110,
      "syntax_errors": 2
     },
@@ -17,7 +17,7 @@
      "chapter": 2,
      "title": "第 2 章　线性回归",
      "notebook": "part01-foundations/chapter02.ipynb",
-     "code_cells": 90,
+     "code_cells": 94,
      "markdown_cells": 108,
      "syntax_errors": 0
     },
@@ -25,7 +25,7 @@
      "chapter": 3,
      "title": "第 3 章　线性分类",
      "notebook": "part01-foundations/chapter03.ipynb",
-     "code_cells": 68,
+     "code_cells": 78,
      "markdown_cells": 206,
      "syntax_errors": 7
     },
@@ -54,7 +54,7 @@
      "chapter": 6,
      "title": "第 6 章　卷积神经网络",
      "notebook": "part02-vision/chapter06.ipynb",
-     "code_cells": 33,
+     "code_cells": 52,
      "markdown_cells": 95,
      "syntax_errors": 1
     },
@@ -67,12 +67,12 @@
      "syntax_errors": 21
     },
     {
-     "chapter": 32,
-     "title": "第 32 章　训练与推理硬件",
-     "notebook": "part02-vision/chapter32.ipynb",
-     "code_cells": 125,
+     "chapter": 8,
+     "title": "第 8 章　计算机视觉",
+     "notebook": "part02-vision/chapter08.ipynb",
+     "code_cells": 207,
      "markdown_cells": 149,
-     "syntax_errors": 0
+     "syntax_errors": 24
     }
    ]
   },
@@ -80,11 +80,11 @@
    "title": "第 3 篇　序列、注意力与状态",
    "chapters": [
     {
-     "chapter": 8,
-     "title": "第 8 章　计算机视觉",
-     "notebook": "part03-sequences-attention/chapter08.ipynb",
-     "code_cells": 152,
-     "markdown_cells": 149,
+     "chapter": 9,
+     "title": "第 9 章　序列模型",
+     "notebook": "part03-sequences-attention/chapter09.ipynb",
+     "code_cells": 146,
+     "markdown_cells": 207,
      "syntax_errors": 24
     },
     {
@@ -99,7 +99,7 @@
      "chapter": 11,
      "title": "第 11 章　Transformer",
      "notebook": "part03-sequences-attention/chapter11.ipynb",
-     "code_cells": 146,
+     "code_cells": 152,
      "markdown_cells": 390,
      "syntax_errors": 64
     },
@@ -107,7 +107,7 @@
      "chapter": 12,
      "title": "第 12 章　状态空间模型",
      "notebook": "part03-sequences-attention/chapter12.ipynb",
-     "code_cells": 184,
+     "code_cells": 190,
      "markdown_cells": 283,
      "syntax_errors": 20
     }
@@ -117,14 +117,6 @@
    "title": "第 4 篇　训练算法与计算性能",
    "chapters": [
     {
-     "chapter": 9,
-     "title": "第 9 章　序列模型",
-     "notebook": "part04-training-performance/chapter09.ipynb",
-     "code_cells": 146,
-     "markdown_cells": 207,
-     "syntax_errors": 24
-    },
-    {
      "chapter": 13,
      "title": "第 13 章　优化算法",
      "notebook": "part04-training-performance/chapter13.ipynb",
@@ -133,20 +125,28 @@
      "syntax_errors": 43
     },
     {
-     "chapter": 39,
-     "title": "第 39 章　推理服务系统",
-     "notebook": "part04-training-performance/chapter39.ipynb",
-     "code_cells": 24,
-     "markdown_cells": 122,
-     "syntax_errors": 0
+     "chapter": 14,
+     "title": "第 14 章　计算性能",
+     "notebook": "part04-training-performance/chapter14.ipynb",
+     "code_cells": 113,
+     "markdown_cells": 139,
+     "syntax_errors": 69
     },
     {
-     "chapter": 41,
-     "title": "第 41 章　智能体与工具使用",
-     "notebook": "part04-training-performance/chapter41.ipynb",
-     "code_cells": 17,
-     "markdown_cells": 104,
-     "syntax_errors": 0
+     "chapter": 15,
+     "title": "第 15 章　深度学习工具",
+     "notebook": "part04-training-performance/chapter15.ipynb",
+     "code_cells": 27,
+     "markdown_cells": 96,
+     "syntax_errors": 9
+    },
+    {
+     "chapter": 16,
+     "title": "第 16 章　超参数优化",
+     "notebook": "part04-training-performance/chapter16.ipynb",
+     "code_cells": 62,
+     "markdown_cells": 88,
+     "syntax_errors": 2
     }
    ]
   },
@@ -154,28 +154,28 @@
    "title": "第 5 篇　从线性代数到优化理论",
    "chapters": [
     {
-     "chapter": 33,
-     "title": "第 33 章　超越单节点的并行",
-     "notebook": "part05-optimization-math/chapter33.ipynb",
-     "code_cells": 24,
-     "markdown_cells": 132,
-     "syntax_errors": 2
+     "chapter": 17,
+     "title": "第 17 章　线性代数",
+     "notebook": "part05-optimization-math/chapter17.ipynb",
+     "code_cells": 58,
+     "markdown_cells": 108,
+     "syntax_errors": 5
     },
     {
-     "chapter": 34,
-     "title": "第 34 章　微调",
-     "notebook": "part05-optimization-math/chapter34.ipynb",
-     "code_cells": 26,
-     "markdown_cells": 119,
-     "syntax_errors": 1
+     "chapter": 18,
+     "title": "第 18 章　微积分与自动微分",
+     "notebook": "part05-optimization-math/chapter18.ipynb",
+     "code_cells": 52,
+     "markdown_cells": 131,
+     "syntax_errors": 7
     },
     {
-     "chapter": 35,
-     "title": "第 35 章　偏好优化与强化学习",
-     "notebook": "part05-optimization-math/chapter35.ipynb",
-     "code_cells": 23,
-     "markdown_cells": 126,
-     "syntax_errors": 0
+     "chapter": 19,
+     "title": "第 19 章　优化",
+     "notebook": "part05-optimization-math/chapter19.ipynb",
+     "code_cells": 95,
+     "markdown_cells": 278,
+     "syntax_errors": 12
     }
    ]
   },
@@ -183,28 +183,28 @@
    "title": "第 6 篇　概率、信息与统计学习",
    "chapters": [
     {
-     "chapter": 36,
-     "title": "第 36 章　蒸馏与推理",
-     "notebook": "part06-probability-statistics/chapter36.ipynb",
-     "code_cells": 17,
-     "markdown_cells": 104,
-     "syntax_errors": 0
+     "chapter": 20,
+     "title": "第 20 章　概率与统计学习",
+     "notebook": "part06-probability-statistics/chapter20.ipynb",
+     "code_cells": 105,
+     "markdown_cells": 244,
+     "syntax_errors": 11
     },
     {
-     "chapter": 37,
-     "title": "第 37 章　模型压缩",
-     "notebook": "part06-probability-statistics/chapter37.ipynb",
-     "code_cells": 20,
-     "markdown_cells": 104,
-     "syntax_errors": 0
+     "chapter": 21,
+     "title": "第 21 章　信息论与散度",
+     "notebook": "part06-probability-statistics/chapter21.ipynb",
+     "code_cells": 83,
+     "markdown_cells": 244,
+     "syntax_errors": 11
     },
     {
-     "chapter": 56,
-     "title": "第 56 章　推荐系统",
-     "notebook": "part06-probability-statistics/chapter56.ipynb",
-     "code_cells": 63,
-     "markdown_cells": 136,
-     "syntax_errors": 14
+     "chapter": 22,
+     "title": "第 22 章　深度网络的表达、优化与泛化",
+     "notebook": "part06-probability-statistics/chapter22.ipynb",
+     "code_cells": 5,
+     "markdown_cells": 106,
+     "syntax_errors": 0
     }
    ]
   },
@@ -212,27 +212,27 @@
    "title": "第 7 篇　结构化推断与不确定性",
    "chapters": [
     {
-     "chapter": 57,
-     "title": "第 57 章　现代推荐、排序与生成式检索",
-     "notebook": "part07-structured-inference/chapter57.ipynb",
-     "code_cells": 13,
-     "markdown_cells": 110,
+     "chapter": 23,
+     "title": "第 23 章　概率图模型与结构化推断",
+     "notebook": "part07-structured-inference/chapter23.ipynb",
+     "code_cells": 11,
+     "markdown_cells": 108,
      "syntax_errors": 0
     },
     {
-     "chapter": 40,
-     "title": "第 40 章　进阶架构",
-     "notebook": "part07-structured-inference/chapter40.ipynb",
-     "code_cells": 21,
-     "markdown_cells": 120,
-     "syntax_errors": 0
+     "chapter": 24,
+     "title": "第 24 章　高斯过程",
+     "notebook": "part07-structured-inference/chapter24.ipynb",
+     "code_cells": 40,
+     "markdown_cells": 91,
+     "syntax_errors": 3
     },
     {
-     "chapter": 54,
-     "title": "第 54 章　图神经网络与关系学习",
-     "notebook": "part07-structured-inference/chapter54.ipynb",
-     "code_cells": 13,
-     "markdown_cells": 118,
+     "chapter": 25,
+     "title": "第 25 章　预测不确定性与风险决策",
+     "notebook": "part07-structured-inference/chapter25.ipynb",
+     "code_cells": 12,
+     "markdown_cells": 108,
      "syntax_errors": 0
     }
    ]
@@ -241,20 +241,20 @@
    "title": "第 8 篇　强化学习与控制",
    "chapters": [
     {
-     "chapter": 14,
-     "title": "第 14 章　计算性能",
-     "notebook": "part08-reinforcement-control/chapter14.ipynb",
-     "code_cells": 113,
-     "markdown_cells": 139,
-     "syntax_errors": 69
+     "chapter": 26,
+     "title": "第 26 章　强化学习",
+     "notebook": "part08-reinforcement-control/chapter26.ipynb",
+     "code_cells": 144,
+     "markdown_cells": 175,
+     "syntax_errors": 37
     },
     {
-     "chapter": 15,
-     "title": "第 15 章　深度学习工具",
-     "notebook": "part08-reinforcement-control/chapter15.ipynb",
-     "code_cells": 25,
-     "markdown_cells": 96,
-     "syntax_errors": 9
+     "chapter": 27,
+     "title": "第 27 章　深度强化学习",
+     "notebook": "part08-reinforcement-control/chapter27.ipynb",
+     "code_cells": 156,
+     "markdown_cells": 161,
+     "syntax_errors": 28
     }
    ]
   },
@@ -262,36 +262,36 @@
    "title": "第 9 篇　从使用语言模型到预训练",
    "chapters": [
     {
-     "chapter": 18,
-     "title": "第 18 章　微积分与自动微分",
-     "notebook": "part09-language-models/chapter18.ipynb",
-     "code_cells": 52,
-     "markdown_cells": 131,
-     "syntax_errors": 7
+     "chapter": 28,
+     "title": "第 28 章　使用预训练语言模型",
+     "notebook": "part09-language-models/chapter28.ipynb",
+     "code_cells": 402,
+     "markdown_cells": 177,
+     "syntax_errors": 153
     },
     {
-     "chapter": 19,
-     "title": "第 19 章　优化",
-     "notebook": "part09-language-models/chapter19.ipynb",
-     "code_cells": 95,
-     "markdown_cells": 278,
-     "syntax_errors": 12
-    },
-    {
-     "chapter": 20,
-     "title": "第 20 章　概率与统计学习",
-     "notebook": "part09-language-models/chapter20.ipynb",
-     "code_cells": 103,
+     "chapter": 29,
+     "title": "第 29 章　编码器、嵌入与检索",
+     "notebook": "part09-language-models/chapter29.ipynb",
+     "code_cells": 273,
      "markdown_cells": 244,
-     "syntax_errors": 11
+     "syntax_errors": 131
     },
     {
-     "chapter": 21,
-     "title": "第 21 章　信息论与散度",
-     "notebook": "part09-language-models/chapter21.ipynb",
-     "code_cells": 83,
-     "markdown_cells": 244,
-     "syntax_errors": 11
+     "chapter": 30,
+     "title": "第 30 章　语言模型的数据",
+     "notebook": "part09-language-models/chapter30.ipynb",
+     "code_cells": 294,
+     "markdown_cells": 109,
+     "syntax_errors": 152
+    },
+    {
+     "chapter": 31,
+     "title": "第 31 章　预训练",
+     "notebook": "part09-language-models/chapter31.ipynb",
+     "code_cells": 163,
+     "markdown_cells": 159,
+     "syntax_errors": 2
     }
    ]
   },
@@ -299,20 +299,20 @@
    "title": "第 10 篇　训练硬件与分布式并行",
    "chapters": [
     {
-     "chapter": 22,
-     "title": "第 22 章　深度网络的表达、优化与泛化",
-     "notebook": "part10-hardware-parallel/chapter22.ipynb",
-     "code_cells": 5,
-     "markdown_cells": 106,
+     "chapter": 32,
+     "title": "第 32 章　训练与推理硬件",
+     "notebook": "part10-hardware-parallel/chapter32.ipynb",
+     "code_cells": 159,
+     "markdown_cells": 149,
      "syntax_errors": 0
     },
     {
-     "chapter": 23,
-     "title": "第 23 章　概率图模型与结构化推断",
-     "notebook": "part10-hardware-parallel/chapter23.ipynb",
-     "code_cells": 11,
-     "markdown_cells": 108,
-     "syntax_errors": 0
+     "chapter": 33,
+     "title": "第 33 章　超越单节点的并行",
+     "notebook": "part10-hardware-parallel/chapter33.ipynb",
+     "code_cells": 24,
+     "markdown_cells": 132,
+     "syntax_errors": 2
     }
    ]
   },
@@ -320,28 +320,28 @@
    "title": "第 11 篇　从示范、偏好与验证中学习",
    "chapters": [
     {
-     "chapter": 24,
-     "title": "第 24 章　高斯过程",
-     "notebook": "part11-preference-verification/chapter24.ipynb",
-     "code_cells": 40,
-     "markdown_cells": 91,
-     "syntax_errors": 3
+     "chapter": 34,
+     "title": "第 34 章　微调",
+     "notebook": "part11-preference-verification/chapter34.ipynb",
+     "code_cells": 26,
+     "markdown_cells": 119,
+     "syntax_errors": 1
     },
     {
-     "chapter": 25,
-     "title": "第 25 章　预测不确定性与风险决策",
-     "notebook": "part11-preference-verification/chapter25.ipynb",
-     "code_cells": 12,
-     "markdown_cells": 108,
+     "chapter": 35,
+     "title": "第 35 章　偏好优化与强化学习",
+     "notebook": "part11-preference-verification/chapter35.ipynb",
+     "code_cells": 23,
+     "markdown_cells": 126,
      "syntax_errors": 0
     },
     {
-     "chapter": 26,
-     "title": "第 26 章　强化学习",
-     "notebook": "part11-preference-verification/chapter26.ipynb",
-     "code_cells": 139,
-     "markdown_cells": 175,
-     "syntax_errors": 37
+     "chapter": 36,
+     "title": "第 36 章　蒸馏与推理",
+     "notebook": "part11-preference-verification/chapter36.ipynb",
+     "code_cells": 17,
+     "markdown_cells": 104,
+     "syntax_errors": 0
     }
    ]
   },
@@ -349,36 +349,36 @@
    "title": "第 12 篇　压缩、推理与架构权衡",
    "chapters": [
     {
-     "chapter": 28,
-     "title": "第 28 章　使用预训练语言模型",
-     "notebook": "part12-compression-inference/chapter28.ipynb",
-     "code_cells": 397,
-     "markdown_cells": 177,
-     "syntax_errors": 153
+     "chapter": 37,
+     "title": "第 37 章　模型压缩",
+     "notebook": "part12-compression-inference/chapter37.ipynb",
+     "code_cells": 20,
+     "markdown_cells": 104,
+     "syntax_errors": 0
     },
     {
-     "chapter": 29,
-     "title": "第 29 章　编码器、嵌入与检索",
-     "notebook": "part12-compression-inference/chapter29.ipynb",
-     "code_cells": 269,
-     "markdown_cells": 244,
-     "syntax_errors": 131
+     "chapter": 38,
+     "title": "第 38 章　高效推理",
+     "notebook": "part12-compression-inference/chapter38.ipynb",
+     "code_cells": 31,
+     "markdown_cells": 106,
+     "syntax_errors": 0
     },
     {
-     "chapter": 30,
-     "title": "第 30 章　语言模型的数据",
-     "notebook": "part12-compression-inference/chapter30.ipynb",
-     "code_cells": 288,
-     "markdown_cells": 109,
-     "syntax_errors": 152
+     "chapter": 39,
+     "title": "第 39 章　推理服务系统",
+     "notebook": "part12-compression-inference/chapter39.ipynb",
+     "code_cells": 24,
+     "markdown_cells": 122,
+     "syntax_errors": 0
     },
     {
-     "chapter": 31,
-     "title": "第 31 章　预训练",
-     "notebook": "part12-compression-inference/chapter31.ipynb",
-     "code_cells": 153,
-     "markdown_cells": 159,
-     "syntax_errors": 2
+     "chapter": 40,
+     "title": "第 40 章　进阶架构",
+     "notebook": "part12-compression-inference/chapter40.ipynb",
+     "code_cells": 21,
+     "markdown_cells": 120,
+     "syntax_errors": 0
     }
    ]
   },
@@ -386,12 +386,20 @@
    "title": "第 13 篇　智能体与可验证推理",
    "chapters": [
     {
-     "chapter": 27,
-     "title": "第 27 章　深度强化学习",
-     "notebook": "part13-agents-reasoning/chapter27.ipynb",
-     "code_cells": 149,
-     "markdown_cells": 161,
-     "syntax_errors": 28
+     "chapter": 41,
+     "title": "第 41 章　智能体与工具使用",
+     "notebook": "part13-agents-reasoning/chapter41.ipynb",
+     "code_cells": 17,
+     "markdown_cells": 104,
+     "syntax_errors": 0
+    },
+    {
+     "chapter": 42,
+     "title": "第 42 章　检索、上下文与长期记忆",
+     "notebook": "part13-agents-reasoning/chapter42.ipynb",
+     "code_cells": 31,
+     "markdown_cells": 183,
+     "syntax_errors": 0
     },
     {
      "chapter": 43,
@@ -424,14 +432,6 @@
      "code_cells": 12,
      "markdown_cells": 109,
      "syntax_errors": 4
-    },
-    {
-     "chapter": 84,
-     "title": "第 84 章　全球天气预报与地球系统建模",
-     "notebook": "part13-agents-reasoning/chapter84.ipynb",
-     "code_cells": 12,
-     "markdown_cells": 108,
-     "syntax_errors": 2
     }
    ]
   },
@@ -479,19 +479,19 @@
      "syntax_errors": 1
     },
     {
-     "chapter": 86,
-     "title": "第 86 章　隐私、联邦学习与群体公平",
-     "notebook": "part14-representation-transfer/chapter86.ipynb",
-     "code_cells": 7,
-     "markdown_cells": 96,
-     "syntax_errors": 0
+     "chapter": 52,
+     "title": "第 52 章　神经机器翻译与多语学习",
+     "notebook": "part14-representation-transfer/chapter52.ipynb",
+     "code_cells": 9,
+     "markdown_cells": 107,
+     "syntax_errors": 1
     },
     {
-     "chapter": 87,
-     "title": "第 87 章　从数据质量到上线后的模型维护",
-     "notebook": "part14-representation-transfer/chapter87.ipynb",
-     "code_cells": 11,
-     "markdown_cells": 104,
+     "chapter": 53,
+     "title": "第 53 章　结构化预测与信息抽取",
+     "notebook": "part14-representation-transfer/chapter53.ipynb",
+     "code_cells": 27,
+     "markdown_cells": 144,
      "syntax_errors": 0
     }
    ]
@@ -500,51 +500,51 @@
    "title": "第 15 篇　图、推荐与结构化数据",
    "chapters": [
     {
-     "chapter": 60,
-     "title": "第 60 章　动力学：微分方程与生成流",
-     "notebook": "part15-graph-recommendation/chapter60.ipynb",
-     "code_cells": 70,
-     "markdown_cells": 151,
-     "syntax_errors": 10
-    },
-    {
-     "chapter": 61,
-     "title": "第 61 章　隐变量生成模型、可逆流与能量模型",
-     "notebook": "part15-graph-recommendation/chapter61.ipynb",
-     "code_cells": 17,
-     "markdown_cells": 115,
-     "syntax_errors": 1
-    },
-    {
-     "chapter": 42,
-     "title": "第 42 章　检索、上下文与长期记忆",
-     "notebook": "part15-graph-recommendation/chapter42.ipynb",
-     "code_cells": 31,
-     "markdown_cells": 183,
-     "syntax_errors": 0
-    },
-    {
-     "chapter": 85,
-     "title": "第 85 章　成像逆问题与学习重建",
-     "notebook": "part15-graph-recommendation/chapter85.ipynb",
-     "code_cells": 11,
+     "chapter": 54,
+     "title": "第 54 章　图神经网络与关系学习",
+     "notebook": "part15-graph-recommendation/chapter54.ipynb",
+     "code_cells": 13,
      "markdown_cells": 118,
      "syntax_errors": 0
     },
     {
-     "chapter": 63,
-     "title": "第 63 章　生成对抗网络",
-     "notebook": "part15-graph-recommendation/chapter63.ipynb",
-     "code_cells": 136,
-     "markdown_cells": 211,
-     "syntax_errors": 25
+     "chapter": 55,
+     "title": "第 55 章　几何深度学习与等变网络",
+     "notebook": "part15-graph-recommendation/chapter55.ipynb",
+     "code_cells": 10,
+     "markdown_cells": 106,
+     "syntax_errors": 0
     },
     {
-     "chapter": 62,
-     "title": "第 62 章　联想记忆、玻尔兹曼机与深度信念网络",
-     "notebook": "part15-graph-recommendation/chapter62.ipynb",
-     "code_cells": 8,
-     "markdown_cells": 123,
+     "chapter": 56,
+     "title": "第 56 章　推荐系统",
+     "notebook": "part15-graph-recommendation/chapter56.ipynb",
+     "code_cells": 68,
+     "markdown_cells": 136,
+     "syntax_errors": 14
+    },
+    {
+     "chapter": 57,
+     "title": "第 57 章　现代推荐、排序与生成式检索",
+     "notebook": "part15-graph-recommendation/chapter57.ipynb",
+     "code_cells": 13,
+     "markdown_cells": 110,
+     "syntax_errors": 0
+    },
+    {
+     "chapter": 58,
+     "title": "第 58 章　表格数据、不平衡分类与稀有事件",
+     "notebook": "part15-graph-recommendation/chapter58.ipynb",
+     "code_cells": 10,
+     "markdown_cells": 133,
+     "syntax_errors": 0
+    },
+    {
+     "chapter": 59,
+     "title": "第 59 章　时间序列预测、插补与异常检测",
+     "notebook": "part15-graph-recommendation/chapter59.ipynb",
+     "code_cells": 10,
+     "markdown_cells": 111,
      "syntax_errors": 0
     }
    ]
@@ -553,59 +553,59 @@
    "title": "第 16 篇　连续动力学与生成机制",
    "chapters": [
     {
-     "chapter": 38,
-     "title": "第 38 章　高效推理",
-     "notebook": "part16-dynamics-generation/chapter38.ipynb",
-     "code_cells": 31,
-     "markdown_cells": 106,
+     "chapter": 60,
+     "title": "第 60 章　动力学：微分方程与生成流",
+     "notebook": "part16-dynamics-generation/chapter60.ipynb",
+     "code_cells": 71,
+     "markdown_cells": 151,
+     "syntax_errors": 10
+    },
+    {
+     "chapter": 61,
+     "title": "第 61 章　隐变量生成模型、可逆流与能量模型",
+     "notebook": "part16-dynamics-generation/chapter61.ipynb",
+     "code_cells": 17,
+     "markdown_cells": 115,
+     "syntax_errors": 1
+    },
+    {
+     "chapter": 62,
+     "title": "第 62 章　联想记忆、玻尔兹曼机与深度信念网络",
+     "notebook": "part16-dynamics-generation/chapter62.ipynb",
+     "code_cells": 8,
+     "markdown_cells": 123,
      "syntax_errors": 0
     },
     {
-     "chapter": 58,
-     "title": "第 58 章　表格数据、不平衡分类与稀有事件",
-     "notebook": "part16-dynamics-generation/chapter58.ipynb",
-     "code_cells": 10,
-     "markdown_cells": 133,
+     "chapter": 63,
+     "title": "第 63 章　生成对抗网络",
+     "notebook": "part16-dynamics-generation/chapter63.ipynb",
+     "code_cells": 137,
+     "markdown_cells": 211,
+     "syntax_errors": 25
+    },
+    {
+     "chapter": 64,
+     "title": "第 64 章　扩散模型",
+     "notebook": "part16-dynamics-generation/chapter64.ipynb",
+     "code_cells": 198,
+     "markdown_cells": 371,
+     "syntax_errors": 36
+    },
+    {
+     "chapter": 65,
+     "title": "第 65 章　图像与声音的自回归生成",
+     "notebook": "part16-dynamics-generation/chapter65.ipynb",
+     "code_cells": 12,
+     "markdown_cells": 113,
      "syntax_errors": 0
     },
     {
-     "chapter": 77,
-     "title": "第 77 章　世界模型（二）想象、搜索与长程决策",
-     "notebook": "part16-dynamics-generation/chapter77.ipynb",
-     "code_cells": 6,
-     "markdown_cells": 92,
-     "syntax_errors": 0
-    },
-    {
-     "chapter": 16,
-     "title": "第 16 章　超参数优化",
-     "notebook": "part16-dynamics-generation/chapter16.ipynb",
-     "code_cells": 51,
-     "markdown_cells": 88,
-     "syntax_errors": 2
-    },
-    {
-     "chapter": 17,
-     "title": "第 17 章　线性代数",
-     "notebook": "part16-dynamics-generation/chapter17.ipynb",
-     "code_cells": 57,
-     "markdown_cells": 108,
-     "syntax_errors": 5
-    },
-    {
-     "chapter": 78,
-     "title": "第 78 章　世界模型（三）可交互视频与模拟环境",
-     "notebook": "part16-dynamics-generation/chapter78.ipynb",
-     "code_cells": 11,
-     "markdown_cells": 93,
-     "syntax_errors": 0
-    },
-    {
-     "chapter": 79,
-     "title": "第 79 章　具身智能与视觉语言动作模型",
-     "notebook": "part16-dynamics-generation/chapter79.ipynb",
-     "code_cells": 9,
-     "markdown_cells": 94,
+     "chapter": 66,
+     "title": "第 66 章　自回归扩散与分块生成",
+     "notebook": "part16-dynamics-generation/chapter66.ipynb",
+     "code_cells": 18,
+     "markdown_cells": 127,
      "syntax_errors": 0
     }
    ]
@@ -613,30 +613,6 @@
   {
    "title": "第 17 篇　视觉、语音与多模态学习",
    "chapters": [
-    {
-     "chapter": 64,
-     "title": "第 64 章　扩散模型",
-     "notebook": "part17-multimodal/chapter64.ipynb",
-     "code_cells": 195,
-     "markdown_cells": 371,
-     "syntax_errors": 36
-    },
-    {
-     "chapter": 66,
-     "title": "第 66 章　自回归扩散与分块生成",
-     "notebook": "part17-multimodal/chapter66.ipynb",
-     "code_cells": 18,
-     "markdown_cells": 127,
-     "syntax_errors": 0
-    },
-    {
-     "chapter": 65,
-     "title": "第 65 章　图像与声音的自回归生成",
-     "notebook": "part17-multimodal/chapter65.ipynb",
-     "code_cells": 12,
-     "markdown_cells": 113,
-     "syntax_errors": 0
-    },
     {
      "chapter": 67,
      "title": "第 67 章　现代目标检测与可提示分割",
@@ -660,6 +636,30 @@
      "code_cells": 12,
      "markdown_cells": 111,
      "syntax_errors": 0
+    },
+    {
+     "chapter": 70,
+     "title": "第 70 章　语音识别、音频表示与合成",
+     "notebook": "part17-multimodal/chapter70.ipynb",
+     "code_cells": 12,
+     "markdown_cells": 105,
+     "syntax_errors": 0
+    },
+    {
+     "chapter": 71,
+     "title": "第 71 章　视觉语言模型与跨模态对齐",
+     "notebook": "part17-multimodal/chapter71.ipynb",
+     "code_cells": 9,
+     "markdown_cells": 121,
+     "syntax_errors": 1
+    },
+    {
+     "chapter": 72,
+     "title": "第 72 章　多模态融合、生成与交互",
+     "notebook": "part17-multimodal/chapter72.ipynb",
+     "code_cells": 9,
+     "markdown_cells": 119,
+     "syntax_errors": 0
     }
    ]
   },
@@ -667,27 +667,27 @@
    "title": "第 18 篇　解释、干预与模型失效",
    "chapters": [
     {
-     "chapter": 52,
-     "title": "第 52 章　神经机器翻译与多语学习",
-     "notebook": "part18-interpretability-failure/chapter52.ipynb",
-     "code_cells": 9,
-     "markdown_cells": 107,
-     "syntax_errors": 1
-    },
-    {
-     "chapter": 59,
-     "title": "第 59 章　时间序列预测、插补与异常检测",
-     "notebook": "part18-interpretability-failure/chapter59.ipynb",
-     "code_cells": 10,
-     "markdown_cells": 111,
+     "chapter": 73,
+     "title": "第 73 章　可解释性、特征归因与机制分析",
+     "notebook": "part18-interpretability-failure/chapter73.ipynb",
+     "code_cells": 7,
+     "markdown_cells": 98,
      "syntax_errors": 0
     },
     {
-     "chapter": 53,
-     "title": "第 53 章　结构化预测与信息抽取",
-     "notebook": "part18-interpretability-failure/chapter53.ipynb",
-     "code_cells": 27,
-     "markdown_cells": 144,
+     "chapter": 74,
+     "title": "第 74 章　因果推断与因果表示学习",
+     "notebook": "part18-interpretability-failure/chapter74.ipynb",
+     "code_cells": 8,
+     "markdown_cells": 104,
+     "syntax_errors": 0
+    },
+    {
+     "chapter": 75,
+     "title": "第 75 章　对抗鲁棒性与模型失效分析",
+     "notebook": "part18-interpretability-failure/chapter75.ipynb",
+     "code_cells": 9,
+     "markdown_cells": 118,
      "syntax_errors": 0
     }
    ]
@@ -696,43 +696,43 @@
    "title": "第 19 篇　世界模型、博弈与具身智能",
    "chapters": [
     {
-     "chapter": 70,
-     "title": "第 70 章　语音识别、音频表示与合成",
-     "notebook": "part19-world-models-embodied/chapter70.ipynb",
-     "code_cells": 12,
-     "markdown_cells": 105,
+     "chapter": 76,
+     "title": "第 76 章　世界模型（一）从观测学习潜在动力学",
+     "notebook": "part19-world-models-embodied/chapter76.ipynb",
+     "code_cells": 20,
+     "markdown_cells": 114,
      "syntax_errors": 0
     },
     {
-     "chapter": 71,
-     "title": "第 71 章　视觉语言模型与跨模态对齐",
-     "notebook": "part19-world-models-embodied/chapter71.ipynb",
-     "code_cells": 9,
-     "markdown_cells": 121,
-     "syntax_errors": 1
-    },
-    {
-     "chapter": 72,
-     "title": "第 72 章　多模态融合、生成与交互",
-     "notebook": "part19-world-models-embodied/chapter72.ipynb",
-     "code_cells": 9,
-     "markdown_cells": 119,
+     "chapter": 77,
+     "title": "第 77 章　世界模型（二）想象、搜索与长程决策",
+     "notebook": "part19-world-models-embodied/chapter77.ipynb",
+     "code_cells": 6,
+     "markdown_cells": 92,
      "syntax_errors": 0
     },
     {
-     "chapter": 73,
-     "title": "第 73 章　可解释性、特征归因与机制分析",
-     "notebook": "part19-world-models-embodied/chapter73.ipynb",
+     "chapter": 78,
+     "title": "第 78 章　世界模型（三）可交互视频与模拟环境",
+     "notebook": "part19-world-models-embodied/chapter78.ipynb",
+     "code_cells": 11,
+     "markdown_cells": 93,
+     "syntax_errors": 0
+    },
+    {
+     "chapter": 79,
+     "title": "第 79 章　具身智能与视觉语言动作模型",
+     "notebook": "part19-world-models-embodied/chapter79.ipynb",
+     "code_cells": 9,
+     "markdown_cells": 94,
+     "syntax_errors": 0
+    },
+    {
+     "chapter": 80,
+     "title": "第 80 章　从 AlphaGo 到隐藏信息博弈",
+     "notebook": "part19-world-models-embodied/chapter80.ipynb",
      "code_cells": 7,
-     "markdown_cells": 98,
-     "syntax_errors": 0
-    },
-    {
-     "chapter": 83,
-     "title": "第 83 章　AlphaFold 与蛋白质结构预测",
-     "notebook": "part19-world-models-embodied/chapter83.ipynb",
-     "code_cells": 15,
-     "markdown_cells": 126,
+     "markdown_cells": 119,
      "syntax_errors": 0
     }
    ]
@@ -740,30 +740,6 @@
   {
    "title": "第 20 篇　科学计算与结构预测",
    "chapters": [
-    {
-     "chapter": 74,
-     "title": "第 74 章　因果推断与因果表示学习",
-     "notebook": "part20-science/chapter74.ipynb",
-     "code_cells": 8,
-     "markdown_cells": 104,
-     "syntax_errors": 0
-    },
-    {
-     "chapter": 75,
-     "title": "第 75 章　对抗鲁棒性与模型失效分析",
-     "notebook": "part20-science/chapter75.ipynb",
-     "code_cells": 9,
-     "markdown_cells": 118,
-     "syntax_errors": 0
-    },
-    {
-     "chapter": 80,
-     "title": "第 80 章　从 AlphaGo 到隐藏信息博弈",
-     "notebook": "part20-science/chapter80.ipynb",
-     "code_cells": 7,
-     "markdown_cells": 119,
-     "syntax_errors": 0
-    },
     {
      "chapter": 81,
      "title": "第 81 章　科学机器学习与神经算子",
@@ -779,6 +755,30 @@
      "code_cells": 10,
      "markdown_cells": 115,
      "syntax_errors": 0
+    },
+    {
+     "chapter": 83,
+     "title": "第 83 章　AlphaFold 与蛋白质结构预测",
+     "notebook": "part20-science/chapter83.ipynb",
+     "code_cells": 15,
+     "markdown_cells": 126,
+     "syntax_errors": 0
+    },
+    {
+     "chapter": 84,
+     "title": "第 84 章　全球天气预报与地球系统建模",
+     "notebook": "part20-science/chapter84.ipynb",
+     "code_cells": 12,
+     "markdown_cells": 108,
+     "syntax_errors": 2
+    },
+    {
+     "chapter": 85,
+     "title": "第 85 章　成像逆问题与学习重建",
+     "notebook": "part20-science/chapter85.ipynb",
+     "code_cells": 11,
+     "markdown_cells": 118,
+     "syntax_errors": 0
     }
    ]
   },
@@ -786,19 +786,19 @@
    "title": "第 21 篇　隐私、公平与上线维护",
    "chapters": [
     {
-     "chapter": 55,
-     "title": "第 55 章　几何深度学习与等变网络",
-     "notebook": "part21-privacy-fairness/chapter55.ipynb",
-     "code_cells": 10,
-     "markdown_cells": 106,
+     "chapter": 86,
+     "title": "第 86 章　隐私、联邦学习与群体公平",
+     "notebook": "part21-privacy-fairness/chapter86.ipynb",
+     "code_cells": 7,
+     "markdown_cells": 96,
      "syntax_errors": 0
     },
     {
-     "chapter": 76,
-     "title": "第 76 章　世界模型（一）从观测学习潜在动力学",
-     "notebook": "part21-privacy-fairness/chapter76.ipynb",
-     "code_cells": 20,
-     "markdown_cells": 114,
+     "chapter": 87,
+     "title": "第 87 章　从数据质量到上线后的模型维护",
+     "notebook": "part21-privacy-fairness/chapter87.ipynb",
+     "code_cells": 11,
+     "markdown_cells": 104,
      "syntax_errors": 0
     }
    ]
@@ -807,7 +807,7 @@
  "totals": {
   "parts": 21,
   "notebooks": 87,
-  "code_cells": 4920,
+  "code_cells": 5131,
   "markdown_cells": 12066,
   "syntax_errors": 958
  }

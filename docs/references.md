@@ -60,7 +60,7 @@
 
 <a id="bib-Ahmadian-Cremer-Galle-ea-2024"></a>
 
-- Ahmadian, A., Cremer, C., Gallé, M., Fadaee, M., Kreutzer, J., Pietquin, O., \"Ustün, A., and Hooker, S.. 2024. *Back to basics: Revisiting REINFORCE-style optimization for learning from human feedback in LLMs*. Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics. [https://arxiv.org/abs/2402.14740](https://arxiv.org/abs/2402.14740)
+- Ahmadian, A., Cremer, C., Gallé, M., Fadaee, M., Kreutzer, J., Pietquin, O., Üstün, A., and Hooker, S.. 2024. *Back to basics: Revisiting REINFORCE-style optimization for learning from human feedback in LLMs*. Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics. [https://arxiv.org/abs/2402.14740](https://arxiv.org/abs/2402.14740)
 
 <a id="bib-Ahn-Xu-Abreu-ea-2025"></a>
 
@@ -228,7 +228,7 @@
 
 <a id="bib-Bakouch-Patino-Lozhkov-ea-2025"></a>
 
-- Bakouch, E., Pati\ no, C. M., Lozhkov, A., Beeching, E., Roucher, A., Tazi, N., Reedi, A. J., Penedo, G., and others. 2025. *SmolLM3: smol, multilingual, long-context reasoner*. [https://huggingface.co/blog/smollm3](https://huggingface.co/blog/smollm3)
+- Bakouch, E., Patiño, C. M., Lozhkov, A., Beeching, E., Roucher, A., Tazi, N., Reedi, A. J., Penedo, G., and others. 2025. *SmolLM3: smol, multilingual, long-context reasoner*. [https://huggingface.co/blog/smollm3](https://huggingface.co/blog/smollm3)
 
 <a id="bib-Baldi-Hornik-1989"></a>
 
@@ -1496,7 +1496,7 @@
 
 <a id="bib-Gershgorin-1931"></a>
 
-- Gershgorin, S. A.. 1931. *\"Uber die Abgrenzung der Eigenwerte einer Matrix*. Izvestiya Akademii Nauk SSSR, Seriya Matematicheskaya, 749-754.
+- Gershgorin, S. A.. 1931. *Über die Abgrenzung der Eigenwerte einer Matrix*. Izvestiya Akademii Nauk SSSR, Seriya Matematicheskaya, 749-754.
 
 <a id="bib-Geshkovski-Letrouit-Polyanskiy-ea-2023"></a>
 
@@ -2552,7 +2552,7 @@
 
 <a id="bib-Kolmogorov-1931"></a>
 
-- Kolmogorov, A. N.. 1931. *\"Uber die analytischen Methoden in der Wahrscheinlichkeitsrechnung*. Mathematische Annalen, 104, 415-458.
+- Kolmogorov, A. N.. 1931. *Über die analytischen Methoden in der Wahrscheinlichkeitsrechnung*. Mathematische Annalen, 104, 415-458.
 
 <a id="bib-Kolmogorov-1933"></a>
 
@@ -3028,7 +3028,7 @@
 
 <a id="bib-Lojasiewicz-1963"></a>
 
-- Łojasiewicz, S.. 1963. *Une propriété topologique des sous-ensembles analytiques réels*. Les \'Equations aux Dérivées Partielles, 87-89.
+- Łojasiewicz, S.. 1963. *Une propriété topologique des sous-ensembles analytiques réels*. Les Équations aux Dérivées Partielles, 87-89.
 
 <a id="bib-Long-Shelhamer-Darrell-2015"></a>
 
@@ -3780,7 +3780,7 @@
 
 <a id="bib-Planck-1917"></a>
 
-- Planck, M.. 1917. *\"Uber einen Satz der statistischen Dynamik und seine Erweiterung in der Quantentheorie*. Sitzungsberichte der Preussischen Akademie der Wissenschaften, 324-341.
+- Planck, M.. 1917. *Über einen Satz der statistischen Dynamik und seine Erweiterung in der Quantentheorie*. Sitzungsberichte der Preussischen Akademie der Wissenschaften, 324-341.
 
 <a id="bib-Platt-1999"></a>
 
@@ -3900,7 +3900,7 @@
 
 <a id="bib-Rademacher-1919"></a>
 
-- Rademacher, H.. 1919. *\"Uber partielle und totale Differenzierbarkeit von Funktionen mehrerer Variabeln und über die Transformation der Doppelintegrale*. Mathematische Annalen, 79(4), 340-359.
+- Rademacher, H.. 1919. *Über partielle und totale Differenzierbarkeit von Funktionen mehrerer Variabeln und über die Transformation der Doppelintegrale*. Mathematische Annalen, 79(4), 340-359.
 
 <a id="bib-Radford-Metz-Chintala-2015"></a>
 
@@ -4672,7 +4672,7 @@
 
 <a id="bib-Towers-Kwiatkowski-Terry-ea-2024"></a>
 
-- Towers, M., Kwiatkowski, A., Terry, J., Balis, J. U., De Cola, G., Deleu, T., Goul\ ao, M., Kallinteris, A., Krimmel, M., KG, A., Perez-Vicente, R., Pierré, A., Schulhoff, S., Tai, J. J., Tan, H., and Younis, O. G.. 2024. *Gymnasium: A standard interface for reinforcement learning environments*. arXiv preprint arXiv:2407.17032.
+- Towers, M., Kwiatkowski, A., Terry, J., Balis, J. U., De Cola, G., Deleu, T., Goulão, M., Kallinteris, A., Krimmel, M., KG, A., Perez-Vicente, R., Pierré, A., Schulhoff, S., Tai, J. J., Tan, H., and Younis, O. G.. 2024. *Gymnasium: A standard interface for reinforcement learning environments*. arXiv preprint arXiv:2407.17032.
 
 <a id="bib-Townsend-Bird-Barber-2019"></a>
 
@@ -4900,7 +4900,7 @@
 
 <a id="bib-Watson-1964"></a>
 
-- Watson, G. S.. 1964. *Smooth regression analysis*. Sankhy\=a: The Indian Journal of Statistics, Series A, 359-372. [https://doi.org/10.1007/bf02868765](https://doi.org/10.1007/bf02868765)
+- Watson, G. S.. 1964. *Smooth regression analysis*. Sankhyā: The Indian Journal of Statistics, Series A, 359-372. [https://doi.org/10.1007/bf02868765](https://doi.org/10.1007/bf02868765)
 
 <a id="bib-Weed-Bach-2019"></a>
 

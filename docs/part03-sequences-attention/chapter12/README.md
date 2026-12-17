@@ -2,7 +2,7 @@
 
 <a id="ch-12"></a><a id="ch-modern-rnn"></a>
 
-第 [9](../../part04-training-performance/chapter09/README.md#ch-8) 章的循环网络逐个词元读取文本，并用大小固定的*状态*携带已读内容. 因而生成第一百万个词元与生成第十个词元的代价一样. 第 [11](../chapter11/README.md#ch-11) 章的 Transformer 则保留每个词元：回答有关长篇报告的问题时，要为报告的每个词元保存一个键和一个值（第 [11.3](../chapter11/11-03.md#sec-11-3) 节），因此内存与每词元的工作量均随上下文长度增长. 然而在第 [11.2](../chapter11/11-02.md#sec-11-2) 节，与我们的 GPT 规模相当的普通循环网络在上下文最初几个字节之后就落后了，而且始终未能追上. 更好的循环网络能否缩小差距？注意力不断增长的代价又从多长的序列开始变得重要？
+第 [9](../chapter09/README.md#ch-8) 章的循环网络逐个词元读取文本，并用大小固定的*状态*携带已读内容. 因而生成第一百万个词元与生成第十个词元的代价一样. 第 [11](../chapter11/README.md#ch-11) 章的 Transformer 则保留每个词元：回答有关长篇报告的问题时，要为报告的每个词元保存一个键和一个值（第 [11.3](../chapter11/11-03.md#sec-11-3) 节），因此内存与每词元的工作量均随上下文长度增长. 然而在第 [11.2](../chapter11/11-02.md#sec-11-2) 节，与我们的 GPT 规模相当的普通循环网络在上下文最初几个字节之后就落后了，而且始终未能追上. 更好的循环网络能否缩小差距？注意力不断增长的代价又从多长的序列开始变得重要？
 
 有两个障碍. 经典循环网络以非线性方式更新状态，迫使训练逐步进行，使 GPU 的大部分资源闲置. 而且，大小固定的状态必须遗忘，因此必须选择保留什么. 答案来自三个方向：20世纪90年代的门控([Hochreiter and Schmidhuber 1997](../../references.md#bib-Hochreiter-Schmidhuber-1997); [Gers et al. 2000](../../references.md#bib-Gers-Schmidhuber-Cummins-2000))；控制理论中的线性动力系统([Kalman 1960](../../references.md#bib-Kalman-1960))，它作为可训练层进入深度学习([Gu et al. 2020](../../references.md#bib-Gu-Dao-Ermon-ea-2020); [Gu et al. 2022](../../references.md#bib-Gu-Goel-Re-2022))；以及不使用 softmax 的注意力([Katharopoulos et al. 2020](../../references.md#bib-Katharopoulos-Vyas-Pappas-ea-2020)). 三者汇聚于能够并行训练、计算某种线性注意力的循环层. 本章每种循环层都有状态、将每个词元纳入其中的*更新*以及计算输出的*读出*. 控制工程师称这样的系统为*状态空间模型*；章标题采用这一广义含义，而第 [12.4](12-04.md#sec-12-4) 节采用连续时间线性系统的狭义含义.
 
@@ -89,4 +89,4 @@ $$
 
 ---
 
-[上一章：第 11 章 Transformer](../chapter11/README.md) · [下一章：第 9 章 序列模型](../../part04-training-performance/chapter09/README.md) · [返回目录](../../contents.md) · [文档首页](../../index.md)
+[上一章：第 11 章 Transformer](../chapter11/README.md) · [下一章：第 9 章 序列模型](../chapter09/README.md) · [返回目录](../../contents.md) · [文档首页](../../index.md)

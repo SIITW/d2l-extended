@@ -133,28 +133,11 @@
    ]
   },
   {
-   "chapter": 32,
-   "title": "第 32 章　训练与推理硬件",
-   "short": "训练与推理硬件",
-   "part": "第 2 篇　从像素到物体",
-   "path": "part02-vision/chapter32/README.md",
-   "prerequisites": [
-    5,
-    14,
-    15
-   ],
-   "successors": [
-    33,
-    38,
-    39
-   ]
-  },
-  {
    "chapter": 8,
    "title": "第 8 章　计算机视觉",
    "short": "计算机视觉",
-   "part": "第 3 篇　序列、注意力与状态",
-   "path": "part03-sequences-attention/chapter08/README.md",
+   "part": "第 2 篇　从像素到物体",
+   "path": "part02-vision/chapter08/README.md",
    "prerequisites": [
     7
    ],
@@ -162,6 +145,26 @@
     67,
     68,
     69
+   ]
+  },
+  {
+   "chapter": 9,
+   "title": "第 9 章　序列模型",
+   "short": "序列模型",
+   "part": "第 3 篇　序列、注意力与状态",
+   "path": "part03-sequences-attention/chapter09/README.md",
+   "prerequisites": [
+    4
+   ],
+   "successors": [
+    10,
+    12,
+    28,
+    30,
+    53,
+    59,
+    70,
+    84
    ]
   },
   {
@@ -220,26 +223,6 @@
    ]
   },
   {
-   "chapter": 9,
-   "title": "第 9 章　序列模型",
-   "short": "序列模型",
-   "part": "第 4 篇　训练算法与计算性能",
-   "path": "part04-training-performance/chapter09/README.md",
-   "prerequisites": [
-    4
-   ],
-   "successors": [
-    10,
-    12,
-    28,
-    30,
-    53,
-    59,
-    70,
-    84
-   ]
-  },
-  {
    "chapter": 13,
    "title": "第 13 章　优化算法",
    "short": "优化算法",
@@ -254,170 +237,11 @@
    ]
   },
   {
-   "chapter": 39,
-   "title": "第 39 章　推理服务系统",
-   "short": "推理服务系统",
-   "part": "第 4 篇　训练算法与计算性能",
-   "path": "part04-training-performance/chapter39/README.md",
-   "prerequisites": [
-    32,
-    38
-   ],
-   "successors": []
-  },
-  {
-   "chapter": 41,
-   "title": "第 41 章　智能体与工具使用",
-   "short": "智能体与工具使用",
-   "part": "第 4 篇　训练算法与计算性能",
-   "path": "part04-training-performance/chapter41/README.md",
-   "prerequisites": [
-    28,
-    34
-   ],
-   "successors": [
-    42,
-    43,
-    44,
-    45,
-    46,
-    77,
-    78,
-    79
-   ]
-  },
-  {
-   "chapter": 33,
-   "title": "第 33 章　超越单节点的并行",
-   "short": "超越单节点的并行",
-   "part": "第 5 篇　从线性代数到优化理论",
-   "path": "part05-optimization-math/chapter33/README.md",
-   "prerequisites": [
-    14,
-    32
-   ],
-   "successors": []
-  },
-  {
-   "chapter": 34,
-   "title": "第 34 章　微调",
-   "short": "微调",
-   "part": "第 5 篇　从线性代数到优化理论",
-   "path": "part05-optimization-math/chapter34/README.md",
-   "prerequisites": [
-    28,
-    31
-   ],
-   "successors": [
-    35,
-    36,
-    37,
-    41,
-    49,
-    51,
-    86
-   ]
-  },
-  {
-   "chapter": 35,
-   "title": "第 35 章　偏好优化与强化学习",
-   "short": "偏好优化与强化学习",
-   "part": "第 5 篇　从线性代数到优化理论",
-   "path": "part05-optimization-math/chapter35/README.md",
-   "prerequisites": [
-    26,
-    34
-   ],
-   "successors": []
-  },
-  {
-   "chapter": 36,
-   "title": "第 36 章　蒸馏与推理",
-   "short": "蒸馏与推理",
-   "part": "第 6 篇　概率、信息与统计学习",
-   "path": "part06-probability-statistics/chapter36/README.md",
-   "prerequisites": [
-    34,
-    37
-   ],
-   "successors": []
-  },
-  {
-   "chapter": 37,
-   "title": "第 37 章　模型压缩",
-   "short": "模型压缩",
-   "part": "第 6 篇　概率、信息与统计学习",
-   "path": "part06-probability-statistics/chapter37/README.md",
-   "prerequisites": [
-    31,
-    34
-   ],
-   "successors": [
-    36,
-    38
-   ]
-  },
-  {
-   "chapter": 56,
-   "title": "第 56 章　推荐系统",
-   "short": "推荐系统",
-   "part": "第 6 篇　概率、信息与统计学习",
-   "path": "part06-probability-statistics/chapter56/README.md",
-   "prerequisites": [
-    3,
-    54
-   ],
-   "successors": [
-    57
-   ]
-  },
-  {
-   "chapter": 57,
-   "title": "第 57 章　现代推荐、排序与生成式检索",
-   "short": "现代推荐、排序与生成式检索",
-   "part": "第 7 篇　结构化推断与不确定性",
-   "path": "part07-structured-inference/chapter57/README.md",
-   "prerequisites": [
-    56,
-    29
-   ],
-   "successors": []
-  },
-  {
-   "chapter": 40,
-   "title": "第 40 章　进阶架构",
-   "short": "进阶架构",
-   "part": "第 7 篇　结构化推断与不确定性",
-   "path": "part07-structured-inference/chapter40/README.md",
-   "prerequisites": [
-    11,
-    12,
-    28
-   ],
-   "successors": []
-  },
-  {
-   "chapter": 54,
-   "title": "第 54 章　图神经网络与关系学习",
-   "short": "图神经网络与关系学习",
-   "part": "第 7 篇　结构化推断与不确定性",
-   "path": "part07-structured-inference/chapter54/README.md",
-   "prerequisites": [
-    4,
-    10
-   ],
-   "successors": [
-    55,
-    56,
-    82
-   ]
-  },
-  {
    "chapter": 14,
    "title": "第 14 章　计算性能",
    "short": "计算性能",
-   "part": "第 8 篇　强化学习与控制",
-   "path": "part08-reinforcement-control/chapter14/README.md",
+   "part": "第 4 篇　训练算法与计算性能",
+   "path": "part04-training-performance/chapter14/README.md",
    "prerequisites": [
     5,
     15
@@ -431,8 +255,8 @@
    "chapter": 15,
    "title": "第 15 章　深度学习工具",
    "short": "深度学习工具",
-   "part": "第 8 篇　强化学习与控制",
-   "path": "part08-reinforcement-control/chapter15/README.md",
+   "part": "第 4 篇　训练算法与计算性能",
+   "path": "part04-training-performance/chapter15/README.md",
    "prerequisites": [
     5
    ],
@@ -442,11 +266,40 @@
    ]
   },
   {
+   "chapter": 16,
+   "title": "第 16 章　超参数优化",
+   "short": "超参数优化",
+   "part": "第 4 篇　训练算法与计算性能",
+   "path": "part04-training-performance/chapter16/README.md",
+   "prerequisites": [
+    4,
+    13
+   ],
+   "successors": []
+  },
+  {
+   "chapter": 17,
+   "title": "第 17 章　线性代数",
+   "short": "线性代数",
+   "part": "第 5 篇　从线性代数到优化理论",
+   "path": "part05-optimization-math/chapter17/README.md",
+   "prerequisites": [
+    1
+   ],
+   "successors": [
+    18,
+    19,
+    24,
+    60,
+    82
+   ]
+  },
+  {
    "chapter": 18,
    "title": "第 18 章　微积分与自动微分",
    "short": "微积分与自动微分",
-   "part": "第 9 篇　从使用语言模型到预训练",
-   "path": "part09-language-models/chapter18/README.md",
+   "part": "第 5 篇　从线性代数到优化理论",
+   "path": "part05-optimization-math/chapter18/README.md",
    "prerequisites": [
     1,
     17
@@ -462,8 +315,8 @@
    "chapter": 19,
    "title": "第 19 章　优化",
    "short": "优化",
-   "part": "第 9 篇　从使用语言模型到预训练",
-   "path": "part09-language-models/chapter19/README.md",
+   "part": "第 5 篇　从线性代数到优化理论",
+   "path": "part05-optimization-math/chapter19/README.md",
    "prerequisites": [
     2,
     4,
@@ -479,8 +332,8 @@
    "chapter": 20,
    "title": "第 20 章　概率与统计学习",
    "short": "概率与统计学习",
-   "part": "第 9 篇　从使用语言模型到预训练",
-   "path": "part09-language-models/chapter20/README.md",
+   "part": "第 6 篇　概率、信息与统计学习",
+   "path": "part06-probability-statistics/chapter20/README.md",
    "prerequisites": [
     1,
     18
@@ -504,8 +357,8 @@
    "chapter": 21,
    "title": "第 21 章　信息论与散度",
    "short": "信息论与散度",
-   "part": "第 9 篇　从使用语言模型到预训练",
-   "path": "part09-language-models/chapter21/README.md",
+   "part": "第 6 篇　概率、信息与统计学习",
+   "path": "part06-probability-statistics/chapter21/README.md",
    "prerequisites": [
     20
    ],
@@ -517,8 +370,8 @@
    "chapter": 22,
    "title": "第 22 章　深度网络的表达、优化与泛化",
    "short": "深度网络的表达、优化与泛化",
-   "part": "第 10 篇　训练硬件与分布式并行",
-   "path": "part10-hardware-parallel/chapter22/README.md",
+   "part": "第 6 篇　概率、信息与统计学习",
+   "path": "part06-probability-statistics/chapter22/README.md",
    "prerequisites": [
     4,
     19,
@@ -531,8 +384,8 @@
    "chapter": 23,
    "title": "第 23 章　概率图模型与结构化推断",
    "short": "概率图模型与结构化推断",
-   "part": "第 10 篇　训练硬件与分布式并行",
-   "path": "part10-hardware-parallel/chapter23/README.md",
+   "part": "第 7 篇　结构化推断与不确定性",
+   "path": "part07-structured-inference/chapter23/README.md",
    "prerequisites": [
     20
    ],
@@ -542,8 +395,8 @@
    "chapter": 24,
    "title": "第 24 章　高斯过程",
    "short": "高斯过程",
-   "part": "第 11 篇　从示范、偏好与验证中学习",
-   "path": "part11-preference-verification/chapter24/README.md",
+   "part": "第 7 篇　结构化推断与不确定性",
+   "path": "part07-structured-inference/chapter24/README.md",
    "prerequisites": [
     20,
     17
@@ -556,8 +409,8 @@
    "chapter": 25,
    "title": "第 25 章　预测不确定性与风险决策",
    "short": "预测不确定性与风险决策",
-   "part": "第 11 篇　从示范、偏好与验证中学习",
-   "path": "part11-preference-verification/chapter25/README.md",
+   "part": "第 7 篇　结构化推断与不确定性",
+   "path": "part07-structured-inference/chapter25/README.md",
    "prerequisites": [
     20,
     24
@@ -572,8 +425,8 @@
    "chapter": 26,
    "title": "第 26 章　强化学习",
    "short": "强化学习",
-   "part": "第 11 篇　从示范、偏好与验证中学习",
-   "path": "part11-preference-verification/chapter26/README.md",
+   "part": "第 8 篇　强化学习与控制",
+   "path": "part08-reinforcement-control/chapter26/README.md",
    "prerequisites": [
     1,
     2,
@@ -588,11 +441,28 @@
    ]
   },
   {
+   "chapter": 27,
+   "title": "第 27 章　深度强化学习",
+   "short": "深度强化学习",
+   "part": "第 8 篇　强化学习与控制",
+   "path": "part08-reinforcement-control/chapter27/README.md",
+   "prerequisites": [
+    26,
+    4
+   ],
+   "successors": [
+    76,
+    77,
+    79,
+    80
+   ]
+  },
+  {
    "chapter": 28,
    "title": "第 28 章　使用预训练语言模型",
    "short": "使用预训练语言模型",
-   "part": "第 12 篇　压缩、推理与架构权衡",
-   "path": "part12-compression-inference/chapter28/README.md",
+   "part": "第 9 篇　从使用语言模型到预训练",
+   "path": "part09-language-models/chapter28/README.md",
    "prerequisites": [
     9,
     11
@@ -610,8 +480,8 @@
    "chapter": 29,
    "title": "第 29 章　编码器、嵌入与检索",
    "short": "编码器、嵌入与检索",
-   "part": "第 12 篇　压缩、推理与架构权衡",
-   "path": "part12-compression-inference/chapter29/README.md",
+   "part": "第 9 篇　从使用语言模型到预训练",
+   "path": "part09-language-models/chapter29/README.md",
    "prerequisites": [
     10,
     11,
@@ -629,8 +499,8 @@
    "chapter": 30,
    "title": "第 30 章　语言模型的数据",
    "short": "语言模型的数据",
-   "part": "第 12 篇　压缩、推理与架构权衡",
-   "path": "part12-compression-inference/chapter30/README.md",
+   "part": "第 9 篇　从使用语言模型到预训练",
+   "path": "part09-language-models/chapter30/README.md",
    "prerequisites": [
     9,
     28
@@ -643,8 +513,8 @@
    "chapter": 31,
    "title": "第 31 章　预训练",
    "short": "预训练",
-   "part": "第 12 篇　压缩、推理与架构权衡",
-   "path": "part12-compression-inference/chapter31/README.md",
+   "part": "第 9 篇　从使用语言模型到预训练",
+   "path": "part09-language-models/chapter31/README.md",
    "prerequisites": [
     11,
     30
@@ -655,21 +525,164 @@
    ]
   },
   {
-   "chapter": 27,
-   "title": "第 27 章　深度强化学习",
-   "short": "深度强化学习",
-   "part": "第 13 篇　智能体与可验证推理",
-   "path": "part13-agents-reasoning/chapter27/README.md",
+   "chapter": 32,
+   "title": "第 32 章　训练与推理硬件",
+   "short": "训练与推理硬件",
+   "part": "第 10 篇　训练硬件与分布式并行",
+   "path": "part10-hardware-parallel/chapter32/README.md",
    "prerequisites": [
-    26,
-    4
+    5,
+    14,
+    15
    ],
    "successors": [
-    76,
-    77,
-    79,
-    80
+    33,
+    38,
+    39
    ]
+  },
+  {
+   "chapter": 33,
+   "title": "第 33 章　超越单节点的并行",
+   "short": "超越单节点的并行",
+   "part": "第 10 篇　训练硬件与分布式并行",
+   "path": "part10-hardware-parallel/chapter33/README.md",
+   "prerequisites": [
+    14,
+    32
+   ],
+   "successors": []
+  },
+  {
+   "chapter": 34,
+   "title": "第 34 章　微调",
+   "short": "微调",
+   "part": "第 11 篇　从示范、偏好与验证中学习",
+   "path": "part11-preference-verification/chapter34/README.md",
+   "prerequisites": [
+    28,
+    31
+   ],
+   "successors": [
+    35,
+    36,
+    37,
+    41,
+    49,
+    51,
+    86
+   ]
+  },
+  {
+   "chapter": 35,
+   "title": "第 35 章　偏好优化与强化学习",
+   "short": "偏好优化与强化学习",
+   "part": "第 11 篇　从示范、偏好与验证中学习",
+   "path": "part11-preference-verification/chapter35/README.md",
+   "prerequisites": [
+    26,
+    34
+   ],
+   "successors": []
+  },
+  {
+   "chapter": 36,
+   "title": "第 36 章　蒸馏与推理",
+   "short": "蒸馏与推理",
+   "part": "第 11 篇　从示范、偏好与验证中学习",
+   "path": "part11-preference-verification/chapter36/README.md",
+   "prerequisites": [
+    34,
+    37
+   ],
+   "successors": []
+  },
+  {
+   "chapter": 37,
+   "title": "第 37 章　模型压缩",
+   "short": "模型压缩",
+   "part": "第 12 篇　压缩、推理与架构权衡",
+   "path": "part12-compression-inference/chapter37/README.md",
+   "prerequisites": [
+    31,
+    34
+   ],
+   "successors": [
+    36,
+    38
+   ]
+  },
+  {
+   "chapter": 38,
+   "title": "第 38 章　高效推理",
+   "short": "高效推理",
+   "part": "第 12 篇　压缩、推理与架构权衡",
+   "path": "part12-compression-inference/chapter38/README.md",
+   "prerequisites": [
+    32,
+    37
+   ],
+   "successors": [
+    39
+   ]
+  },
+  {
+   "chapter": 39,
+   "title": "第 39 章　推理服务系统",
+   "short": "推理服务系统",
+   "part": "第 12 篇　压缩、推理与架构权衡",
+   "path": "part12-compression-inference/chapter39/README.md",
+   "prerequisites": [
+    32,
+    38
+   ],
+   "successors": []
+  },
+  {
+   "chapter": 40,
+   "title": "第 40 章　进阶架构",
+   "short": "进阶架构",
+   "part": "第 12 篇　压缩、推理与架构权衡",
+   "path": "part12-compression-inference/chapter40/README.md",
+   "prerequisites": [
+    11,
+    12,
+    28
+   ],
+   "successors": []
+  },
+  {
+   "chapter": 41,
+   "title": "第 41 章　智能体与工具使用",
+   "short": "智能体与工具使用",
+   "part": "第 13 篇　智能体与可验证推理",
+   "path": "part13-agents-reasoning/chapter41/README.md",
+   "prerequisites": [
+    28,
+    34
+   ],
+   "successors": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    77,
+    78,
+    79
+   ]
+  },
+  {
+   "chapter": 42,
+   "title": "第 42 章　检索、上下文与长期记忆",
+   "short": "检索、上下文与长期记忆",
+   "part": "第 13 篇　智能体与可验证推理",
+   "path": "part13-agents-reasoning/chapter42/README.md",
+   "prerequisites": [
+    29,
+    41
+   ],
+   "successors": []
   },
   {
    "chapter": 43,
@@ -724,18 +737,6 @@
    "prerequisites": [
     41,
     44
-   ],
-   "successors": []
-  },
-  {
-   "chapter": 84,
-   "title": "第 84 章　全球天气预报与地球系统建模",
-   "short": "全球天气预报与地球系统建模",
-   "part": "第 13 篇　智能体与可验证推理",
-   "path": "part13-agents-reasoning/chapter84/README.md",
-   "prerequisites": [
-    9,
-    81
    ],
    "successors": []
   },
@@ -812,32 +813,109 @@
    ]
   },
   {
-   "chapter": 86,
-   "title": "第 86 章　隐私、联邦学习与群体公平",
-   "short": "隐私、联邦学习与群体公平",
+   "chapter": 52,
+   "title": "第 52 章　神经机器翻译与多语学习",
+   "short": "神经机器翻译与多语学习",
    "part": "第 14 篇　表示学习、迁移与语言应用",
-   "path": "part14-representation-transfer/chapter86/README.md",
+   "path": "part14-representation-transfer/chapter52/README.md",
+   "prerequisites": [
+    10,
+    11,
+    29
+   ],
+   "successors": []
+  },
+  {
+   "chapter": 53,
+   "title": "第 53 章　结构化预测与信息抽取",
+   "short": "结构化预测与信息抽取",
+   "part": "第 14 篇　表示学习、迁移与语言应用",
+   "path": "part14-representation-transfer/chapter53/README.md",
+   "prerequisites": [
+    9,
+    11,
+    29
+   ],
+   "successors": []
+  },
+  {
+   "chapter": 54,
+   "title": "第 54 章　图神经网络与关系学习",
+   "short": "图神经网络与关系学习",
+   "part": "第 15 篇　图、推荐与结构化数据",
+   "path": "part15-graph-recommendation/chapter54/README.md",
    "prerequisites": [
     4,
-    20,
-    25,
-    34
+    10
    ],
    "successors": [
-    87
+    55,
+    56,
+    82
    ]
   },
   {
-   "chapter": 87,
-   "title": "第 87 章　从数据质量到上线后的模型维护",
-   "short": "从数据质量到上线后的模型维护",
-   "part": "第 14 篇　表示学习、迁移与语言应用",
-   "path": "part14-representation-transfer/chapter87/README.md",
+   "chapter": 55,
+   "title": "第 55 章　几何深度学习与等变网络",
+   "short": "几何深度学习与等变网络",
+   "part": "第 15 篇　图、推荐与结构化数据",
+   "path": "part15-graph-recommendation/chapter55/README.md",
    "prerequisites": [
-    25,
-    45,
-    51,
-    86
+    6,
+    54
+   ],
+   "successors": [
+    82,
+    83
+   ]
+  },
+  {
+   "chapter": 56,
+   "title": "第 56 章　推荐系统",
+   "short": "推荐系统",
+   "part": "第 15 篇　图、推荐与结构化数据",
+   "path": "part15-graph-recommendation/chapter56/README.md",
+   "prerequisites": [
+    3,
+    54
+   ],
+   "successors": [
+    57
+   ]
+  },
+  {
+   "chapter": 57,
+   "title": "第 57 章　现代推荐、排序与生成式检索",
+   "short": "现代推荐、排序与生成式检索",
+   "part": "第 15 篇　图、推荐与结构化数据",
+   "path": "part15-graph-recommendation/chapter57/README.md",
+   "prerequisites": [
+    56,
+    29
+   ],
+   "successors": []
+  },
+  {
+   "chapter": 58,
+   "title": "第 58 章　表格数据、不平衡分类与稀有事件",
+   "short": "表格数据、不平衡分类与稀有事件",
+   "part": "第 15 篇　图、推荐与结构化数据",
+   "path": "part15-graph-recommendation/chapter58/README.md",
+   "prerequisites": [
+    3,
+    4
+   ],
+   "successors": []
+  },
+  {
+   "chapter": 59,
+   "title": "第 59 章　时间序列预测、插补与异常检测",
+   "short": "时间序列预测、插补与异常检测",
+   "part": "第 15 篇　图、推荐与结构化数据",
+   "path": "part15-graph-recommendation/chapter59/README.md",
+   "prerequisites": [
+    9,
+    20
    ],
    "successors": []
   },
@@ -845,8 +923,8 @@
    "chapter": 60,
    "title": "第 60 章　动力学：微分方程与生成流",
    "short": "动力学：微分方程与生成流",
-   "part": "第 15 篇　图、推荐与结构化数据",
-   "path": "part15-graph-recommendation/chapter60/README.md",
+   "part": "第 16 篇　连续动力学与生成机制",
+   "path": "part16-dynamics-generation/chapter60/README.md",
    "prerequisites": [
     17,
     18,
@@ -863,8 +941,8 @@
    "chapter": 61,
    "title": "第 61 章　隐变量生成模型、可逆流与能量模型",
    "short": "隐变量生成模型、可逆流与能量模型",
-   "part": "第 15 篇　图、推荐与结构化数据",
-   "path": "part15-graph-recommendation/chapter61/README.md",
+   "part": "第 16 篇　连续动力学与生成机制",
+   "path": "part16-dynamics-generation/chapter61/README.md",
    "prerequisites": [
     20,
     47,
@@ -875,27 +953,14 @@
    ]
   },
   {
-   "chapter": 42,
-   "title": "第 42 章　检索、上下文与长期记忆",
-   "short": "检索、上下文与长期记忆",
-   "part": "第 15 篇　图、推荐与结构化数据",
-   "path": "part15-graph-recommendation/chapter42/README.md",
+   "chapter": 62,
+   "title": "第 62 章　联想记忆、玻尔兹曼机与深度信念网络",
+   "short": "联想记忆、玻尔兹曼机与深度信念网络",
+   "part": "第 16 篇　连续动力学与生成机制",
+   "path": "part16-dynamics-generation/chapter62/README.md",
    "prerequisites": [
-    29,
-    41
-   ],
-   "successors": []
-  },
-  {
-   "chapter": 85,
-   "title": "第 85 章　成像逆问题与学习重建",
-   "short": "成像逆问题与学习重建",
-   "part": "第 15 篇　图、推荐与结构化数据",
-   "path": "part15-graph-recommendation/chapter85/README.md",
-   "prerequisites": [
-    7,
-    64,
-    81
+    4,
+    47
    ],
    "successors": []
   },
@@ -903,8 +968,8 @@
    "chapter": 63,
    "title": "第 63 章　生成对抗网络",
    "short": "生成对抗网络",
-   "part": "第 15 篇　图、推荐与结构化数据",
-   "path": "part15-graph-recommendation/chapter63/README.md",
+   "part": "第 16 篇　连续动力学与生成机制",
+   "path": "part16-dynamics-generation/chapter63/README.md",
    "prerequisites": [
     47,
     61
@@ -914,124 +979,11 @@
    ]
   },
   {
-   "chapter": 62,
-   "title": "第 62 章　联想记忆、玻尔兹曼机与深度信念网络",
-   "short": "联想记忆、玻尔兹曼机与深度信念网络",
-   "part": "第 15 篇　图、推荐与结构化数据",
-   "path": "part15-graph-recommendation/chapter62/README.md",
-   "prerequisites": [
-    4,
-    47
-   ],
-   "successors": []
-  },
-  {
-   "chapter": 38,
-   "title": "第 38 章　高效推理",
-   "short": "高效推理",
-   "part": "第 16 篇　连续动力学与生成机制",
-   "path": "part16-dynamics-generation/chapter38/README.md",
-   "prerequisites": [
-    32,
-    37
-   ],
-   "successors": [
-    39
-   ]
-  },
-  {
-   "chapter": 58,
-   "title": "第 58 章　表格数据、不平衡分类与稀有事件",
-   "short": "表格数据、不平衡分类与稀有事件",
-   "part": "第 16 篇　连续动力学与生成机制",
-   "path": "part16-dynamics-generation/chapter58/README.md",
-   "prerequisites": [
-    3,
-    4
-   ],
-   "successors": []
-  },
-  {
-   "chapter": 77,
-   "title": "第 77 章　世界模型（二）想象、搜索与长程决策",
-   "short": "世界模型（二）想象、搜索与长程决策",
-   "part": "第 16 篇　连续动力学与生成机制",
-   "path": "part16-dynamics-generation/chapter77/README.md",
-   "prerequisites": [
-    26,
-    27,
-    41,
-    76
-   ],
-   "successors": [
-    78
-   ]
-  },
-  {
-   "chapter": 16,
-   "title": "第 16 章　超参数优化",
-   "short": "超参数优化",
-   "part": "第 16 篇　连续动力学与生成机制",
-   "path": "part16-dynamics-generation/chapter16/README.md",
-   "prerequisites": [
-    4,
-    13
-   ],
-   "successors": []
-  },
-  {
-   "chapter": 17,
-   "title": "第 17 章　线性代数",
-   "short": "线性代数",
-   "part": "第 16 篇　连续动力学与生成机制",
-   "path": "part16-dynamics-generation/chapter17/README.md",
-   "prerequisites": [
-    1
-   ],
-   "successors": [
-    18,
-    19,
-    24,
-    60,
-    82
-   ]
-  },
-  {
-   "chapter": 78,
-   "title": "第 78 章　世界模型（三）可交互视频与模拟环境",
-   "short": "世界模型（三）可交互视频与模拟环境",
-   "part": "第 16 篇　连续动力学与生成机制",
-   "path": "part16-dynamics-generation/chapter78/README.md",
-   "prerequisites": [
-    41,
-    69,
-    76,
-    77
-   ],
-   "successors": [
-    79
-   ]
-  },
-  {
-   "chapter": 79,
-   "title": "第 79 章　具身智能与视觉语言动作模型",
-   "short": "具身智能与视觉语言动作模型",
-   "part": "第 16 篇　连续动力学与生成机制",
-   "path": "part16-dynamics-generation/chapter79/README.md",
-   "prerequisites": [
-    27,
-    41,
-    71,
-    78
-   ],
-   "successors": []
-  },
-  {
    "chapter": 64,
    "title": "第 64 章　扩散模型",
    "short": "扩散模型",
-   "part": "第 17 篇　视觉、语音与多模态学习",
-   "path": "part17-multimodal/chapter64/README.md",
+   "part": "第 16 篇　连续动力学与生成机制",
+   "path": "part16-dynamics-generation/chapter64/README.md",
    "prerequisites": [
     20,
     47,
@@ -1047,23 +999,11 @@
    ]
   },
   {
-   "chapter": 66,
-   "title": "第 66 章　自回归扩散与分块生成",
-   "short": "自回归扩散与分块生成",
-   "part": "第 17 篇　视觉、语音与多模态学习",
-   "path": "part17-multimodal/chapter66/README.md",
-   "prerequisites": [
-    64,
-    65
-   ],
-   "successors": []
-  },
-  {
    "chapter": 65,
    "title": "第 65 章　图像与声音的自回归生成",
    "short": "图像与声音的自回归生成",
-   "part": "第 17 篇　视觉、语音与多模态学习",
-   "path": "part17-multimodal/chapter65/README.md",
+   "part": "第 16 篇　连续动力学与生成机制",
+   "path": "part16-dynamics-generation/chapter65/README.md",
    "prerequisites": [
     28,
     64,
@@ -1072,6 +1012,18 @@
    "successors": [
     66
    ]
+  },
+  {
+   "chapter": 66,
+   "title": "第 66 章　自回归扩散与分块生成",
+   "short": "自回归扩散与分块生成",
+   "part": "第 16 篇　连续动力学与生成机制",
+   "path": "part16-dynamics-generation/chapter66/README.md",
+   "prerequisites": [
+    64,
+    65
+   ],
+   "successors": []
   },
   {
    "chapter": 67,
@@ -1116,49 +1068,11 @@
    ]
   },
   {
-   "chapter": 52,
-   "title": "第 52 章　神经机器翻译与多语学习",
-   "short": "神经机器翻译与多语学习",
-   "part": "第 18 篇　解释、干预与模型失效",
-   "path": "part18-interpretability-failure/chapter52/README.md",
-   "prerequisites": [
-    10,
-    11,
-    29
-   ],
-   "successors": []
-  },
-  {
-   "chapter": 59,
-   "title": "第 59 章　时间序列预测、插补与异常检测",
-   "short": "时间序列预测、插补与异常检测",
-   "part": "第 18 篇　解释、干预与模型失效",
-   "path": "part18-interpretability-failure/chapter59/README.md",
-   "prerequisites": [
-    9,
-    20
-   ],
-   "successors": []
-  },
-  {
-   "chapter": 53,
-   "title": "第 53 章　结构化预测与信息抽取",
-   "short": "结构化预测与信息抽取",
-   "part": "第 18 篇　解释、干预与模型失效",
-   "path": "part18-interpretability-failure/chapter53/README.md",
-   "prerequisites": [
-    9,
-    11,
-    29
-   ],
-   "successors": []
-  },
-  {
    "chapter": 70,
    "title": "第 70 章　语音识别、音频表示与合成",
    "short": "语音识别、音频表示与合成",
-   "part": "第 19 篇　世界模型、博弈与具身智能",
-   "path": "part19-world-models-embodied/chapter70/README.md",
+   "part": "第 17 篇　视觉、语音与多模态学习",
+   "path": "part17-multimodal/chapter70/README.md",
    "prerequisites": [
     7,
     9,
@@ -1173,8 +1087,8 @@
    "chapter": 71,
    "title": "第 71 章　视觉语言模型与跨模态对齐",
    "short": "视觉语言模型与跨模态对齐",
-   "part": "第 19 篇　世界模型、博弈与具身智能",
-   "path": "part19-world-models-embodied/chapter71/README.md",
+   "part": "第 17 篇　视觉、语音与多模态学习",
+   "path": "part17-multimodal/chapter71/README.md",
    "prerequisites": [
     11,
     29,
@@ -1189,8 +1103,8 @@
    "chapter": 72,
    "title": "第 72 章　多模态融合、生成与交互",
    "short": "多模态融合、生成与交互",
-   "part": "第 19 篇　世界模型、博弈与具身智能",
-   "path": "part19-world-models-embodied/chapter72/README.md",
+   "part": "第 17 篇　视觉、语音与多模态学习",
+   "path": "part17-multimodal/chapter72/README.md",
    "prerequisites": [
     64,
     70,
@@ -1202,8 +1116,8 @@
    "chapter": 73,
    "title": "第 73 章　可解释性、特征归因与机制分析",
    "short": "可解释性、特征归因与机制分析",
-   "part": "第 19 篇　世界模型、博弈与具身智能",
-   "path": "part19-world-models-embodied/chapter73/README.md",
+   "part": "第 18 篇　解释、干预与模型失效",
+   "path": "part18-interpretability-failure/chapter73/README.md",
    "prerequisites": [
     4,
     7,
@@ -1214,25 +1128,11 @@
    ]
   },
   {
-   "chapter": 83,
-   "title": "第 83 章　AlphaFold 与蛋白质结构预测",
-   "short": "AlphaFold 与蛋白质结构预测",
-   "part": "第 19 篇　世界模型、博弈与具身智能",
-   "path": "part19-world-models-embodied/chapter83/README.md",
-   "prerequisites": [
-    4,
-    7,
-    55,
-    82
-   ],
-   "successors": []
-  },
-  {
    "chapter": 74,
    "title": "第 74 章　因果推断与因果表示学习",
    "short": "因果推断与因果表示学习",
-   "part": "第 20 篇　科学计算与结构预测",
-   "path": "part20-science/chapter74/README.md",
+   "part": "第 18 篇　解释、干预与模型失效",
+   "path": "part18-interpretability-failure/chapter74/README.md",
    "prerequisites": [
     20,
     25
@@ -1243,8 +1143,8 @@
    "chapter": 75,
    "title": "第 75 章　对抗鲁棒性与模型失效分析",
    "short": "对抗鲁棒性与模型失效分析",
-   "part": "第 20 篇　科学计算与结构预测",
-   "path": "part20-science/chapter75/README.md",
+   "part": "第 18 篇　解释、干预与模型失效",
+   "path": "part18-interpretability-failure/chapter75/README.md",
    "prerequisites": [
     4,
     7,
@@ -1253,11 +1153,74 @@
    "successors": []
   },
   {
+   "chapter": 76,
+   "title": "第 76 章　世界模型（一）从观测学习潜在动力学",
+   "short": "世界模型（一）从观测学习潜在动力学",
+   "part": "第 19 篇　世界模型、博弈与具身智能",
+   "path": "part19-world-models-embodied/chapter76/README.md",
+   "prerequisites": [
+    26,
+    27,
+    47,
+    60
+   ],
+   "successors": [
+    77,
+    78
+   ]
+  },
+  {
+   "chapter": 77,
+   "title": "第 77 章　世界模型（二）想象、搜索与长程决策",
+   "short": "世界模型（二）想象、搜索与长程决策",
+   "part": "第 19 篇　世界模型、博弈与具身智能",
+   "path": "part19-world-models-embodied/chapter77/README.md",
+   "prerequisites": [
+    26,
+    27,
+    41,
+    76
+   ],
+   "successors": [
+    78
+   ]
+  },
+  {
+   "chapter": 78,
+   "title": "第 78 章　世界模型（三）可交互视频与模拟环境",
+   "short": "世界模型（三）可交互视频与模拟环境",
+   "part": "第 19 篇　世界模型、博弈与具身智能",
+   "path": "part19-world-models-embodied/chapter78/README.md",
+   "prerequisites": [
+    41,
+    69,
+    76,
+    77
+   ],
+   "successors": [
+    79
+   ]
+  },
+  {
+   "chapter": 79,
+   "title": "第 79 章　具身智能与视觉语言动作模型",
+   "short": "具身智能与视觉语言动作模型",
+   "part": "第 19 篇　世界模型、博弈与具身智能",
+   "path": "part19-world-models-embodied/chapter79/README.md",
+   "prerequisites": [
+    27,
+    41,
+    71,
+    78
+   ],
+   "successors": []
+  },
+  {
    "chapter": 80,
    "title": "第 80 章　从 AlphaGo 到隐藏信息博弈",
    "short": "从 AlphaGo 到隐藏信息博弈",
-   "part": "第 20 篇　科学计算与结构预测",
-   "path": "part20-science/chapter80/README.md",
+   "part": "第 19 篇　世界模型、博弈与具身智能",
+   "path": "part19-world-models-embodied/chapter80/README.md",
    "prerequisites": [
     26,
     27
@@ -1297,36 +1260,73 @@
    ]
   },
   {
-   "chapter": 55,
-   "title": "第 55 章　几何深度学习与等变网络",
-   "short": "几何深度学习与等变网络",
-   "part": "第 21 篇　隐私、公平与上线维护",
-   "path": "part21-privacy-fairness/chapter55/README.md",
+   "chapter": 83,
+   "title": "第 83 章　AlphaFold 与蛋白质结构预测",
+   "short": "AlphaFold 与蛋白质结构预测",
+   "part": "第 20 篇　科学计算与结构预测",
+   "path": "part20-science/chapter83/README.md",
    "prerequisites": [
-    6,
-    54
+    4,
+    7,
+    55,
+    82
+   ],
+   "successors": []
+  },
+  {
+   "chapter": 84,
+   "title": "第 84 章　全球天气预报与地球系统建模",
+   "short": "全球天气预报与地球系统建模",
+   "part": "第 20 篇　科学计算与结构预测",
+   "path": "part20-science/chapter84/README.md",
+   "prerequisites": [
+    9,
+    81
+   ],
+   "successors": []
+  },
+  {
+   "chapter": 85,
+   "title": "第 85 章　成像逆问题与学习重建",
+   "short": "成像逆问题与学习重建",
+   "part": "第 20 篇　科学计算与结构预测",
+   "path": "part20-science/chapter85/README.md",
+   "prerequisites": [
+    7,
+    64,
+    81
+   ],
+   "successors": []
+  },
+  {
+   "chapter": 86,
+   "title": "第 86 章　隐私、联邦学习与群体公平",
+   "short": "隐私、联邦学习与群体公平",
+   "part": "第 21 篇　隐私、公平与上线维护",
+   "path": "part21-privacy-fairness/chapter86/README.md",
+   "prerequisites": [
+    4,
+    20,
+    25,
+    34
    ],
    "successors": [
-    82,
-    83
+    87
    ]
   },
   {
-   "chapter": 76,
-   "title": "第 76 章　世界模型（一）从观测学习潜在动力学",
-   "short": "世界模型（一）从观测学习潜在动力学",
+   "chapter": 87,
+   "title": "第 87 章　从数据质量到上线后的模型维护",
+   "short": "从数据质量到上线后的模型维护",
    "part": "第 21 篇　隐私、公平与上线维护",
-   "path": "part21-privacy-fairness/chapter76/README.md",
+   "path": "part21-privacy-fairness/chapter87/README.md",
    "prerequisites": [
-    26,
-    27,
-    47,
-    60
+    25,
+    45,
+    51,
+    86
    ],
-   "successors": [
-    77,
-    78
-   ]
+   "successors": []
   }
  ],
  "edges": [
@@ -1376,23 +1376,13 @@
    "relation": "recommended_prerequisite"
   },
   {
-   "from": 5,
-   "to": 32,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 14,
-   "to": 32,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 15,
-   "to": 32,
-   "relation": "recommended_prerequisite"
-  },
-  {
    "from": 7,
    "to": 8,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 4,
+   "to": 9,
    "relation": "recommended_prerequisite"
   },
   {
@@ -1417,132 +1407,12 @@
   },
   {
    "from": 4,
-   "to": 9,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 4,
    "to": 13,
    "relation": "recommended_prerequisite"
   },
   {
    "from": 5,
    "to": 13,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 32,
-   "to": 39,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 38,
-   "to": 39,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 28,
-   "to": 41,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 34,
-   "to": 41,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 14,
-   "to": 33,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 32,
-   "to": 33,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 28,
-   "to": 34,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 31,
-   "to": 34,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 26,
-   "to": 35,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 34,
-   "to": 35,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 34,
-   "to": 36,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 37,
-   "to": 36,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 31,
-   "to": 37,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 34,
-   "to": 37,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 3,
-   "to": 56,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 54,
-   "to": 56,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 56,
-   "to": 57,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 29,
-   "to": 57,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 11,
-   "to": 40,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 12,
-   "to": 40,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 28,
-   "to": 40,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 4,
-   "to": 54,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 10,
-   "to": 54,
    "relation": "recommended_prerequisite"
   },
   {
@@ -1558,6 +1428,21 @@
   {
    "from": 5,
    "to": 15,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 4,
+   "to": 16,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 13,
+   "to": 16,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 1,
+   "to": 17,
    "relation": "recommended_prerequisite"
   },
   {
@@ -1666,6 +1551,16 @@
    "relation": "recommended_prerequisite"
   },
   {
+   "from": 26,
+   "to": 27,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 4,
+   "to": 27,
+   "relation": "recommended_prerequisite"
+  },
+  {
    "from": 9,
    "to": 28,
    "relation": "recommended_prerequisite"
@@ -1711,13 +1606,123 @@
    "relation": "recommended_prerequisite"
   },
   {
-   "from": 26,
-   "to": 27,
+   "from": 5,
+   "to": 32,
    "relation": "recommended_prerequisite"
   },
   {
-   "from": 4,
-   "to": 27,
+   "from": 14,
+   "to": 32,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 15,
+   "to": 32,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 14,
+   "to": 33,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 32,
+   "to": 33,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 28,
+   "to": 34,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 31,
+   "to": 34,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 26,
+   "to": 35,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 34,
+   "to": 35,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 34,
+   "to": 36,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 37,
+   "to": 36,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 31,
+   "to": 37,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 34,
+   "to": 37,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 32,
+   "to": 38,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 37,
+   "to": 38,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 32,
+   "to": 39,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 38,
+   "to": 39,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 11,
+   "to": 40,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 12,
+   "to": 40,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 28,
+   "to": 40,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 28,
+   "to": 41,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 34,
+   "to": 41,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 29,
+   "to": 42,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 41,
+   "to": 42,
    "relation": "recommended_prerequisite"
   },
   {
@@ -1761,16 +1766,6 @@
    "relation": "recommended_prerequisite"
   },
   {
-   "from": 9,
-   "to": 84,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 81,
-   "to": 84,
-   "relation": "recommended_prerequisite"
-  },
-  {
    "from": 4,
    "to": 47,
    "relation": "recommended_prerequisite"
@@ -1811,43 +1806,93 @@
    "relation": "recommended_prerequisite"
   },
   {
+   "from": 10,
+   "to": 52,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 11,
+   "to": 52,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 29,
+   "to": 52,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 9,
+   "to": 53,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 11,
+   "to": 53,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 29,
+   "to": 53,
+   "relation": "recommended_prerequisite"
+  },
+  {
    "from": 4,
-   "to": 86,
+   "to": 54,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 10,
+   "to": 54,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 6,
+   "to": 55,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 54,
+   "to": 55,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 3,
+   "to": 56,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 54,
+   "to": 56,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 56,
+   "to": 57,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 29,
+   "to": 57,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 3,
+   "to": 58,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 4,
+   "to": 58,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 9,
+   "to": 59,
    "relation": "recommended_prerequisite"
   },
   {
    "from": 20,
-   "to": 86,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 25,
-   "to": 86,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 34,
-   "to": 86,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 25,
-   "to": 87,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 45,
-   "to": 87,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 51,
-   "to": 87,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 86,
-   "to": 87,
+   "to": 59,
    "relation": "recommended_prerequisite"
   },
   {
@@ -1881,28 +1926,13 @@
    "relation": "recommended_prerequisite"
   },
   {
-   "from": 29,
-   "to": 42,
+   "from": 4,
+   "to": 62,
    "relation": "recommended_prerequisite"
   },
   {
-   "from": 41,
-   "to": 42,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 7,
-   "to": 85,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 64,
-   "to": 85,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 81,
-   "to": 85,
+   "from": 47,
+   "to": 62,
    "relation": "recommended_prerequisite"
   },
   {
@@ -1916,33 +1946,203 @@
    "relation": "recommended_prerequisite"
   },
   {
-   "from": 4,
-   "to": 62,
+   "from": 20,
+   "to": 64,
    "relation": "recommended_prerequisite"
   },
   {
    "from": 47,
-   "to": 62,
+   "to": 64,
    "relation": "recommended_prerequisite"
   },
   {
-   "from": 32,
-   "to": 38,
+   "from": 60,
+   "to": 64,
    "relation": "recommended_prerequisite"
   },
   {
-   "from": 37,
-   "to": 38,
+   "from": 63,
+   "to": 64,
    "relation": "recommended_prerequisite"
   },
   {
-   "from": 3,
-   "to": 58,
+   "from": 28,
+   "to": 65,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 64,
+   "to": 65,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 70,
+   "to": 65,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 64,
+   "to": 66,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 65,
+   "to": 66,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 7,
+   "to": 67,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 8,
+   "to": 67,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 11,
+   "to": 67,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 7,
+   "to": 68,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 8,
+   "to": 68,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 11,
+   "to": 68,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 7,
+   "to": 69,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 8,
+   "to": 69,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 11,
+   "to": 69,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 64,
+   "to": 69,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 7,
+   "to": 70,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 9,
+   "to": 70,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 11,
+   "to": 70,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 11,
+   "to": 71,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 29,
+   "to": 71,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 49,
+   "to": 71,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 64,
+   "to": 72,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 70,
+   "to": 72,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 71,
+   "to": 72,
    "relation": "recommended_prerequisite"
   },
   {
    "from": 4,
-   "to": 58,
+   "to": 73,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 7,
+   "to": 73,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 11,
+   "to": 73,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 20,
+   "to": 74,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 25,
+   "to": 74,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 4,
+   "to": 75,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 7,
+   "to": 75,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 73,
+   "to": 75,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 26,
+   "to": 76,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 27,
+   "to": 76,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 47,
+   "to": 76,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 60,
+   "to": 76,
    "relation": "recommended_prerequisite"
   },
   {
@@ -1963,21 +2163,6 @@
   {
    "from": 76,
    "to": 77,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 4,
-   "to": 16,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 13,
-   "to": 16,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 1,
-   "to": 17,
    "relation": "recommended_prerequisite"
   },
   {
@@ -2021,246 +2206,6 @@
    "relation": "recommended_prerequisite"
   },
   {
-   "from": 20,
-   "to": 64,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 47,
-   "to": 64,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 60,
-   "to": 64,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 63,
-   "to": 64,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 64,
-   "to": 66,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 65,
-   "to": 66,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 28,
-   "to": 65,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 64,
-   "to": 65,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 70,
-   "to": 65,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 7,
-   "to": 67,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 8,
-   "to": 67,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 11,
-   "to": 67,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 7,
-   "to": 68,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 8,
-   "to": 68,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 11,
-   "to": 68,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 7,
-   "to": 69,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 8,
-   "to": 69,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 11,
-   "to": 69,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 64,
-   "to": 69,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 10,
-   "to": 52,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 11,
-   "to": 52,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 29,
-   "to": 52,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 9,
-   "to": 59,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 20,
-   "to": 59,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 9,
-   "to": 53,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 11,
-   "to": 53,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 29,
-   "to": 53,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 7,
-   "to": 70,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 9,
-   "to": 70,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 11,
-   "to": 70,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 11,
-   "to": 71,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 29,
-   "to": 71,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 49,
-   "to": 71,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 64,
-   "to": 72,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 70,
-   "to": 72,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 71,
-   "to": 72,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 4,
-   "to": 73,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 7,
-   "to": 73,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 11,
-   "to": 73,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 4,
-   "to": 83,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 7,
-   "to": 83,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 55,
-   "to": 83,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 82,
-   "to": 83,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 20,
-   "to": 74,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 25,
-   "to": 74,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 4,
-   "to": 75,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 7,
-   "to": 75,
-   "relation": "recommended_prerequisite"
-  },
-  {
-   "from": 73,
-   "to": 75,
-   "relation": "recommended_prerequisite"
-  },
-  {
    "from": 26,
    "to": 80,
    "relation": "recommended_prerequisite"
@@ -2306,33 +2251,88 @@
    "relation": "recommended_prerequisite"
   },
   {
-   "from": 6,
-   "to": 55,
+   "from": 4,
+   "to": 83,
    "relation": "recommended_prerequisite"
   },
   {
-   "from": 54,
-   "to": 55,
+   "from": 7,
+   "to": 83,
    "relation": "recommended_prerequisite"
   },
   {
-   "from": 26,
-   "to": 76,
+   "from": 55,
+   "to": 83,
    "relation": "recommended_prerequisite"
   },
   {
-   "from": 27,
-   "to": 76,
+   "from": 82,
+   "to": 83,
    "relation": "recommended_prerequisite"
   },
   {
-   "from": 47,
-   "to": 76,
+   "from": 9,
+   "to": 84,
    "relation": "recommended_prerequisite"
   },
   {
-   "from": 60,
-   "to": 76,
+   "from": 81,
+   "to": 84,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 7,
+   "to": 85,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 64,
+   "to": 85,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 81,
+   "to": 85,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 4,
+   "to": 86,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 20,
+   "to": 86,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 25,
+   "to": 86,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 34,
+   "to": 86,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 25,
+   "to": 87,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 45,
+   "to": 87,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 51,
+   "to": 87,
+   "relation": "recommended_prerequisite"
+  },
+  {
+   "from": 86,
+   "to": 87,
    "relation": "recommended_prerequisite"
   }
  ],

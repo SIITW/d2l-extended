@@ -26,7 +26,7 @@
 
 我们将解析模型（条件数 $\kappa=20$ 的二维二次谷地）与第 [13.3](13-03.md#sec-9-3) 节引入的两个神经网络基准上的系统实测相结合，介绍每种方法. 两个基准分别是卷积分类器 FashionCNN 和字节级 Transformer 语言模型 TinyLM. 最后，第 [13.10](13-10.md#sec-9-10) 节将梯度裁剪、权重平均和超参数缩放结合起来，形成配置与诊断大规模训练的端到端流程.
 
-本章假定读者熟悉梯度、对称矩阵的特征值，以及基本的小批量 SGD（第 [2.1.2.3](../../part01-foundations/chapter02/02-01.md#sec-2-1-2-3) 节）. 对直接指导超参数选择的结果，我们给出简洁推导；较长的数学证明留到第 [19](../../part09-language-models/chapter19/README.md#ch-35) 章. 第 [13.11](13-22.md#sec-9-11) 节收集了带评注的教材、论文和实践指南.
+本章假定读者熟悉梯度、对称矩阵的特征值，以及基本的小批量 SGD（第 [2.1.2.3](../../part01-foundations/chapter02/02-01.md#sec-2-1-2-3) 节）. 对直接指导超参数选择的结果，我们给出简洁推导；较长的数学证明留到第 [19](../../part05-optimization-math/chapter19/README.md#ch-35) 章. 第 [13.11](13-22.md#sec-9-11) 节收集了带评注的教材、论文和实践指南.
 
 
 
@@ -92,4 +92,4 @@ $$
 
 ---
 
-[上一章：第 9 章 序列模型](../chapter09/README.md) · [下一章：第 39 章 推理服务系统](../chapter39/README.md) · [返回目录](../../contents.md) · [文档首页](../../index.md)
+[上一章：第 9 章 序列模型](../../part03-sequences-attention/chapter09/README.md) · [下一章：第 39 章 推理服务系统](../../part12-compression-inference/chapter39/README.md) · [返回目录](../../contents.md) · [文档首页](../../index.md)

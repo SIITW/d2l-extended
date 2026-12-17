@@ -76,4 +76,4 @@ $$
 
 ---
 
-[上一章：第 45 章 智能体的评估与安全](../chapter45/README.md) · [下一章：第 84 章 全球天气预报与地球系统建模](../chapter84/README.md) · [返回目录](../../contents.md) · [文档首页](../../index.md)
+[上一章：第 45 章 智能体的评估与安全](../chapter45/README.md) · [下一章：第 84 章 全球天气预报与地球系统建模](../../part20-science/chapter84/README.md) · [返回目录](../../contents.md) · [文档首页](../../index.md)

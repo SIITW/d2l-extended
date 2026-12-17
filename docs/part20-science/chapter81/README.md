@@ -8,7 +8,7 @@
 
 先看网络的输入端. 如果只接收位置和时间，那么两次实验问同一个位置、同一个时刻，它必然给出同一个数. 如果还送入加热结束时沿杆的温度分布和两端的条件，网络才有机会区分两次实验. 不过，最初的温度分布要用几个数来表示？沿杆多放一倍的温度计，预测就会更准吗？
 
-[第 60 章](../../part15-graph-recommendation/chapter60/README.md#ch-38) 从微分方程走向生成流. 这里我们沿着相反的提问方向走一遍. 已知温度怎样变化，先像[第 60.2 节](../../part15-graph-recommendation/chapter60/60-03.md#sec-38-2) 那样用方程求解，再尝试用一个网络表示整次实验，最后把许多次实验放到一起，学习从初始温度曲线到未来温度曲线的映射. 沿途会用到[第 18.5 节](../../part09-language-models/chapter18/18-05.md#sec-34-5) 的自动微分、[第 19.6 节](../../part09-language-models/chapter19/19-07.md#sec-35-6) 的约束优化和[第 60.3 节](../../part15-graph-recommendation/chapter60/60-04.md#sec-38-3) 对连续时间动力系统的描述.
+[第 60 章](../../part16-dynamics-generation/chapter60/README.md#ch-38) 从微分方程走向生成流. 这里我们沿着相反的提问方向走一遍. 已知温度怎样变化，先像[第 60.2 节](../../part16-dynamics-generation/chapter60/60-03.md#sec-38-2) 那样用方程求解，再尝试用一个网络表示整次实验，最后把许多次实验放到一起，学习从初始温度曲线到未来温度曲线的映射. 沿途会用到[第 18.5 节](../../part05-optimization-math/chapter18/18-05.md#sec-34-5) 的自动微分、[第 19.6 节](../../part05-optimization-math/chapter19/19-07.md#sec-35-6) 的约束优化和[第 60.3 节](../../part16-dynamics-generation/chapter60/60-04.md#sec-38-3) 对连续时间动力系统的描述.
 
 
 
@@ -55,4 +55,4 @@
 
 ---
 
-[上一章：第 80 章 从 AlphaGo 到隐藏信息博弈](../chapter80/README.md) · [下一章：第 82 章 分子与材料的几何表示学习](../chapter82/README.md) · [返回目录](../../contents.md) · [文档首页](../../index.md)
+[上一章：第 80 章 从 AlphaGo 到隐藏信息博弈](../../part19-world-models-embodied/chapter80/README.md) · [下一章：第 82 章 分子与材料的几何表示学习](../chapter82/README.md) · [返回目录](../../contents.md) · [文档首页](../../index.md)
