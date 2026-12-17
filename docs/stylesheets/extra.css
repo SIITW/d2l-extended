@@ -14,13 +14,15 @@
   height: auto;
 }
 
-/* 转换留下的长表原始文本块（源 docs 中为 longtable div）保持可读换行 */
-.md-typeset .longtable {
-  white-space: pre-wrap;
+/* Mermaid 图：纵向路线图在窄屏可滚动，绝不压缩成不可读细条 */
+.md-typeset .mermaid {
   overflow-x: auto;
-  font-family: var(--md-code-font-family, monospace);
-  font-size: 0.72rem;
-  line-height: 1.55;
+  text-align: center;
+  margin: 1em 0;
+}
+.md-typeset .mermaid svg {
+  max-width: 100%;
+  height: auto;
 }
 
 /* 章首页、目录页的表格较宽时允许横向滚动 */

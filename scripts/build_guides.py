@@ -222,7 +222,10 @@ DOMAINS = [
 
 
 def route_mermaid(route):
-    lines = ["flowchart LR"]
+    # Vertical layout: 5-6 single-row stages in a wide LR chain shrink to an
+    # unreadable ~40 px strip at 688 px content width; stacking them keeps
+    # labels legible on desktop and mobile.
+    lines = ["flowchart TB"]
     prev = None
     for idx, (name, nums, _why) in enumerate(route["stages"], 1):
         node = "S%d" % idx
@@ -1371,7 +1374,16 @@ def build_math_cheatsheet():
 
 
 def build_errata():
-    stamp = "2026-12"
+    stamp = "2026-12-17"
+    nb_code, nb_md, nb_bad = 5131, 12066, 958
+    try:
+        with open(os.path.join(REPO, "notebooks", "index.json"), encoding="utf-8") as fh:
+            tot = json.load(fh).get("totals", {})
+        nb_code = tot.get("code_cells", nb_code)
+        nb_md = tot.get("markdown_cells", nb_md)
+        nb_bad = tot.get("syntax_errors", nb_bad)
+    except Exception:
+        pass
     lines = [
         "# 社区勘误与版本记录",
         "",
@@ -1407,7 +1419,7 @@ def build_errata():
         "",
         "## 已知的转换遗留与当前边界",
         "",
-        "以下是编者已经知道、暂未逐条修正的问题，欢迎以勘误 Issue 认领：",
+        "以下是编者已经知道的边界与遗留问题，欢迎以勘误 Issue 认领：",
         "",
         "### 第二阶段（LaTeX → Markdown）",
         "",
@@ -1418,19 +1430,28 @@ def build_errata():
         "- **印刷页码标记 347 处**：Markdown/在线阅读版没有纸质页码，相应标记已丢弃。",
         "- **图表与公式**：1459 幅 TikZ 图全部转换为 SVG（XML 校验全部通过），1119 幅原书插图保留为 WebP；",
         "  GitHub 不支持的 LaTeX 命令（如 `\\operatorname`）已在转换时替换为兼容写法。若在浏览器中仍见公式渲染异常，请按上述表单报告具体页面。",
+        "- **2026-12-17 已修复的转换遗留**（详见 `CHANGELOG.md`）：5 处 longtable 退化为 LaTeX 源文本 → 已改为 GFM 表格；",
+        "  `\\allowbreak` 拆断代码标识符（30 处）→ 已合并；纯文本转义残留（百分号/与号/变音符/续行反斜杠/图题「图内：」）→ 已清理；",
+        "  被标为 `text` 的 211 个 Python 代码块 → 已改标 `python` 并重新抽取 Notebook。",
         "",
         "### 第三阶段（MkDocs 在线阅读站点）",
         "",
         "- 站点使用 MathJax 渲染公式；刷新或跨页跳转后若个别公式未立即排版，切换一次页面或刷新即可。",
-        "- 搜索索引覆盖中文正文、导读页面与工具页；首次加载搜索框时索引较大，需稍等。",
+        "- 2026-12-17 起，`scripts/mkdocs_hooks.py` 在构建后把搜索索引改为 UTF-8 直写（不再使用 `\\uXXXX` 转义）：原始体积 66.6 MB → 39.6 MB（gzip 13.4 MB → 11.9 MB），条目与内容不变；搜索仍覆盖中文正文、导读页面与工具页。",
+        "- 篇—章结构已按 PDF 目录重排（62/87 章归位），旧地址由构建钩子写出跳转页（共 816 个）指向新位置。",
         "",
         "### 第四阶段（Notebook 与导读资源）",
         "",
-        "- **配套 Notebook**（[notebooks/](https://github.com/SIITW/d2l-extended/tree/main/notebooks)）由中文正文自动抽取代码块生成，共 87 章、4920 个代码单元，**尚未在 CI 中执行**；",
-        "  部分代码单元是依赖上下文的片段（如续行、占位省略号、需要 GPU/数据集的示例），不能单独通过语法解析，已在 `notebooks/README.md` 如实标注。",
+        "- **配套 Notebook**（[notebooks/](https://github.com/SIITW/d2l-extended/tree/main/notebooks)）由中文正文自动抽取代码块生成，共 87 章、%d 个代码单元（另有 %d 个 Markdown 单元），**尚未在 CI 中执行**；" % (nb_code, nb_md),
+        "  其中 %d 个代码单元是依赖上下文的片段（如续行、占位省略号、需要 GPU/数据集的示例），不能单独通过语法解析，已在 `notebooks/README.md` 如实标注。" % nb_bad,
         "- **学习路线、知识图谱、架构图索引、经典论文对应表、数学公式速查**由 `scripts/build_guides.py` 半自动生成：",
         "  先修关系与论文清单为编者整理，架构图索引按题注关键词筛选，均属于**导读性**材料，可能与正文细节存在出入；欢迎指出遗漏。",
         "- **章节独立下载的 ZIP** 由 `scripts/export_chapter.py` 在本地生成（不纳入 Git），请以脚本与在线文件为准。",
+        "",
+        "### 覆盖范围（与 PDF 的差异）",
+        "",
+        "- 在线阅读版与 `docs/` 仅覆盖 **87 章正文**（含各章数学专题、习题与参考文献汇总）。",
+        "  PDF 另有卷首「版本与编写说明」「课程版使用说明」、安装、符号表、导论，以及后置附录与索引（约第 8,683–9,203 页），这些内容不在在线版内。",
         "",
         "## 版本记录",
         "",
@@ -1440,6 +1461,7 @@ def build_errata():
         "| 第二阶段：Markdown 转换 | 2026-12 | 87 章正文转为 GitHub Markdown，公式、插图与 TikZ 图保留；见转换报告 |",
         "| 第三阶段：在线阅读站点 | 2026-12 | MkDocs Material + GitHub Pages 上线，含搜索、完整目录与参考文献 |",
         "| 第四阶段：Notebook 与配套资源 | %s | 87 章 Notebook、学习路线、知识图谱、架构图索引、经典论文表、公式速查、章节下载与勘误页 |" % stamp,
+        "| 全面修订 | 2026-12-17 | 篇—章归属重排（62 章归位）与旧 URL 重定向、站点公式转义、勘误 Issue 启用、longtable/allowbreak/Mermaid/代码围栏清理、搜索索引瘦身、审计脚本与 CI 校验、覆盖范围声明 |",
         "",
         "更完整的变更记录（含每次提交对应的内容）见仓库根目录的",
         "[CHANGELOG.md](https://github.com/SIITW/d2l-extended/blob/main/CHANGELOG.md)；",
@@ -1461,7 +1483,7 @@ def build_downloads():
     lines = [
         "# 章节独立下载与离线阅读",
         "",
-        "除在线阅读外，本书支持多种**按章获取**的方式。原始 LaTeX 源码与整书 PDF 不进入 Git 仓库：",
+        "除在线阅读外，本书支持多种**按章获取**的方式。原始 LaTeX 源码与整书 PDF 不进入 Git 仓库；在线版仅覆盖 87 章正文（不含 PDF 卷首与后置附录、索引）：",
         "整书 PDF 通过 GitHub Releases 提供，仓库内只保存由未分发的 LaTeX 生成的 Markdown 与资源文件。",
         "",
         "## 方式一：在线按章阅读（推荐）",

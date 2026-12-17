@@ -1178,12 +1178,17 @@ class Renderer:
         lines = [l for l in text.split("\n") if l.strip()]
         if not lines:
             return "text"
+        # Printed outputs (tensor(...), repr of layers/plots, paths) are not code.
+        if re.match(r"(tensor\(|array\(|\(tensor|\[|\{|\(|torch\.Size|device\(|Linear\(|Sequential\(|Text\(|PosixPath\()", lines[0].strip()):
+            return "text"
         pyish = 0
         for l in lines[:40]:
             s = l.strip()
-            if re.match(r"(import |from \S+ import |def |class |for .* in |if .*:|print\(|return |with |elif |else:|while )", s):
+            if re.match(r"(import |from \S+ import |def |class |for .* in |if .*:|print\(|return |with |elif |else:|while |assert )", s):
                 pyish += 1
             elif re.search(r"(torch\.|np\.|\.shape|\.sum\(|=\s*\[|=\s*\{|f\"|#\s)", s):
+                pyish += 1
+            elif re.match(r"[A-Za-z_][\w\.\[\], ]*=([^=]|$)", s) or re.match(r"[A-Za-z_][\w\.]*\.[A-Za-z_]\w*\(", s):
                 pyish += 1
         if pyish >= max(1, len(lines[:40]) // 6):
             return "python"

@@ -4,13 +4,6 @@ on:
   push:
     branches:
       - main
-    paths:
-      - 'docs/**'
-      - 'assets/**'
-      - 'mkdocs.yml'
-      - 'requirements.txt'
-      - 'scripts/mkdocs_hooks.py'
-      - '.github/workflows/deploy-docs.yml'
   workflow_dispatch:
 
 permissions:
@@ -24,7 +17,7 @@ concurrency:
 
 jobs:
   build:
-    name: Build MkDocs site
+    name: Build and audit MkDocs site
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -43,13 +36,22 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Audit content and structure
+        run: python3 scripts/audit_content.py
+
+      - name: Check notebooks
+        run: python3 scripts/check_notebooks.py
+
       - name: Stage assets into docs/
         run: |
           rm -rf docs/assets
           cp -a assets docs/assets
 
-      - name: Build site
-        run: mkdocs build --clean
+      - name: Build site (strict)
+        run: mkdocs build --clean --strict
+
+      - name: Audit built site
+        run: python3 scripts/audit_site.py
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

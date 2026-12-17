@@ -85,10 +85,11 @@ markdown_extensions:
       custom_checkbox: true
 
 extra_javascript:
+  # Mermaid 11 先于 Material bundle 的就绪回调加载并定义全局 mermaid，
+  # 由 Material 内置的 <pre class="mermaid"> 集成负责渲染（不再使用自定义 mermaid-init.js）。
+  - https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js
   - javascripts/mathjax.js
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
-  - https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js
-  - javascripts/mermaid-init.js
 
 extra_css:
   - stylesheets/extra.css

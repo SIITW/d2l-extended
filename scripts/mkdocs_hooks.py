@@ -19,10 +19,12 @@ This hook adapts those references at build time without touching the sources:
 
 from __future__ import annotations
 
+import json
 import logging
 import os
 import posixpath
 import re
+from urllib.parse import urlparse
 from typing import Any
 
 log = logging.getLogger("mkdocs.hooks.d2l_extended")
@@ -54,15 +56,16 @@ _ASSET_RE = re.compile(r"(?<![\w/])\.\./(?:\.\./)*assets/")
 # Inline math wrapped in backticks: $`...`$
 _BACKTICK_MATH_RE = re.compile(r"\$\x60([^\x60\n]+)\x60\$")
 
-# The converter over-escaped TeX characters that follow a backslash in the
-# LaTeX source (\\{ \\} \\% \\# \\_), which is not needed when arithmatex hands
-# the math to MathJax verbatim. (\\& and \\[2pt] are real line breaks / optional
-# spacing in LaTeX and must be preserved.)
-_MATH_ESCAPE_RE = re.compile(r"\\\\([{}%#_])")
+# The converter over-escaped TeX punctuation characters (\\\\{ \\\\} \\\\% \\\\# \\\\_,
+# \\\\, \\\\| \\\\! \\\\;), which is not needed when arithmatex hands the math to
+# MathJax verbatim. (\\\\& and \\\\[2pt] are real line breaks / optional spacing
+# in LaTeX and must be preserved.)
+_MATH_ESCAPE_RE = re.compile(r"\\{2,}([{}%#_,|!;])")
+_MATH_SPAN_RE = re.compile(r"\$\$.*?\$\$|(?<!\$)\$(?!\$)(?:\\.|[^$\n])+?\$", re.S)
+_FENCE_LINE_RE = re.compile(r"^\s*(?:\x60{3,}|~{3,})")
 
 # Raw HTML blocks that need light normalisation for python-markdown.
 _DETAILS_RE = re.compile(r"<details(\s[^>]*)?>")
-_LONGTABLE_OPEN = '<div class="longtable">'
 
 
 def _build_nav(config: dict[str, Any]) -> list[Any]:
@@ -176,8 +179,10 @@ def on_page_markdown(
     markdown = _BACKTICK_MATH_RE.sub(_rewrite_math, markdown)
 
     # 3b. Undo the converter's GitHub-style double escaping of TeX characters
-    #     (\\{ -> \{, \\% -> \%, ... ) so MathJax sees the intended commands.
-    markdown = _MATH_ESCAPE_RE.sub(lambda m: "\\" + m.group(1), markdown)
+    #     (\\{ -> \{, \\% -> \%, \\, -> \,, \\| -> \|, ... ) inside math
+    #     spans only, so MathJax sees the intended commands while code blocks
+    #     and plain prose are left untouched.
+    markdown = _restore_math_escapes(markdown)
 
     # 4. Let python-markdown parse the Markdown inside <details> blocks (used by
     #    exercise solutions).
@@ -185,32 +190,97 @@ def on_page_markdown(
         lambda m: '<details markdown="1"' + (m.group(1) or "") + ">", markdown
     )
 
-    # 5. A few converted longtable blocks in docs/ open <div class="longtable">
-    #    without closing it; close the block right after its rows so that the
-    #    rest of the page is still parsed as Markdown.
-    if _LONGTABLE_OPEN in markdown:
-        markdown = _close_longtables(markdown)
-
     return markdown
 
 
-def _close_longtables(markdown: str) -> str:
+def _restore_math_escapes(markdown: str) -> str:
+    """Un-double backslash escapes inside math spans, skipping code fences."""
     lines = markdown.split("\n")
-    out: list[str] = []
-    i = 0
-    n = len(lines)
-    while i < n:
-        line = lines[i]
-        out.append(line)
-        i += 1
-        if line.strip() != _LONGTABLE_OPEN:
+    chunks: list[tuple[bool, list[str]]] = []
+    in_fence = False
+    buf: list[str] = []
+    for line in lines:
+        if _FENCE_LINE_RE.match(line):
+            chunks.append((in_fence, buf))
+            buf = []
+            in_fence = not in_fence
+            chunks.append((True, [line]))  # fence delimiter line
             continue
-        while i < n and not lines[i].strip():
-            out.append(lines[i])
-            i += 1
-        while i < n and lines[i].strip():
-            out.append(lines[i])
-            i += 1
-        out.append("</div>")
-        out.append("")
+        buf.append(line)
+    chunks.append((in_fence, buf))
+
+    def fix_span(match: re.Match[str]) -> str:
+        return _MATH_ESCAPE_RE.sub(lambda m: "\\" + m.group(1), match.group(0))
+
+    out: list[str] = []
+    for is_code, chunk in chunks:
+        text = "\n".join(chunk)
+        if is_code:
+            out.append(text)
+        else:
+            out.append(_MATH_SPAN_RE.sub(fix_span, text))
     return "\n".join(out)
+
+def _source_to_url_path(src_uri: str) -> str:
+    """Map a docs-relative Markdown source path to its MkDocs directory URL."""
+    if src_uri.endswith("README.md"):
+        rel = posixpath.dirname(src_uri)
+    else:
+        rel = src_uri[:-3] if src_uri.endswith(".md") else src_uri
+    return rel.strip("/") + ("/" if rel.strip("/") else "")
+
+
+def on_post_build(config: dict[str, Any]) -> None:
+    """Write HTML redirects for chapter URLs that moved during the part reorg.
+
+    scripts/legacy_paths.json maps old docs-relative source paths to their new
+    location (generated when chapters were reassigned to the correct parts).
+    Old URLs keep working through a canonical redirect page.
+    """
+    docs_dir = config["docs_dir"]
+    repo_root = os.path.dirname(os.path.abspath(docs_dir))
+    legacy_path = os.path.join(repo_root, "scripts", "legacy_paths.json")
+    if not os.path.isfile(legacy_path):
+        return
+    with open(legacy_path, encoding="utf-8") as fh:
+        moves = json.load(fh).get("moves", [])
+    site_dir = config["site_dir"]
+    base = urlparse(config.get("site_url") or "/").path
+    if not base.endswith("/"):
+        base += "/"
+    written = 0
+    for old_src, new_src in moves:
+        old_url = _source_to_url_path(old_src)
+        new_url = _source_to_url_path(new_src)
+        if old_url == new_url or not old_url:
+            continue
+        target = site_dir + "/" + old_url + "index.html"
+        if os.path.exists(target):
+            continue
+        href = base + new_url
+        os.makedirs(os.path.dirname(target), exist_ok=True)
+        with open(target, "w", encoding="utf-8") as fh:
+            fh.write(
+                "<!doctype html>\n<html lang=\"zh-CN\">\n<head>\n"
+                "<meta charset=\"utf-8\">\n"
+                "<title>页面已迁移</title>\n"
+                "<meta name=\"robots\" content=\"noindex\">\n"
+                "<link rel=\"canonical\" href=\"" + href + "\">\n"
+                "<meta http-equiv=\"refresh\" content=\"0; url=" + href + "\">\n"
+                "</head>\n<body>\n<p>页面已迁移到 <a href=\"" + href + "\">" + href + "</a>。</p>\n"
+                "<script>location.replace(" + json.dumps(href) + ");</script>\n"
+                "</body>\n</html>\n"
+            )
+        written += 1
+    if written:
+        log.info("D2L legacy redirects written: %d", written)
+
+    # Rewrite the Material search index with raw UTF-8 instead of \uXXXX
+    # escapes.  Content is unchanged; the file shrinks to about one third.
+    search_index = os.path.join(site_dir, "search", "search_index.json")
+    if os.path.isfile(search_index):
+        with open(search_index, encoding="utf-8") as fh:
+            data = json.load(fh)
+        with open(search_index, "w", encoding="utf-8") as fh:
+            json.dump(data, fh, ensure_ascii=False, separators=(",", ":"), default=str)
+        log.info("D2L search index rewritten as UTF-8: %d bytes", os.path.getsize(search_index))

@@ -11,7 +11,9 @@ window.MathJax = {
   },
   options: {
     ignoreHtmlClass: ".*|",
-    processHtmlClass: "arithmatex"
+    // Also typeset the plain-text delimiters that python-markdown's toc
+    // extension leaves in navigation/TOC labels (e.g. 11.6.1 ... \(N\approx12Ld^2\)).
+    processHtmlClass: "arithmatex|md-ellipsis"
   }
 };
 

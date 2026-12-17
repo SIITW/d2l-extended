@@ -1,0 +1,239 @@
+{
+ "generated_from": "LaTeX course/part*.tex + course/order/ch*.tex (CourseStart{book}{source}); cross-checked with PDF TOC",
+ "parts": [
+  {
+   "part": 1,
+   "title": "从数据到神经网络",
+   "slug": "foundations",
+   "chapters": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "part": 2,
+   "title": "从像素到物体",
+   "slug": "vision",
+   "chapters": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "part": 3,
+   "title": "序列、注意力与状态",
+   "slug": "sequences-attention",
+   "chapters": [
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "part": 4,
+   "title": "训练算法与计算性能",
+   "slug": "training-performance",
+   "chapters": [
+    13,
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "part": 5,
+   "title": "从线性代数到优化理论",
+   "slug": "optimization-math",
+   "chapters": [
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "part": 6,
+   "title": "概率、信息与统计学习",
+   "slug": "probability-statistics",
+   "chapters": [
+    20,
+    21,
+    22
+   ]
+  },
+  {
+   "part": 7,
+   "title": "结构化推断与不确定性",
+   "slug": "structured-inference",
+   "chapters": [
+    23,
+    24,
+    25
+   ]
+  },
+  {
+   "part": 8,
+   "title": "强化学习与控制",
+   "slug": "reinforcement-control",
+   "chapters": [
+    26,
+    27
+   ]
+  },
+  {
+   "part": 9,
+   "title": "从使用语言模型到预训练",
+   "slug": "language-models",
+   "chapters": [
+    28,
+    29,
+    30,
+    31
+   ]
+  },
+  {
+   "part": 10,
+   "title": "训练硬件与分布式并行",
+   "slug": "hardware-parallel",
+   "chapters": [
+    32,
+    33
+   ]
+  },
+  {
+   "part": 11,
+   "title": "从示范、偏好与验证中学习",
+   "slug": "preference-verification",
+   "chapters": [
+    34,
+    35,
+    36
+   ]
+  },
+  {
+   "part": 12,
+   "title": "压缩、推理与架构权衡",
+   "slug": "compression-inference",
+   "chapters": [
+    37,
+    38,
+    39,
+    40
+   ]
+  },
+  {
+   "part": 13,
+   "title": "智能体与可验证推理",
+   "slug": "agents-reasoning",
+   "chapters": [
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+   ]
+  },
+  {
+   "part": 14,
+   "title": "表示学习、迁移与语言应用",
+   "slug": "representation-transfer",
+   "chapters": [
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53
+   ]
+  },
+  {
+   "part": 15,
+   "title": "图、推荐与结构化数据",
+   "slug": "graph-recommendation",
+   "chapters": [
+    54,
+    55,
+    56,
+    57,
+    58,
+    59
+   ]
+  },
+  {
+   "part": 16,
+   "title": "连续动力学与生成机制",
+   "slug": "dynamics-generation",
+   "chapters": [
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66
+   ]
+  },
+  {
+   "part": 17,
+   "title": "视觉、语音与多模态学习",
+   "slug": "multimodal",
+   "chapters": [
+    67,
+    68,
+    69,
+    70,
+    71,
+    72
+   ]
+  },
+  {
+   "part": 18,
+   "title": "解释、干预与模型失效",
+   "slug": "interpretability-failure",
+   "chapters": [
+    73,
+    74,
+    75
+   ]
+  },
+  {
+   "part": 19,
+   "title": "世界模型、博弈与具身智能",
+   "slug": "world-models-embodied",
+   "chapters": [
+    76,
+    77,
+    78,
+    79,
+    80
+   ]
+  },
+  {
+   "part": 20,
+   "title": "科学计算与结构预测",
+   "slug": "science",
+   "chapters": [
+    81,
+    82,
+    83,
+    84,
+    85
+   ]
+  },
+  {
+   "part": 21,
+   "title": "隐私、公平与上线维护",
+   "slug": "privacy-fairness",
+   "chapters": [
+    86,
+    87
+   ]
+  }
+ ]
+}

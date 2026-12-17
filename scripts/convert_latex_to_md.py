@@ -148,6 +148,32 @@ def load_parts(latex_root):
     return parts
 
 
+def load_course_order(latex_root):
+    r"""Map book chapter number -> source chapter number.
+
+    `course/partXX.tex` lists `\CourseUnit{<source>}` (the chapter number in
+    the original LaTeX source tree), while `course/order/chBB.tex` opens with
+    `\CourseStart{<book>}{<source>}` and selects which source chapter becomes
+    book chapter BB. Part membership must be resolved through the order files:
+    using the first `\CourseUnit` argument as the book chapter number puts
+    chapters into the wrong parts.
+    """
+    order_dir = os.path.join(latex_root, "course", "order")
+    mapping = {}
+    if not os.path.isdir(order_dir):
+        return mapping
+    for name in sorted(os.listdir(order_dir)):
+        if not (name.startswith("ch") and name.endswith(".tex")):
+            continue
+        path = os.path.join(order_dir, name)
+        with open(path, encoding="utf-8", errors="replace") as fh:
+            head = fh.read(4096)
+        m = re.search(r"\\CourseStart\{(\d+)\}\{(\d+)\}", head)
+        if m:
+            mapping[int(m.group(1))] = int(m.group(2))
+    return mapping
+
+
 def load_chapter_meta(latex_root):
     meta = {}
     for row in read_tsv(os.path.join(latex_root, "course", "metadata", "chapters.tsv")):
@@ -553,17 +579,25 @@ def main():
     site.deep_names = load_deep_names(latex_root)
 
     chdir = {}
-    ch2part = {}
+    # parts[].chapters[].ch is the *source* chapter number from \CourseUnit;
+    # map source -> part, then resolve book chapter -> source via order/chBB.tex.
+    src2part = {}
     for p in parts.values():
         for c in p["chapters"]:
-            ch2part[c["ch"]] = p["no"]
+            src2part[c["ch"]] = p["no"]
+    book2src = load_course_order(latex_root)
     for ch in chapters:
-        pno = ch2part.get(ch)
+        pno = None
+        src = book2src.get(ch)
+        if src is not None:
+            pno = src2part.get(src)
         if pno is None:
-            pno = 1
             for cand, info in parts.items():
                 if chmeta.get(ch, {}).get("part") == info["title"]:
                     pno = cand
+                    break
+        if pno is None:
+            pno = 1
         chdir[ch] = part_dir(pno)
         base = "docs/%s/chapter%02d" % (chdir[ch], ch)
         idx = 0

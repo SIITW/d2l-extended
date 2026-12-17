@@ -1,3 +1,14 @@
+## 2026-12-17 公开仓库后处理说明
+
+本报告的规模与降级统计对应原始转换输出；公开仓库在此之后做了下列后处理（均已在 `docs/` 与生成脚本中落实）：
+
+- 篇—章归属按交付工程 `course/part*.tex` 与 `course/order/ch*.tex` 重排（62/87 章移动，映射见 `scripts/part-map.json` 与 `scripts/legacy_paths.json`）。
+- 5 处 `longtable` 退化为 LaTeX 源文本 → 按交付工程表格转为 GFM 管道表。
+- `\allowbreak` 拆断的 30 处行内代码标识符 → 合并；26-05 的 gym.make 示例恢复为 Python 代码块。
+- 纯文本转义残留（`\%`、`\&`、变音符、续行反斜杠、「图内：」）→ 清理（「图内：」统一为 `**图内**：`）。
+- 被标为 `text` 的 211 个 Python 代码块 → 改标 `python`（`scripts/d2lmd/convert.py` 的 `guess_lang` 同步改进），`notebooks/` 重新抽取。
+- 站点数学片段中的双反斜杠转义在 MkDocs 构建钩子内还原，不改动用于 GitHub GFM 的 Markdown 双写。
+
 # 第二阶段转换报告
 
 本文件由 `scripts/convert_latex_to_md.py` 自动生成，记录本次 LaTeX → Markdown 转换的规模与所有未转换 / 降级项。

@@ -200,9 +200,12 @@ def main(argv=None):
         r = build_zip(n, chapters, out_dir)
         total_bytes += r["bytes"]
         total_missing += len(r["missing"])
+        shown = os.path.relpath(r["zip"], os.getcwd())
+        if shown.startswith(".."):
+            shown = os.path.abspath(r["zip"])
         print("chapter %2d: %2d md, %3d assets, %6.1f KB -> %s%s" % (
             r["chapter"], r["md_files"], r["assets"], r["bytes"] / 1024.0,
-            os.path.relpath(r["zip"], REPO),
+            shown,
             "  (missing refs: %d)" % len(r["missing"]) if r["missing"] else ""))
         for a, b in r["missing"][:5]:
             print("    missing: %s -> %s" % (a, b))
