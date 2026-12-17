@@ -1,5 +1,9 @@
 window.MathJax = {
+  loader: { load: ['[tex]/boldsymbol'] },
   tex: {
+    // \boldsymbol gives bold italic math symbols; MathJax 3 does not
+    // include that extension by default (GitHub MathJax already has it).
+    packages: { '[+]': ['boldsymbol'] },
     inlineMath: [["\\(", "\\)"]],
     displayMath: [["\\[", "\\]"]],
     processEscapes: true,
@@ -107,6 +111,10 @@ window.MathJax = {
 
 document$.subscribe(() => {
   if (window.d2lMarkMath) window.d2lMarkMath();
+  if (!window.MathJax || !MathJax.startup) return;
+  // The boldsymbol extension loads asynchronously, so startup.output may
+  // not exist yet on the very first load (MathJax typesets on its own then).
+  if (!MathJax.startup.output) return;
   MathJax.startup.output.clearCache();
   MathJax.texReset();
   MathJax.typesetClear();
