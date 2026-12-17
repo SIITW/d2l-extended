@@ -48,7 +48,7 @@
 
 $$
     \begin{aligned}
-    -\nabla_X\overline E=p\bm F_a+(1-p)\bm F_b
+    -\nabla_X\overline E=p\boldsymbol F_a+(1-p)\boldsymbol F_b
     -(E_a-E_b)\nabla_X p .
     \end{aligned}
 $$

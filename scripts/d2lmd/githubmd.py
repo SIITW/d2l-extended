@@ -1067,6 +1067,14 @@ def fix_display_math_blocks(text, stats=None):
 # on the source with the same substring rules as the client script.
 _OPERATORNAME_RE = re.compile(r'\\operatorname(\*)?\s*\{([^{}]*)\}')
 _PHANTOM_RE = re.compile(r'\\phantom\s*\{([^{}]*)\}')
+# \bm is from the LaTeX bm package and is undefined in both GitHub's
+# client-side MathJax and the MkDocs MathJax 3 setup (renders red \bm).
+# \boldsymbol is AMS and gives the same bold-italic math symbol.
+_BM_RE = re.compile(r'(?<!\\)((?:\\\\)*)\\bm(?![A-Za-z])')
+# table_pipe rewrites "|g|" to "\\vertg\\vert"; a control word must not
+# run into a following letter (TeX would look for the undefined macro
+# \\vertg), so insert a space after \\vert / \\Vert before letters.
+_VERT_WORD_RE = re.compile(r'(?<!\\)\\(Vert|vert)(?=[A-Za-z])')
 
 
 def _replace_operatorname(m):
@@ -1098,6 +1106,14 @@ def _replace_math_macros(s, stats):
     if n_ph:
         out = _PHANTOM_RE.sub(_replace_phantom, out)
         stats['math_phantom'] += n_ph
+    n_bm = len(_BM_RE.findall(out))
+    if n_bm:
+        out = _BM_RE.sub(lambda m: m.group(1) + r'\boldsymbol', out)
+        stats['math_bm'] += n_bm
+    n_vb = len(_VERT_WORD_RE.findall(out))
+    if n_vb:
+        out = _VERT_WORD_RE.sub(lambda m: '\\' + m.group(1) + ' ', out)
+        stats['math_vert_word_break'] += n_vb
     return out
 
 

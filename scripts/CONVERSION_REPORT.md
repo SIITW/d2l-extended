@@ -17,7 +17,7 @@
 | 专题文献单元 | 79 |
 | TikZ 图 | 1459 / 1459 |
 | 原书插图（WebP） | 1119 |
-| Markdown 总字节 | 26,951,975 |
+| Markdown 总字节 | 26,975,078 |
 
 ## 未转换 / 降级清单
 
@@ -105,6 +105,7 @@
 | 代码数学前为 a/b 时补空格（`code_ab_space`） | 10 |
 | 跨行行内数学合并为单行（`newline_join`） | 5 |
 | 表格行内数学中的竖线改为 \vert/\Vert（`table_pipe`） | 29 |
+| \vert/\Vert 后紧跟字母时补空格，避免粘成未定义宏（`math_vert_word_break`） | 23 |
 | 列表内含行内数学时，缩进块级公式改为行内代码数学（`list_display_inline`） | 342 |
 | 列表项内掉到行首的 $$ 块改回列表缩进的代码数学，避免正文变成缩进代码块（`list_display_orphan`） | 145 |
 | 列表项内代码块的内容与结束围栏补上列表缩进，避免列表提前结束（`list_code_indent`） | 7 |
@@ -118,6 +119,7 @@
 | GitHub 禁用的 \operatorname 改为 \mathop{\mathrm{..}}（含带 * 计数）（`math_operatorname`） | 3185 |
 | 带 * 的 \operatorname* 补 \limits 以保留上下限位置（`math_operatorname_star`） | 46 |
 | GitHub 禁用的 \phantom{-} 改为等宽隐形空白 \hspace{0.777em}（`math_phantom`） | 3 |
+| 两个 MathJax 都不支持的 \bm 改为 \boldsymbol（保持粗体数学符号）（`math_bm`） | 2885 |
 | aligned 环境内的 \tag 移到 \end{aligned} 之后（否则 MathJax 报错）（`aligned_tag_moved`） | 2129 |
 | 数学中 \|、\{、\}、\, 等反斜杠标点命令加倍，避免被 CommonMark 吞掉（`math_backslash_escape`） | 16088 |
 | 数学中裸 * 转义为 \*，避免被 Markdown 配对成强调（`math_star_escape`） | 1209 |
