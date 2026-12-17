@@ -8,7 +8,7 @@ Unofficial Chinese Expanded Edition · PyTorch · Based on the 2nd Edition
 
 **21 Parts · 87 Chapters · 807 Sections · 9,203 Pages**
 
-[📖 Read Online](#online-reading)　|　[📥 PDF Download](#releases-and-downloads)　|　[📚 Full Contents](docs/contents.md)　|　[🐛 Report Errata](.github/ISSUE_TEMPLATE/erratum.yml)　|　[中文](README.md)
+[📖 Read Online](https://siitw.github.io/d2l-extended/)　|　[📥 PDF Download](#releases-and-downloads)　|　[📚 Full Contents](docs/contents.md)　|　[🐛 Report Errata](.github/ISSUE_TEMPLATE/erratum.yml)　|　[中文](README.md)
 
 </div>
 
@@ -70,7 +70,9 @@ cd releases/v1.0.0 && shasum -a 256 -c SHA256SUMS
 
 ### Online Reading
 
-An MkDocs Material + GitHub Pages site is planned for phase 3 (three-level navigation, full-text search, light/dark themes, math rendering, code highlighting, paper links and online errata). For now see:
+**Online edition (MkDocs Material + GitHub Pages)**: <https://siitw.github.io/d2l-extended/> — 21 parts / 87 chapters / 807 sections navigation, full-text search, light/dark themes, MathJax math rendering, code highlighting, TikZ SVG and WebP figures, and previous/next chapter navigation.
+
+The Markdown sources remain readable directly on GitHub:
 
 - [docs/index.md](docs/index.md) — documentation entry point and phase status;
 - [docs/contents.md](docs/contents.md) — complete table of contents generated from the LaTeX sources (21 parts / 87 chapters / 807 sections).

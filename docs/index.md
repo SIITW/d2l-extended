@@ -9,6 +9,7 @@
 ## 文档导航
 
 - [完整目录（21 篇 / 87 章 / 807 节）](contents.md) — 按阅读顺序列出全部篇、章与单元。
+- [在线阅读站点（MkDocs Material）](https://siitw.github.io/d2l-extended/) — 全文搜索、深浅色模式与章节连续翻页。
 - [参考文献](references.md) — 全书引用的文献条目，可点击定位。
 - [项目首页](../README.md) — 关于本书、本书特色、内容规模、发布物、署名与许可。
 - [English README](../README.en.md)

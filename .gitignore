@@ -26,6 +26,8 @@ venv/
 # Docs site build (phase 3)
 /site/
 /docs-build/
+# assets staged into docs/ before mkdocs build (CI/local build only)
+/docs/assets/
 
 # OS / editor
 .DS_Store

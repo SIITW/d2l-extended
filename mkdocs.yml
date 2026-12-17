@@ -1,0 +1,88 @@
+site_name: "动手学深度学习：拓展与前沿"
+site_url: https://siitw.github.io/d2l-extended/
+site_description: "非官方中文增订版 · 21 篇 / 87 章 / 807 节 · Dive into Deep Learning: Extended Edition"
+site_author: "Xianyu Wang & Chatgpt6.3 Astra"
+repo_url: https://github.com/SIITW/d2l-extended
+repo_name: SIITW/d2l-extended
+edit_uri: edit/main/docs/
+copyright: "非官方中文增订版 · 教材许可 CC BY-SA 4.0 · 改编自 smolix/d2l-neu 与《动手学深度学习》第二版"
+docs_dir: docs
+site_dir: site
+use_directory_urls: true
+
+hooks:
+  - scripts/mkdocs_hooks.py
+
+theme:
+  name: material
+  language: zh
+  font: false
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: 切换到深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: 切换到浅色模式
+  features:
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.tracking
+    - navigation.indexes
+    - navigation.prune
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - content.action.edit
+    - content.action.view
+
+plugins:
+  - search:
+      lang:
+        - zh
+        - en
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.arithmatex:
+      generic: true
+      inline_syntax:
+        - dollar
+      block_syntax:
+        - dollar
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: false
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+extra_css:
+  - stylesheets/extra.css

@@ -8,7 +8,7 @@
 
 **21 篇 · 87 章 · 807 节 · 9,203 页**
 
-[📖 在线阅读](#在线阅读)　|　[📥 PDF 下载](#发布物与下载)　|　[📚 完整目录](docs/contents.md)　|　[🐛 提交勘误](.github/ISSUE_TEMPLATE/erratum.yml)　|　[English](README.en.md)
+[📖 在线阅读](https://siitw.github.io/d2l-extended/)　|　[📥 PDF 下载](#发布物与下载)　|　[📚 完整目录](docs/contents.md)　|　[🐛 提交勘误](.github/ISSUE_TEMPLATE/erratum.yml)　|　[English](README.en.md)
 
 </div>
 
@@ -78,7 +78,7 @@ cd releases/v1.0.0 && shasum -a 256 -c SHA256SUMS
 
 正文中的公式使用 MathJax，TikZ 架构图是 SVG 矢量图，原书插图是 WebP，交叉引用与参考文献可点击跳转，习题解答收进可折叠区块。转换脚本在 [`scripts/`](scripts/)，用法见 [scripts/README.md](scripts/README.md)，本次转换的规模与降级清单见 [scripts/CONVERSION_REPORT.md](scripts/CONVERSION_REPORT.md)。
 
-在线阅读站点计划在第三阶段采用 MkDocs Material + GitHub Pages 搭建（全文搜索、深浅色模式、论文原文链接、在线提交勘误等），届时补上站点链接。
+**在线阅读站点**：<https://siitw.github.io/d2l-extended/>（MkDocs Material + GitHub Pages），支持按 21 篇 / 87 章 / 807 节导航、全文搜索、深浅色模式、MathJax 公式渲染、代码高亮、TikZ SVG 与 WebP 插图、章节间上一页 / 下一页。站点配置见 [`mkdocs.yml`](mkdocs.yml)，部署工作流见 [`.github/workflows/deploy-docs.yml`](.github/workflows/deploy-docs.yml)。
 
 ### 仓库结构
 
@@ -90,10 +90,14 @@ d2l-extended/
 ├── CITATION.cff                  # 引用元数据
 ├── CONTRIBUTING.md / CHANGELOG.md
 ├── .gitignore
+├── mkdocs.yml                    # MkDocs Material 在线站点配置（导航由 docs/contents.md 生成）
+├── requirements.txt              # 站点构建依赖（mkdocs-material、jieba）
 ├── docs/                         # GitHub 在线阅读：87 章 Markdown 正文
 │   ├── index.md                  # 文档入口
 │   ├── contents.md               # 21 篇 / 87 章 / 807 节完整目录
 │   ├── references.md             # 参考文献
+│   ├── javascripts/              # MathJax 配置
+│   ├── stylesheets/              # 在线站点补充样式
 │   └── part01-foundations/ …     # 21 篇；每章一个目录（README.md + 逐单元 Markdown）
 ├── assets/
 │   ├── banner/                   # 横向封面 Banner（1600×480 PNG/WebP）
@@ -103,12 +107,12 @@ d2l-extended/
 ├── code/                         # 教材配套代码（占位）
 ├── notebooks/                    # Jupyter 教程（占位）
 ├── references/                   # 论文与参考文献（占位）
-├── scripts/                      # LaTeX → Markdown 转换脚本与转换报告
+├── scripts/                      # LaTeX → Markdown 转换脚本、转换报告与 MkDocs 钩子
 ├── releases/                     # 本地离线发布物 v1.0.0（不纳入 Git）
 └── .github/
     ├── ISSUE_TEMPLATE/           # 勘误 Issue 表单
     ├── PULL_REQUEST_TEMPLATE.md
-    └── workflows/                # 预留（本轮未放 CI）
+    └── workflows/                # GitHub Actions：MkDocs 构建并部署 GitHub Pages
 ```
 
 > `latex/` 是本书正文的**唯一维护来源**，但**不纳入本仓库**：完整 LaTeX 工程（11,219 个文件）随 `D2L-Extended-v1.0.0-LaTeX.zip` 放在 GitHub Releases。`docs/` 与 `assets/figures/`、`assets/tikz/` 全部由 `scripts/convert_latex_to_md.py` 从该工程生成，请勿手工编辑。
