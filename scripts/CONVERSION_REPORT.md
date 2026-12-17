@@ -107,6 +107,7 @@
 | 表格行内数学中的竖线改为 \vert/\Vert（`table_pipe`） | 29 |
 | \vert/\Vert 后紧跟字母时补空格，避免粘成未定义宏（`math_vert_word_break`） | 23 |
 | 列表内含行内数学时，缩进块级公式改为行内代码数学（`list_display_inline`） | 342 |
+| 列表项内浮动体的图片与图注补齐缩进，避免后续列表项变成缩进代码块（`indented_float_indent`） | 8 |
 | 列表项内掉到行首的 $$ 块改回列表缩进的代码数学，避免正文变成缩进代码块（`list_display_orphan`） | 145 |
 | 列表项内代码块的内容与结束围栏补上列表缩进，避免列表提前结束（`list_code_indent`） | 7 |
 | 块级 $$ 公式内容缩进 4 空格以避开 Markdown 块级语法（`display_indent`） | 10429 |

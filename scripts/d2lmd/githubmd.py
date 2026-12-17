@@ -1386,11 +1386,56 @@ def fix_math_less_than(text, stats=None):
     return text
 
 
+_FLOAT_ANCHOR_RE = re.compile(r'^([ \t]+)<a id="(?:fig|tbl)-[^"]+"></a>\s*$')
+
+
+def fix_indented_float_blocks(text, stats=None):
+    """Keep an image/caption float inside its list item.
+
+    When a float lives in an indented list item, the converter keeps the
+    anchor indented but may leave the following image and caption at column
+    0.  That ends the list early; a later indented list item then turns into
+    an indented code block (its inline math is shown literally).  Re-indent
+    the image and the caption to the anchor's indentation.
+    """
+    if stats is None:
+        stats = collections.Counter()
+    lines = text.split("\n")
+    n = len(lines)
+    fixed = 0
+    i = 0
+    while i < n:
+        m = _FLOAT_ANCHOR_RE.match(lines[i])
+        if not m:
+            i += 1
+            continue
+        indent = m.group(1)
+        j = i + 1
+        while j < n and not lines[j].strip():
+            j += 1
+        if j >= n or not lines[j].lstrip().startswith("![") or lines[j].startswith(indent):
+            i += 1
+            continue
+        lines[j] = indent + lines[j].lstrip()
+        fixed += 1
+        k = j + 1
+        while k < n and not lines[k].strip():
+            k += 1
+        if k < n and lines[k].lstrip().startswith(("**图", "**表")) and not lines[k].startswith(indent):
+            lines[k] = indent + lines[k].lstrip()
+            fixed += 1
+        i = j + 1
+    if fixed:
+        stats["indented_float_indent"] += fixed
+    return "\n".join(lines)
+
+
 def fix_markdown(text, stats=None):
     if stats is None:
         stats = collections.Counter()
     text = fix_footnotes(text, stats)
     text = fix_split_floats(text, stats)
+    text = fix_indented_float_blocks(text, stats)
     text = fix_list_code_fences(text, stats)
     text = fix_list_display_math(text, stats)
     text = fix_display_math_blocks(text, stats)
