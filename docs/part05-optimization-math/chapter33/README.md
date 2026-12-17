@@ -164,7 +164,7 @@ $$
 
 $$
     \begin{aligned}
-    W_H=\begin{bmatrix}1&0&0\\0&\log 2&\log 3\end{bmatrix}.
+    W_H=\begin{bmatrix}1&0&0\\\\0&\log 2&\log 3\end{bmatrix}.
     \end{aligned}
 $$
 
@@ -173,10 +173,10 @@ $$
 <a id="eq-d23-toyupdate"></a>
 
 $$
-    \bar W_V=\begin{bmatrix}1/24\\1/8\end{bmatrix},
+    \bar W_V=\begin{bmatrix}1/24\\\\1/8\end{bmatrix},
     \qquad W_V^{\rm new}
     =W_V-\frac{3}{25}\bar W_V
-    =\begin{bmatrix}399/200\\-403/200\end{bmatrix}.
+    =\begin{bmatrix}399/200\\\\-403/200\end{bmatrix}.
     \tag{33.S5}
 $$
 

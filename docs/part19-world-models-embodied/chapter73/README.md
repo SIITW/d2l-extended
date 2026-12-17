@@ -50,8 +50,8 @@ $$
 
 $$
     \begin{aligned}
-    P=\begin{pmatrix}1&-1\\1&-1\end{pmatrix},\qquad
-    Q=\begin{pmatrix}1&1\\-1&-1\end{pmatrix},\qquad
+    P=\begin{pmatrix}1&-1\\\\1&-1\end{pmatrix},\qquad
+    Q=\begin{pmatrix}1&1\\\\-1&-1\end{pmatrix},\qquad
     X(u,v)=2\mathbf 1+uP+vQ .
     \end{aligned}
 $$
@@ -92,8 +92,8 @@ $$
 
 $$
     \begin{aligned}
-    A^1=\begin{pmatrix} b&0\\0&0\end{pmatrix},\qquad
-    A^2=\begin{pmatrix}0&0\\0&w\end{pmatrix},\qquad
+    A^1=\begin{pmatrix} b&0\\\\0&0\end{pmatrix},\qquad
+    A^2=\begin{pmatrix}0&0\\\\0&w\end{pmatrix},\qquad
     h_k=\sum_{i,j}A^k_{ij},\qquad h=(b,w)^\top .
     \end{aligned}
 $$

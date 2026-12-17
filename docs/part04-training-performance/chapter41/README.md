@@ -46,7 +46,7 @@
 
 $$
     \Pr_\theta(a\mid E_m)
-    =\sum_{\substack{y\in\mathcal Y_m\\\psi(E_m,y)=a}}
+    =\sum_{\substack{y\in\mathcal Y_m\\\\ \psi(E_m,y)=a}}
     \ \prod_{j=1}^{|y|}q_\theta(y_j\mid h_m,y_{\lt j}).
     \tag{41.S1}
 $$

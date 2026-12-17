@@ -80,8 +80,8 @@ $$
 
 $$
     \begin{aligned}
-    W&=\begin{pmatrix}1&1\\-1&-1\end{pmatrix},&
-    v&=\begin{pmatrix}-\rho\\\rho\end{pmatrix},\\
+    W&=\begin{pmatrix}1&1\\\\-1&-1\end{pmatrix},&
+    v&=\begin{pmatrix}-\rho\\\\ \rho\end{pmatrix},\\
     A&=[XW^\top-\tau\mathbf 1_B\mathbf 1_2^\top]_+,&
     s&=Xe_1+Av .
     \end{aligned}

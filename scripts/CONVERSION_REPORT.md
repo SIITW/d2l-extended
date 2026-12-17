@@ -123,6 +123,7 @@
 | 两个 MathJax 都不支持的 \bm 改为 \boldsymbol（保持粗体数学符号）（`math_bm`） | 2885 |
 | aligned 环境内的 \tag 移到 \end{aligned} 之后（否则 MathJax 报错）（`aligned_tag_moved`） | 2129 |
 | 数学中 \|、\{、\}、\, 等反斜杠标点命令加倍，避免被 CommonMark 吞掉（`math_backslash_escape`） | 16088 |
+| 数学换行 \\ 后紧接字母/数字/符号时加倍，避免 GitHub 吞掉换行或粘成未定义宏（`math_row_break_escape`） | 929 |
 | 数学中裸 * 转义为 \*，避免被 Markdown 配对成强调（`math_star_escape`） | 1209 |
 | 数学中的 < 改为 \lt（文本模式用 \textless），避免 GitHub 客户端当作 HTML 标签吞掉公式（`math_lt`） | 2666 |
 

@@ -131,7 +131,7 @@ $$
 
 $$
     \begin{aligned}
-    D&=\begin{pmatrix}-1&2&1&0\\0&1&-1&2\end{pmatrix},
+    D&=\begin{pmatrix}-1&2&1&0\\\\0&1&-1&2\end{pmatrix},
     &Dx&=(3,4)^\top,\\
     v&=(1,2)^\top,
     &D^\top v&=(-1,4,-1,4)^\top.
@@ -207,7 +207,7 @@ def codes(model, ink):
 
 $$
     \begin{aligned}
-    E&=\begin{pmatrix}1&0&0&0\\0&0&1&0\end{pmatrix},\\
+    E&=\begin{pmatrix}1&0&0&0\\\\0&0&1&0\end{pmatrix},\\
     h&=Dx=(3,4)^\top,\qquad
     \hat x=E^\top h=(3,0,4,0)^\top .
     \end{aligned}

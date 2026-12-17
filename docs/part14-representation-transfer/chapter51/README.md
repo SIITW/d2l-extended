@@ -70,8 +70,8 @@ $$
 下面固定一对记录. 一条来自第一盒，标为雨，另一条来自第二盒，标为钟. 它们的波形可以不同，经过很粗的分帧和取整后给出相同的输入. 这是为隔离共享层的作用而设的极端情形. 取
 
 $$
-    X=\begin{pmatrix}1&2&1&0\\1&1&1&1\end{pmatrix},\qquad
-    K=\begin{pmatrix}-1&1&0&0\\0&0&1/2&1/2\end{pmatrix}.
+    X=\begin{pmatrix}1&2&1&0\\\\1&1&1&1\end{pmatrix},\qquad
+    K=\begin{pmatrix}-1&1&0&0\\\\0&0&1/2&1/2\end{pmatrix}.
 $$
 
 第一个窗口为 $q_1=(1,2,1,1)^\top$，分别与两行相乘给出 $1,1$. 窗口平移两次，第一行的差分均为 $-1$，第二行的均值仍为 $1$. 把三个位置并排，有
@@ -79,18 +79,18 @@ $$
 $$
     \begin{aligned}
     Q&=(q_1,q_2,q_3)=
-    \begin{pmatrix}1&2&1\\2&1&0\\1&1&1\\1&1&1\end{pmatrix},\\
-    KQ&=\begin{pmatrix}1&-1&-1\\1&1&1\end{pmatrix},
-    & [KQ]_+&=\begin{pmatrix}1&0&0\\1&1&1\end{pmatrix},
-    & h&=\begin{pmatrix}1/3\\1\end{pmatrix}.
+    \begin{pmatrix}1&2&1\\\\2&1&0\\\\1&1&1\\\\1&1&1\end{pmatrix},\\
+    KQ&=\begin{pmatrix}1&-1&-1\\\\1&1&1\end{pmatrix},
+    & [KQ]_+&=\begin{pmatrix}1&0&0\\\\1&1&1\end{pmatrix},
+    & h&=\begin{pmatrix}1/3\\\\1\end{pmatrix}.
     \end{aligned}
 $$
 
 记 $\alpha=\log 2$，对数底为自然常数. 两个头都以第二类为分数零点，第一类相对第二类的分数差称为间隔. 具体取
 
 $$
-    z_1=\begin{pmatrix}\alpha(4h_2-3)\\0\end{pmatrix},\qquad
-    z_2=\begin{pmatrix}\alpha(3h_1-h_2)\\0\end{pmatrix}.
+    z_1=\begin{pmatrix}\alpha(4h_2-3)\\\\0\end{pmatrix},\qquad
+    z_2=\begin{pmatrix}\alpha(3h_1-h_2)\\\\0\end{pmatrix}.
 $$
 
 雨风头的间隔是 $\alpha$，雨的概率为 $e^\alpha/(1+e^\alpha)=2/3$. 钟鼓头的间隔为零，钟、鼓的概率各为 $1/2$. 要使这样的钟声得到更高的概率，既可以增大 $h_1$，也可以减小 $h_2$. 第二个办法会同时降低雨的概率. 当 $h_2$ 降到 $3/4$ 以下，雨风头就会改判为风. 后面将算出一次梯度更新究竟让 $h_2$ 走了多远.

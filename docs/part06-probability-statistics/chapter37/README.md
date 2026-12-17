@@ -81,8 +81,8 @@ $$
 
 $$
     \begin{aligned}
-    W_k=\begin{pmatrix}1&1\\0&0\end{pmatrix},\qquad
-    W_o=\begin{pmatrix}2&0\\0&0\end{pmatrix}.
+    W_k=\begin{pmatrix}1&1\\\\0&0\end{pmatrix},\qquad
+    W_o=\begin{pmatrix}2&0\\\\0&0\end{pmatrix}.
     \end{aligned}
 $$
 
@@ -90,9 +90,9 @@ $$
 
 $$
     \begin{aligned}
-    P&=\begin{pmatrix}1&0\\1/2&1/2\end{pmatrix},&
-    A&=I_2+PI_2W_o^\top=\begin{pmatrix}3&0\\1&1\end{pmatrix},&
-    F&=\begin{pmatrix}\sqrt2&0\\1&1\end{pmatrix}.
+    P&=\begin{pmatrix}1&0\\\\1/2&1/2\end{pmatrix},&
+    A&=I_2+PI_2W_o^\top=\begin{pmatrix}3&0\\\\1&1\end{pmatrix},&
+    F&=\begin{pmatrix}\sqrt2&0\\\\1&1\end{pmatrix}.
     \end{aligned}
 $$
 
@@ -103,10 +103,10 @@ $$
 <a id="eq-d28-mini"></a>
 
 $$
-    W_u=\frac1c\begin{pmatrix}a&2-a\\a&-1-a\\0&1\\0&1\end{pmatrix},
+    W_u=\frac1c\begin{pmatrix}a&2-a\\\\a&-1-a\\\\0&1\\\\0&1\end{pmatrix},
     \qquad
     W_d=\begin{pmatrix}
-    0.24&0.41&-0.27&0.22\\ 0.10&-0.10&-0.20&-0.10
+    0.24&0.41&-0.27&0.22\\\\ 0.10&-0.10&-0.20&-0.10
     \end{pmatrix}.
     \tag{37.S3}
 $$
@@ -115,8 +115,8 @@ $$
 
 $$
     \begin{aligned}
-    Z&=\begin{pmatrix}1&1&0&0\\2&-1&1&1\end{pmatrix},&
-    Y&=ZW_d^\top=\begin{pmatrix}0.65&0\\0.02&0\end{pmatrix}.
+    Z&=\begin{pmatrix}1&1&0&0\\\\2&-1&1&1\end{pmatrix},&
+    Y&=ZW_d^\top=\begin{pmatrix}0.65&0\\\\0.02&0\end{pmatrix}.
     \end{aligned}
 $$
 

@@ -58,9 +58,9 @@ $$
 
 $$
     \begin{aligned}
-    W=\begin{bmatrix}1&-3\\-3&1\end{bmatrix},\qquad
-    b=\begin{bmatrix}1\\1\end{bmatrix},\qquad
-    v=\begin{bmatrix}1\\-1\end{bmatrix},\qquad c=0.
+    W=\begin{bmatrix}1&-3\\\\-3&1\end{bmatrix},\qquad
+    b=\begin{bmatrix}1\\\\1\end{bmatrix},\qquad
+    v=\begin{bmatrix}1\\\\-1\end{bmatrix},\qquad c=0.
     \end{aligned}
 $$
 

@@ -1249,6 +1249,8 @@ _MD_PUNCT = set('!"#$%&' + chr(39) + '()+,-./:;<=>?@[]^_' + chr(96) + '{|}~')
 _MD_PUNCT_CLASS = '[' + ''.join(re.escape(c) for c in sorted(_MD_PUNCT)) + ']'
 _BS_PUNCT_RE = re.compile(r'(\\+)(' + _MD_PUNCT_CLASS + ')')
 _STAR_RE = re.compile(r'(?<!\\)\*')
+_ROW2_RE = re.compile(r'(?<!\\)\\\\(?!\\)(?=[A-Za-z0-9 +.()&-])')
+_ROW3_RE = re.compile(r'(?<!\\)\\\\(\\[A-Za-z])')
 
 
 def _escape_math_for_github(seg, stats):
@@ -1273,6 +1275,16 @@ def _escape_math_for_github(seg, stats):
             return run * 2 + ch
         return m.group(0)
 
+    def row2_repl(m):
+        stats['math_row_break_escape'] += 1
+        return '\\\\\\\\'
+
+    def row3_repl(m):
+        stats['math_row_break_escape'] += 1
+        return '\\\\\\\\ ' + m.group(1)
+
+    seg = _ROW2_RE.sub(row2_repl, seg)
+    seg = _ROW3_RE.sub(row3_repl, seg)
     out = _BS_PUNCT_RE.sub(bs_repl, seg)
 
     def star_repl(m):
