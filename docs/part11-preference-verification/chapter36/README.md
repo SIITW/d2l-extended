@@ -38,14 +38,14 @@
 
 
 
-暂设学生按整段回答的分布 $Q_\theta(\cdot\mid x)$，为同一道题独立生成 $N$ 份候选 $Y_1,\ldots,Y_N$. 这里的大写 $Y_i$ 指一整份候选，区别于单份回答中第 $t$ 个词元 $y_t$. 记 $A(y)$ 为从回答中提取答案的函数，无效回答映到特殊值 $\bot$. 给定候选池，选择器以概率 $s_i(Y_1,\ldots,Y_N;x)$ 选中第 $i$ 份，允许 $\sum_i s_i\le 1$，差额为拒答概率. 设标准答案为 $a^\*\ne\bot$，拒答计错. 则对固定题目有
+暂设学生按整段回答的分布 $Q_\theta(\cdot\mid x)$，为同一道题独立生成 $N$ 份候选 $Y_1,\ldots,Y_N$. 这里的大写 $Y_i$ 指一整份候选，区别于单份回答中第 $t$ 个词元 $y_t$. 记 $A(y)$ 为从回答中提取答案的函数，无效回答映到特殊值 $\bot$. 给定候选池，选择器以概率 $s_i(Y_1,\ldots,Y_N;x)$ 选中第 $i$ 份，允许 $\sum_i s_i\le 1$，差额为拒答概率. 设标准答案为 $a^\ast\ne\bot$，拒答计错. 则对固定题目有
 
 <a id="eq-d26-submit"></a>
 
 $$
-    \Pr(\hat a=a^\*\mid x)
+    \Pr(\hat a=a^\ast\mid x)
     =\mathbb E_{Q_\theta^{\otimes N}}\\!
-    \left[\sum_{i=1}^N s_i\\,\mathbf 1\\{A(Y_i)=a^\*\\}\right].
+    \left[\sum_{i=1}^N s_i\\,\mathbf 1\\{A(Y_i)=a^\ast\\}\right].
     \tag{36.S1}
 $$
 

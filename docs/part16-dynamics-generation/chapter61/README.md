@@ -64,7 +64,7 @@ $$
 
 $$
     \begin{aligned}
-    \Pr\\{W\in G^{-1}(C)\\}=\Pr_\*\\{X\in C\\},
+    \Pr\\{W\in G^{-1}(C)\\}=\Pr_\ast\\{X\in C\\},
     \end{aligned}
 $$
 
