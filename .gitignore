@@ -1,11 +1,8 @@
-# ---------------------------------------------------------------------------
 # Release binaries: large PDF/ZIP artifacts live in GitHub Releases, not Git.
-# Only the local v1.0.0 staging copies under releases/ are ignored here.
-# ---------------------------------------------------------------------------
-/releases/**/*.pdf
-/releases/**/*.zip
-/releases/**/*.7z
-/releases/**/*.tar.gz
+*.pdf
+*.zip
+*.7z
+*.tar.gz
 
 # The LaTeX project is the source of the Markdown but is NOT published in this
 # repository or in GitHub Releases; only the generated Markdown (docs/) and the
