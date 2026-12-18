@@ -5,7 +5,7 @@ site_author: "Xianyu Wang & Chatgpt6.3 Astra"
 repo_url: https://github.com/SIITW/d2l-extended
 repo_name: SIITW/d2l-extended
 edit_uri: edit/main/docs/
-copyright: "非官方中文增订版 · 教材许可 CC BY-SA 4.0 · 改编自 smolix/d2l-neu 与《动手学深度学习》第二版"
+copyright: "非官方中文增订版 · CC BY-SA 4.0 · 改编自 smolix/d2l-neu 与《动手学深度学习》第二版"
 docs_dir: docs
 site_dir: site
 use_directory_urls: true
@@ -17,25 +17,31 @@ theme:
   name: material
   language: zh
   font: false
+  icon:
+    logo: material/book-open-page-variant-outline
+    repo: fontawesome/brands/github
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: indigo
-      accent: indigo
+      primary: custom
+      accent: custom
       toggle:
-        icon: material/brightness-7
+        icon: material/weather-night
         name: 切换到深色模式
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: indigo
-      accent: indigo
+      primary: custom
+      accent: custom
       toggle:
-        icon: material/brightness-4
+        icon: material/weather-sunny
         name: 切换到浅色模式
   features:
     - navigation.instant
     - navigation.instant.progress
     - navigation.tracking
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.path
     - navigation.indexes
     - navigation.prune
     - navigation.top
@@ -43,6 +49,7 @@ theme:
     - toc.follow
     - search.highlight
     - search.suggest
+    - search.share
     - content.code.copy
     - content.action.edit
     - content.action.view
@@ -86,7 +93,7 @@ markdown_extensions:
 
 extra_javascript:
   # Mermaid 11 先于 Material bundle 的就绪回调加载并定义全局 mermaid，
-  # 由 Material 内置的 <pre class="mermaid"> 集成负责渲染（不再使用自定义 mermaid-init.js）。
+  # 由 Material 内置的 <pre class="mermaid"> 集成负责渲染。
   - https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js
   - javascripts/mathjax.js
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js

@@ -241,16 +241,11 @@ def build_learning_paths():
     lines = [
         "# 按研究方向划分的学习路线",
         "",
-        "全书 **21 篇 · 87 章** 体量很大，不必从头读到尾。本页按研究方向给出 7 条推荐路线：",
-        "每条路线把章节分成若干阶段，给出阅读顺序与理由；章号链接到对应章首页，点击后可进入各节。",
-        "路线只表示**推荐学习顺序**，不是硬性先修要求——有基础的读者可以按需跳读。",
-        "",
-        "> 配套页面：[知识图谱与先修关系](knowledge-graph.md) · [模型架构图索引](architecture-index.md) ·",
-        "> [经典论文与章节对应表](classic-papers.md) · [数学公式速查](math-cheatsheet.md) · [完整目录](contents.md)",
+        "全书 **21 篇 · 87 章** 体量很大，不必从头读到尾。本页按研究方向整理了 **7 条推荐路线**，每条路线按阶段组织章节；点击章名即可进入对应章首页。路线仅表示推荐顺序，有基础的读者可按需跳读。",
         "",
         "## 路线速览",
         "",
-        "| 路线 | 适合谁 | 建议周数 | 阶段数 |",
+        "| 路线 | 适合读者 | 建议周期 | 阶段 |",
         "|---|---|---|---:|",
     ]
     for r in ROUTES:
@@ -262,11 +257,9 @@ def build_learning_paths():
             "",
             "## " + r["title"],
             "",
-            "**适合读者**：%s" % r["audience"],
-            "",
-            "**目标**：%s" % r["goal"],
-            "",
-            "**建议节奏**：%s" % r["weeks"],
+            "- **适合读者**：%s" % r["audience"],
+            "- **学习目标**：%s" % r["goal"],
+            "- **建议节奏**：%s" % r["weeks"],
             "",
             "~~~mermaid",
             route_mermaid(r),
@@ -274,22 +267,21 @@ def build_learning_paths():
             "",
         ]
         for idx, (name, nums, why) in enumerate(r["stages"], 1):
-            lines += ["### 阶段 %d　%s" % (idx, name), "", why, ""]
-            lines.append("| 章 | 标题 | 在路线中的作用 |")
+            lines += ["### 阶段 %d　%s" % (idx, name), "", "> %s" % why, ""]
+            lines.append("| 章 | 章节标题 | 所属篇 |")
             lines.append("|---:|---|---|")
             for n in nums:
-                lines.append("| %d | %s | %s |" % (n, clink_short(n), why))
+                lines.append("| %d | %s | %s |" % (n, clink_short(n), CHAPTERS[n]["part"]))
             lines.append("")
     lines += [
         "## 如何组合路线",
         "",
-        "- **只关心大模型应用**：路线 A 的「基础数学与神经网络」可先读第 1、2、3、4、10、11 章，再进入「语言模型数据与预训练」及之后的阶段。",
+        "- **只关心大模型应用**：路线 A 的「基础数学与神经网络」可先读第 1、2、3、4、10、11 章，再进入「语言模型数据与预训练」及后续阶段。",
         "- **数学较弱但想做研究**：先走路线 E 前两个阶段，再回到路线 A 或 B。",
-        "- **做系统/推理工程**：路线 D 为主线，用路线 A 的「序列、注意力」与「语言模型数据」补背景。",
-        "- **做交叉学科**：路线 F 为主线，按需补路线 C 的强化学习与路线 B 的生成模型。",
+        "- **做系统与推理工程**：以路线 D 为主线，按需补充路线 A 中的序列/注意力与语言模型数据章节。",
+        "- **做交叉学科**：以路线 F 为主线，按需补充路线 C 的强化学习与路线 B 的生成模型。",
         "",
-        "各章的先后依赖见 [知识图谱与先修关系](knowledge-graph.md)；机器可读版本见",
-        "[references/learning-paths.json](https://github.com/SIITW/d2l-extended/blob/main/references/learning-paths.json)。",
+        "更多导读：[知识图谱与先修关系](knowledge-graph.md) · [数学公式速查](math-cheatsheet.md) · [经典论文表](classic-papers.md) · [完整目录](contents.md)。",
         "",
     ]
     with open(os.path.join(DOCS, "learning-paths.md"), "w", encoding="utf-8") as fh:
@@ -333,19 +325,12 @@ def build_knowledge_graph():
     lines = [
         "# 全书知识图谱与先修关系",
         "",
-        "本页把 87 章之间的**推荐先修关系**画成图谱，并给出逐章先修/后继表。",
-        "边的含义是「先学 from，再学 to 会更顺」；它来自全书编排与概念依赖（数学 → 神经网络 → 架构 → 系统/应用/前沿），",
-        "不是形式化的定理依赖关系。",
-        "",
-        "> 配套页面：[按研究方向划分的学习路线](learning-paths.md) · [模型架构图索引](architecture-index.md) ·",
-        "> [经典论文与章节对应表](classic-papers.md) · [数学公式速查](math-cheatsheet.md)",
-        "> 机器可读数据：[references/knowledge-graph.json](https://github.com/SIITW/d2l-extended/blob/main/references/knowledge-graph.json)",
+        "本页用图谱和查询表展示 87 章之间的**推荐先修关系**。箭头 `A → B` 表示建议先学 A 再学 B，按全书概念递进整理，并非严格定理依赖。",
         "",
         "## 怎么读这张图",
         "",
-        "- **节点** = 章；**箭头** = 推荐先修（A --> B 表示建议先读 A 再读 B）。",
-        "- 图中只画「推荐主干」：每条边都在后续表与 JSON 中可查。",
-        "- 同一个概念常有多条等价路径（例如线性代数可从第 17 章或第 1.3 节进入），按路线选一条即可。",
+        "- **节点**对应章节，点击节点或下方查询表均可直达对应章首页；",
+        "- 同一概念常有多条入口（例如线性代数可从第 1.3 节或第 17 章切入），结合 [学习路线](learning-paths.md) 选一条即可。",
         "",
     ]
     for title, nums in DOMAINS:
@@ -357,12 +342,14 @@ def build_knowledge_graph():
             for p in PREREQS[n]:
                 if p in nums:
                     lines.append("    C%d --> C%d" % (p, n))
+        for n in nums:
+            lines.append('    click C%d "https://siitw.github.io/d2l-extended/%s/"' % (n, CHAPTERS[n]["dir"]))
         lines += ["~~~", ""]
 
     lines += [
         "## 逐章先修与后继",
         "",
-        "| 章 | 标题 | 先修章（建议） | 直接后继（可选） |",
+        "| 章 | 标题 | 建议先修 | 直接后继 |",
         "|---:|---|---|---|",
     ]
     for n in ORDER:
@@ -371,13 +358,15 @@ def build_knowledge_graph():
         lines.append("| %d | %s | %s | %s |" % (n, clink_short(n), pre, suc))
     lines += [
         "",
-        "## 关键先修链（考试/备课可参考）",
+        "## 关键先修链",
         "",
         "1. **数学主干**：第 1 章 → 第 17 章（线性代数）→ 第 18 章（微积分与自动微分）→ 第 19 章（优化）→ 第 20 章（概率统计）→ 第 21 章（信息论）。",
-        "2. **深度学习主干**：第 2、3、4 章 → 第 5 章 → 第 6、7 章 → 第 9、10 章 → 第 11 章（Transformer）→ 第 12、40 章（进阶架构）。",
+        "2. **深度学习主干**：第 2–4 章 → 第 5 章 → 第 6–7 章 → 第 9–10 章 → 第 11 章（Transformer）→ 第 12、40 章（进阶架构）。",
         "3. **大模型主干**：第 11 章 → 第 30 章（数据）→ 第 31 章（预训练）→ 第 34 章（微调）→ 第 35 章（偏好优化）→ 第 36–39 章（压缩、推理、服务）→ 第 41–45 章（智能体）。",
         "4. **生成主线**：第 47 章 → 第 60 章（动力学/流）→ 第 61 章（隐变量模型）→ 第 63 章（GAN）→ 第 64–66 章（扩散/自回归生成）。",
         "5. **决策主线**：第 26 章 → 第 27 章 → 第 35 章 → 第 76–80 章（世界模型、具身智能、博弈）。",
+        "",
+        "> 机器可读数据：[references/knowledge-graph.json](https://github.com/SIITW/d2l-extended/blob/main/references/knowledge-graph.json)",
         "",
     ]
     with open(os.path.join(DOCS, "knowledge-graph.md"), "w", encoding="utf-8") as fh:
@@ -428,26 +417,36 @@ def build_architecture_index():
                 img = mi.group(2)
                 rows.append({"chapter": ch, "title": title, "page": page, "anchor": anchor, "image": img})
     rows.sort(key=lambda r: (r["chapter"], r["page"], r["anchor"]))
+    by_part = {}
+    part_order = []
+    for r in rows:
+        part_name = CHAPTERS[r["chapter"]]["part"] if r["chapter"] in CHAPTERS else "其他"
+        if part_name not in by_part:
+            by_part[part_name] = []
+            part_order.append(part_name)
+        by_part[part_name].append(r)
+
     lines = [
         "# 模型架构图索引",
         "",
-        "本页从 docs/ 的章首页与正文中自动抽取 **TikZ 架构/结构图**（1459 幅 TikZ 图中的架构、网络结构、",
-        "计算图、系统流水线等），按章号排列。题注、所在节与 SVG 原图均可点击。",
+        "从全书 1,459 幅 TikZ 矢量图中按主题筛选出 **%d 幅核心架构、网络结构与计算流程图**，覆盖 **%d 章**，按篇归类整理。点击所在节可直达正文语境，点击「SVG」可新窗口查看高清矢量原图。" % (len(rows), len({r["chapter"] for r in rows})),
         "",
-        "> 抽取规则见 scripts/build_guides.py（按题注标题关键词筛选，共选取 %d 幅图，覆盖 %d 章；"
-        "完整 1459 幅 TikZ 图可按章在 docs/ 正文与 assets/tikz/ 中查看）。" % (len(rows), len({r["chapter"] for r in rows})),
-        "",
-        "| 章 | 模型/架构图 | 所在节 | SVG |",
-        "|---:|---|---|---|",
     ]
-    for r in rows:
-        page = r["page"]
-        anchor = ("#" + r["anchor"]) if r["anchor"] else ""
-        img = r["image"]
-        img_rel = "../assets/" + img.split("../assets/")[-1] if "../assets/" in img else img
-        lines.append("| %d | %s | [%s](%s%s) | [SVG](%s) |" % (
-            r["chapter"], r["title"], os.path.basename(page).replace(".md", ""), page, anchor, img_rel))
-    lines.append("")
+    for part_name in part_order:
+        lines += [
+            "## " + part_name,
+            "",
+            "| 章 | 图示说明 | 所在节 | 原图 |",
+            "|---:|---|---|---|",
+        ]
+        for r in by_part[part_name]:
+            page = r["page"]
+            anchor = ("#" + r["anchor"]) if r["anchor"] else ""
+            img = r["image"]
+            img_rel = "../assets/" + img.split("../assets/")[-1] if "../assets/" in img else img
+            lines.append("| %d | %s | [%s](%s%s) | [SVG](%s) |" % (
+                r["chapter"], r["title"], os.path.basename(page).replace(".md", ""), page, anchor, img_rel))
+        lines.append("")
     with open(os.path.join(DOCS, "architecture-index.md"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(lines))
 
@@ -1095,44 +1094,49 @@ def build_classic_papers():
     lines = [
         "# 经典论文与章节对应表",
         "",
-        "本页把与全书各章主题直接相关的**经典论文与代表性工作**按章对应列出，便于在读完一章后回到原始文献、",
-        "或在读论文时反查书中对应章节。共收录 **%d 篇/项**（去重后），覆盖 **%d 章**。" % (len(seen), sum(1 for v in by_ch.values() if v)),
+        "收录与全书各章主题直接相关的 **%d 篇/项经典论文与代表性工作**（覆盖全部 **%d 章**），方便读完章节后精读原始文献，或读论文时反查对应章节。点击下表中的篇名可直达对应书单。" % (len(seen), sum(1 for v in by_ch.values() if v)),
         "",
-        "> 说明：这是编者整理的**导读性**清单，不追求穷尽；链接优先给出 arXiv 或 DOI，无稳定链接的只列书目信息。",
-        "> 各章更完整的参考文献见正文各节的「拓展阅读」与 [参考文献](references.md)。",
-        "> 配套页面：[按研究方向划分的学习路线](learning-paths.md) · [知识图谱与先修关系](knowledge-graph.md) · [数学公式速查](math-cheatsheet.md)",
-        "> 机器可读数据：[references/classic-papers.json](https://github.com/SIITW/d2l-extended/blob/main/references/classic-papers.json)",
+        "> 本清单为导读性精选，优先提供 arXiv 或 DOI 链接；全书完整书目见 [参考文献](references.md)。",
         "",
-        "## 按篇汇总",
+        "## 按篇快速跳转",
         "",
         "| 篇 | 章数 | 论文/作品数 |",
         "|---|---:|---:|",
     ]
     part_ch = {}
+    part_ids = {}
     for n in ORDER:
         p = CHAPTERS[n]["part"]
+        if p not in part_ch:
+            m_p = re.search(r"第\s*(\d+)\s*篇", p)
+            part_ids[p] = "papers-part-%02d" % (int(m_p.group(1)) if m_p else len(part_ids) + 1)
         part_ch.setdefault(p, []).append(n)
     for p, nums in part_ch.items():
         cnt = sum(len(by_ch[n]) for n in nums)
-        lines.append("| %s | %d | %d |" % (p, len(nums), cnt))
+        lines.append("| [%s](#%s) | %d | %d |" % (p, part_ids[p], len(nums), cnt))
+    lines.append("")
+    for p, nums in part_ch.items():
+        lines += [
+            '<a id="%s"></a>' % part_ids[p],
+            "",
+            "## " + p,
+            "",
+            "| 章 | 年份 | 作者 | 论文 / 作品 | 发表出处 |",
+            "|---:|---:|---|---|---|",
+        ]
+        for n in nums:
+            for year, authors, title, venue, link in by_ch[n]:
+                t = "[%s](%s)" % (title, link) if link else title
+                ch_link = "[%d](%s/README.md)" % (n, CHAPTERS[n]["dir"])
+                lines.append("| %s | %d | %s | %s | %s |" % (ch_link, year, authors, t, venue))
+        lines.append("")
     lines += [
-        "",
-        "## 全部对应表（按章号排序）",
-        "",
-        "| 章 | 年份 | 作者 | 论文 / 作品 | 发表出处 |",
-        "|---:|---:|---|---|---|",
-    ]
-    for n in sorted(by_ch):
-        for year, authors, title, venue, link in by_ch[n]:
-            t = "[%s](%s)" % (title, link) if link else title
-            lines.append("| %d | %d | %s | %s | %s |" % (n, year, authors, t, venue))
-    lines += [
-        "",
         "## 使用建议",
         "",
-        "- **先读综述再看原始论文**：每章首页与节末的「小结」会指出该章最值得先读的 1–2 篇；本表给出更长的线索。",
-        "- **按路线选读**：结合 [学习路线](learning-paths.md) 中每一阶段的章节顺序，挑对应章的论文精读。",
-        "- **核对实现**：论文中的公式与记号常与本书不同；对照 [数学公式速查](math-cheatsheet.md) 与对应章节的推导可以更快对齐。",
+        "- **先看章节再读论文**：每章首页与节末小结会点出核心脉络，结合本表精读 1–2 篇奠基论文效果最好。",
+        "- **对齐符号记号**：不同论文记号常有差异，可配合 [数学公式速查](math-cheatsheet.md) 快速对照。",
+        "",
+        "> 机器可读数据：[references/classic-papers.json](https://github.com/SIITW/d2l-extended/blob/main/references/classic-papers.json)",
         "",
     ]
     with open(os.path.join(DOCS, "classic-papers.md"), "w", encoding="utf-8") as fh:
@@ -1374,7 +1378,6 @@ def build_math_cheatsheet():
 
 
 def build_errata():
-    stamp = "2026-12-17"
     nb_code, nb_md, nb_bad = 5131, 12066, 958
     try:
         with open(os.path.join(REPO, "notebooks", "index.json"), encoding="utf-8") as fh:
@@ -1385,93 +1388,43 @@ def build_errata():
     except Exception:
         pass
     lines = [
-        "# 社区勘误与版本记录",
+        "# 勘误与反馈",
         "",
-        "本书与在线阅读站点欢迎读者提交勘误、改进建议与公式/图表/翻译的校正。本页说明**怎么报告**、",
-        "**我们怎么处理**、**目前已知的转换遗留问题**，以及各阶段的版本记录。",
+        "欢迎对正文翻译、数学推导、插图图表、代码示例或页面排版提交勘误与改进建议。",
         "",
-        "## 提交勘误",
+        "## 如何提交勘误",
         "",
-        "1. **推荐**：在 GitHub 仓库提交勘误 Issue，使用专用表单（会自动带上版本、位置、问题类型、描述、建议与依据等字段）：",
-        "   [新建勘误 Issue](https://github.com/SIITW/d2l-extended/issues/new?template=erratum.yml)。",
-        "2. 也可以直接在 [Issues 列表](https://github.com/SIITW/d2l-extended/issues) 中搜索是否已有人报告；若已有，请在原 Issue 下补充信息。",
-        "3. 如果您希望直接修改 Markdown：请阅读 [CONTRIBUTING.md](https://github.com/SIITW/d2l-extended/blob/main/CONTRIBUTING.md)，",
-        "   遵循要求**只改 `docs/`、`assets/`、`scripts/` 等公开内容，不要提交原始 LaTeX 源码或大 PDF**。",
+        "1. **推荐**：填写 [勘误 Issue 表单](https://github.com/SIITW/d2l-extended/issues/new?template=erratum.yml)，系统会自动标记 `erratum` 标签。",
+        "2. 提交前可先在 [Issues 列表](https://github.com/SIITW/d2l-extended/issues) 搜索是否已有相同反馈。",
+        "3. 如希望直接提交修正 PR，请先阅读 [CONTRIBUTING.md](https://github.com/SIITW/d2l-extended/blob/main/CONTRIBUTING.md)。",
         "",
-        "一份好的勘误报告通常包含：",
-        "",
-        "- **版本**：在线阅读站点访问时间、仓库提交哈希，或发行版版本号（如 v1.0.0）；",
-        "- **位置**：章/节号、公式编号、图表标题、或页面的完整链接；",
-        "- **问题类型**：文字、公式、插图/表格、代码/输出、交叉引用、署名/许可等；",
-        "- **依据**：原文出处、推导步骤或可复现的链接。",
+        "提交时建议附上：**所在版本/访问日期**、**章/节号或页面链接**、**问题说明与参考依据**。",
         "",
         "## 处理流程",
         "",
-        "| 阶段 | 做什么 | 读者能看到什么 |",
+        "| 环节 | 说明 |",
+        "|---|---|",
+        "| 受理 | 确认可复现并归类问题类型（文字、公式、图表、代码或链接） |",
+        "| 核实 | 对照原书、论文或推导确认修正方案 |",
+        "| 修正与发布 | 更新对应 Markdown 后由 GitHub Pages 自动重新部署，重要改动记入 [CHANGELOG.md](https://github.com/SIITW/d2l-extended/blob/main/CHANGELOG.md) |",
+        "",
+        "## 已知范围与使用说明",
+        "",
+        "- **在线版覆盖范围**：在线阅读站点收录全部 **87 章正文**（含数学专题、习题与参考文献）；整书 PDF 另含卷首说明、安装指南、符号表及后置附录与索引。",
+        "- **配套 Notebook**：全书 87 章共抽取 %d 个代码单元（%d 个 Markdown 单元），尚未在 CI 中自动执行；其中 %d 个为依赖上下文的教学片段，无法单独解析，详见 [notebooks/README.md](https://github.com/SIITW/d2l-extended/blob/main/notebooks/README.md)。" % (nb_code, nb_md, nb_bad),
+        "- **导读材料**：学习路线、知识图谱、经典论文表、模型架构图索引与公式速查均为编者整理的导读工具，如发现遗漏或偏差欢迎指正。",
+        "- **历史引用与页码**：少数指向 PDF 卷首前言或纸质页码的交叉引用在网页版保留为纯文本；原始 LaTeX 源码不随仓库分发。",
+        "",
+        "## 发行版本",
+        "",
+        "| 版本 | 时间 | 说明 |",
         "|---|---|---|",
-        "| 受理 | 给 Issue 打 `erratum` 标签并确认可复现 | Issue 上的标签与回复 |",
-        "| 核实 | 对照原书、论文与转换脚本判断是**内容错误**还是**转换遗留** | 核实结论与依据 |",
-        "| 修正 | 修改 `docs/` 对应 Markdown 或转换/生成脚本；若属原书内容问题同步记录 | 一个关联 Issue 的提交 |",
-        "| 发布 | 推送后 GitHub Pages 自动重新构建；重要修正记入 `CHANGELOG.md` | 站点更新与更新日志 |",
+        "| `v1.0.0` | 2026-12 | 21 篇 · 87 章 · 807 节；完整排版中文 PDF 通过 [GitHub Releases](https://github.com/SIITW/d2l-extended/releases/tag/v1.0.0) 发布 |",
+        "| 在线阅读版 | 持续更新 | MkDocs Material 网页版、配套 Notebook、导读工具与社区勘误持续修订（见 [CHANGELOG.md](https://github.com/SIITW/d2l-extended/blob/main/CHANGELOG.md)） |",
         "",
-        "> 说明：`docs/` 下的正文由第二阶段转换脚本生成，**原始 LaTeX 源码不随仓库分发**；",
-        "> 因此对正文内容的修正以 Markdown 为准，生成脚本中的规则也会同步更新，避免下次重新生成时回退。",
+        "## 署名与许可",
         "",
-        "## 已知的转换遗留与当前边界",
-        "",
-        "以下是编者已经知道的边界与遗留问题，欢迎以勘误 Issue 认领：",
-        "",
-        "### 第二阶段（LaTeX → Markdown）",
-        "",
-        "根据 [`scripts/CONVERSION_REPORT.md`](https://github.com/SIITW/d2l-extended/blob/main/scripts/CONVERSION_REPORT.md) 的统计：",
-        "",
-        "- **交叉引用降级 830 处**：这些 label 不在 87 章正文范围内，链接文字保留为纯文本——其中指向前言「代码」一节的 `sec:code:` 631 处、",
-        "  版本记录 `version:` 121 处、篇标题锚点 `route:` 54 处、教材例题 `bx:` 19 处、`bibsource:` 3 处、前言章标签 `ch:` 2 处。",
-        "- **印刷页码标记 347 处**：Markdown/在线阅读版没有纸质页码，相应标记已丢弃。",
-        "- **图表与公式**：1459 幅 TikZ 图全部转换为 SVG（XML 校验全部通过），1119 幅原书插图保留为 WebP；",
-        "  GitHub 不支持的 LaTeX 命令（如 `\\operatorname`）已在转换时替换为兼容写法。若在浏览器中仍见公式渲染异常，请按上述表单报告具体页面。",
-        "- **2026-12-17 已修复的转换遗留**（详见 `CHANGELOG.md`）：5 处 longtable 退化为 LaTeX 源文本 → 已改为 GFM 表格；",
-        "  `\\allowbreak` 拆断代码标识符（30 处）→ 已合并；纯文本转义残留（百分号/与号/变音符/续行反斜杠/图题「图内：」）→ 已清理；",
-        "  被标为 `text` 的 211 个 Python 代码块 → 已改标 `python` 并重新抽取 Notebook。",
-        "",
-        "### 第三阶段（MkDocs 在线阅读站点）",
-        "",
-        "- 站点使用 MathJax 渲染公式；刷新或跨页跳转后若个别公式未立即排版，切换一次页面或刷新即可。",
-        "- 2026-12-17 起，`scripts/mkdocs_hooks.py` 在构建后把搜索索引改为 UTF-8 直写（不再使用 `\\uXXXX` 转义）：原始体积 66.6 MB → 39.6 MB（gzip 13.4 MB → 11.9 MB），条目与内容不变；搜索仍覆盖中文正文、导读页面与工具页。",
-        "- 篇—章结构已按 PDF 目录重排（62/87 章归位），旧地址由构建钩子写出跳转页（共 816 个）指向新位置。",
-        "",
-        "### 第四阶段（Notebook 与导读资源）",
-        "",
-        "- **配套 Notebook**（[notebooks/](https://github.com/SIITW/d2l-extended/tree/main/notebooks)）由中文正文自动抽取代码块生成，共 87 章、%d 个代码单元（另有 %d 个 Markdown 单元），**尚未在 CI 中执行**；" % (nb_code, nb_md),
-        "  其中 %d 个代码单元是依赖上下文的片段（如续行、占位省略号、需要 GPU/数据集的示例），不能单独通过语法解析，已在 `notebooks/README.md` 如实标注。" % nb_bad,
-        "- **学习路线、知识图谱、架构图索引、经典论文对应表、数学公式速查**由 `scripts/build_guides.py` 半自动生成：",
-        "  先修关系与论文清单为编者整理，架构图索引按题注关键词筛选，均属于**导读性**材料，可能与正文细节存在出入；欢迎指出遗漏。",
-        "- **章节独立下载的 ZIP** 由 `scripts/export_chapter.py` 在本地生成（不纳入 Git），请以脚本与在线文件为准。",
-        "",
-        "### 覆盖范围（与 PDF 的差异）",
-        "",
-        "- 在线阅读版与 `docs/` 仅覆盖 **87 章正文**（含各章数学专题、习题与参考文献汇总）。",
-        "  PDF 另有卷首「版本与编写说明」「课程版使用说明」、安装、符号表、导论，以及后置附录与索引（约第 8,683–9,203 页），这些内容不在在线版内。",
-        "",
-        "## 版本记录",
-        "",
-        "| 阶段 / 版本 | 时间 | 内容 |",
-        "|---|---|---|",
-        "| v1.0.0 | 2026-12-16 | 21 篇 · 87 章 · 807 节；中文版 PDF 通过 GitHub Releases 提供（不入库） |",
-        "| 第二阶段：Markdown 转换 | 2026-12 | 87 章正文转为 GitHub Markdown，公式、插图与 TikZ 图保留；见转换报告 |",
-        "| 第三阶段：在线阅读站点 | 2026-12 | MkDocs Material + GitHub Pages 上线，含搜索、完整目录与参考文献 |",
-        "| 第四阶段：Notebook 与配套资源 | %s | 87 章 Notebook、学习路线、知识图谱、架构图索引、经典论文表、公式速查、章节下载与勘误页 |" % stamp,
-        "| 全面修订 | 2026-12-17 | 篇—章归属重排（62 章归位）与旧 URL 重定向、站点公式转义、勘误 Issue 启用、longtable/allowbreak/Mermaid/代码围栏清理、搜索索引瘦身、审计脚本与 CI 校验、覆盖范围声明 |",
-        "",
-        "更完整的变更记录（含每次提交对应的内容）见仓库根目录的",
-        "[CHANGELOG.md](https://github.com/SIITW/d2l-extended/blob/main/CHANGELOG.md)；",
-        "历史版本与发行物见 [Releases](https://github.com/SIITW/d2l-extended/releases)。",
-        "",
-        "## 许可与署名",
-        "",
-        "本书遵循原书与拓展内容的许可协议（详见 [LICENSE](https://github.com/SIITW/d2l-extended/blob/main/LICENSE) 与",
-        "[NOTICE.md](https://github.com/SIITW/d2l-extended/blob/main/NOTICE.md)）。",
-        "引用或转载时请保留原作者署名，并注明您所依据的版本（提交哈希或访问日期）。",
+        "本书遵循 [CC BY-SA 4.0](https://github.com/SIITW/d2l-extended/blob/main/LICENSE) 协议发布，上游署名与修改说明见 [NOTICE.md](https://github.com/SIITW/d2l-extended/blob/main/NOTICE.md)。引用或转载时请保留署名并注明访问日期或版本号。",
         "",
     ]
     with open(os.path.join(DOCS, "errata.md"), "w", encoding="utf-8") as fh:
@@ -1481,73 +1434,52 @@ def build_errata():
 
 def build_downloads():
     lines = [
-        "# 章节独立下载与离线阅读",
+        "# 离线阅读与下载",
         "",
-        "除在线阅读外，本书支持多种**按章获取**的方式。原始 LaTeX 源码与整书 PDF 不进入 Git 仓库；在线版仅覆盖 87 章正文（不含 PDF 卷首与后置附录、索引）：",
-        "整书 PDF 通过 GitHub Releases 提供，仓库内只保存由未分发的 LaTeX 生成的 Markdown 与资源文件。",
+        "除了直接在线阅读，本书提供整书 PDF、配套 Jupyter Notebook 以及离线 Markdown 仓库三种获取方式。",
         "",
-        "## 方式一：在线按章阅读（推荐）",
+        "## 1. 整书 PDF（v1.0.0）",
         "",
-        "在 [完整目录](contents.md) 或左侧导航中进入任意一章；每章首页提供本章各节、数学专题、习题与参考文献的入口。",
-        "在线阅读站点：<https://siitw.github.io/d2l-extended/>。",
+        "完整排版版共 **9,203 页**（151.3 MiB），包含在线版未收录的卷首说明、安装指南、符号表与后置附录/索引，通过 GitHub Releases 分发：",
         "",
-        "## 方式二：按原始文件下载 Markdown",
+        "- 下载地址：[v1.0.0 Release 页面](https://github.com/SIITW/d2l-extended/releases/tag/v1.0.0)（`D2L-Extended-v1.0.0-zh.pdf` 与 `SHA256SUMS`）",
+        "- 下载完成后可在同目录校验完整性：",
         "",
-        "每一章的 Markdown 位于 `docs/` 下按篇组织的目录中。例如第 1 章在",
-        "[`docs/part01-foundations/chapter01/`](https://github.com/SIITW/d2l-extended/tree/main/docs/part01-foundations/chapter01)。",
-        "在文件页面点击 **Raw** 即可下载单个 `.md`，或使用 GitHub 的 **Download ZIP** 下载整个仓库。",
-        "若希望离线保持图片与跨章链接可用，建议整仓克隆（浅克隆即可）：",
+        "~~~bash",
+        "shasum -a 256 -c SHA256SUMS",
+        "~~~",
+        "",
+        "> 在线版持续接收勘误更新，排版、页码与个别细节可能与 `v1.0.0` PDF 存在差异。",
+        "",
+        "## 2. 配套 Jupyter Notebook",
+        "",
+        "全书 87 章各对应一个 `.ipynb` 文件，按篇存放在 [`notebooks/`](https://github.com/SIITW/d2l-extended/tree/main/notebooks) 目录（例如第 11 章为 `notebooks/part03-sequences-attention/chapter11.ipynb`）。",
+        "",
+        "- 索引与使用说明见 [notebooks/README.md](https://github.com/SIITW/d2l-extended/blob/main/notebooks/README.md)。",
+        "- Notebook 由正文代码块自动抽取、**尚未执行**，部分单元为依赖上下文的片段；运行前请先配置 PyTorch 与 `d2l` 环境。",
+        "",
+        "## 3. 离线 Markdown 与按章导出",
+        "",
+        "如需在本地完整保留插图与跨章链接，建议浅克隆仓库：",
         "",
         "~~~bash",
         "git clone --depth 1 https://github.com/SIITW/d2l-extended.git",
         "cd d2l-extended",
         "~~~",
         "",
-        "## 方式三：按章打包成 ZIP（脚本导出）",
-        "",
-        "仓库提供 [`scripts/export_chapter.py`](https://github.com/SIITW/d2l-extended/blob/main/scripts/export_chapter.py)，",
-        "把指定章节的 Markdown（含章首页、各节、数学专题、习题与本章参考文献）以及它们引用的图片打包成一个 ZIP。",
-        "ZIP 保持仓库根相对路径（`docs/...` 与 `assets/...`），解压后 Markdown 中的相对图片链接可直接使用。",
+        "如需把单章（含章首页、各节、数学专题、习题及引用的图片）打包为独立 ZIP，可运行导出脚本（章号 `1`–`87`）：",
         "",
         "~~~bash",
-        "# 导出单章（章号 1–87），输出到 dist/chapters/",
+        "# 导出单章（以第 11 章 Transformer 为例）",
         "python3 scripts/export_chapter.py --chapter 11",
         "",
         "# 一次导出全部 87 章",
         "python3 scripts/export_chapter.py --all",
         "~~~",
         "",
-        "输出文件名为 `dist/chapters/d2l-extended-chapterNN.zip`。说明：",
+        "导出的文件位于 `dist/chapters/d2l-extended-chapterNN.zip`，解压后章内图片路径可直接渲染；单章 ZIP 中指向其他章节的跨章链接需在完整仓库中打开。",
         "",
-        "- 导出的 ZIP **不提交到 Git**（已加入 `.gitignore`），请以脚本现场生成的结果为准；",
-        "- 章内指向其他章的链接会原样保留，若只解压单章 ZIP，这些跨章链接会失效——需要全量离线时请使用方式二整仓克隆；",
-        "- 每个 ZIP 根目录附带 `README.txt`，说明来源、许可与路径约定。",
-        "",
-        "## 方式四：整书 PDF",
-        "",
-        "整书 PDF 体积较大，**不纳入 Git 历史**，请从 GitHub Releases 下载：",
-        "[v1.0.0 发行版](https://github.com/SIITW/d2l-extended/releases/tag/v1.0.0)（`D2L-Extended-v1.0.0-zh.pdf`，附 `SHA256SUMS` 校验文件）。",
-        "原始 LaTeX 工程源码不随本仓库或 Releases 分发。在线 Markdown 版可能与本地 PDF 在排版、页码与后续修正上存在差异，引用时请注明版本或访问日期。",
-        "",
-        "## 方式五：配套 Notebook",
-        "",
-        "每章的 Jupyter Notebook 位于 [`notebooks/`](https://github.com/SIITW/d2l-extended/tree/main/notebooks)，按篇分目录组织：",
-        "例如第 11 章对应 `notebooks/part03-sequences-attention/chapter11.ipynb`。索引与已知限制见",
-        "[notebooks/README.md](https://github.com/SIITW/d2l-extended/blob/main/notebooks/README.md)。",
-        "Notebook 由正文代码块自动生成、**未执行**，部分单元是依赖上下文的片段；运行前请安装 PyTorch 与 `d2l`，并准备相应数据集/GPU。",
-        "",
-        "## 各章导出命令索引",
-        "",
-        "| 章 | 标题 | 章首页 | 本地导出命令 |",
-        "|---:|---|---|---|",
-    ]
-    for n in ORDER:
-        c = CHAPTERS[n]
-        lines.append("| %d | %s | [打开](%s/README.md) | `python3 scripts/export_chapter.py --chapter %d` |" % (
-            n, c["title"], c["dir"], n))
-    lines += [
-        "",
-        "> 提示：打包脚本会解析 `docs/contents.md` 获取每章包含的文件列表；若新增或调整章节结构，请同步修改目录。",
+        "> 提示：全书章节列表可在 [完整目录](contents.md) 或 [首页](index.md) 中查看。原始 LaTeX 工程不随仓库或 Releases 分发。",
         "",
     ]
     with open(os.path.join(DOCS, "downloads.md"), "w", encoding="utf-8") as fh:

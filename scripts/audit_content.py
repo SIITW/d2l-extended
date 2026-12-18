@@ -123,12 +123,13 @@ def main() -> int:
     check(len(all_md) == 1188, "docs markdown count: expected 1188, got %d" % len(all_md))
     idx = (DOCS / "index.md").read_text(encoding="utf-8")
     idx_nums = []
-    for line in idx.splitlines():
-        m = re.match(r"^\|\s*(\d+)\s*\|\s*\[([^\]]+)\]\(([^)]+)\)\s*\|", line)
-        if m:
-            idx_nums.append(int(m.group(1)))
-            check((DOCS / m.group(3)).is_file(), "index.md chapter link missing: " + m.group(3))
-    check(idx_nums == list(range(1, 88)), "index.md chapter table not 1..87 in order")
+    for m in re.finditer(r"\[([^\]]+)\]\((part\d+-[^/]+/chapter(\d+)/README\.md)\)", idx):
+        rel = m.group(2)
+        num = int(m.group(3))
+        if num not in idx_nums:
+            idx_nums.append(num)
+        check((DOCS / rel).is_file(), "index.md chapter link missing: " + rel)
+    check(idx_nums == list(range(1, 88)), "index.md chapter links not 1..87 in order")
 
     # ---- markdown internal file links --------------------------------
     link_re = re.compile(r"!?\[[^\]]*\]\(\s*([^)\s]+)(?:\s+\"[^\"]*\")?\s*\)")

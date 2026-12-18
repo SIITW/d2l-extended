@@ -1,11 +1,10 @@
 # 模型架构图索引
 
-本页从 docs/ 的章首页与正文中自动抽取 **TikZ 架构/结构图**（1459 幅 TikZ 图中的架构、网络结构、
-计算图、系统流水线等），按章号排列。题注、所在节与 SVG 原图均可点击。
+从全书 1,459 幅 TikZ 矢量图中按主题筛选出 **280 幅核心架构、网络结构与计算流程图**，覆盖 **77 章**，按篇归类整理。点击所在节可直达正文语境，点击「SVG」可新窗口查看高清矢量原图。
 
-> 抽取规则见 scripts/build_guides.py（按题注标题关键词筛选，共选取 280 幅图，覆盖 77 章；完整 1459 幅 TikZ 图可按章在 docs/ 正文与 assets/tikz/ 中查看）。
+## 第 1 篇　从数据到神经网络
 
-| 章 | 模型/架构图 | 所在节 | SVG |
+| 章 | 图示说明 | 所在节 | 原图 |
 |---:|---|---|---|
 | 3 | 同一观测模型下的单条损失与平均损失 | [03-08](part01-foundations/chapter03/03-08.md#fig-d3a-coarse) | [SVG](../assets/tikz/ch03/9abbc3a82069.svg) |
 | 4 | 两个最小宽度网络的判别区域 | [04-01](part01-foundations/chapter04/04-01.md#fig-d4-xor) | [SVG](../assets/tikz/ch04/5f85728cb546.svg) |
@@ -16,11 +15,21 @@
 | 5 | 形状相同的四个残差块有两种参数组织方式 | [05-01](part01-foundations/chapter05/05-01.md#fig-d5-res) | [SVG](../assets/tikz/ch05/21b0b838a54e.svg) |
 | 5 | 共享残差块内第一个仿射层的权重 | [05-02](part01-foundations/chapter05/05-02.md#fig-d5-names) | [SVG](../assets/tikz/ch05/566a939ecc5c.svg) |
 | 5 | 六层链上五种分界的存储开销 | [05-08](part01-foundations/chapter05/05-08.md#fig-d5-memory) | [SVG](../assets/tikz/ch05/dc6c4f719d1c.svg) |
+
+## 第 2 篇　从像素到物体
+
+| 章 | 图示说明 | 所在节 | 原图 |
+|---:|---|---|---|
 | 6 | 用卷积头保留空间维 | [06-07](part02-vision/chapter06/06-07.md#fig-d6-head) | [SVG](../assets/tikz/ch06/5a10a7c507e5.svg) |
 | 7 | 早期 AlexNet 的通道分配 | [07-01](part02-vision/chapter07/07-01.md#fig-d7-partition) | [SVG](../assets/tikz/ch07/22bb54acd7a6.svg) |
 | 7 | 同一加法在三个块中的作用 | [07-04](part02-vision/chapter07/07-04.md#fig-d7-rank) | [SVG](../assets/tikz/ch07/118ff0203e86.svg) |
 | 7 | 将倒残差块与挤压激励结合的教学设计 | [07-05](part02-vision/chapter07/07-05.md#fig-d7-gain) | [SVG](../assets/tikz/ch07/dd047f6230d8.svg) |
 | 8 | 两层跳跃连接的分割网络 | [08-11](part02-vision/chapter08/08-11.md#fig-d32-unet) | [SVG](../assets/tikz/ch08/92273e07033d.svg) |
+
+## 第 3 篇　序列、注意力与状态
+
+| 章 | 图示说明 | 所在节 | 原图 |
+|---:|---|---|---|
 | 9 | 高峰状态的生成模型与滤波过程 | [09-01](part03-sequences-attention/chapter09/09-01.md#fig-d8-hmm) | [SVG](../assets/tikz/ch09/395cd6af4b1d.svg) |
 | 9 | 一条长九字节的记录，预先给定块长为三、四、二 | [09-13](part03-sequences-attention/chapter09/09-13.md#bx-8A-patch) | [SVG](../assets/tikz/ch09/5d796a8724b9.svg) |
 | 9 | 块级潜变量与字节级预测头 | [09-13](part03-sequences-attention/chapter09/09-13.md#fig-d8a-blt) | [SVG](../assets/tikz/ch09/b2244994a89a.svg) |
@@ -55,15 +64,35 @@
 | 12 | 四层模型的跨步状态 | [12-16](part03-sequences-attention/chapter12/12-16.md#bx-12A-hybrid) | [SVG](../assets/tikz/ch12/7e75517e67f5.svg) |
 | 12 | 一个因果混合网络的依赖图，省略残差和前馈分支 | [12-19](part03-sequences-attention/chapter12/12-19.md#fig-d12-reach) | [SVG](../assets/tikz/ch12/53f6990f1045.svg) |
 | 12 | 完整注意力的只读历史与循环层的可变状态 | [12-19](part03-sequences-attention/chapter12/12-19.md#fig-d12-suffix) | [SVG](../assets/tikz/ch12/06da78009a4e.svg) |
+
+## 第 4 篇　训练算法与计算性能
+
+| 章 | 图示说明 | 所在节 | 原图 |
+|---:|---|---|---|
 | 13 | 成本相同的三种分层抽样 | [13-15](part04-training-performance/chapter13/13-15.md#fig-d9a-allocation) | [SVG](../assets/tikz/ch13/5fab5ccc501d.svg) |
 | 13 | 从同一条预热后的平稳路径出发，各用两步衰减得到两份模型 | [13-19](part04-training-performance/chapter13/13-19.md#bx-9A-branch) | [SVG](../assets/tikz/ch13/28c39127d638.svg) |
 | 16 | 用两层条件频数演示密度比 | [16-02](part04-training-performance/chapter16/16-02.md#fig-d41-tpe) | [SVG](../assets/tikz/ch16/9457bb13eff2.svg) |
 | 16 | 非最终层级的两种控制流程 | [16-05](part04-training-performance/chapter16/16-05.md#fig-d41-policy) | [SVG](../assets/tikz/ch16/ee58783f0e82.svg) |
 | 16 | 对到达下一层所需的新增轮数计费 | [16-05](part04-training-performance/chapter16/16-05.md#fig-d41-work) | [SVG](../assets/tikz/ch16/7da9ae7818a8.svg) |
+
+## 第 5 篇　从线性代数到优化理论
+
+| 章 | 图示说明 | 所在节 | 原图 |
+|---:|---|---|---|
 | 19 | 一个线性层的反向传播与 Muon 型更新 | [19-08](part05-optimization-math/chapter19/19-08.md#fig-d35a-signal) | [SVG](../assets/tikz/ch19/33fc64c62c20.svg) |
 | 19 | 同一块动量的两种变换 | [19-12](part05-optimization-math/chapter19/19-12.md#fig-d35a-qkv) | [SVG](../assets/tikz/ch19/f90c31c7fa2f.svg) |
+
+## 第 6 篇　概率、信息与统计学习
+
+| 章 | 图示说明 | 所在节 | 原图 |
+|---:|---|---|---|
 | 21 | 分层变分自编码器的训练计算图 | [21-09](part06-probability-statistics/chapter21/21-09.md#fig-d37a-ladder) | [SVG](../assets/tikz/ch21/327b6d466b99.svg) |
 | 22 | 宽度为三的平方逼近网络 | [22-02](part06-probability-statistics/chapter22/22-02.md#fig-d56-acc) | [SVG](../assets/tikz/ch22/4ee47495ccac.svg) |
+
+## 第 7 篇　结构化推断与不确定性
+
+| 章 | 图示说明 | 所在节 | 原图 |
+|---:|---|---|---|
 | 23 | 频谱序列到链式后验的模型架构 | [23-07](part07-structured-inference/chapter23/23-07.md#fig-d57-encoder) | [SVG](../assets/tikz/ch23/674e3c14a720.svg) |
 | 24 | 从同一个全连接网络构造两个核 | [24-02](part07-structured-inference/chapter24/24-02.md#fig-d40-tangent) | [SVG](../assets/tikz/ch24/19bc81aab72d.svg) |
 | 24 | 一个两输出的线性模型 | [24-03](part07-structured-inference/chapter24/24-03.md#fig-d40-coreg) | [SVG](../assets/tikz/ch24/35186d26b525.svg) |
@@ -72,6 +101,11 @@
 | 25 | 共享层两个坐标的反向计算 | [25-02](part07-structured-inference/chapter25/25-02.md#fig-d54-derivatives) | [SVG](../assets/tikz/ch25/3147825f9f63.svg) |
 | 25 | 有两个分量的混合密度网络 | [25-02](part07-structured-inference/chapter25/25-02.md#fig-d54-mixture) | [SVG](../assets/tikz/ch25/f1bc7b21d13a.svg) |
 | 25 | 线性输出层对一次测量的反应 | [25-03](part07-structured-inference/chapter25/25-03.md#fig-d54-ellipse) | [SVG](../assets/tikz/ch25/06443b3b2ddc.svg) |
+
+## 第 9 篇　从使用语言模型到预训练
+
+| 章 | 图示说明 | 所在节 | 原图 |
+|---:|---|---|---|
 | 28 | 混合解码器在共同前缀之后分支 | [28-02](part09-language-models/chapter28/28-02.md#fig-d18-shared) | [SVG](../assets/tikz/ch28/e16cc9195ecb.svg) |
 | 28 | 给定标题时的条件生成模型 | [28-04](part09-language-models/chapter28/28-04.md#fig-d18-latent) | [SVG](../assets/tikz/ch28/0bf33bae510c.svg) |
 | 28 | 以新闻为重抽样单位的一次示意 | [28-06](part09-language-models/chapter28/28-06.md#fig-d18-groups) | [SVG](../assets/tikz/ch28/76cf8c129869.svg) |
@@ -85,12 +119,22 @@
 | 31 | 由结构保证的几种守恒量 | [31-03](part09-language-models/chapter31/31-03.md#fig-d21-gram) | [SVG](../assets/tikz/ch31/fc0e6169e246.svg) |
 | 31 | 一对位置在一组注意力头中的计算 | [31-03](part09-language-models/chapter31/31-03.md#fig-d21-group) | [SVG](../assets/tikz/ch31/f3ee8c156bf5.svg) |
 | 31 | 推理需求增加时的等质量选择 | [31-07](part09-language-models/chapter31/31-07.md#fig-d21-bound) | [SVG](../assets/tikz/ch31/4e92631855f1.svg) |
+
+## 第 10 篇　训练硬件与分布式并行
+
+| 章 | 图示说明 | 所在节 | 原图 |
+|---:|---|---|---|
 | 32 | 分块矩阵乘法的一次迭代 | [32-03](part10-hardware-parallel/chapter32/32-03.md#fig-d22-tile) | [SVG](../assets/tikz/ch32/2c9f72a24747.svg) |
 | 33 | 三个等大块的前向传播 | [33-02](part10-hardware-parallel/chapter33/33-02.md#bx-23-prefetch) | [SVG](../assets/tikz/ch33/a0de72e11ad9.svg) |
 | 33 | 八路张量并行中的分组查询注意力 | [33-03](part10-hardware-parallel/chapter33/33-03.md#fig-d23-heads) | [SVG](../assets/tikz/ch33/82530c04da86.svg) |
 | 33 | 八个位置、四个进程的因果注意力 | [33-05](part10-hardware-parallel/chapter33/33-05.md#bx-23-zigzag) | [SVG](../assets/tikz/ch33/47eb77591425.svg) |
 | 33 | 同一注意力行的前向分块与反向汇集 | [33-05](part10-hardware-parallel/chapter33/33-05.md#fig-d23-row) | [SVG](../assets/tikz/ch33/84b7e9997f85.svg) |
 | 33 | 同一输入分成路由与专家两条计算路径 | [33-06](part10-hardware-parallel/chapter33/33-06.md#fig-d23-gate) | [SVG](../assets/tikz/ch33/3076b2d004a7.svg) |
+
+## 第 11 篇　从示范、偏好与验证中学习
+
+| 章 | 图示说明 | 所在节 | 原图 |
+|---:|---|---|---|
 | 34 | 条内数字为样例数，色块的宽度为监督词元数 | [34-03](part11-preference-verification/chapter34/34-03.md#bx-24-match) | [SVG](../assets/tikz/ch34/1d61c86ebb2e.svg) |
 | 34 | 量化投影的两个使用时刻 | [34-05](part11-preference-verification/chapter34/34-05.md#fig-d24-quantpath) | [SVG](../assets/tikz/ch34/b1b63ae4529e.svg) |
 | 34 | 两个解码块的理想化时间线 | [34-06](part11-preference-verification/chapter34/34-06.md#fig-d24-time) | [SVG](../assets/tikz/ch34/031b49a1f4c7.svg) |
@@ -98,6 +142,11 @@
 | 35 | 成对输入共用一套打分网络 | [35-01](part11-preference-verification/chapter35/35-01.md#fig-d25-scorer) | [SVG](../assets/tikz/ch35/d8c3d7d33882.svg) |
 | 36 | 学生的一个解码块 | [36-01](part11-preference-verification/chapter36/36-01.md#fig-d26-block) | [SVG](../assets/tikz/ch36/aa11fc462f1d.svg) |
 | 36 | 四种分配方式的示意 | [36-06](part11-preference-verification/chapter36/36-06.md#fig-budget-axes) | [SVG](../assets/tikz/ch36/a6454815d695.svg) |
+
+## 第 12 篇　压缩、推理与架构权衡
+
+| 章 | 图示说明 | 所在节 | 原图 |
+|---:|---|---|---|
 | 37 | 门控网络中相邻投影的配对缩放 | [37-02](part12-compression-inference/chapter37/37-02.md#fig-d28-pair) | [SVG](../assets/tikz/ch37/dafcb777d8e2.svg) |
 | 37 | 层重构中参照值的两种来源 | [37-03](part12-compression-inference/chapter37/37-03.md#fig-d28-objective) | [SVG](../assets/tikz/ch37/3bd7d9d2274c.svg) |
 | 37 | 正交改写后的残差块 | [37-04](part12-compression-inference/chapter37/37-04.md#bx-28-rotmap) | [SVG](../assets/tikz/ch37/6990438eba7e.svg) |
@@ -112,6 +161,11 @@
 | 39 | 逐层交接 | [39-08](part12-compression-inference/chapter39/39-08.md#bx-30-overlap) | [SVG](../assets/tikz/ch39/8372373e33e5.svg) |
 | 40 | 两种块选择会给出不同答案 | [40-05](part12-compression-inference/chapter40/40-05.md#bx-31-selection) | [SVG](../assets/tikz/ch40/758cb89b3afa.svg) |
 | 40 | H-Net 一层分块的标量演算 | [40-08](part12-compression-inference/chapter40/40-08.md#fig-d31-hnet) | [SVG](../assets/tikz/ch40/17a7b3c33e40.svg) |
+
+## 第 13 篇　智能体与可验证推理
+
+| 章 | 图示说明 | 所在节 | 原图 |
+|---:|---|---|---|
 | 41 | 使用扩展输出层的因果解码器 | [41-01](part13-agents-reasoning/chapter41/41-01.md#fig-d27-backbone) | [SVG](../assets/tikz/ch41/577063c8aca0.svg) |
 | 41 | 智能体循环 | [41-03](part13-agents-reasoning/chapter41/41-03.md#bx-27-loop) | [SVG](../assets/tikz/ch41/ea8f78e3c0a2.svg) |
 | 42 | 用途条件下的双编码器 | [42-03](part13-agents-reasoning/chapter42/42-03.md#fig-d43-towers) | [SVG](../assets/tikz/ch42/13adf6c4968c.svg) |
@@ -127,6 +181,11 @@
 | 46 | AlphaProof 共享编码与双输出架构 | [46-05](part13-agents-reasoning/chapter46/46-05.md#fig-d84-proofnet) | [SVG](../assets/tikz/ch46/a3752ed5fbd0.svg) |
 | 46 | AlphaTensor 的三网格网络 | [46-06](part13-agents-reasoning/chapter46/46-06.md#fig-d84-tensor) | [SVG](../assets/tikz/ch46/ee810495cdad.svg) |
 | 46 | 三条线上的固定比较网络 | [46-07](part13-agents-reasoning/chapter46/46-07.md#fig-84-sort) | [SVG](../assets/tikz/ch46/3e5d18cd0b25.svg) |
+
+## 第 14 篇　表示学习、迁移与语言应用
+
+| 章 | 图示说明 | 所在节 | 原图 |
+|---:|---|---|---|
 | 47 | 线性自编码器中权重共享的两次使用 | [47-01](part14-representation-transfer/chapter47/47-01.md#fig-d47-shared) | [SVG](../assets/tikz/ch47/e3cbd7b86999.svg) |
 | 47 | 一轮迭代软阈值的计算图及二维例子 | [47-04](part14-representation-transfer/chapter47/47-04.md#fig-d47-ista) | [SVG](../assets/tikz/ch47/43e8dbc5457e.svg) |
 | 47 | 一次向量量化的取值和梯度分配 | [47-06](part14-representation-transfer/chapter47/47-06.md#fig-d47-vq-paths) | [SVG](../assets/tikz/ch47/cde7ab6ee696.svg) |
@@ -156,6 +215,11 @@
 | 53 | 双向循环编码器与线性链标签层 | [53-01](part14-representation-transfer/chapter53/53-01.md#fig-d87-encoder) | [SVG](../assets/tikz/ch53/f6f72b578237.svg) |
 | 53 | 逐类型跨度读出层 | [53-05](part14-representation-transfer/chapter53/53-05.md#fig-d87-gp) | [SVG](../assets/tikz/ch53/02eac5feb36f.svg) |
 | 53 | 三元得分模型在两个版次上的联合概率切片 | [53-07](part14-representation-transfer/chapter53/53-07.md#fig-d87-parity) | [SVG](../assets/tikz/ch53/3371aa4240f8.svg) |
+
+## 第 15 篇　图、推荐与结构化数据
+
+| 章 | 图示说明 | 所在节 | 原图 |
+|---:|---|---|---|
 | 54 | 带独立通道权重的一层 | [54-03](part15-graph-recommendation/chapter54/54-03.md#fig-d60-layer) | [SVG](../assets/tikz/ch54/06e10bb47a0b.svg) |
 | 54 | 图卷积与带初始信号的两次传播 | [54-04](part15-graph-recommendation/chapter54/54-04.md#fig-d60-propagate) | [SVG](../assets/tikz/ch54/04590683e259.svg) |
 | 54 | 以 $B,C$ 为种子的两层依赖图 | [54-05](part15-graph-recommendation/chapter54/54-05.md#fig-d60-blocks) | [SVG](../assets/tikz/ch54/b707740a0eb6.svg) |
@@ -182,6 +246,11 @@
 | 59 | CSDI 的条件去噪结构 | [59-06](part15-graph-recommendation/chapter59/59-06.md#fig-d62-csdi) | [SVG](../assets/tikz/ch59/c6d447bd7cf5.svg) |
 | 59 | 考虑送达和模型计算时间的滚动回放 | [59-08](part15-graph-recommendation/chapter59/59-08.md#fig-d62-pipeline) | [SVG](../assets/tikz/ch59/3b604354c983.svg) |
 | 59 | Chronos-2 的时间注意力和组内注意力 | [59-09](part15-graph-recommendation/chapter59/59-09.md#fig-d62-chronos) | [SVG](../assets/tikz/ch59/ddcd4de8cdb1.svg) |
+
+## 第 16 篇　连续动力学与生成机制
+
+| 章 | 图示说明 | 所在节 | 原图 |
+|---:|---|---|---|
 | 61 | 两列自回归生成器的打分与采样 | [61-01](part16-dynamics-generation/chapter61/61-01.md#fig-d58-autoreg) | [SVG](../assets/tikz/ch61/79b082675e87.svg) |
 | 61 | 二次解码器造成的双峰后验 | [61-02](part16-dynamics-generation/chapter61/61-02.md#fig-d58-bimodal) | [SVG](../assets/tikz/ch61/1219d8cfc2d7.svg) |
 | 61 | 对角高斯编码器和固定方差解码器 | [61-02](part16-dynamics-generation/chapter61/61-02.md#fig-d58-vae) | [SVG](../assets/tikz/ch61/1e2167a5ea04.svg) |
@@ -205,6 +274,11 @@
 | 66 | 用两层草稿网络示意 DFlash 的特征通路 | [66-04](part16-dynamics-generation/chapter66/66-04.md#fig-d79-dflash) | [SVG](../assets/tikz/ch66/1d567770f354.svg) |
 | 66 | MAR 上下文网络与条件多层感知机 | [66-05](part16-dynamics-generation/chapter66/66-05.md#fig-d79-mararch) | [SVG](../assets/tikz/ch66/2c122d8c8ca7.svg) |
 | 66 | 重叠帧的采样点对齐和 DiffAR 式条件残差层 | [66-07](part16-dynamics-generation/chapter66/66-07.md#fig-d79-wave) | [SVG](../assets/tikz/ch66/7bac5239e7d4.svg) |
+
+## 第 17 篇　视觉、语音与多模态学习
+
+| 章 | 图示说明 | 所在节 | 原图 |
+|---:|---|---|---|
 | 67 | 原始 DETR 的数据流 | [67-02](part17-multimodal/chapter67/67-02.md#fig-d64-detr) | [SVG](../assets/tikz/ch67/5a69762305d2.svg) |
 | 67 | 两层覆盖同一画面，蓝点表示同一个参考点，箭头指向金色采样点 | [67-03](part17-multimodal/chapter67/67-03.md#fig-64-grid) | [SVG](../assets/tikz/ch67/4d9e7b51d749.svg) |
 | 67 | 多尺度可变形注意力的值、位置与权重 | [67-03](part17-multimodal/chapter67/67-03.md#fig-d64-ms) | [SVG](../assets/tikz/ch67/1ad4366aa492.svg) |
@@ -232,6 +306,11 @@
 | 71 | Q-Former 带交叉注意力的一层与三种自注意力掩码 | [71-04](part17-multimodal/chapter71/71-04.md#fig-d68-qformer) | [SVG](../assets/tikz/ch71/f564f418d99b.svg) |
 | 72 | 成对样本上的概率蒸馏 | [72-04](part17-multimodal/chapter72/72-04.md#fig-d69-teacher) | [SVG](../assets/tikz/ch72/8b920b567b26.svg) |
 | 72 | 两种图像建模任务的注意力掩码 | [72-05](part17-multimodal/chapter72/72-05.md#fig-d69-mask) | [SVG](../assets/tikz/ch72/1b56f6832ef7.svg) |
+
+## 第 18 篇　解释、干预与模型失效
+
+| 章 | 图示说明 | 所在节 | 原图 |
+|---:|---|---|---|
 | 73 | 稀疏自编码器的训练目标与保留残差的编辑 | [73-05](part18-interpretability-failure/chapter73/73-05.md#fig-d52-sae) | [SVG](../assets/tikz/ch73/8874da275786.svg) |
 | 73 | 预归一化的解码器层与分支替换 | [73-06](part18-interpretability-failure/chapter73/73-06.md#fig-d52-block) | [SVG](../assets/tikz/ch73/dd7958895ebb.svg) |
 | 74 | 小测副本的测量误差如何改变各层人数 | [74-02](part18-interpretability-failure/chapter74/74-02.md#fig-d59-proxy) | [SVG](../assets/tikz/ch74/8b7bb852ee2b.svg) |
@@ -239,6 +318,11 @@
 | 74 | 隐式潜在因果模型的一条候选干预分支 | [74-06](part18-interpretability-failure/chapter74/74-06.md#fig-d59-ilcm) | [SVG](../assets/tikz/ch74/c670dc97fb2d.svg) |
 | 74 | 两轮安排的部分因果路径和一个按历史更新的预测模型 | [74-07](part18-interpretability-failure/chapter74/74-07.md#fig-d59-history) | [SVG](../assets/tikz/ch74/b75e4a44a58e.svg) |
 | 75 | 一个可以逐项复核的后期融合模型 | [75-07](part18-interpretability-failure/chapter75/75-07.md#fig-d53-fusion) | [SVG](../assets/tikz/ch75/d69d2482be73.svg) |
+
+## 第 19 篇　世界模型、博弈与具身智能
+
+| 章 | 图示说明 | 所在节 | 原图 |
+|---:|---|---|---|
 | 76 | World Models 赛车模型的一次计算 | [76-03](part19-world-models-embodied/chapter76/76-03.md#fig-d70-ha) | [SVG](../assets/tikz/ch76/3c9ec8443e5b.svg) |
 | 76 | 小型循环状态空间模型的内部结构 | [76-04](part19-world-models-embodied/chapter76/76-04.md#fig-d70-cell) | [SVG](../assets/tikz/ch76/a4f358f0a70a.svg) |
 | 76 | 在散度超过下限时两项损失的局部计算图 | [76-06](part19-world-models-embodied/chapter76/76-06.md#fig-d70-grad) | [SVG](../assets/tikz/ch76/d95dbf2ad926.svg) |
@@ -255,6 +339,11 @@
 | 80 | AlphaGo Zero 的联合网络，略去批量轴 [P13] | [80-03](part19-world-models-embodied/chapter80/80-03.md#fig-d83-res) | [SVG](../assets/tikz/ch80/ac1c4e284a77.svg) |
 | 80 | AlphaStar 的主要模块与信息流 [P15] | [80-05](part19-world-models-embodied/chapter80/80-05.md#fig-d83-star) | [SVG](../assets/tikz/ch80/36c438ba9a28.svg) |
 | 80 | DeepStack 的分组估值网络与零和校正 [D7] | [80-07](part19-world-models-embodied/chapter80/80-07.md#fig-d83-deep) | [SVG](../assets/tikz/ch80/e51b14269692.svg) |
+
+## 第 20 篇　科学计算与结构预测
+
+| 章 | 图示说明 | 所在节 | 原图 |
+|---:|---|---|---|
 | 81 | 两层隐藏特征的坐标网络与残差计算 | [81-03](part20-science/chapter81/81-03.md#fig-d74-ad) | [SVG](../assets/tikz/ch81/917f32269590.svg) |
 | 81 | 同一张预测偏差矩阵向两张网络传回的梯度 | [81-05](part20-science/chapter81/81-05.md#fig-d74-backward) | [SVG](../assets/tikz/ch81/4bf45b2e4aac.svg) |
 | 81 | 一维傅里叶神经算子的整体结构与中间一层 | [81-06](part20-science/chapter81/81-06.md#fig-d74-fno) | [SVG](../assets/tikz/ch81/2263f682d2e1.svg) |
@@ -283,6 +372,11 @@
 | 85 | 学习型原始对偶方法的单层简图 | [85-04](part20-science/chapter85/85-04.md#fig-82-primaldual) | [SVG](../assets/tikz/ch85/79b2381351ec.svg) |
 | 85 | 学习型原始对偶网络的一次状态更新 | [85-04](part20-science/chapter85/85-04.md#fig-d82-lpd) | [SVG](../assets/tikz/ch85/39e07ac97d72.svg) |
 | 85 | 端到端变分网络的频率域级联 | [85-04](part20-science/chapter85/85-04.md#fig-d82-varnet) | [SVG](../assets/tikz/ch85/3b686abff705.svg) |
+
+## 第 21 篇　隐私、公平与上线维护
+
+| 章 | 图示说明 | 所在节 | 原图 |
+|---:|---|---|---|
 | 86 | 按参数块展开单人梯度 | [86-03](part21-privacy-fairness/chapter86/86-03.md#fig-d55-gradients) | [SVG](../assets/tikz/ch86/87e38bd3e213.svg) |
 | 86 | 共享隐表示和两个校内输出层 | [86-05](part21-privacy-fairness/chapter86/86-05.md#fig-d55-heads) | [SVG](../assets/tikz/ch86/85994e25e595.svg) |
 | 87 | 录音分流候选网络 | [87-03](part21-privacy-fairness/chapter87/87-03.md#fig-d76-network) | [SVG](../assets/tikz/ch87/2c2a2d9b85d4.svg) |

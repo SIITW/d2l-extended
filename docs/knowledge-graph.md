@@ -1,18 +1,11 @@
 # 全书知识图谱与先修关系
 
-本页把 87 章之间的**推荐先修关系**画成图谱，并给出逐章先修/后继表。
-边的含义是「先学 from，再学 to 会更顺」；它来自全书编排与概念依赖（数学 → 神经网络 → 架构 → 系统/应用/前沿），
-不是形式化的定理依赖关系。
-
-> 配套页面：[按研究方向划分的学习路线](learning-paths.md) · [模型架构图索引](architecture-index.md) ·
-> [经典论文与章节对应表](classic-papers.md) · [数学公式速查](math-cheatsheet.md)
-> 机器可读数据：[references/knowledge-graph.json](https://github.com/SIITW/d2l-extended/blob/main/references/knowledge-graph.json)
+本页用图谱和查询表展示 87 章之间的**推荐先修关系**。箭头 `A → B` 表示建议先学 A 再学 B，按全书概念递进整理，并非严格定理依赖。
 
 ## 怎么读这张图
 
-- **节点** = 章；**箭头** = 推荐先修（A --> B 表示建议先读 A 再读 B）。
-- 图中只画「推荐主干」：每条边都在后续表与 JSON 中可查。
-- 同一个概念常有多条等价路径（例如线性代数可从第 17 章或第 1.3 节进入），按路线选一条即可。
+- **节点**对应章节，点击节点或下方查询表均可直达对应章首页；
+- 同一概念常有多条入口（例如线性代数可从第 1.3 节或第 17 章切入），结合 [学习路线](learning-paths.md) 选一条即可。
 
 ## 域一：基础与架构主线
 
@@ -59,6 +52,23 @@ flowchart TD
     C10 --> C54
     C6 --> C55
     C54 --> C55
+    click C1 "https://siitw.github.io/d2l-extended/part01-foundations/chapter01/"
+    click C2 "https://siitw.github.io/d2l-extended/part01-foundations/chapter02/"
+    click C3 "https://siitw.github.io/d2l-extended/part01-foundations/chapter03/"
+    click C4 "https://siitw.github.io/d2l-extended/part01-foundations/chapter04/"
+    click C5 "https://siitw.github.io/d2l-extended/part01-foundations/chapter05/"
+    click C6 "https://siitw.github.io/d2l-extended/part02-vision/chapter06/"
+    click C7 "https://siitw.github.io/d2l-extended/part02-vision/chapter07/"
+    click C8 "https://siitw.github.io/d2l-extended/part02-vision/chapter08/"
+    click C9 "https://siitw.github.io/d2l-extended/part03-sequences-attention/chapter09/"
+    click C10 "https://siitw.github.io/d2l-extended/part03-sequences-attention/chapter10/"
+    click C11 "https://siitw.github.io/d2l-extended/part03-sequences-attention/chapter11/"
+    click C12 "https://siitw.github.io/d2l-extended/part03-sequences-attention/chapter12/"
+    click C40 "https://siitw.github.io/d2l-extended/part12-compression-inference/chapter40/"
+    click C47 "https://siitw.github.io/d2l-extended/part14-representation-transfer/chapter47/"
+    click C48 "https://siitw.github.io/d2l-extended/part14-representation-transfer/chapter48/"
+    click C54 "https://siitw.github.io/d2l-extended/part15-graph-recommendation/chapter54/"
+    click C55 "https://siitw.github.io/d2l-extended/part15-graph-recommendation/chapter55/"
 ~~~
 
 ## 域二：语言模型、系统与智能体
@@ -124,6 +134,29 @@ flowchart TD
     C11 --> C71
     C29 --> C71
     C71 --> C72
+    click C10 "https://siitw.github.io/d2l-extended/part03-sequences-attention/chapter10/"
+    click C11 "https://siitw.github.io/d2l-extended/part03-sequences-attention/chapter11/"
+    click C12 "https://siitw.github.io/d2l-extended/part03-sequences-attention/chapter12/"
+    click C28 "https://siitw.github.io/d2l-extended/part09-language-models/chapter28/"
+    click C29 "https://siitw.github.io/d2l-extended/part09-language-models/chapter29/"
+    click C30 "https://siitw.github.io/d2l-extended/part09-language-models/chapter30/"
+    click C31 "https://siitw.github.io/d2l-extended/part09-language-models/chapter31/"
+    click C32 "https://siitw.github.io/d2l-extended/part10-hardware-parallel/chapter32/"
+    click C33 "https://siitw.github.io/d2l-extended/part10-hardware-parallel/chapter33/"
+    click C34 "https://siitw.github.io/d2l-extended/part11-preference-verification/chapter34/"
+    click C35 "https://siitw.github.io/d2l-extended/part11-preference-verification/chapter35/"
+    click C36 "https://siitw.github.io/d2l-extended/part11-preference-verification/chapter36/"
+    click C37 "https://siitw.github.io/d2l-extended/part12-compression-inference/chapter37/"
+    click C38 "https://siitw.github.io/d2l-extended/part12-compression-inference/chapter38/"
+    click C39 "https://siitw.github.io/d2l-extended/part12-compression-inference/chapter39/"
+    click C41 "https://siitw.github.io/d2l-extended/part13-agents-reasoning/chapter41/"
+    click C42 "https://siitw.github.io/d2l-extended/part13-agents-reasoning/chapter42/"
+    click C43 "https://siitw.github.io/d2l-extended/part13-agents-reasoning/chapter43/"
+    click C44 "https://siitw.github.io/d2l-extended/part13-agents-reasoning/chapter44/"
+    click C45 "https://siitw.github.io/d2l-extended/part13-agents-reasoning/chapter45/"
+    click C46 "https://siitw.github.io/d2l-extended/part13-agents-reasoning/chapter46/"
+    click C71 "https://siitw.github.io/d2l-extended/part17-multimodal/chapter71/"
+    click C72 "https://siitw.github.io/d2l-extended/part17-multimodal/chapter72/"
 ~~~
 
 ## 域三：生成、多模态与科学
@@ -172,6 +205,27 @@ flowchart TD
     C81 --> C84
     C64 --> C85
     C81 --> C85
+    click C47 "https://siitw.github.io/d2l-extended/part14-representation-transfer/chapter47/"
+    click C57 "https://siitw.github.io/d2l-extended/part15-graph-recommendation/chapter57/"
+    click C59 "https://siitw.github.io/d2l-extended/part15-graph-recommendation/chapter59/"
+    click C60 "https://siitw.github.io/d2l-extended/part16-dynamics-generation/chapter60/"
+    click C61 "https://siitw.github.io/d2l-extended/part16-dynamics-generation/chapter61/"
+    click C62 "https://siitw.github.io/d2l-extended/part16-dynamics-generation/chapter62/"
+    click C63 "https://siitw.github.io/d2l-extended/part16-dynamics-generation/chapter63/"
+    click C64 "https://siitw.github.io/d2l-extended/part16-dynamics-generation/chapter64/"
+    click C65 "https://siitw.github.io/d2l-extended/part16-dynamics-generation/chapter65/"
+    click C66 "https://siitw.github.io/d2l-extended/part16-dynamics-generation/chapter66/"
+    click C67 "https://siitw.github.io/d2l-extended/part17-multimodal/chapter67/"
+    click C68 "https://siitw.github.io/d2l-extended/part17-multimodal/chapter68/"
+    click C69 "https://siitw.github.io/d2l-extended/part17-multimodal/chapter69/"
+    click C70 "https://siitw.github.io/d2l-extended/part17-multimodal/chapter70/"
+    click C71 "https://siitw.github.io/d2l-extended/part17-multimodal/chapter71/"
+    click C72 "https://siitw.github.io/d2l-extended/part17-multimodal/chapter72/"
+    click C81 "https://siitw.github.io/d2l-extended/part20-science/chapter81/"
+    click C82 "https://siitw.github.io/d2l-extended/part20-science/chapter82/"
+    click C83 "https://siitw.github.io/d2l-extended/part20-science/chapter83/"
+    click C84 "https://siitw.github.io/d2l-extended/part20-science/chapter84/"
+    click C85 "https://siitw.github.io/d2l-extended/part20-science/chapter85/"
 ~~~
 
 ## 域四：强化学习、世界模型与可信
@@ -229,11 +283,32 @@ flowchart TD
     C45 --> C87
     C51 --> C87
     C86 --> C87
+    click C13 "https://siitw.github.io/d2l-extended/part04-training-performance/chapter13/"
+    click C19 "https://siitw.github.io/d2l-extended/part05-optimization-math/chapter19/"
+    click C20 "https://siitw.github.io/d2l-extended/part06-probability-statistics/chapter20/"
+    click C25 "https://siitw.github.io/d2l-extended/part07-structured-inference/chapter25/"
+    click C26 "https://siitw.github.io/d2l-extended/part08-reinforcement-control/chapter26/"
+    click C27 "https://siitw.github.io/d2l-extended/part08-reinforcement-control/chapter27/"
+    click C35 "https://siitw.github.io/d2l-extended/part11-preference-verification/chapter35/"
+    click C41 "https://siitw.github.io/d2l-extended/part13-agents-reasoning/chapter41/"
+    click C44 "https://siitw.github.io/d2l-extended/part13-agents-reasoning/chapter44/"
+    click C45 "https://siitw.github.io/d2l-extended/part13-agents-reasoning/chapter45/"
+    click C51 "https://siitw.github.io/d2l-extended/part14-representation-transfer/chapter51/"
+    click C73 "https://siitw.github.io/d2l-extended/part18-interpretability-failure/chapter73/"
+    click C74 "https://siitw.github.io/d2l-extended/part18-interpretability-failure/chapter74/"
+    click C75 "https://siitw.github.io/d2l-extended/part18-interpretability-failure/chapter75/"
+    click C76 "https://siitw.github.io/d2l-extended/part19-world-models-embodied/chapter76/"
+    click C77 "https://siitw.github.io/d2l-extended/part19-world-models-embodied/chapter77/"
+    click C78 "https://siitw.github.io/d2l-extended/part19-world-models-embodied/chapter78/"
+    click C79 "https://siitw.github.io/d2l-extended/part19-world-models-embodied/chapter79/"
+    click C80 "https://siitw.github.io/d2l-extended/part19-world-models-embodied/chapter80/"
+    click C86 "https://siitw.github.io/d2l-extended/part21-privacy-fairness/chapter86/"
+    click C87 "https://siitw.github.io/d2l-extended/part21-privacy-fairness/chapter87/"
 ~~~
 
 ## 逐章先修与后继
 
-| 章 | 标题 | 先修章（建议） | 直接后继（可选） |
+| 章 | 标题 | 建议先修 | 直接后继 |
 |---:|---|---|---|
 | 1 | [1 预备知识](part01-foundations/chapter01/README.md) | — | [2](part01-foundations/chapter02/README.md)、[5](part01-foundations/chapter05/README.md)、[17](part05-optimization-math/chapter17/README.md)、[18](part05-optimization-math/chapter18/README.md)、[20](part06-probability-statistics/chapter20/README.md)、[26](part08-reinforcement-control/chapter26/README.md) |
 | 2 | [2 线性回归](part01-foundations/chapter02/README.md) | [1 预备知识](part01-foundations/chapter01/README.md) | [3](part01-foundations/chapter03/README.md)、[4](part01-foundations/chapter04/README.md)、[19](part05-optimization-math/chapter19/README.md)、[26](part08-reinforcement-control/chapter26/README.md) |
@@ -323,10 +398,12 @@ flowchart TD
 | 86 | [86 隐私、联邦学习与群体公平](part21-privacy-fairness/chapter86/README.md) | [4 多层感知机](part01-foundations/chapter04/README.md)、[20 概率与统计学习](part06-probability-statistics/chapter20/README.md)、[25 预测不确定性与风险决策](part07-structured-inference/chapter25/README.md)、[34 微调](part11-preference-verification/chapter34/README.md) | [87](part21-privacy-fairness/chapter87/README.md) |
 | 87 | [87 从数据质量到上线后的模型维护](part21-privacy-fairness/chapter87/README.md) | [25 预测不确定性与风险决策](part07-structured-inference/chapter25/README.md)、[45 智能体的评估与安全](part13-agents-reasoning/chapter45/README.md)、[51 持续学习、能力保持与数据遗忘](part14-representation-transfer/chapter51/README.md)、[86 隐私、联邦学习与群体公平](part21-privacy-fairness/chapter86/README.md) | — |
 
-## 关键先修链（考试/备课可参考）
+## 关键先修链
 
 1. **数学主干**：第 1 章 → 第 17 章（线性代数）→ 第 18 章（微积分与自动微分）→ 第 19 章（优化）→ 第 20 章（概率统计）→ 第 21 章（信息论）。
-2. **深度学习主干**：第 2、3、4 章 → 第 5 章 → 第 6、7 章 → 第 9、10 章 → 第 11 章（Transformer）→ 第 12、40 章（进阶架构）。
+2. **深度学习主干**：第 2–4 章 → 第 5 章 → 第 6–7 章 → 第 9–10 章 → 第 11 章（Transformer）→ 第 12、40 章（进阶架构）。
 3. **大模型主干**：第 11 章 → 第 30 章（数据）→ 第 31 章（预训练）→ 第 34 章（微调）→ 第 35 章（偏好优化）→ 第 36–39 章（压缩、推理、服务）→ 第 41–45 章（智能体）。
 4. **生成主线**：第 47 章 → 第 60 章（动力学/流）→ 第 61 章（隐变量模型）→ 第 63 章（GAN）→ 第 64–66 章（扩散/自回归生成）。
 5. **决策主线**：第 26 章 → 第 27 章 → 第 35 章 → 第 76–80 章（世界模型、具身智能、博弈）。
+
+> 机器可读数据：[references/knowledge-graph.json](https://github.com/SIITW/d2l-extended/blob/main/references/knowledge-graph.json)
