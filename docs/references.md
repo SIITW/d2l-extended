@@ -5392,23 +5392,23 @@
 
 <a id="bib-bx-10A-alibi"></a>
 
-- al., P. e.. 2021. *Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation*. [https://arxiv.org/abs/2108.12409v2](https://arxiv.org/abs/2108.12409v2)
+- Press et al. 2021. *Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation*. [https://arxiv.org/abs/2108.12409v2](https://arxiv.org/abs/2108.12409v2)
 
 <a id="bib-bx-10A-base"></a>
 
-- al., M. e.. 2024. *Base of RoPE Bounds Context Length*. [https://arxiv.org/abs/2405.14591v1](https://arxiv.org/abs/2405.14591v1)
+- Men et al. 2024. *Base of RoPE Bounds Context Length*. [https://arxiv.org/abs/2405.14591v1](https://arxiv.org/abs/2405.14591v1)
 
 <a id="bib-bx-10A-cre"></a>
 
-- al., Z. e.. 2026. *Positional Failures in Long-Context LLMs: A Blind Spot in Reasoning Benchmarks*. [https://arxiv.org/abs/2605.23170v1](https://arxiv.org/abs/2605.23170v1)
+- Zhang et al. 2026. *Positional Failures in Long-Context LLMs: A Blind Spot in Reasoning Benchmarks*. [https://arxiv.org/abs/2605.23170v1](https://arxiv.org/abs/2605.23170v1)
 
 <a id="bib-bx-10A-darope"></a>
 
-- al., L. e.. 2026. *RoPE is Dead, Long Live RoPE: Towards Scalable Data-aware Positional Encodings*. [https://arxiv.org/abs/2609.34556v2](https://arxiv.org/abs/2609.34556v2)
+- Lévy et al. 2026. *RoPE is Dead, Long Live RoPE: Towards Scalable Data-aware Positional Encodings*. [https://arxiv.org/abs/2609.34556v2](https://arxiv.org/abs/2609.34556v2)
 
 <a id="bib-bx-10A-du"></a>
 
-- al., D. e.. 2026. *RoPE Distinguishes Neither Positions Nor Tokens in Long Contexts, Provably*. [https://arxiv.org/abs/2605.15514v1](https://arxiv.org/abs/2605.15514v1)
+- Du et al. 2026. *RoPE Distinguishes Neither Positions Nor Tokens in Long Contexts, Provably*. [https://arxiv.org/abs/2605.15514v1](https://arxiv.org/abs/2605.15514v1)
 
 <a id="bib-bx-10A-k10040"></a>
 
@@ -5456,35 +5456,35 @@
 
 <a id="bib-bx-10A-lie"></a>
 
-- al., L. e.. 2025. *Rethinking RoPE: A Mathematical Blueprint for N-dimensional Positional Embedding*. [https://arxiv.org/abs/2504.06308v2](https://arxiv.org/abs/2504.06308v2)
+- Liu et al. 2025. *Rethinking RoPE: A Mathematical Blueprint for N-dimensional Positional Embedding*. [https://arxiv.org/abs/2504.06308v2](https://arxiv.org/abs/2504.06308v2)
 
 <a id="bib-bx-10A-long"></a>
 
-- al., D. e.. 2024. *LongRoPE: Extending LLM Context Window Beyond 2 Million Tokens*. [https://arxiv.org/abs/2402.13753v1](https://arxiv.org/abs/2402.13753v1)
+- Ding et al. 2024. *LongRoPE: Extending LLM Context Window Beyond 2 Million Tokens*. [https://arxiv.org/abs/2402.13753v1](https://arxiv.org/abs/2402.13753v1)
 
 <a id="bib-bx-10A-longtwo"></a>
 
-- al., S. e.. 2025. *LongRoPE2: Near-Lossless LLM Context Window Scaling*. [https://arxiv.org/abs/2502.20082v1](https://arxiv.org/abs/2502.20082v1)
+- Shang et al. 2025. *LongRoPE2: Near-Lossless LLM Context Window Scaling*. [https://arxiv.org/abs/2502.20082v1](https://arxiv.org/abs/2502.20082v1)
 
 <a id="bib-bx-10A-middle"></a>
 
-- al., L. e.. 2023. *Lost in the Middle: How Language Models Use Long Contexts*. [https://arxiv.org/abs/2307.03172v3](https://arxiv.org/abs/2307.03172v3)
+- Liu et al. 2023. *Lost in the Middle: How Language Models Use Long Contexts*. [https://arxiv.org/abs/2307.03172v3](https://arxiv.org/abs/2307.03172v3)
 
 <a id="bib-bx-10A-mla"></a>
 
-- al., D. A. e.. 2024. *DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model*. [https://arxiv.org/abs/2405.04434v5](https://arxiv.org/abs/2405.04434v5)
+- DeepSeek-AI et al. 2024. *DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model*. [https://arxiv.org/abs/2405.04434v5](https://arxiv.org/abs/2405.04434v5)
 
 <a id="bib-bx-10A-nd"></a>
 
-- al., L. e.. 2026. *nD-RoPE: A Generalized RoPE for n-Dimensional Position Embedding*. [https://arxiv.org/abs/2606.12146v1](https://arxiv.org/abs/2606.12146v1)
+- Li et al. 2026. *nD-RoPE: A Generalized RoPE for n-Dimensional Position Embedding*. [https://arxiv.org/abs/2606.12146v1](https://arxiv.org/abs/2606.12146v1)
 
 <a id="bib-bx-10A-nolima"></a>
 
-- al., M. e.. 2025. *NoLiMa: Long-Context Evaluation Beyond Literal Matching*. [https://arxiv.org/abs/2502.05167v3](https://arxiv.org/abs/2502.05167v3)
+- Modarressi et al. 2025. *NoLiMa: Long-Context Evaluation Beyond Literal Matching*. [https://arxiv.org/abs/2502.05167v3](https://arxiv.org/abs/2502.05167v3)
 
 <a id="bib-bx-10A-nope"></a>
 
-- al., K. e.. 2023. *The Impact of Positional Encoding on Length Generalization in Transformers*. [https://arxiv.org/abs/2305.19466v2](https://arxiv.org/abs/2305.19466v2)
+- Kazemnejad et al. 2023. *The Impact of Positional Encoding on Length Generalization in Transformers*. [https://arxiv.org/abs/2305.19466v2](https://arxiv.org/abs/2305.19466v2)
 
 <a id="bib-bx-10A-pair"></a>
 
@@ -5492,107 +5492,107 @@
 
 <a id="bib-bx-10A-pi"></a>
 
-- al., C. e.. 2023. *Extending Context Window of Large Language Models via Positional Interpolation*. [https://arxiv.org/abs/2306.15595v2](https://arxiv.org/abs/2306.15595v2)
+- Chen et al. 2023. *Extending Context Window of Large Language Models via Positional Interpolation*. [https://arxiv.org/abs/2306.15595v2](https://arxiv.org/abs/2306.15595v2)
 
 <a id="bib-bx-10A-precision"></a>
 
-- al., W. e.. 2024. *When Precision Meets Position: BFloat16 Breaks Down RoPE in Long-Context Training*. [https://arxiv.org/abs/2411.13476v2](https://arxiv.org/abs/2411.13476v2)
+- Wang et al. 2024. *When Precision Meets Position: BFloat16 Breaks Down RoPE in Long-Context Training*. [https://arxiv.org/abs/2411.13476v2](https://arxiv.org/abs/2411.13476v2)
 
 <a id="bib-bx-10A-probe"></a>
 
-- al., H. e.. 2022. *Transformer Language Models without Positional Encodings Still Learn Positional Information*. [https://arxiv.org/abs/2203.16634v2](https://arxiv.org/abs/2203.16634v2)
+- Haviv et al. 2022. *Transformer Language Models without Positional Encodings Still Learn Positional Information*. [https://arxiv.org/abs/2203.16634v2](https://arxiv.org/abs/2203.16634v2)
 
 <a id="bib-bx-10A-random"></a>
 
-- al., R. e.. 2023. *Randomized Positional Encodings Boost Length Generalization of Transformers*. [https://arxiv.org/abs/2305.16843v1](https://arxiv.org/abs/2305.16843v1)
+- Ruoss et al. 2023. *Randomized Positional Encodings Boost Length Generalization of Transformers*. [https://arxiv.org/abs/2305.16843v1](https://arxiv.org/abs/2305.16843v1)
 
 <a id="bib-bx-10A-rir"></a>
 
-- al., Z. e.. 2026. *Native Position Reindexing for Sparse Attention*. [https://arxiv.org/abs/2611.37952v1](https://arxiv.org/abs/2611.37952v1)
+- Zhu et al. 2026. *Native Position Reindexing for Sparse Attention*. [https://arxiv.org/abs/2611.37952v1](https://arxiv.org/abs/2611.37952v1)
 
 <a id="bib-bx-10A-roformer"></a>
 
-- al., S. e.. 2021. *RoFormer: Enhanced Transformer with Rotary Position Embedding*. [https://arxiv.org/abs/2104.09864v5](https://arxiv.org/abs/2104.09864v5)
+- Su et al. 2021. *RoFormer: Enhanced Transformer with Rotary Position Embedding*. [https://arxiv.org/abs/2104.09864v5](https://arxiv.org/abs/2104.09864v5)
 
 <a id="bib-bx-10A-round"></a>
 
-- al., B. e.. 2024. *Round and Round We Go! What makes Rotary Positional Encodings useful?*. [https://arxiv.org/abs/2410.06205v3](https://arxiv.org/abs/2410.06205v3)
+- Barbero et al. 2024. *Round and Round We Go! What makes Rotary Positional Encodings useful?*. [https://arxiv.org/abs/2410.06205v3](https://arxiv.org/abs/2410.06205v3)
 
 <a id="bib-bx-10A-ruler"></a>
 
-- al., H. e.. 2024. *RULER: What's the Real Context Size of Your Long-Context Language Models?*. [https://arxiv.org/abs/2404.06654v3](https://arxiv.org/abs/2404.06654v3)
+- Hsieh et al. 2024. *RULER: What's the Real Context Size of Your Long-Context Language Models?*. [https://arxiv.org/abs/2404.06654v3](https://arxiv.org/abs/2404.06654v3)
 
 <a id="bib-bx-10A-shaw"></a>
 
-- al., S. e.. 2018. *Self-Attention with Relative Position Representations*. [https://arxiv.org/abs/1803.02155v2](https://arxiv.org/abs/1803.02155v2)
+- Shaw et al. 2018. *Self-Attention with Relative Position Representations*. [https://arxiv.org/abs/1803.02155v2](https://arxiv.org/abs/1803.02155v2)
 
 <a id="bib-bx-10A-sink"></a>
 
-- al., X. e.. 2023. *Efficient Streaming Language Models with Attention Sinks*. [https://arxiv.org/abs/2309.17453v4](https://arxiv.org/abs/2309.17453v4)
+- Xiao et al. 2023. *Efficient Streaming Language Models with Attention Sinks*. [https://arxiv.org/abs/2309.17453v4](https://arxiv.org/abs/2309.17453v4)
 
 <a id="bib-bx-10A-softmax"></a>
 
-- al., V. e.. 2024. *Softmax is not Enough (for Sharp Size Generalisation)*. [https://arxiv.org/abs/2410.01104v3](https://arxiv.org/abs/2410.01104v3)
+- Veličković et al. 2024. *Softmax is not Enough (for Sharp Size Generalisation)*. [https://arxiv.org/abs/2410.01104v3](https://arxiv.org/abs/2410.01104v3)
 
 <a id="bib-bx-10A-time"></a>
 
-- al., B. e.. 2025. *Qwen2.5-VL Technical Report*. [https://arxiv.org/abs/2502.13923v1](https://arxiv.org/abs/2502.13923v1)
+- Bai et al. 2025. *Qwen2.5-VL Technical Report*. [https://arxiv.org/abs/2502.13923v1](https://arxiv.org/abs/2502.13923v1)
 
 <a id="bib-bx-10A-transformer"></a>
 
-- al., V. e.. 2017. *Attention Is All You Need*. [https://arxiv.org/abs/1706.03762v7](https://arxiv.org/abs/1706.03762v7)
+- Vaswani et al. 2017. *Attention Is All You Need*. [https://arxiv.org/abs/1706.03762v7](https://arxiv.org/abs/1706.03762v7)
 
 <a id="bib-bx-10A-vision"></a>
 
-- al., H. e.. 2024. *Rotary Position Embedding for Vision Transformer*. [https://arxiv.org/abs/2403.13298v2](https://arxiv.org/abs/2403.13298v2)
+- Heo et al. 2024. *Rotary Position Embedding for Vision Transformer*. [https://arxiv.org/abs/2403.13298v2](https://arxiv.org/abs/2403.13298v2)
 
 <a id="bib-bx-10A-vl"></a>
 
-- al., W. e.. 2024. *Qwen2-VL: Enhancing Vision-Language Model's Perception of the World at Any Resolution*. [https://arxiv.org/abs/2409.12191v2](https://arxiv.org/abs/2409.12191v2)
+- Wang et al. 2024. *Qwen2-VL: Enhancing Vision-Language Model's Perception of the World at Any Resolution*. [https://arxiv.org/abs/2409.12191v2](https://arxiv.org/abs/2409.12191v2)
 
 <a id="bib-bx-10A-yarn"></a>
 
-- al., P. e.. 2023. *YaRN: Efficient Context Window Extension of Large Language Models*. [https://arxiv.org/abs/2309.00071v3](https://arxiv.org/abs/2309.00071v3)
+- Peng et al. 2023. *YaRN: Efficient Context Window Extension of Large Language Models*. [https://arxiv.org/abs/2309.00071v3](https://arxiv.org/abs/2309.00071v3)
 
 <a id="bib-bx-11A-broken"></a>
 
-- al., C. e.. 2022. *Broken Neural Scaling Laws*. [https://arxiv.org/abs/2210.14891v17](https://arxiv.org/abs/2210.14891v17)
+- Caballero et al. 2022. *Broken Neural Scaling Laws*. [https://arxiv.org/abs/2210.14891v17](https://arxiv.org/abs/2210.14891v17)
 
 <a id="bib-bx-11A-byte"></a>
 
-- al., L. e.. 2026. *Compute Optimal Tokenization*. [https://arxiv.org/abs/2605.01188v3](https://arxiv.org/abs/2605.01188v3)
+- Limisiewicz et al. 2026. *Compute Optimal Tokenization*. [https://arxiv.org/abs/2605.01188v3](https://arxiv.org/abs/2605.01188v3)
 
 <a id="bib-bx-11A-chin"></a>
 
-- al., H. e.. 2022. *Training Compute-Optimal Large Language Models*. [https://arxiv.org/abs/2203.15556v1](https://arxiv.org/abs/2203.15556v1)
+- Hoffmann et al. 2022. *Training Compute-Optimal Large Language Models*. [https://arxiv.org/abs/2203.15556v1](https://arxiv.org/abs/2203.15556v1)
 
 <a id="bib-bx-11A-dupe"></a>
 
-- al., K. e.. 2026. *Scale Dependent Data Duplication*. [https://arxiv.org/abs/2603.06603v1](https://arxiv.org/abs/2603.06603v1)
+- Kazdan et al. 2026. *Scale Dependent Data Duplication*. [https://arxiv.org/abs/2603.06603v1](https://arxiv.org/abs/2603.06603v1)
 
 <a id="bib-bx-11A-emerge"></a>
 
-- al., W. e.. 2022. *Emergent Abilities of Large Language Models*. [https://arxiv.org/abs/2206.07682v2](https://arxiv.org/abs/2206.07682v2)
+- Wei et al. 2022. *Emergent Abilities of Large Language Models*. [https://arxiv.org/abs/2206.07682v2](https://arxiv.org/abs/2206.07682v2)
 
 <a id="bib-bx-11A-eval"></a>
 
-- al., H. e.. 2026. *Test-Time Scaling in Reasoning LLMs: Inference Regimes, Evaluation, and Reproducibility*. [https://arxiv.org/abs/2608.04001v2](https://arxiv.org/abs/2608.04001v2)
+- Hariri et al. 2026. *Test-Time Scaling in Reasoning LLMs: Inference Regimes, Evaluation, and Reproducibility*. [https://arxiv.org/abs/2608.04001v2](https://arxiv.org/abs/2608.04001v2)
 
 <a id="bib-bx-11A-fail"></a>
 
-- al., L. e.. 2025. *Scaling Laws Are Unreliable for Downstream Tasks: A Reality Check*. [https://arxiv.org/abs/2507.00885v2](https://arxiv.org/abs/2507.00885v2)
+- Lourie et al. 2025. *Scaling Laws Are Unreliable for Downstream Tasks: A Reality Check*. [https://arxiv.org/abs/2507.00885v2](https://arxiv.org/abs/2507.00885v2)
 
 <a id="bib-bx-11A-form"></a>
 
-- al., L. e.. 2025. *(Mis)Fitting: A Survey of Scaling Laws*. [https://arxiv.org/abs/2502.18969v1](https://arxiv.org/abs/2502.18969v1)
+- Li et al. 2025. *(Mis)Fitting: A Survey of Scaling Laws*. [https://arxiv.org/abs/2502.18969v1](https://arxiv.org/abs/2502.18969v1)
 
 <a id="bib-bx-11A-guide"></a>
 
-- al., C. e.. 2024. *A Hitchhiker's Guide to Scaling Law Estimation*. [https://arxiv.org/abs/2410.11840v2](https://arxiv.org/abs/2410.11840v2)
+- Choshen et al. 2024. *A Hitchhiker's Guide to Scaling Law Estimation*. [https://arxiv.org/abs/2410.11840v2](https://arxiv.org/abs/2410.11840v2)
 
 <a id="bib-bx-11A-infer"></a>
 
-- al., S. e.. 2023. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws*. [https://arxiv.org/abs/2401.00448v3](https://arxiv.org/abs/2401.00448v3)
+- Sardana et al. 2023. *Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws*. [https://arxiv.org/abs/2401.00448v3](https://arxiv.org/abs/2401.00448v3)
 
 <a id="bib-bx-11A-k11833"></a>
 
@@ -5608,27 +5608,27 @@
 
 <a id="bib-bx-11A-kaplan"></a>
 
-- al., K. e.. 2020. *Scaling Laws for Neural Language Models*. [https://arxiv.org/abs/2001.08361v1](https://arxiv.org/abs/2001.08361v1)
+- Kaplan et al. 2020. *Scaling Laws for Neural Language Models*. [https://arxiv.org/abs/2001.08361v1](https://arxiv.org/abs/2001.08361v1)
 
 <a id="bib-bx-11A-life"></a>
 
-- al., M. e.. 2026. *Lifecycle-Optimal Tokenization: Vocabulary Size as a Deployment-Regime-Dependent Infrastructure Parameter*. [https://arxiv.org/abs/2608.11361v1](https://arxiv.org/abs/2608.11361v1)
+- Mittal et al. 2026. *Lifecycle-Optimal Tokenization: Vocabulary Size as a Deployment-Regime-Dependent Infrastructure Parameter*. [https://arxiv.org/abs/2608.11361v1](https://arxiv.org/abs/2608.11361v1)
 
 <a id="bib-bx-11A-mirage"></a>
 
-- al., S. e.. 2023. *Are Emergent Abilities of Large Language Models a Mirage?*. [https://arxiv.org/abs/2304.15004v2](https://arxiv.org/abs/2304.15004v2)
+- Schaeffer et al. 2023. *Are Emergent Abilities of Large Language Models a Mirage?*. [https://arxiv.org/abs/2304.15004v2](https://arxiv.org/abs/2304.15004v2)
 
 <a id="bib-bx-11A-multi"></a>
 
-- al., M. e.. 2023. *Scaling Data-Constrained Language Models*. [https://arxiv.org/abs/2305.16264v5](https://arxiv.org/abs/2305.16264v5)
+- Muennighoff et al. 2023. *Scaling Data-Constrained Language Models*. [https://arxiv.org/abs/2305.16264v5](https://arxiv.org/abs/2305.16264v5)
 
 <a id="bib-bx-11A-obs"></a>
 
-- al., R. e.. 2024. *Observational Scaling Laws and the Predictability of Language Model Performance*. [https://arxiv.org/abs/2405.10938v3](https://arxiv.org/abs/2405.10938v3)
+- Ruan et al. 2024. *Observational Scaling Laws and the Predictability of Language Model Performance*. [https://arxiv.org/abs/2405.10938v3](https://arxiv.org/abs/2405.10938v3)
 
 <a id="bib-bx-11A-over"></a>
 
-- al., G. e.. 2024. *Language models scale reliably with over-training and on downstream tasks*. [https://arxiv.org/abs/2403.08540v2](https://arxiv.org/abs/2403.08540v2)
+- Gadre et al. 2024. *Language models scale reliably with over-training and on downstream tasks*. [https://arxiv.org/abs/2403.08540v2](https://arxiv.org/abs/2403.08540v2)
 
 <a id="bib-bx-11A-pract"></a>
 
@@ -5636,75 +5636,75 @@
 
 <a id="bib-bx-11A-price"></a>
 
-- al., H. e.. 2026. *The Price of a Vocabulary: Finite-Sample Laws for Time-Series Tokenization*. [https://arxiv.org/abs/2612.05476v1](https://arxiv.org/abs/2612.05476v1)
+- Hu et al. 2026. *The Price of a Vocabulary: Finite-Sample Laws for Time-Series Tokenization*. [https://arxiv.org/abs/2612.05476v1](https://arxiv.org/abs/2612.05476v1)
 
 <a id="bib-bx-11A-pythia"></a>
 
-- al., B. e.. 2023. *Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling*. [https://arxiv.org/abs/2304.01373v2](https://arxiv.org/abs/2304.01373v2)
+- Biderman et al. 2023. *Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling*. [https://arxiv.org/abs/2304.01373v2](https://arxiv.org/abs/2304.01373v2)
 
 <a id="bib-bx-11A-quanta"></a>
 
-- al., M. e.. 2023. *The Quantization Model of Neural Scaling*. [https://arxiv.org/abs/2303.13506v3](https://arxiv.org/abs/2303.13506v3)
+- Michaud et al. 2023. *The Quantization Model of Neural Scaling*. [https://arxiv.org/abs/2303.13506v3](https://arxiv.org/abs/2303.13506v3)
 
 <a id="bib-bx-11A-rep"></a>
 
-- al., B. e.. 2024. *Chinchilla Scaling: A replication attempt*. [https://arxiv.org/abs/2404.10102v2](https://arxiv.org/abs/2404.10102v2)
+- Besiroglu et al. 2024. *Chinchilla Scaling: A replication attempt*. [https://arxiv.org/abs/2404.10102v2](https://arxiv.org/abs/2404.10102v2)
 
 <a id="bib-bx-11A-repeta"></a>
 
-- al., L. e.. 2026. *Prescriptive Scaling Laws for Data Constrained Training*. [https://arxiv.org/abs/2605.01640v2](https://arxiv.org/abs/2605.01640v2)
+- Lovelace et al. 2026. *Prescriptive Scaling Laws for Data Constrained Training*. [https://arxiv.org/abs/2605.01640v2](https://arxiv.org/abs/2605.01640v2)
 
 <a id="bib-bx-11A-resolve"></a>
 
-- al., P. e.. 2024. *Resolving Discrepancies in Compute-Optimal Scaling of Language Models*. [https://arxiv.org/abs/2406.19146v4](https://arxiv.org/abs/2406.19146v4)
+- Porian et al. 2024. *Resolving Discrepancies in Compute-Optimal Scaling of Language Models*. [https://arxiv.org/abs/2406.19146v4](https://arxiv.org/abs/2406.19146v4)
 
 <a id="bib-bx-11A-schedule"></a>
 
-- al., H. e.. 2024. *Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations*. [https://arxiv.org/abs/2405.18392v3](https://arxiv.org/abs/2405.18392v3)
+- Hägele et al. 2024. *Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations*. [https://arxiv.org/abs/2405.18392v3](https://arxiv.org/abs/2405.18392v3)
 
 <a id="bib-bx-11A-softq"></a>
 
-- al., X. e.. 2026. *Data-Constrained Language Model Pretraining: Improved Regularization and Scaling Laws*. [https://arxiv.org/abs/2606.06888v3](https://arxiv.org/abs/2606.06888v3)
+- Xu et al. 2026. *Data-Constrained Language Model Pretraining: Improved Regularization and Scaling Laws*. [https://arxiv.org/abs/2606.06888v3](https://arxiv.org/abs/2606.06888v3)
 
 <a id="bib-bx-11A-step"></a>
 
-- al., W. e.. 2026. *Smooth Scaling Laws Hide Stepwise Token Learning*. [https://arxiv.org/abs/2606.29858v3](https://arxiv.org/abs/2606.29858v3)
+- Wang et al. 2026. *Smooth Scaling Laws Hide Stepwise Token Learning*. [https://arxiv.org/abs/2606.29858v3](https://arxiv.org/abs/2606.29858v3)
 
 <a id="bib-bx-11A-tpp"></a>
 
-- al., K. e.. 2026. *Tokens-per-Parameter Coverage Is Critical for Robust LLM Scaling Law Extrapolation*. [https://arxiv.org/abs/2605.08541v5](https://arxiv.org/abs/2605.08541v5)
+- Kricheli et al. 2026. *Tokens-per-Parameter Coverage Is Critical for Robust LLM Scaling Law Extrapolation*. [https://arxiv.org/abs/2605.08541v5](https://arxiv.org/abs/2605.08541v5)
 
 <a id="bib-bx-11A-ttc"></a>
 
-- al., S. e.. 2024. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters*. [https://arxiv.org/abs/2408.03314v1](https://arxiv.org/abs/2408.03314v1)
+- Snell et al. 2024. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters*. [https://arxiv.org/abs/2408.03314v1](https://arxiv.org/abs/2408.03314v1)
 
 <a id="bib-bx-11A-urn"></a>
 
-- al., G. e.. 2007. *Notes on the occupancy problem with infinitely many boxes: general asymptotics and power laws*. [https://arxiv.org/abs/math/0701718v2](https://arxiv.org/abs/math/0701718v2)
+- Gnedin et al. 2007. *Notes on the occupancy problem with infinitely many boxes: general asymptotics and power laws*. [https://arxiv.org/abs/math/0701718v2](https://arxiv.org/abs/math/0701718v2)
 
 <a id="bib-bx-11A-voc"></a>
 
-- al., T. e.. 2024. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies*. [https://arxiv.org/abs/2407.13623v3](https://arxiv.org/abs/2407.13623v3)
+- Tao et al. 2024. *Scaling Laws with Vocabulary: Larger Models Deserve Larger Vocabularies*. [https://arxiv.org/abs/2407.13623v3](https://arxiv.org/abs/2407.13623v3)
 
 <a id="bib-bx-11B-base"></a>
 
-- al., L. e.. 2021. *BASE Layers: Simplifying Training of Large, Sparse Models*. [https://arxiv.org/abs/2103.16716v1](https://arxiv.org/abs/2103.16716v1)
+- Lewis et al. 2021. *BASE Layers: Simplifying Training of Large, Sparse Models*. [https://arxiv.org/abs/2103.16716v1](https://arxiv.org/abs/2103.16716v1)
 
 <a id="bib-bx-11B-blocks"></a>
 
-- al., G. e.. 2022. *MegaBlocks: Efficient Sparse Training with Mixture-of-Experts*. [https://arxiv.org/abs/2211.15841v1](https://arxiv.org/abs/2211.15841v1)
+- Gale et al. 2022. *MegaBlocks: Efficient Sparse Training with Mixture-of-Experts*. [https://arxiv.org/abs/2211.15841v1](https://arxiv.org/abs/2211.15841v1)
 
 <a id="bib-bx-11B-counter"></a>
 
-- al., Y. e.. 2026. *When Are Experts Misrouted? Counterfactual Routing Analysis in Mixture-of-Experts Language Models*. [https://arxiv.org/abs/2605.07260v1](https://arxiv.org/abs/2605.07260v1)
+- Yoon et al. 2026. *When Are Experts Misrouted? Counterfactual Routing Analysis in Mixture-of-Experts Language Models*. [https://arxiv.org/abs/2605.07260v1](https://arxiv.org/abs/2605.07260v1)
 
 <a id="bib-bx-11B-ec"></a>
 
-- al., Z. e.. 2022. *Mixture-of-Experts with Expert Choice Routing*. [https://arxiv.org/abs/2202.09368v2](https://arxiv.org/abs/2202.09368v2)
+- Zhou et al. 2022. *Mixture-of-Experts with Expert Choice Routing*. [https://arxiv.org/abs/2202.09368v2](https://arxiv.org/abs/2202.09368v2)
 
 <a id="bib-bx-11B-et"></a>
 
-- al., S. e.. 2026. *Expert Threshold Routing for Autoregressive Language Modeling with Dynamic Computation Allocation and Load Balancing*. [https://arxiv.org/abs/2603.11535v1](https://arxiv.org/abs/2603.11535v1)
+- Sun et al. 2026. *Expert Threshold Routing for Autoregressive Language Modeling with Dynamic Computation Allocation and Load Balancing*. [https://arxiv.org/abs/2603.11535v1](https://arxiv.org/abs/2603.11535v1)
 
 <a id="bib-bx-11B-flow"></a>
 
@@ -5712,19 +5712,19 @@
 
 <a id="bib-bx-11B-free"></a>
 
-- al., W. e.. 2024. *Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts*. [https://arxiv.org/abs/2408.15664v1](https://arxiv.org/abs/2408.15664v1)
+- Wang et al. 2024. *Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts*. [https://arxiv.org/abs/2408.15664v1](https://arxiv.org/abs/2408.15664v1)
 
 <a id="bib-bx-11B-gshard"></a>
 
-- al., L. e.. 2020. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding*. [https://arxiv.org/abs/2006.16668v1](https://arxiv.org/abs/2006.16668v1)
+- Lepikhin et al. 2020. *GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding*. [https://arxiv.org/abs/2006.16668v1](https://arxiv.org/abs/2006.16668v1)
 
 <a id="bib-bx-11B-hash"></a>
 
-- al., R. e.. 2021. *Hash Layers For Large Sparse Models*. [https://arxiv.org/abs/2106.04426v3](https://arxiv.org/abs/2106.04426v3)
+- Roller et al. 2021. *Hash Layers For Large Sparse Models*. [https://arxiv.org/abs/2106.04426v3](https://arxiv.org/abs/2106.04426v3)
 
 <a id="bib-bx-11B-id"></a>
 
-- al., J. e.. 2026. *ID Balancing: Stable Training of Extremely Sparse MoE via PID-Based Load Control*. [https://arxiv.org/abs/2609.39137v2](https://arxiv.org/abs/2609.39137v2)
+- Jin et al. 2026. *ID Balancing: Stable Training of Extremely Sparse MoE via PID-Based Load Control*. [https://arxiv.org/abs/2609.39137v2](https://arxiv.org/abs/2609.39137v2)
 
 <a id="bib-bx-11B-k10945"></a>
 
@@ -5756,67 +5756,67 @@
 
 <a id="bib-bx-11B-kimi"></a>
 
-- al., K. T. e.. 2026. *Kimi K3: Open Frontier Intelligence*. [https://arxiv.org/abs/2607.24653v2](https://arxiv.org/abs/2607.24653v2)
+- Kimi Team et al. 2026. *Kimi K3: Open Frontier Intelligence*. [https://arxiv.org/abs/2607.24653v2](https://arxiv.org/abs/2607.24653v2)
 
 <a id="bib-bx-11B-latent"></a>
 
-- al., E. e.. 2026. *LatentMoE: Toward Optimal Accuracy per FLOP and Parameter in Mixture of Experts*. [https://arxiv.org/abs/2601.18089v1](https://arxiv.org/abs/2601.18089v1)
+- Elango et al. 2026. *LatentMoE: Toward Optimal Accuracy per FLOP and Parameter in Mixture of Experts*. [https://arxiv.org/abs/2601.18089v1](https://arxiv.org/abs/2601.18089v1)
 
 <a id="bib-bx-11B-local"></a>
 
-- al., J. e.. 1991. *Adaptive Mixtures of Local Experts*. [https://doi.org/10.1162/neco.1991.3.1.79](https://doi.org/10.1162/neco.1991.3.1.79)
+- Jacobs et al. 1991. *Adaptive Mixtures of Local Experts*. [https://doi.org/10.1162/neco.1991.3.1.79](https://doi.org/10.1162/neco.1991.3.1.79)
 
 <a id="bib-bx-11B-metro"></a>
 
-- al., Y. e.. 2025. *Efficient MoE Serving in the Memory-Bound Regime: Balance Activated Experts, Not Tokens*. [https://arxiv.org/abs/2512.09277v1](https://arxiv.org/abs/2512.09277v1)
+- Yu et al. 2025. *Efficient MoE Serving in the Memory-Bound Regime: Balance Activated Experts, Not Tokens*. [https://arxiv.org/abs/2512.09277v1](https://arxiv.org/abs/2512.09277v1)
 
 <a id="bib-bx-11B-mixtral"></a>
 
-- al., J. e.. 2024. *Mixtral of Experts*. [https://arxiv.org/abs/2401.04088v1](https://arxiv.org/abs/2401.04088v1)
+- Jiang et al. 2024. *Mixtral of Experts*. [https://arxiv.org/abs/2401.04088v1](https://arxiv.org/abs/2401.04088v1)
 
 <a id="bib-bx-11B-predict"></a>
 
-- al., D. e.. 2026. *How Predictable Is Expert Routing in MoE Models?*. [https://arxiv.org/abs/2612.13265v1](https://arxiv.org/abs/2612.13265v1)
+- Dong et al. 2026. *How Predictable Is Expert Routing in MoE Models?*. [https://arxiv.org/abs/2612.13265v1](https://arxiv.org/abs/2612.13265v1)
 
 <a id="bib-bx-11B-rankcast"></a>
 
-- al., F. e.. 2026. *RankCast: Phase-Aware Rank Balancing in MoE Serving*. [https://arxiv.org/abs/2611.33542v1](https://arxiv.org/abs/2611.33542v1)
+- Fu et al. 2026. *RankCast: Phase-Aware Rank Balancing in MoE Serving*. [https://arxiv.org/abs/2611.33542v1](https://arxiv.org/abs/2611.33542v1)
 
 <a id="bib-bx-11B-remoe"></a>
 
-- al., W. e.. 2024. *ReMoE: Fully Differentiable Mixture-of-Experts with ReLU Routing*. [https://arxiv.org/abs/2412.14711v2](https://arxiv.org/abs/2412.14711v2)
+- Wang et al. 2024. *ReMoE: Fully Differentiable Mixture-of-Experts with ReLU Routing*. [https://arxiv.org/abs/2412.14711v2](https://arxiv.org/abs/2412.14711v2)
 
 <a id="bib-bx-11B-scope"></a>
 
-- al., Q. e.. 2025. *Demons in the Detail: On Implementing Load Balancing Loss for Training Specialized Mixture-of-Expert Models*. [https://arxiv.org/abs/2501.11873v2](https://arxiv.org/abs/2501.11873v2)
+- Qiu et al. 2025. *Demons in the Detail: On Implementing Load Balancing Loss for Training Specialized Mixture-of-Expert Models*. [https://arxiv.org/abs/2501.11873v2](https://arxiv.org/abs/2501.11873v2)
 
 <a id="bib-bx-11B-score"></a>
 
-- al., D. e.. 2025. *Maximum Score Routing For Mixture-of-Experts*. [https://arxiv.org/abs/2508.12801v1](https://arxiv.org/abs/2508.12801v1)
+- Dong et al. 2025. *Maximum Score Routing For Mixture-of-Experts*. [https://arxiv.org/abs/2508.12801v1](https://arxiv.org/abs/2508.12801v1)
 
 <a id="bib-bx-11B-segment"></a>
 
-- al., D. e.. 2024. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models*. [https://arxiv.org/abs/2401.06066v1](https://arxiv.org/abs/2401.06066v1)
+- Dai et al. 2024. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models*. [https://arxiv.org/abs/2401.06066v1](https://arxiv.org/abs/2401.06066v1)
 
 <a id="bib-bx-11B-sinkhorn"></a>
 
-- al., N. e.. 2025. *Selective Sinkhorn Routing for Improved Sparse Mixture of Experts*. [https://arxiv.org/abs/2511.08972v2](https://arxiv.org/abs/2511.08972v2)
+- Nguyen et al. 2025. *Selective Sinkhorn Routing for Improved Sparse Mixture of Experts*. [https://arxiv.org/abs/2511.08972v2](https://arxiv.org/abs/2511.08972v2)
 
 <a id="bib-bx-11B-sparse"></a>
 
-- al., S. e.. 2017. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer*. [https://arxiv.org/abs/1701.06538v1](https://arxiv.org/abs/1701.06538v1)
+- Shazeer et al. 2017. *Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer*. [https://arxiv.org/abs/1701.06538v1](https://arxiv.org/abs/1701.06538v1)
 
 <a id="bib-bx-11B-st"></a>
 
-- al., Z. e.. 2022. *ST-MoE: Designing Stable and Transferable Sparse Expert Models*. [https://arxiv.org/abs/2202.08906v2](https://arxiv.org/abs/2202.08906v2)
+- Zoph et al. 2022. *ST-MoE: Designing Stable and Transferable Sparse Expert Models*. [https://arxiv.org/abs/2202.08906v2](https://arxiv.org/abs/2202.08906v2)
 
 <a id="bib-bx-11B-stoch"></a>
 
-- al., B. e.. 2013. *Estimating or Propagating Gradients Through Stochastic Neurons for Conditional Computation*. [https://arxiv.org/abs/1308.3432v1](https://arxiv.org/abs/1308.3432v1)
+- Bengio et al. 2013. *Estimating or Propagating Gradients Through Stochastic Neurons for Conditional Computation*. [https://arxiv.org/abs/1308.3432v1](https://arxiv.org/abs/1308.3432v1)
 
 <a id="bib-bx-11B-switch"></a>
 
-- al., F. e.. 2021. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity*. [https://arxiv.org/abs/2101.03961v3](https://arxiv.org/abs/2101.03961v3)
+- Fedus et al. 2021. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity*. [https://arxiv.org/abs/2101.03961v3](https://arxiv.org/abs/2101.03961v3)
 
 <a id="bib-bx-11B-transport"></a>
 
@@ -5824,15 +5824,15 @@
 
 <a id="bib-bx-11B-v3"></a>
 
-- al., D. A. e.. 2024. *DeepSeek-V3 Technical Report*. [https://arxiv.org/abs/2412.19437v2](https://arxiv.org/abs/2412.19437v2)
+- DeepSeek-AI et al. 2024. *DeepSeek-V3 Technical Report*. [https://arxiv.org/abs/2412.19437v2](https://arxiv.org/abs/2412.19437v2)
 
 <a id="bib-bx-11B-v4"></a>
 
-- al., D. A. e.. 2026. *DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence*. [https://arxiv.org/abs/2606.19348v1](https://arxiv.org/abs/2606.19348v1)
+- DeepSeek-AI et al. 2026. *DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence*. [https://arxiv.org/abs/2606.19348v1](https://arxiv.org/abs/2606.19348v1)
 
 <a id="bib-bx-12A-cho"></a>
 
-- al., C. e.. 2020. *Rethinking Attention with Performers*. [https://arxiv.org/abs/2009.14794v4](https://arxiv.org/abs/2009.14794v4)
+- Choromanski et al. 2020. *Rethinking Attention with Performers*. [https://arxiv.org/abs/2009.14794v4](https://arxiv.org/abs/2009.14794v4)
 
 <a id="bib-bx-12A-cont"></a>
 
@@ -5840,15 +5840,15 @@
 
 <a id="bib-bx-12A-copy"></a>
 
-- al., J. e.. 2024. *Repeat After Me: Transformers are Better than State Space Models at Copying*. [https://arxiv.org/abs/2402.01032v2](https://arxiv.org/abs/2402.01032v2)
+- Jelassi et al. 2024. *Repeat After Me: Transformers are Better than State Space Models at Copying*. [https://arxiv.org/abs/2402.01032v2](https://arxiv.org/abs/2402.01032v2)
 
 <a id="bib-bx-12A-dao"></a>
 
-- al., D. e.. 2022. *FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness*. [https://arxiv.org/abs/2205.14135v2](https://arxiv.org/abs/2205.14135v2)
+- Dao et al. 2022. *FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness*. [https://arxiv.org/abs/2205.14135v2](https://arxiv.org/abs/2205.14135v2)
 
 <a id="bib-bx-12A-efla"></a>
 
-- al., L. e.. 2025. *Exact Flow Linear Attention: Exact Solution from Continuous-Time Dynamics*. [https://arxiv.org/abs/2512.12602v5](https://arxiv.org/abs/2512.12602v5)
+- Lei et al. 2025. *Exact Flow Linear Attention: Exact Solution from Continuous-Time Dynamics*. [https://arxiv.org/abs/2512.12602v5](https://arxiv.org/abs/2512.12602v5)
 
 <a id="bib-bx-12A-flash"></a>
 
@@ -5856,15 +5856,15 @@
 
 <a id="bib-bx-12A-gdn"></a>
 
-- al., Y. e.. 2024. *Gated Delta Networks: Improving Mamba2 with Delta Rule*. [https://arxiv.org/abs/2412.06464v3](https://arxiv.org/abs/2412.06464v3)
+- Yang et al. 2024. *Gated Delta Networks: Improving Mamba2 with Delta Rule*. [https://arxiv.org/abs/2412.06464v3](https://arxiv.org/abs/2412.06464v3)
 
 <a id="bib-bx-12A-gdn2"></a>
 
-- al., H. e.. 2026. *Gated DeltaNet-2: Decoupling Erase and Write in Linear Attention*. [https://arxiv.org/abs/2605.22791v2](https://arxiv.org/abs/2605.22791v2)
+- Hatamizadeh et al. 2026. *Gated DeltaNet-2: Decoupling Erase and Write in Linear Attention*. [https://arxiv.org/abs/2605.22791v2](https://arxiv.org/abs/2605.22791v2)
 
 <a id="bib-bx-12A-gla"></a>
 
-- al., Y. e.. 2023. *Gated Linear Attention Transformers with Hardware-Efficient Training*. [https://arxiv.org/abs/2312.06635v6](https://arxiv.org/abs/2312.06635v6)
+- Yang et al. 2023. *Gated Linear Attention Transformers with Hardware-Efficient Training*. [https://arxiv.org/abs/2312.06635v6](https://arxiv.org/abs/2312.06635v6)
 
 <a id="bib-bx-12A-k11033"></a>
 
@@ -5908,7 +5908,7 @@
 
 <a id="bib-bx-12A-kat"></a>
 
-- al., K. e.. 2020. *Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention*. [https://arxiv.org/abs/2006.16236v3](https://arxiv.org/abs/2006.16236v3)
+- Katharopoulos et al. 2020. *Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention*. [https://arxiv.org/abs/2006.16236v3](https://arxiv.org/abs/2006.16236v3)
 
 <a id="bib-bx-12A-kda"></a>
 
@@ -5916,7 +5916,7 @@
 
 <a id="bib-bx-12A-mesa"></a>
 
-- al., v. O. e.. 2025. *MesaNet: Sequence Modeling by Locally Optimal Test-Time Training*. [https://arxiv.org/abs/2506.05233v2](https://arxiv.org/abs/2506.05233v2)
+- von Oswald et al. 2025. *MesaNet: Sequence Modeling by Locally Optimal Test-Time Training*. [https://arxiv.org/abs/2506.05233v2](https://arxiv.org/abs/2506.05233v2)
 
 <a id="bib-bx-12A-mil"></a>
 
@@ -5924,23 +5924,23 @@
 
 <a id="bib-bx-12A-mla"></a>
 
-- al., D. A. e.. 2024. *DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model*. [https://arxiv.org/abs/2405.04434v5](https://arxiv.org/abs/2405.04434v5)
+- DeepSeek-AI et al. 2024. *DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model*. [https://arxiv.org/abs/2405.04434v5](https://arxiv.org/abs/2405.04434v5)
 
 <a id="bib-bx-12A-neg"></a>
 
-- al., G. e.. 2024. *Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues*. [https://arxiv.org/abs/2411.12537v5](https://arxiv.org/abs/2411.12537v5)
+- Grazzi et al. 2024. *Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues*. [https://arxiv.org/abs/2411.12537v5](https://arxiv.org/abs/2411.12537v5)
 
 <a id="bib-bx-12A-remember"></a>
 
-- al., L. e.. 2026. *How Linear Attention Remembers*. [https://arxiv.org/abs/2609.33093v1](https://arxiv.org/abs/2609.33093v1)
+- Lee et al. 2026. *How Linear Attention Remembers*. [https://arxiv.org/abs/2609.33093v1](https://arxiv.org/abs/2609.33093v1)
 
 <a id="bib-bx-12A-rfa"></a>
 
-- al., P. e.. 2021. *Random Feature Attention*. [https://arxiv.org/abs/2103.02143v2](https://arxiv.org/abs/2103.02143v2)
+- Peng et al. 2021. *Random Feature Attention*. [https://arxiv.org/abs/2103.02143v2](https://arxiv.org/abs/2103.02143v2)
 
 <a id="bib-bx-12A-sch"></a>
 
-- al., S. e.. 2021. *Linear Transformers Are Secretly Fast Weight Programmers*. [https://arxiv.org/abs/2102.11174v3](https://arxiv.org/abs/2102.11174v3)
+- Schlag et al. 2021. *Linear Transformers Are Secretly Fast Weight Programmers*. [https://arxiv.org/abs/2102.11174v3](https://arxiv.org/abs/2102.11174v3)
 
 <a id="bib-bx-12A-select"></a>
 
@@ -5948,15 +5948,15 @@
 
 <a id="bib-bx-12A-ttt"></a>
 
-- al., S. e.. 2024. *Learning to (Learn at Test Time): RNNs with Expressive Hidden States*. [https://arxiv.org/abs/2407.04620v4](https://arxiv.org/abs/2407.04620v4)
+- Sun et al. 2024. *Learning to (Learn at Test Time): RNNs with Expressive Hidden States*. [https://arxiv.org/abs/2407.04620v4](https://arxiv.org/abs/2407.04620v4)
 
 <a id="bib-bx-12A-tttdr"></a>
 
-- al., Z. e.. 2025. *Test-Time Training Done Right*. [https://arxiv.org/abs/2505.23884v1](https://arxiv.org/abs/2505.23884v1)
+- Zhang et al. 2025. *Test-Time Training Done Right*. [https://arxiv.org/abs/2505.23884v1](https://arxiv.org/abs/2505.23884v1)
 
 <a id="bib-bx-12A-vas"></a>
 
-- al., V. e.. 2017. *Attention Is All You Need*. [https://arxiv.org/abs/1706.03762v7](https://arxiv.org/abs/1706.03762v7)
+- Vaswani et al. 2017. *Attention Is All You Need*. [https://arxiv.org/abs/1706.03762v7](https://arxiv.org/abs/1706.03762v7)
 
 <a id="bib-bx-12A-wh"></a>
 
@@ -5964,23 +5964,23 @@
 
 <a id="bib-bx-12A-yang"></a>
 
-- al., Y. e.. 2024. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length*. [https://arxiv.org/abs/2406.06484v6](https://arxiv.org/abs/2406.06484v6)
+- Yang et al. 2024. *Parallelizing Linear Transformers with the Delta Rule over Sequence Length*. [https://arxiv.org/abs/2406.06484v6](https://arxiv.org/abs/2406.06484v6)
 
 <a id="bib-bx-16A-bw"></a>
 
-- al., B. e.. 2017. *On the Bures-Wasserstein distance between positive definite matrices*. [https://arxiv.org/abs/1712.01504v1](https://arxiv.org/abs/1712.01504v1)
+- Bhatia et al. 2017. *On the Bures-Wasserstein distance between positive definite matrices*. [https://arxiv.org/abs/1712.01504v1](https://arxiv.org/abs/1712.01504v1)
 
 <a id="bib-bx-16A-coverage"></a>
 
-- al., N. e.. 2020. *Reliable Fidelity and Diversity Metrics for Generative Models*. [https://arxiv.org/abs/2002.09797v2](https://arxiv.org/abs/2002.09797v2)
+- Naeem et al. 2020. *Reliable Fidelity and Diversity Metrics for Generative Models*. [https://arxiv.org/abs/2002.09797v2](https://arxiv.org/abs/2002.09797v2)
 
 <a id="bib-bx-16A-crit"></a>
 
-- al., J. e.. 2023. *Rethinking FID: Towards a Better Evaluation Metric for Image Generation*. [https://arxiv.org/abs/2401.09603v2](https://arxiv.org/abs/2401.09603v2)
+- Jayasumana et al. 2023. *Rethinking FID: Towards a Better Evaluation Metric for Image Generation*. [https://arxiv.org/abs/2401.09603v2](https://arxiv.org/abs/2401.09603v2)
 
 <a id="bib-bx-16A-d"></a>
 
-- al., D. e.. 2020. *Image Generation Via Minimizing Fréchet Distance in Discriminator Feature Space*. [https://arxiv.org/abs/2003.11774v2](https://arxiv.org/abs/2003.11774v2)
+- Doan et al. 2020. *Image Generation Via Minimizing Fréchet Distance in Discriminator Feature Space*. [https://arxiv.org/abs/2003.11774v2](https://arxiv.org/abs/2003.11774v2)
 
 <a id="bib-bx-16A-dir"></a>
 
@@ -5988,11 +5988,11 @@
 
 <a id="bib-bx-16A-f"></a>
 
-- al., Y. e.. 2026. *Representation Fréchet Loss for Visual Generation*. [https://arxiv.org/abs/2604.28190v1](https://arxiv.org/abs/2604.28190v1)
+- Yang et al. 2026. *Representation Fréchet Loss for Visual Generation*. [https://arxiv.org/abs/2604.28190v1](https://arxiv.org/abs/2604.28190v1)
 
 <a id="bib-bx-16A-fid"></a>
 
-- al., H. e.. 2017. *GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium*. [https://arxiv.org/abs/1706.08500v6](https://arxiv.org/abs/1706.08500v6)
+- Heusel et al. 2017. *GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium*. [https://arxiv.org/abs/1706.08500v6](https://arxiv.org/abs/1706.08500v6)
 
 <a id="bib-bx-16A-inf"></a>
 
@@ -6012,27 +6012,27 @@
 
 <a id="bib-bx-16A-kid"></a>
 
-- al., B. e.. 2018. *Demystifying MMD GANs*. [https://arxiv.org/abs/1801.01401v5](https://arxiv.org/abs/1801.01401v5)
+- Bińkowski et al. 2018. *Demystifying MMD GANs*. [https://arxiv.org/abs/1801.01401v5](https://arxiv.org/abs/1801.01401v5)
 
 <a id="bib-bx-16A-mmd"></a>
 
-- al., G. e.. 2012. *A Kernel Two-Sample Test*. [https://www.jmlr.org/papers/v13/gretton12a.html](https://www.jmlr.org/papers/v13/gretton12a.html)
+- Gretton et al. 2012. *A Kernel Two-Sample Test*. [https://www.jmlr.org/papers/v13/gretton12a.html](https://www.jmlr.org/papers/v13/gretton12a.html)
 
 <a id="bib-bx-16A-opt"></a>
 
-- al., C. e.. 2026. *Sample-Optimal Estimation of the Fréchet Inception Distance*. [https://arxiv.org/abs/2610.07114v2](https://arxiv.org/abs/2610.07114v2)
+- Chen et al. 2026. *Sample-Optimal Estimation of the Fréchet Inception Distance*. [https://arxiv.org/abs/2610.07114v2](https://arxiv.org/abs/2610.07114v2)
 
 <a id="bib-bx-16A-protocol"></a>
 
-- al., R. e.. 2026. *Setting-Matched and Semantics-Scaled Benchmarking of One-Step Generative Models Against Multistep Diffusion and Flow Models*. [https://arxiv.org/abs/2603.14186v4](https://arxiv.org/abs/2603.14186v4)
+- Ravishankar et al. 2026. *Setting-Matched and Semantics-Scaled Benchmarking of One-Step Generative Models Against Multistep Diffusion and Flow Models*. [https://arxiv.org/abs/2603.14186v4](https://arxiv.org/abs/2603.14186v4)
 
 <a id="bib-bx-16A-replay"></a>
 
-- al., Z. e.. 2026. *Beyond Token-Level Cross-Entropy: Fréchet Distributional Post-Training for Autoregressive Image Generation*. [https://arxiv.org/abs/2608.00562v2](https://arxiv.org/abs/2608.00562v2)
+- Zhang et al. 2026. *Beyond Token-Level Cross-Entropy: Fréchet Distributional Post-Training for Autoregressive Image Generation*. [https://arxiv.org/abs/2608.00562v2](https://arxiv.org/abs/2608.00562v2)
 
 <a id="bib-bx-16A-resize"></a>
 
-- al., P. e.. 2021. *On Aliased Resizing and Surprising Subtleties in GAN Evaluation*. [https://arxiv.org/abs/2104.11222v3](https://arxiv.org/abs/2104.11222v3)
+- Parmar et al. 2021. *On Aliased Resizing and Surprising Subtleties in GAN Evaluation*. [https://arxiv.org/abs/2104.11222v3](https://arxiv.org/abs/2104.11222v3)
 
 <a id="bib-bx-16A-sqrt"></a>
 
@@ -6044,7 +6044,7 @@
 
 <a id="bib-bx-17A-bot"></a>
 
-- al., B. e.. 2026. *Expected Batch Optimal Transport Plans and Consequences for Flow Matching*. [https://arxiv.org/abs/2605.12174v2](https://arxiv.org/abs/2605.12174v2)
+- Boïté et al. 2026. *Expected Batch Optimal Transport Plans and Consequences for Flow Matching*. [https://arxiv.org/abs/2605.12174v2](https://arxiv.org/abs/2605.12174v2)
 
 <a id="bib-bx-17A-cfg"></a>
 
@@ -6056,19 +6056,19 @@
 
 <a id="bib-bx-17A-cm"></a>
 
-- al., S. e.. 2023. *Consistency Models*. [https://arxiv.org/abs/2303.01469v2](https://arxiv.org/abs/2303.01469v2)
+- Song et al. 2023. *Consistency Models*. [https://arxiv.org/abs/2303.01469v2](https://arxiv.org/abs/2303.01469v2)
 
 <a id="bib-bx-17A-ddim"></a>
 
-- al., S. e.. 2020. *Denoising Diffusion Implicit Models*. [https://arxiv.org/abs/2010.02502v4](https://arxiv.org/abs/2010.02502v4)
+- Song et al. 2020. *Denoising Diffusion Implicit Models*. [https://arxiv.org/abs/2010.02502v4](https://arxiv.org/abs/2010.02502v4)
 
 <a id="bib-bx-17A-ddpm"></a>
 
-- al., H. e.. 2020. *Denoising Diffusion Probabilistic Models*. [https://arxiv.org/abs/2006.11239v2](https://arxiv.org/abs/2006.11239v2)
+- Ho et al. 2020. *Denoising Diffusion Probabilistic Models*. [https://arxiv.org/abs/2006.11239v2](https://arxiv.org/abs/2006.11239v2)
 
 <a id="bib-bx-17A-dpm"></a>
 
-- al., L. e.. 2022. *DPM-Solver: A Fast ODE Solver for Diffusion Probabilistic Model Sampling in Around 10 Steps*. [https://arxiv.org/abs/2206.00927v3](https://arxiv.org/abs/2206.00927v3)
+- Lu et al. 2022. *DPM-Solver: A Fast ODE Solver for Diffusion Probabilistic Model Sampling in Around 10 Steps*. [https://arxiv.org/abs/2206.00927v3](https://arxiv.org/abs/2206.00927v3)
 
 <a id="bib-bx-17A-dsm"></a>
 
@@ -6076,15 +6076,15 @@
 
 <a id="bib-bx-17A-edm"></a>
 
-- al., K. e.. 2022. *Elucidating the Design Space of Diffusion-Based Generative Models*. [https://arxiv.org/abs/2206.00364v2](https://arxiv.org/abs/2206.00364v2)
+- Karras et al. 2022. *Elucidating the Design Space of Diffusion-Based Generative Models*. [https://arxiv.org/abs/2206.00364v2](https://arxiv.org/abs/2206.00364v2)
 
 <a id="bib-bx-17A-fid"></a>
 
-- al., H. e.. 2017. *GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium*. [https://arxiv.org/abs/1706.08500v6](https://arxiv.org/abs/1706.08500v6)
+- Heusel et al. 2017. *GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium*. [https://arxiv.org/abs/1706.08500v6](https://arxiv.org/abs/1706.08500v6)
 
 <a id="bib-bx-17A-fm"></a>
 
-- al., L. e.. 2022. *Flow Matching for Generative Modeling*. [https://arxiv.org/abs/2210.02747v2](https://arxiv.org/abs/2210.02747v2)
+- Lipman et al. 2022. *Flow Matching for Generative Modeling*. [https://arxiv.org/abs/2210.02747v2](https://arxiv.org/abs/2210.02747v2)
 
 <a id="bib-bx-17A-ict"></a>
 
@@ -6096,7 +6096,7 @@
 
 <a id="bib-bx-17A-imf"></a>
 
-- al., G. e.. 2025. *Improved Mean Flows: On the Challenges of Fastforward Generative Models*. [https://arxiv.org/abs/2512.02012v2](https://arxiv.org/abs/2512.02012v2)
+- Geng et al. 2025. *Improved Mean Flows: On the Challenges of Fastforward Generative Models*. [https://arxiv.org/abs/2512.02012v2](https://arxiv.org/abs/2512.02012v2)
 
 <a id="bib-bx-17A-jit"></a>
 
@@ -6140,7 +6140,7 @@
 
 <a id="bib-bx-17A-mf"></a>
 
-- al., G. e.. 2025. *Mean Flows for One-step Generative Modeling*. [https://arxiv.org/abs/2505.13447v1](https://arxiv.org/abs/2505.13447v1)
+- Geng et al. 2025. *Mean Flows for One-step Generative Modeling*. [https://arxiv.org/abs/2505.13447v1](https://arxiv.org/abs/2505.13447v1)
 
 <a id="bib-bx-17A-moment"></a>
 
@@ -6152,7 +6152,7 @@
 
 <a id="bib-bx-17A-ot"></a>
 
-- al., T. e.. 2023. *Improving and generalizing flow-based generative models with minibatch optimal transport*. [https://arxiv.org/abs/2302.00482v4](https://arxiv.org/abs/2302.00482v4)
+- Tong et al. 2023. *Improving and generalizing flow-based generative models with minibatch optimal transport*. [https://arxiv.org/abs/2302.00482v4](https://arxiv.org/abs/2302.00482v4)
 
 <a id="bib-bx-17A-pc"></a>
 
@@ -6160,11 +6160,11 @@
 
 <a id="bib-bx-17A-rf"></a>
 
-- al., L. e.. 2022. *Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow*. [https://arxiv.org/abs/2209.03003v1](https://arxiv.org/abs/2209.03003v1)
+- Liu et al. 2022. *Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow*. [https://arxiv.org/abs/2209.03003v1](https://arxiv.org/abs/2209.03003v1)
 
 <a id="bib-bx-17A-sde"></a>
 
-- al., S. e.. 2020. *Score-Based Generative Modeling through Stochastic Differential Equations*. [https://arxiv.org/abs/2011.13456v2](https://arxiv.org/abs/2011.13456v2)
+- Song et al. 2020. *Score-Based Generative Modeling through Stochastic Differential Equations*. [https://arxiv.org/abs/2011.13456v2](https://arxiv.org/abs/2011.13456v2)
 
 <a id="bib-bx-17A-sm"></a>
 
@@ -6172,11 +6172,11 @@
 
 <a id="bib-bx-17A-snr"></a>
 
-- al., L. e.. 2023. *Common Diffusion Noise Schedules and Sample Steps are Flawed*. [https://arxiv.org/abs/2305.08891v4](https://arxiv.org/abs/2305.08891v4)
+- Lin et al. 2023. *Common Diffusion Noise Schedules and Sample Steps are Flawed*. [https://arxiv.org/abs/2305.08891v4](https://arxiv.org/abs/2305.08891v4)
 
 <a id="bib-bx-17A-thermo"></a>
 
-- al., S. D. e.. 2015. *Deep Unsupervised Learning using Nonequilibrium Thermodynamics*. [https://arxiv.org/abs/1503.03585v1](https://arxiv.org/abs/1503.03585v1)
+- Sohl-Dickstein et al. 2015. *Deep Unsupervised Learning using Nonequilibrium Thermodynamics*. [https://arxiv.org/abs/1503.03585v1](https://arxiv.org/abs/1503.03585v1)
 
 <a id="bib-bx-17A-tweedie"></a>
 
@@ -6188,63 +6188,63 @@
 
 <a id="bib-bx-17A-vdm"></a>
 
-- al., K. e.. 2021. *Variational Diffusion Models*. [https://arxiv.org/abs/2107.00630v6](https://arxiv.org/abs/2107.00630v6)
+- Kingma et al. 2021. *Variational Diffusion Models*. [https://arxiv.org/abs/2107.00630v6](https://arxiv.org/abs/2107.00630v6)
 
 <a id="bib-bx-17B-attention"></a>
 
-- al., V. e.. 2017. *Attention Is All You Need*. [https://arxiv.org/abs/1706.03762v7](https://arxiv.org/abs/1706.03762v7)
+- Vaswani et al. 2017. *Attention Is All You Need*. [https://arxiv.org/abs/1706.03762v7](https://arxiv.org/abs/1706.03762v7)
 
 <a id="bib-bx-17B-bert"></a>
 
-- al., D. e.. 2018. *BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding*. [https://arxiv.org/abs/1810.04805v2](https://arxiv.org/abs/1810.04805v2)
+- Devlin et al. 2018. *BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding*. [https://arxiv.org/abs/1810.04805v2](https://arxiv.org/abs/1810.04805v2)
 
 <a id="bib-bx-17B-block"></a>
 
-- al., A. e.. 2025. *Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models*. [https://arxiv.org/abs/2503.09573v3](https://arxiv.org/abs/2503.09573v3)
+- Arriola et al. 2025. *Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models*. [https://arxiv.org/abs/2503.09573v3](https://arxiv.org/abs/2503.09573v3)
 
 <a id="bib-bx-17B-chen"></a>
 
-- al., C. e.. 2023. *Accelerating Large Language Model Decoding with Speculative Sampling*. [https://arxiv.org/abs/2302.01318v1](https://arxiv.org/abs/2302.01318v1)
+- Chen et al. 2023. *Accelerating Large Language Model Decoding with Speculative Sampling*. [https://arxiv.org/abs/2302.01318v1](https://arxiv.org/abs/2302.01318v1)
 
 <a id="bib-bx-17B-concrete"></a>
 
-- al., M. e.. 2016. *The Concrete Distribution: A Continuous Relaxation of Discrete Random Variables*. [https://arxiv.org/abs/1611.00712v3](https://arxiv.org/abs/1611.00712v3)
+- Maddison et al. 2016. *The Concrete Distribution: A Continuous Relaxation of Discrete Random Variables*. [https://arxiv.org/abs/1611.00712v3](https://arxiv.org/abs/1611.00712v3)
 
 <a id="bib-bx-17B-ctmc"></a>
 
-- al., C. e.. 2022. *A Continuous Time Framework for Discrete Denoising Models*. [https://arxiv.org/abs/2205.14987v2](https://arxiv.org/abs/2205.14987v2)
+- Campbell et al. 2022. *A Continuous Time Framework for Discrete Denoising Models*. [https://arxiv.org/abs/2205.14987v2](https://arxiv.org/abs/2205.14987v2)
 
 <a id="bib-bx-17B-d3pm"></a>
 
-- al., A. e.. 2021. *Structured Denoising Diffusion Models in Discrete State-Spaces*. [https://arxiv.org/abs/2107.03006v3](https://arxiv.org/abs/2107.03006v3)
+- Austin et al. 2021. *Structured Denoising Diffusion Models in Discrete State-Spaces*. [https://arxiv.org/abs/2107.03006v3](https://arxiv.org/abs/2107.03006v3)
 
 <a id="bib-bx-17B-ddcm"></a>
 
-- al., O. e.. 2025. *Compressed Image Generation with Denoising Diffusion Codebook Models*. [https://arxiv.org/abs/2502.01189v4](https://arxiv.org/abs/2502.01189v4)
+- Ohayon et al. 2025. *Compressed Image Generation with Denoising Diffusion Codebook Models*. [https://arxiv.org/abs/2502.01189v4](https://arxiv.org/abs/2502.01189v4)
 
 <a id="bib-bx-17B-eb"></a>
 
-- al., B. H. e.. 2025. *Accelerated Sampling from Masked Diffusion Models via Entropy Bounded Unmasking*. [https://arxiv.org/abs/2505.24857v1](https://arxiv.org/abs/2505.24857v1)
+- Ben-Hamu et al. 2025. *Accelerated Sampling from Masked Diffusion Models via Entropy Bounded Unmasking*. [https://arxiv.org/abs/2505.24857v1](https://arxiv.org/abs/2505.24857v1)
 
 <a id="bib-bx-17B-edit"></a>
 
-- al., B. e.. 2026. *LLaDA2.1: Speeding Up Text Diffusion via Token Editing*. [https://arxiv.org/abs/2602.08676v3](https://arxiv.org/abs/2602.08676v3)
+- Bie et al. 2026. *LLaDA2.1: Speeding Up Text Diffusion via Token Editing*. [https://arxiv.org/abs/2602.08676v3](https://arxiv.org/abs/2602.08676v3)
 
 <a id="bib-bx-17B-grammar"></a>
 
-- al., P. e.. 2024. *Grammar-Aligned Decoding*. [https://arxiv.org/abs/2405.21047v4](https://arxiv.org/abs/2405.21047v4)
+- Park et al. 2024. *Grammar-Aligned Decoding*. [https://arxiv.org/abs/2405.21047v4](https://arxiv.org/abs/2405.21047v4)
 
 <a id="bib-bx-17B-gumbeltop"></a>
 
-- al., K. e.. 2019. *Stochastic Beams and Where to Find Them: The Gumbel-Top-k Trick for Sampling Sequences Without Replacement*. [https://arxiv.org/abs/1903.06059v2](https://arxiv.org/abs/1903.06059v2)
+- Kool et al. 2019. *Stochastic Beams and Where to Find Them: The Gumbel-Top-k Trick for Sampling Sequences Without Replacement*. [https://arxiv.org/abs/1903.06059v2](https://arxiv.org/abs/1903.06059v2)
 
 <a id="bib-bx-17B-hitting"></a>
 
-- al., Z. e.. 2024. *Masked Diffusion Models are Secretly Time-Agnostic Masked Models and Exploit Inaccurate Categorical Sampling*. [https://arxiv.org/abs/2409.02908v6](https://arxiv.org/abs/2409.02908v6)
+- Zheng et al. 2024. *Masked Diffusion Models are Secretly Time-Agnostic Masked Models and Exploit Inaccurate Categorical Sampling*. [https://arxiv.org/abs/2409.02908v6](https://arxiv.org/abs/2409.02908v6)
 
 <a id="bib-bx-17B-jang"></a>
 
-- al., J. e.. 2016. *Categorical Reparameterization with Gumbel-Softmax*. [https://arxiv.org/abs/1611.01144v5](https://arxiv.org/abs/1611.01144v5)
+- Jang et al. 2016. *Categorical Reparameterization with Gumbel-Softmax*. [https://arxiv.org/abs/1611.01144v5](https://arxiv.org/abs/1611.01144v5)
 
 <a id="bib-bx-17B-joint"></a>
 
@@ -6288,31 +6288,31 @@
 
 <a id="bib-bx-17B-llada"></a>
 
-- al., N. e.. 2025. *Large Language Diffusion Models*. [https://arxiv.org/abs/2502.09992v3](https://arxiv.org/abs/2502.09992v3)
+- Nie et al. 2025. *Large Language Diffusion Models*. [https://arxiv.org/abs/2502.09992v3](https://arxiv.org/abs/2502.09992v3)
 
 <a id="bib-bx-17B-marginal"></a>
 
-- al., A. e.. 2026. *How Much Dependency Can a Marginal Rule See? Total Correlation in Diffusion LM Parallel Decoding*. [https://arxiv.org/abs/2611.31990v1](https://arxiv.org/abs/2611.31990v1)
+- Asadov et al. 2026. *How Much Dependency Can a Marginal Rule See? Total Correlation in Diffusion LM Parallel Decoding*. [https://arxiv.org/abs/2611.31990v1](https://arxiv.org/abs/2611.31990v1)
 
 <a id="bib-bx-17B-maskpredict"></a>
 
-- al., G. e.. 2019. *Mask-Predict: Parallel Decoding of Conditional Masked Language Models*. [https://arxiv.org/abs/1904.09324v2](https://arxiv.org/abs/1904.09324v2)
+- Ghazvininejad et al. 2019. *Mask-Predict: Parallel Decoding of Conditional Masked Language Models*. [https://arxiv.org/abs/1904.09324v2](https://arxiv.org/abs/1904.09324v2)
 
 <a id="bib-bx-17B-mdlm"></a>
 
-- al., S. e.. 2024. *Simple and Effective Masked Diffusion Language Models*. [https://arxiv.org/abs/2406.07524v2](https://arxiv.org/abs/2406.07524v2)
+- Sahoo et al. 2024. *Simple and Effective Masked Diffusion Language Models*. [https://arxiv.org/abs/2406.07524v2](https://arxiv.org/abs/2406.07524v2)
 
 <a id="bib-bx-17B-nucleus"></a>
 
-- al., H. e.. 2019. *The Curious Case of Neural Text Degeneration*. [https://arxiv.org/abs/1904.09751v2](https://arxiv.org/abs/1904.09751v2)
+- Holtzman et al. 2019. *The Curious Case of Neural Text Degeneration*. [https://arxiv.org/abs/1904.09751v2](https://arxiv.org/abs/1904.09751v2)
 
 <a id="bib-bx-17B-order"></a>
 
-- al., Z. e.. 2026. *Generation Order and Parallel Decoding in Masked Diffusion Models: An Information-Theoretic Perspective*. [https://arxiv.org/abs/2602.00286v1](https://arxiv.org/abs/2602.00286v1)
+- Zhang et al. 2026. *Generation Order and Parallel Decoding in Masked Diffusion Models: An Information-Theoretic Perspective*. [https://arxiv.org/abs/2602.00286v1](https://arxiv.org/abs/2602.00286v1)
 
 <a id="bib-bx-17B-pixel"></a>
 
-- al., v. d. O. e.. 2016. *Pixel Recurrent Neural Networks*. [https://arxiv.org/abs/1601.06759v3](https://arxiv.org/abs/1601.06759v3)
+- van den Oord et al. 2016. *Pixel Recurrent Neural Networks*. [https://arxiv.org/abs/1601.06759v3](https://arxiv.org/abs/1601.06759v3)
 
 <a id="bib-bx-17B-profile"></a>
 
@@ -6320,43 +6320,43 @@
 
 <a id="bib-bx-17B-proxy"></a>
 
-- al., B. e.. 2026. *From Coupling to Adaptation: Proxy Guided Test-Time Decoding for Masked Diffusion Language Models*. [https://arxiv.org/abs/2612.14222v1](https://arxiv.org/abs/2612.14222v1)
+- Budagam et al. 2026. *From Coupling to Adaptation: Proxy Guided Test-Time Decoding for Masked Diffusion Language Models*. [https://arxiv.org/abs/2612.14222v1](https://arxiv.org/abs/2612.14222v1)
 
 <a id="bib-bx-17B-repeat"></a>
 
-- al., F. e.. 2020. *A Theoretical Analysis of the Repetition Problem in Text Generation*. [https://arxiv.org/abs/2012.14660v4](https://arxiv.org/abs/2012.14660v4)
+- Fu et al. 2020. *A Theoretical Analysis of the Repetition Problem in Text Generation*. [https://arxiv.org/abs/2012.14660v4](https://arxiv.org/abs/2012.14660v4)
 
 <a id="bib-bx-17B-sedd"></a>
 
-- al., L. e.. 2023. *Discrete Diffusion Modeling by Estimating the Ratios of the Data Distribution*. [https://arxiv.org/abs/2310.16834v3](https://arxiv.org/abs/2310.16834v3)
+- Lou et al. 2023. *Discrete Diffusion Modeling by Estimating the Ratios of the Data Distribution*. [https://arxiv.org/abs/2310.16834v3](https://arxiv.org/abs/2310.16834v3)
 
 <a id="bib-bx-17B-shi"></a>
 
-- al., S. e.. 2024. *Simplified and Generalized Masked Diffusion for Discrete Data*. [https://arxiv.org/abs/2406.04329v4](https://arxiv.org/abs/2406.04329v4)
+- Shi et al. 2024. *Simplified and Generalized Masked Diffusion for Discrete Data*. [https://arxiv.org/abs/2406.04329v4](https://arxiv.org/abs/2406.04329v4)
 
 <a id="bib-bx-17B-smc"></a>
 
-- al., L. e.. 2023. *Sequential Monte Carlo Steering of Large Language Models using Probabilistic Programs*. [https://arxiv.org/abs/2306.03081v2](https://arxiv.org/abs/2306.03081v2)
+- Lew et al. 2023. *Sequential Monte Carlo Steering of Large Language Models using Probabilistic Programs*. [https://arxiv.org/abs/2306.03081v2](https://arxiv.org/abs/2306.03081v2)
 
 <a id="bib-bx-17B-spec"></a>
 
-- al., L. e.. 2022. *Fast Inference from Transformers via Speculative Decoding*. [https://arxiv.org/abs/2211.17192v2](https://arxiv.org/abs/2211.17192v2)
+- Leviathan et al. 2022. *Fast Inference from Transformers via Speculative Decoding*. [https://arxiv.org/abs/2211.17192v2](https://arxiv.org/abs/2211.17192v2)
 
 <a id="bib-bx-17B-stop"></a>
 
-- al., W. e.. 2020. *Consistency of a Recurrent Language Model With Respect to Incomplete Decoding*. [https://arxiv.org/abs/2002.02492v2](https://arxiv.org/abs/2002.02492v2)
+- Welleck et al. 2020. *Consistency of a Recurrent Language Model With Respect to Incomplete Decoding*. [https://arxiv.org/abs/2002.02492v2](https://arxiv.org/abs/2002.02492v2)
 
 <a id="bib-bx-19A-barrier"></a>
 
-- al., B. e.. 2026. *Is Dimensionality a Barrier for Retrieval Models?*. [https://arxiv.org/abs/2605.23556v1](https://arxiv.org/abs/2605.23556v1)
+- Bangachev et al. 2026. *Is Dimensionality a Barrier for Retrieval Models?*. [https://arxiv.org/abs/2605.23556v1](https://arxiv.org/abs/2605.23556v1)
 
 <a id="bib-bx-19A-beir"></a>
 
-- al., T. e.. 2021. *BEIR: A Heterogenous Benchmark for Zero-shot Evaluation of Information Retrieval Models*. [https://arxiv.org/abs/2104.08663v4](https://arxiv.org/abs/2104.08663v4)
+- Thakur et al. 2021. *BEIR: A Heterogenous Benchmark for Zero-shot Evaluation of Information Retrieval Models*. [https://arxiv.org/abs/2104.08663v4](https://arxiv.org/abs/2104.08663v4)
 
 <a id="bib-bx-19A-cache"></a>
 
-- al., G. e.. 2021. *Scaling Deep Contrastive Learning Batch Size under Memory Limited Setup*. [https://arxiv.org/abs/2101.06983v2](https://arxiv.org/abs/2101.06983v2)
+- Gao et al. 2021. *Scaling Deep Contrastive Learning Batch Size under Memory Limited Setup*. [https://arxiv.org/abs/2101.06983v2](https://arxiv.org/abs/2101.06983v2)
 
 <a id="bib-bx-19A-colbert"></a>
 
@@ -6364,7 +6364,7 @@
 
 <a id="bib-bx-19A-cpc"></a>
 
-- al., v. d. O. e.. 2018. *Representation Learning with Contrastive Predictive Coding*. [https://arxiv.org/abs/1807.03748v2](https://arxiv.org/abs/1807.03748v2)
+- van den Oord et al. 2018. *Representation Learning with Contrastive Predictive Coding*. [https://arxiv.org/abs/1807.03748v2](https://arxiv.org/abs/1807.03748v2)
 
 <a id="bib-bx-19A-dcg"></a>
 
@@ -6372,15 +6372,15 @@
 
 <a id="bib-bx-19A-dcl"></a>
 
-- al., Y. e.. 2021. *Decoupled Contrastive Learning*. [https://arxiv.org/abs/2110.06848v3](https://arxiv.org/abs/2110.06848v3)
+- Yeh et al. 2021. *Decoupled Contrastive Learning*. [https://arxiv.org/abs/2110.06848v3](https://arxiv.org/abs/2110.06848v3)
 
 <a id="bib-bx-19A-debias"></a>
 
-- al., C. e.. 2020. *Debiased Contrastive Learning*. [https://arxiv.org/abs/2007.00224v3](https://arxiv.org/abs/2007.00224v3)
+- Chuang et al. 2020. *Debiased Contrastive Learning*. [https://arxiv.org/abs/2007.00224v3](https://arxiv.org/abs/2007.00224v3)
 
 <a id="bib-bx-19A-dpr"></a>
 
-- al., K. e.. 2020. *Dense Passage Retrieval for Open-Domain Question Answering*. [https://arxiv.org/abs/2004.04906v3](https://arxiv.org/abs/2004.04906v3)
+- Karpukhin et al. 2020. *Dense Passage Retrieval for Open-Domain Question Answering*. [https://arxiv.org/abs/2004.04906v3](https://arxiv.org/abs/2004.04906v3)
 
 <a id="bib-bx-19A-eth"></a>
 
@@ -6388,15 +6388,15 @@
 
 <a id="bib-bx-19A-flat"></a>
 
-- al., C. e.. 2021. *Simpler, Faster, Stronger: Breaking The log-K Curse On Contrastive Learners With FlatNCE*. [https://arxiv.org/abs/2107.01152v1](https://arxiv.org/abs/2107.01152v1)
+- Chen et al. 2021. *Simpler, Faster, Stronger: Breaking The log-K Curse On Contrastive Learners With FlatNCE*. [https://arxiv.org/abs/2107.01152v1](https://arxiv.org/abs/2107.01152v1)
 
 <a id="bib-bx-19A-flow"></a>
 
-- al., L. e.. 2020. *On the Sentence Embeddings from Pre-trained Language Models*. [https://arxiv.org/abs/2011.05864v1](https://arxiv.org/abs/2011.05864v1)
+- Li et al. 2020. *On the Sentence Embeddings from Pre-trained Language Models*. [https://arxiv.org/abs/2011.05864v1](https://arxiv.org/abs/2011.05864v1)
 
 <a id="bib-bx-19A-geo"></a>
 
-- al., B. R. C. e.. 2022. *Unsupervised Opinion Summarization Using Approximate Geodesics*. [https://arxiv.org/abs/2209.07496v3](https://arxiv.org/abs/2209.07496v3)
+- Basu Roy Chowdhury et al. 2022. *Unsupervised Opinion Summarization Using Approximate Geodesics*. [https://arxiv.org/abs/2209.07496v3](https://arxiv.org/abs/2209.07496v3)
 
 <a id="bib-bx-19A-hnsw"></a>
 
@@ -6404,15 +6404,15 @@
 
 <a id="bib-bx-19A-isomap"></a>
 
-- al., T. e.. 2000. *A Global Geometric Framework for Nonlinear Dimensionality Reduction*. [https://doi.org/10.1126/science.290.5500.2319](https://doi.org/10.1126/science.290.5500.2319)
+- Tenenbaum et al. 2000. *A Global Geometric Framework for Nonlinear Dimensionality Reduction*. [https://doi.org/10.1126/science.290.5500.2319](https://doi.org/10.1126/science.290.5500.2319)
 
 <a id="bib-bx-19A-jing"></a>
 
-- al., J. e.. 2021. *Understanding Dimensional Collapse in Contrastive Self-supervised Learning*. [https://arxiv.org/abs/2110.09348v3](https://arxiv.org/abs/2110.09348v3)
+- Jing et al. 2021. *Understanding Dimensional Collapse in Contrastive Self-supervised Learning*. [https://arxiv.org/abs/2110.09348v3](https://arxiv.org/abs/2110.09348v3)
 
 <a id="bib-bx-19A-jose"></a>
 
-- al., M. e.. 2019. *Spherical Text Embedding*. [https://arxiv.org/abs/1911.01196v1](https://arxiv.org/abs/1911.01196v1)
+- Meng et al. 2019. *Spherical Text Embedding*. [https://arxiv.org/abs/1911.01196v1](https://arxiv.org/abs/1911.01196v1)
 
 <a id="bib-bx-19A-k11818"></a>
 
@@ -6448,7 +6448,7 @@
 
 <a id="bib-bx-19A-kessy"></a>
 
-- al., K. e.. 2015. *Optimal whitening and decorrelation*. [https://arxiv.org/abs/1512.00809v4](https://arxiv.org/abs/1512.00809v4)
+- Kessy et al. 2015. *Optimal whitening and decorrelation*. [https://arxiv.org/abs/1512.00809v4](https://arxiv.org/abs/1512.00809v4)
 
 <a id="bib-bx-19A-lee"></a>
 
@@ -6464,11 +6464,11 @@
 
 <a id="bib-bx-19A-orbit"></a>
 
-- al., S. e.. 2009. *Orbitopes*. [https://arxiv.org/abs/0911.5436v4](https://arxiv.org/abs/0911.5436v4)
+- Sanyal et al. 2009. *Orbitopes*. [https://arxiv.org/abs/0911.5436v4](https://arxiv.org/abs/0911.5436v4)
 
 <a id="bib-bx-19A-ranknet"></a>
 
-- al., B. e.. 2005. *Learning to Rank using Gradient Descent*. [https://icml.cc/Conferences/2005/proceedings/papers/012_LearningToRank_BurgesEtAl.pdf](https://icml.cc/Conferences/2005/proceedings/papers/012_LearningToRank_BurgesEtAl.pdf)
+- Burges et al. 2005. *Learning to Rank using Gradient Descent*. [https://icml.cc/Conferences/2005/proceedings/papers/012_LearningToRank_BurgesEtAl.pdf](https://icml.cc/Conferences/2005/proceedings/papers/012_LearningToRank_BurgesEtAl.pdf)
 
 <a id="bib-bx-19A-sbert"></a>
 
@@ -6476,23 +6476,23 @@
 
 <a id="bib-bx-19A-simclr"></a>
 
-- al., C. e.. 2020. *A Simple Framework for Contrastive Learning of Visual Representations*. [https://arxiv.org/abs/2002.05709v3](https://arxiv.org/abs/2002.05709v3)
+- Chen et al. 2020. *A Simple Framework for Contrastive Learning of Visual Representations*. [https://arxiv.org/abs/2002.05709v3](https://arxiv.org/abs/2002.05709v3)
 
 <a id="bib-bx-19A-simcse"></a>
 
-- al., G. e.. 2021. *SimCSE: Simple Contrastive Learning of Sentence Embeddings*. [https://arxiv.org/abs/2104.08821v4](https://arxiv.org/abs/2104.08821v4)
+- Gao et al. 2021. *SimCSE: Simple Contrastive Learning of Sentence Embeddings*. [https://arxiv.org/abs/2104.08821v4](https://arxiv.org/abs/2104.08821v4)
 
 <a id="bib-bx-19A-su"></a>
 
-- al., S. e.. 2021. *Whitening Sentence Representations for Better Semantics and Faster Retrieval*. [https://arxiv.org/abs/2103.15316v1](https://arxiv.org/abs/2103.15316v1)
+- Su et al. 2021. *Whitening Sentence Representations for Better Semantics and Faster Retrieval*. [https://arxiv.org/abs/2103.15316v1](https://arxiv.org/abs/2103.15316v1)
 
 <a id="bib-bx-19A-supcon"></a>
 
-- al., K. e.. 2020. *Supervised Contrastive Learning*. [https://arxiv.org/abs/2004.11362v5](https://arxiv.org/abs/2004.11362v5)
+- Khosla et al. 2020. *Supervised Contrastive Learning*. [https://arxiv.org/abs/2004.11362v5](https://arxiv.org/abs/2004.11362v5)
 
 <a id="bib-bx-19A-tile"></a>
 
-- al., C. e.. 2024. *Breaking the Memory Barrier: Near Infinite Batch Size Scaling for Contrastive Loss*. [https://arxiv.org/abs/2410.17243v1](https://arxiv.org/abs/2410.17243v1)
+- Cheng et al. 2024. *Breaking the Memory Barrier: Near Infinite Batch Size Scaling for Contrastive Loss*. [https://arxiv.org/abs/2410.17243v1](https://arxiv.org/abs/2410.17243v1)
 
 <a id="bib-bx-19A-unif"></a>
 
@@ -6500,23 +6500,23 @@
 
 <a id="bib-bx-19A-wang"></a>
 
-- al., W. e.. 2026. *2k is Theoretically Large Enough for Embedding-based Top-k Retrieval*. [https://arxiv.org/abs/2601.20844v3](https://arxiv.org/abs/2601.20844v3)
+- Wang et al. 2026. *2k is Theoretically Large Enough for Embedding-based Top-k Retrieval*. [https://arxiv.org/abs/2601.20844v3](https://arxiv.org/abs/2601.20844v3)
 
 <a id="bib-bx-19A-weller"></a>
 
-- al., W. e.. 2025. *On the Theoretical Limitations of Embedding-Based Retrieval*. [https://arxiv.org/abs/2508.21038v2](https://arxiv.org/abs/2508.21038v2)
+- Weller et al. 2025. *On the Theoretical Limitations of Embedding-Based Retrieval*. [https://arxiv.org/abs/2508.21038v2](https://arxiv.org/abs/2508.21038v2)
 
 <a id="bib-bx-23-bamboo"></a>
 
-- al., T. e.. 2022. *Bamboo: Making Preemptible Instances Resilient for Affordable Training of Large DNNs*. [https://arxiv.org/abs/2204.12013](https://arxiv.org/abs/2204.12013)
+- Thorpe et al. 2022. *Bamboo: Making Preemptible Instances Resilient for Affordable Training of Large DNNs*. [https://arxiv.org/abs/2204.12013](https://arxiv.org/abs/2204.12013)
 
 <a id="bib-bx-23-blocks"></a>
 
-- al., G. e.. 2022. *MegaBlocks: Efficient Sparse Training with Mixture-of-Experts*. [https://arxiv.org/abs/2211.15841](https://arxiv.org/abs/2211.15841)
+- Gale et al. 2022. *MegaBlocks: Efficient Sparse Training with Mixture-of-Experts*. [https://arxiv.org/abs/2211.15841](https://arxiv.org/abs/2211.15841)
 
 <a id="bib-bx-23-byte"></a>
 
-- al., W. e.. 2024. *ByteCheckpoint: A Unified Checkpointing System for Large Foundation Model Development*. [https://arxiv.org/abs/2407.20143](https://arxiv.org/abs/2407.20143)
+- Wan et al. 2024. *ByteCheckpoint: A Unified Checkpointing System for Large Foundation Model Development*. [https://arxiv.org/abs/2407.20143](https://arxiv.org/abs/2407.20143)
 
 <a id="bib-bx-23-cseight"></a>
 
@@ -6532,7 +6532,7 @@
 
 <a id="bib-bx-23-datacenter"></a>
 
-- al., H. e.. 2024. *Characterization of Large Language Model Development in the Datacenter*. [https://arxiv.org/abs/2403.07648](https://arxiv.org/abs/2403.07648)
+- Hu et al. 2024. *Characterization of Large Language Model Development in the Datacenter*. [https://arxiv.org/abs/2403.07648](https://arxiv.org/abs/2403.07648)
 
 <a id="bib-bx-23-dcp"></a>
 
@@ -6540,7 +6540,7 @@
 
 <a id="bib-bx-23-ddp"></a>
 
-- al., L. e.. 2020. *PyTorch Distributed: Experiences on Accelerating Data Parallel Training*. [https://arxiv.org/abs/2006.15704](https://arxiv.org/abs/2006.15704)
+- Li et al. 2020. *PyTorch Distributed: Experiences on Accelerating Data Parallel Training*. [https://arxiv.org/abs/2006.15704](https://arxiv.org/abs/2006.15704)
 
 <a id="bib-bx-23-dtensor"></a>
 
@@ -6552,11 +6552,11 @@
 
 <a id="bib-bx-23-falcon"></a>
 
-- al., W. e.. 2024. *FALCON: Pinpointing and Mitigating Stragglers for Large-Scale Hybrid-Parallel Training*. [https://arxiv.org/abs/2410.12588](https://arxiv.org/abs/2410.12588)
+- Wu et al. 2024. *FALCON: Pinpointing and Mitigating Stragglers for Large-Scale Hybrid-Parallel Training*. [https://arxiv.org/abs/2410.12588](https://arxiv.org/abs/2410.12588)
 
 <a id="bib-bx-23-fsdp"></a>
 
-- al., Z. e.. 2023. *PyTorch FSDP: Experiences on Scaling Fully Sharded Data Parallel*. [https://arxiv.org/abs/2304.11277](https://arxiv.org/abs/2304.11277)
+- Zhao et al. 2023. *PyTorch FSDP: Experiences on Scaling Fully Sharded Data Parallel*. [https://arxiv.org/abs/2304.11277](https://arxiv.org/abs/2304.11277)
 
 <a id="bib-bx-23-garwood"></a>
 
@@ -6564,11 +6564,11 @@
 
 <a id="bib-bx-23-gpipe"></a>
 
-- al., H. e.. 2018. *GPipe: Efficient Training of Giant Neural Networks using Pipeline Parallelism*. [https://arxiv.org/abs/1811.06965](https://arxiv.org/abs/1811.06965)
+- Huang et al. 2018. *GPipe: Efficient Training of Giant Neural Networks using Pipeline Parallelism*. [https://arxiv.org/abs/1811.06965](https://arxiv.org/abs/1811.06965)
 
 <a id="bib-bx-23-interleave"></a>
 
-- al., N. e.. 2021. *Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM*. [https://arxiv.org/abs/2104.04473](https://arxiv.org/abs/2104.04473)
+- Narayanan et al. 2021. *Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM*. [https://arxiv.org/abs/2104.04473](https://arxiv.org/abs/2104.04473)
 
 <a id="bib-bx-23-launch"></a>
 
@@ -6576,15 +6576,15 @@
 
 <a id="bib-bx-23-llama"></a>
 
-- al., G. e.. 2024. *The Llama 3 Herd of Models*. [https://arxiv.org/abs/2407.21783](https://arxiv.org/abs/2407.21783)
+- Grattafiori et al. 2024. *The Llama 3 Herd of Models*. [https://arxiv.org/abs/2407.21783](https://arxiv.org/abs/2407.21783)
 
 <a id="bib-bx-23-mega"></a>
 
-- al., J. e.. 2024. *MegaScale: Scaling Large Language Model Training to More Than 10,000 GPUs*. [https://arxiv.org/abs/2402.15627](https://arxiv.org/abs/2402.15627)
+- Jiang et al. 2024. *MegaScale: Scaling Large Language Model Training to More Than 10,000 GPUs*. [https://arxiv.org/abs/2402.15627](https://arxiv.org/abs/2402.15627)
 
 <a id="bib-bx-23-megatron"></a>
 
-- al., S. e.. 2019. *Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism*. [https://arxiv.org/abs/1909.08053](https://arxiv.org/abs/1909.08053)
+- Shoeybi et al. 2019. *Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism*. [https://arxiv.org/abs/1909.08053](https://arxiv.org/abs/1909.08053)
 
 <a id="bib-bx-23-mesh"></a>
 
@@ -6604,15 +6604,15 @@
 
 <a id="bib-bx-23-oobleck"></a>
 
-- al., J. e.. 2023. *Oobleck: Resilient Distributed Training of Large Models Using Pipeline Templates*. [https://arxiv.org/abs/2309.08125](https://arxiv.org/abs/2309.08125)
+- Jang et al. 2023. *Oobleck: Resilient Distributed Training of Large Models Using Pipeline Templates*. [https://arxiv.org/abs/2309.08125](https://arxiv.org/abs/2309.08125)
 
 <a id="bib-bx-23-pipedream"></a>
 
-- al., H. e.. 2018. *PipeDream: Fast and Efficient Pipeline Parallel DNN Training*. [https://arxiv.org/abs/1806.03377](https://arxiv.org/abs/1806.03377)
+- Harlap et al. 2018. *PipeDream: Fast and Efficient Pipeline Parallel DNN Training*. [https://arxiv.org/abs/1806.03377](https://arxiv.org/abs/1806.03377)
 
 <a id="bib-bx-23-pollux"></a>
 
-- al., Q. e.. 2020. *Pollux: Co-adaptive Cluster Scheduling for Goodput-Optimized Deep Learning*. [https://arxiv.org/abs/2008.12260](https://arxiv.org/abs/2008.12260)
+- Qiao et al. 2020. *Pollux: Co-adaptive Cluster Scheduling for Goodput-Optimized Deep Learning*. [https://arxiv.org/abs/2008.12260](https://arxiv.org/abs/2008.12260)
 
 <a id="bib-bx-23-profiler"></a>
 
@@ -6628,11 +6628,11 @@
 
 <a id="bib-bx-23-ring"></a>
 
-- al., L. e.. 2023. *Ring Attention with Blockwise Transformers for Near-Infinite Context*. [https://arxiv.org/abs/2310.01889](https://arxiv.org/abs/2310.01889)
+- Liu et al. 2023. *Ring Attention with Blockwise Transformers for Near-Infinite Context*. [https://arxiv.org/abs/2310.01889](https://arxiv.org/abs/2310.01889)
 
 <a id="bib-bx-23-rsc"></a>
 
-- al., K. e.. 2024. *Revisiting Reliability in Large-Scale Machine Learning Research Clusters*. [https://arxiv.org/abs/2410.21680](https://arxiv.org/abs/2410.21680)
+- Kokolis et al. 2024. *Revisiting Reliability in Large-Scale Machine Learning Research Clusters*. [https://arxiv.org/abs/2410.21680](https://arxiv.org/abs/2410.21680)
 
 <a id="bib-bx-23-sbatch"></a>
 
@@ -6644,11 +6644,11 @@
 
 <a id="bib-bx-23-silent"></a>
 
-- al., M. e.. 2025. *Understanding Silent Data Corruption in LLM Training*. [https://arxiv.org/abs/2502.12340](https://arxiv.org/abs/2502.12340)
+- Ma et al. 2025. *Understanding Silent Data Corruption in LLM Training*. [https://arxiv.org/abs/2502.12340](https://arxiv.org/abs/2502.12340)
 
 <a id="bib-bx-23-sp"></a>
 
-- al., K. e.. 2022. *Reducing Activation Recomputation in Large Transformer Models*. [https://arxiv.org/abs/2205.05198](https://arxiv.org/abs/2205.05198)
+- Korthikanti et al. 2022. *Reducing Activation Recomputation in Large Transformer Models*. [https://arxiv.org/abs/2205.05198](https://arxiv.org/abs/2205.05198)
 
 <a id="bib-bx-23-srun"></a>
 
@@ -6656,15 +6656,15 @@
 
 <a id="bib-bx-23-states"></a>
 
-- al., M. e.. 2024. *DataStates-LLM: Lazy Asynchronous Checkpointing for Large Language Models*. [https://arxiv.org/abs/2406.10707](https://arxiv.org/abs/2406.10707)
+- Maurya et al. 2024. *DataStates-LLM: Lazy Asynchronous Checkpointing for Large Language Models*. [https://arxiv.org/abs/2406.10707](https://arxiv.org/abs/2406.10707)
 
 <a id="bib-bx-23-striped"></a>
 
-- al., B. e.. 2023. *Striped Attention: Faster Ring Attention for Causal Transformers*. [https://arxiv.org/abs/2311.09431](https://arxiv.org/abs/2311.09431)
+- Brandon et al. 2023. *Striped Attention: Faster Ring Attention for Causal Transformers*. [https://arxiv.org/abs/2311.09431](https://arxiv.org/abs/2311.09431)
 
 <a id="bib-bx-23-switch"></a>
 
-- al., F. e.. 2021. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity*. [https://arxiv.org/abs/2101.03961](https://arxiv.org/abs/2101.03961)
+- Fedus et al. 2021. *Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity*. [https://arxiv.org/abs/2101.03961](https://arxiv.org/abs/2101.03961)
 
 <a id="bib-bx-23-systems"></a>
 
@@ -6672,7 +6672,7 @@
 
 <a id="bib-bx-23-titan"></a>
 
-- al., L. e.. 2024. *TorchTitan: One-stop PyTorch native solution for production ready LLM pre-training*. [https://arxiv.org/abs/2410.06511](https://arxiv.org/abs/2410.06511)
+- Liang et al. 2024. *TorchTitan: One-stop PyTorch native solution for production ready LLM pre-training*. [https://arxiv.org/abs/2410.06511](https://arxiv.org/abs/2410.06511)
 
 <a id="bib-bx-23-torchft"></a>
 
@@ -6684,11 +6684,11 @@
 
 <a id="bib-bx-23-ulysses"></a>
 
-- al., J. e.. 2023. *DeepSpeed Ulysses: System Optimizations for Enabling Training of Extreme Long Sequence Transformer Models*. [https://arxiv.org/abs/2309.14509](https://arxiv.org/abs/2309.14509)
+- Jacobs et al. 2023. *DeepSpeed Ulysses: System Optimizations for Enabling Training of Extreme Long Sequence Transformer Models*. [https://arxiv.org/abs/2309.14509](https://arxiv.org/abs/2309.14509)
 
 <a id="bib-bx-23-upcycle"></a>
 
-- al., K. e.. 2022. *Sparse Upcycling: Training Mixture-of-Experts from Dense Checkpoints*. [https://arxiv.org/abs/2212.05055](https://arxiv.org/abs/2212.05055)
+- Komatsuzaki et al. 2022. *Sparse Upcycling: Training Mixture-of-Experts from Dense Checkpoints*. [https://arxiv.org/abs/2212.05055](https://arxiv.org/abs/2212.05055)
 
 <a id="bib-bx-23-vthree"></a>
 
@@ -6696,7 +6696,7 @@
 
 <a id="bib-bx-23-whatif"></a>
 
-- al., L. e.. 2025. *Understanding Stragglers in Large Model Training Using What-if Analysis*. [https://arxiv.org/abs/2505.05713](https://arxiv.org/abs/2505.05713)
+- Lin et al. 2025. *Understanding Stragglers in Large Model Training Using What-if Analysis*. [https://arxiv.org/abs/2505.05713](https://arxiv.org/abs/2505.05713)
 
 <a id="bib-bx-23-young"></a>
 
@@ -6704,11 +6704,11 @@
 
 <a id="bib-bx-23-zero"></a>
 
-- al., R. e.. 2019. *ZeRO: Memory Optimizations Toward Training Trillion Parameter Models*. [https://arxiv.org/abs/1910.02054](https://arxiv.org/abs/1910.02054)
+- Rajbhandari et al. 2019. *ZeRO: Memory Optimizations Toward Training Trillion Parameter Models*. [https://arxiv.org/abs/1910.02054](https://arxiv.org/abs/1910.02054)
 
 <a id="bib-bx-23-zerobubble"></a>
 
-- al., Q. e.. 2023. *Zero Bubble Pipeline Parallelism*. [https://arxiv.org/abs/2401.10241](https://arxiv.org/abs/2401.10241)
+- Qi et al. 2023. *Zero Bubble Pipeline Parallelism*. [https://arxiv.org/abs/2401.10241](https://arxiv.org/abs/2401.10241)
 
 <a id="bib-bx-24-a5"></a>
 
@@ -6716,15 +6716,15 @@
 
 <a id="bib-bx-24-adapter"></a>
 
-- al., H. e.. 2019. *Parameter-Efficient Transfer Learning for NLP*. [https://arxiv.org/abs/1902.00751](https://arxiv.org/abs/1902.00751)
+- Houlsby et al. 2019. *Parameter-Efficient Transfer Learning for NLP*. [https://arxiv.org/abs/1902.00751](https://arxiv.org/abs/1902.00751)
 
 <a id="bib-bx-24-arithmetic"></a>
 
-- al., I. e.. 2022. *Editing Models with Task Arithmetic*. [https://arxiv.org/abs/2212.04089](https://arxiv.org/abs/2212.04089)
+- Ilharco et al. 2022. *Editing Models with Task Arithmetic*. [https://arxiv.org/abs/2212.04089](https://arxiv.org/abs/2212.04089)
 
 <a id="bib-bx-24-banking"></a>
 
-- al., C. e.. 2020. *Efficient Intent Detection with Dual Sentence Encoders*. [https://arxiv.org/abs/2003.04807](https://arxiv.org/abs/2003.04807)
+- Casanueva et al. 2020. *Efficient Intent Detection with Dual Sentence Encoders*. [https://arxiv.org/abs/2003.04807](https://arxiv.org/abs/2003.04807)
 
 <a id="bib-bx-24-chat"></a>
 
@@ -6760,7 +6760,7 @@
 
 <a id="bib-bx-24-dare"></a>
 
-- al., Y. e.. 2023. *Language Models are Super Mario: Absorbing Abilities from Homologous Models as a Free Lunch*. [https://arxiv.org/abs/2311.03099](https://arxiv.org/abs/2311.03099)
+- Yu et al. 2023. *Language Models are Super Mario: Absorbing Abilities from Homologous Models as a Free Lunch*. [https://arxiv.org/abs/2311.03099](https://arxiv.org/abs/2311.03099)
 
 <a id="bib-bx-24-dataset"></a>
 
@@ -6772,23 +6772,23 @@
 
 <a id="bib-bx-24-dora"></a>
 
-- al., L. e.. 2024. *DoRA: Weight-Decomposed Low-Rank Adaptation*. [https://arxiv.org/abs/2402.09353](https://arxiv.org/abs/2402.09353)
+- Liu et al. 2024. *DoRA: Weight-Decomposed Low-Rank Adaptation*. [https://arxiv.org/abs/2402.09353](https://arxiv.org/abs/2402.09353)
 
 <a id="bib-bx-24-factory"></a>
 
-- al., Z. e.. 2024. *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models*. [https://arxiv.org/abs/2403.13372](https://arxiv.org/abs/2403.13372)
+- Zheng et al. 2024. *LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models*. [https://arxiv.org/abs/2403.13372](https://arxiv.org/abs/2403.13372)
 
 <a id="bib-bx-24-forget"></a>
 
-- al., B. e.. 2024. *LoRA Learns Less and Forgets Less*. [https://arxiv.org/abs/2405.09673](https://arxiv.org/abs/2405.09673)
+- Biderman et al. 2024. *LoRA Learns Less and Forgets Less*. [https://arxiv.org/abs/2405.09673](https://arxiv.org/abs/2405.09673)
 
 <a id="bib-bx-24-fsdp"></a>
 
-- al., Z. e.. 2023. *PyTorch FSDP: Experiences on Scaling Fully Sharded Data Parallel*. [https://arxiv.org/abs/2304.11277](https://arxiv.org/abs/2304.11277)
+- Zhao et al. 2023. *PyTorch FSDP: Experiences on Scaling Fully Sharded Data Parallel*. [https://arxiv.org/abs/2304.11277](https://arxiv.org/abs/2304.11277)
 
 <a id="bib-bx-24-galore"></a>
 
-- al., Z. e.. 2024. *GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection*. [https://arxiv.org/abs/2403.03507](https://arxiv.org/abs/2403.03507)
+- Zhao et al. 2024. *GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection*. [https://arxiv.org/abs/2403.03507](https://arxiv.org/abs/2403.03507)
 
 <a id="bib-bx-24-hybrid"></a>
 
@@ -6796,11 +6796,11 @@
 
 <a id="bib-bx-24-ia"></a>
 
-- al., L. e.. 2022. *Few-Shot Parameter-Efficient Fine-Tuning is Better and Cheaper than In-Context Learning*. [https://arxiv.org/abs/2205.05638](https://arxiv.org/abs/2205.05638)
+- Liu et al. 2022. *Few-Shot Parameter-Efficient Fine-Tuning is Better and Cheaper than In-Context Learning*. [https://arxiv.org/abs/2205.05638](https://arxiv.org/abs/2205.05638)
 
 <a id="bib-bx-24-ifeval"></a>
 
-- al., Z. e.. 2023. *Instruction-Following Evaluation for Large Language Models*. [https://arxiv.org/abs/2311.07911](https://arxiv.org/abs/2311.07911)
+- Zhou et al. 2023. *Instruction-Following Evaluation for Large Language Models*. [https://arxiv.org/abs/2311.07911](https://arxiv.org/abs/2311.07911)
 
 <a id="bib-bx-24-index27"></a>
 
@@ -6808,27 +6808,27 @@
 
 <a id="bib-bx-24-instruct"></a>
 
-- al., O. e.. 2022. *Training language models to follow instructions with human feedback*. [https://arxiv.org/abs/2203.02155](https://arxiv.org/abs/2203.02155)
+- Ouyang et al. 2022. *Training language models to follow instructions with human feedback*. [https://arxiv.org/abs/2203.02155](https://arxiv.org/abs/2203.02155)
 
 <a id="bib-bx-24-judge"></a>
 
-- al., Z. e.. 2023. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena*. [https://arxiv.org/abs/2306.05685](https://arxiv.org/abs/2306.05685)
+- Zheng et al. 2023. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena*. [https://arxiv.org/abs/2306.05685](https://arxiv.org/abs/2306.05685)
 
 <a id="bib-bx-24-lima"></a>
 
-- al., Z. e.. 2023. *LIMA: Less Is More for Alignment*. [https://arxiv.org/abs/2305.11206](https://arxiv.org/abs/2305.11206)
+- Zhou et al. 2023. *LIMA: Less Is More for Alignment*. [https://arxiv.org/abs/2305.11206](https://arxiv.org/abs/2305.11206)
 
 <a id="bib-bx-24-loftq"></a>
 
-- al., L. e.. 2023. *LoftQ: LoRA-Fine-Tuning-Aware Quantization for Large Language Models*. [https://arxiv.org/abs/2310.08659](https://arxiv.org/abs/2310.08659)
+- Li et al. 2023. *LoftQ: LoRA-Fine-Tuning-Aware Quantization for Large Language Models*. [https://arxiv.org/abs/2310.08659](https://arxiv.org/abs/2310.08659)
 
 <a id="bib-bx-24-lora"></a>
 
-- al., H. e.. 2021. *LoRA: Low-Rank Adaptation of Large Language Models*. [https://arxiv.org/abs/2106.09685](https://arxiv.org/abs/2106.09685)
+- Hu et al. 2021. *LoRA: Low-Rank Adaptation of Large Language Models*. [https://arxiv.org/abs/2106.09685](https://arxiv.org/abs/2106.09685)
 
 <a id="bib-bx-24-magpie"></a>
 
-- al., X. e.. 2024. *Magpie: Alignment Data Synthesis from Scratch by Prompting Aligned LLMs with Nothing*. [https://arxiv.org/abs/2406.08464](https://arxiv.org/abs/2406.08464)
+- Xu et al. 2024. *Magpie: Alignment Data Synthesis from Scratch by Prompting Aligned LLMs with Nothing*. [https://arxiv.org/abs/2406.08464](https://arxiv.org/abs/2406.08464)
 
 <a id="bib-bx-24-moe"></a>
 
@@ -6844,7 +6844,7 @@
 
 <a id="bib-bx-24-opt"></a>
 
-- al., D. e.. 2021. *8-bit Optimizers via Block-wise Quantization*. [https://arxiv.org/abs/2110.02861](https://arxiv.org/abs/2110.02861)
+- Dettmers et al. 2021. *8-bit Optimizers via Block-wise Quantization*. [https://arxiv.org/abs/2110.02861](https://arxiv.org/abs/2110.02861)
 
 <a id="bib-bx-24-peft"></a>
 
@@ -6852,11 +6852,11 @@
 
 <a id="bib-bx-24-pissa"></a>
 
-- al., M. e.. 2024. *PiSSA: Principal Singular Values and Singular Vectors Adaptation of Large Language Models*. [https://arxiv.org/abs/2404.02948](https://arxiv.org/abs/2404.02948)
+- Meng et al. 2024. *PiSSA: Principal Singular Values and Singular Vectors Adaptation of Large Language Models*. [https://arxiv.org/abs/2404.02948](https://arxiv.org/abs/2404.02948)
 
 <a id="bib-bx-24-plus"></a>
 
-- al., H. e.. 2024. *LoRA+: Efficient Low Rank Adaptation of Large Models*. [https://arxiv.org/abs/2402.12354](https://arxiv.org/abs/2402.12354)
+- Hayou et al. 2024. *LoRA+: Efficient Low Rank Adaptation of Large Models*. [https://arxiv.org/abs/2402.12354](https://arxiv.org/abs/2402.12354)
 
 <a id="bib-bx-24-practice"></a>
 
@@ -6868,19 +6868,19 @@
 
 <a id="bib-bx-24-prompt"></a>
 
-- al., L. e.. 2021. *The Power of Scale for Parameter-Efficient Prompt Tuning*. [https://arxiv.org/abs/2104.08691](https://arxiv.org/abs/2104.08691)
+- Lester et al. 2021. *The Power of Scale for Parameter-Efficient Prompt Tuning*. [https://arxiv.org/abs/2104.08691](https://arxiv.org/abs/2104.08691)
 
 <a id="bib-bx-24-qlora"></a>
 
-- al., D. e.. 2023. *QLoRA: Efficient Finetuning of Quantized LLMs*. [https://arxiv.org/abs/2305.14314](https://arxiv.org/abs/2305.14314)
+- Dettmers et al. 2023. *QLoRA: Efficient Finetuning of Quantized LLMs*. [https://arxiv.org/abs/2305.14314](https://arxiv.org/abs/2305.14314)
 
 <a id="bib-bx-24-qwen"></a>
 
-- al., Y. e.. 2025. *Qwen3 Technical Report*. [https://arxiv.org/abs/2505.09388](https://arxiv.org/abs/2505.09388)
+- Yang et al. 2025. *Qwen3 Technical Report*. [https://arxiv.org/abs/2505.09388](https://arxiv.org/abs/2505.09388)
 
 <a id="bib-bx-24-rag"></a>
 
-- al., L. e.. 2020. *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks*. [https://arxiv.org/abs/2005.11401](https://arxiv.org/abs/2005.11401)
+- Lewis et al. 2020. *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks*. [https://arxiv.org/abs/2005.11401](https://arxiv.org/abs/2005.11401)
 
 <a id="bib-bx-24-rs"></a>
 
@@ -6888,7 +6888,7 @@
 
 <a id="bib-bx-24-self"></a>
 
-- al., W. e.. 2022. *Self-Instruct: Aligning Language Models with Self-Generated Instructions*. [https://arxiv.org/abs/2212.10560](https://arxiv.org/abs/2212.10560)
+- Wang et al. 2022. *Self-Instruct: Aligning Language Models with Self-Generated Instructions*. [https://arxiv.org/abs/2212.10560](https://arxiv.org/abs/2212.10560)
 
 <a id="bib-bx-24-shard"></a>
 
@@ -6900,11 +6900,11 @@
 
 <a id="bib-bx-24-soup"></a>
 
-- al., W. e.. 2022. *Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time*. [https://arxiv.org/abs/2203.05482](https://arxiv.org/abs/2203.05482)
+- Wortsman et al. 2022. *Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time*. [https://arxiv.org/abs/2203.05482](https://arxiv.org/abs/2203.05482)
 
 <a id="bib-bx-24-star"></a>
 
-- al., Z. e.. 2022. *STaR: Bootstrapping Reasoning With Reasoning*. [https://arxiv.org/abs/2203.14465](https://arxiv.org/abs/2203.14465)
+- Zelikman et al. 2022. *STaR: Bootstrapping Reasoning With Reasoning*. [https://arxiv.org/abs/2203.14465](https://arxiv.org/abs/2203.14465)
 
 <a id="bib-bx-24-storage"></a>
 
@@ -6916,7 +6916,7 @@
 
 <a id="bib-bx-24-ties"></a>
 
-- al., Y. e.. 2023. *TIES-Merging: Resolving Interference When Merging Models*. [https://arxiv.org/abs/2306.01708](https://arxiv.org/abs/2306.01708)
+- Yadav et al. 2023. *TIES-Merging: Resolving Interference When Merging Models*. [https://arxiv.org/abs/2306.01708](https://arxiv.org/abs/2306.01708)
 
 <a id="bib-bx-24-tokenizer"></a>
 
@@ -6928,7 +6928,7 @@
 
 <a id="bib-bx-24-tulu"></a>
 
-- al., L. e.. 2024. *Tulu 3: Pushing Frontiers in Open Language Model Post-Training*. [https://arxiv.org/abs/2411.15124](https://arxiv.org/abs/2411.15124)
+- Lambert et al. 2024. *Tulu 3: Pushing Frontiers in Open Language Model Post-Training*. [https://arxiv.org/abs/2411.15124](https://arxiv.org/abs/2411.15124)
 
 <a id="bib-bx-24-tuludata"></a>
 
@@ -6948,11 +6948,11 @@
 
 <a id="bib-bx-24-vera"></a>
 
-- al., K. e.. 2023. *VeRA: Vector-based Random Matrix Adaptation*. [https://arxiv.org/abs/2310.11454](https://arxiv.org/abs/2310.11454)
+- Kopiczko et al. 2023. *VeRA: Vector-based Random Matrix Adaptation*. [https://arxiv.org/abs/2310.11454](https://arxiv.org/abs/2310.11454)
 
 <a id="bib-bx-24-zero"></a>
 
-- al., R. e.. 2021. *ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning*. [https://arxiv.org/abs/2104.07857](https://arxiv.org/abs/2104.07857)
+- Rajbhandari et al. 2021. *ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning*. [https://arxiv.org/abs/2104.07857](https://arxiv.org/abs/2104.07857)
 
 <a id="bib-bx-25-a5"></a>
 
@@ -6964,19 +6964,19 @@
 
 <a id="bib-bx-25-areal"></a>
 
-- al., F. e.. 2025. *AReaL: A Large-Scale Asynchronous Reinforcement Learning System for Language Reasoning*. [https://arxiv.org/abs/2505.24298](https://arxiv.org/abs/2505.24298)
+- Fu et al. 2025. *AReaL: A Large-Scale Asynchronous Reinforcement Learning System for Language Reasoning*. [https://arxiv.org/abs/2505.24298](https://arxiv.org/abs/2505.24298)
 
 <a id="bib-bx-25-async"></a>
 
-- al., N. e.. 2024. *Asynchronous RLHF: Faster and More Efficient Off-Policy RL for Language Models*. [https://arxiv.org/abs/2410.18252](https://arxiv.org/abs/2410.18252)
+- Noukhovitch et al. 2024. *Asynchronous RLHF: Faster and More Efficient Off-Policy RL for Language Models*. [https://arxiv.org/abs/2410.18252](https://arxiv.org/abs/2410.18252)
 
 <a id="bib-bx-25-bbq"></a>
 
-- al., P. e.. 2021. *BBQ: A Hand-Built Bias Benchmark for Question Answering*. [https://arxiv.org/abs/2110.08193](https://arxiv.org/abs/2110.08193)
+- Parrish et al. 2021. *BBQ: A Hand-Built Bias Benchmark for Question Answering*. [https://arxiv.org/abs/2110.08193](https://arxiv.org/abs/2110.08193)
 
 <a id="bib-bx-25-bonbound"></a>
 
-- al., B. e.. 2024. *Theoretical guarantees on the best-of-n alignment policy*. [https://arxiv.org/abs/2401.01879](https://arxiv.org/abs/2401.01879)
+- Beirami et al. 2024. *Theoretical guarantees on the best-of-n alignment policy*. [https://arxiv.org/abs/2401.01879](https://arxiv.org/abs/2401.01879)
 
 <a id="bib-bx-25-cispo"></a>
 
@@ -6984,11 +6984,11 @@
 
 <a id="bib-bx-25-cobbe"></a>
 
-- al., C. e.. 2021. *Training Verifiers to Solve Math Word Problems*. [https://arxiv.org/abs/2110.14168](https://arxiv.org/abs/2110.14168)
+- Cobbe et al. 2021. *Training Verifiers to Solve Math Word Problems*. [https://arxiv.org/abs/2110.14168](https://arxiv.org/abs/2110.14168)
 
 <a id="bib-bx-25-constitution"></a>
 
-- al., B. e.. 2022. *Constitutional AI: Harmlessness from AI Feedback*. [https://arxiv.org/abs/2212.08073](https://arxiv.org/abs/2212.08073)
+- Bai et al. 2022. *Constitutional AI: Harmlessness from AI Feedback*. [https://arxiv.org/abs/2212.08073](https://arxiv.org/abs/2212.08073)
 
 <a id="bib-bx-25-cs15"></a>
 
@@ -7008,107 +7008,107 @@
 
 <a id="bib-bx-25-dapo"></a>
 
-- al., Y. e.. 2025. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale*. [https://arxiv.org/abs/2503.14476](https://arxiv.org/abs/2503.14476)
+- Yu et al. 2025. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale*. [https://arxiv.org/abs/2503.14476](https://arxiv.org/abs/2503.14476)
 
 <a id="bib-bx-25-deepmath"></a>
 
-- al., S. e.. 2024. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models*. [https://arxiv.org/abs/2402.03300](https://arxiv.org/abs/2402.03300)
+- Shao et al. 2024. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models*. [https://arxiv.org/abs/2402.03300](https://arxiv.org/abs/2402.03300)
 
 <a id="bib-bx-25-deliberate"></a>
 
-- al., G. e.. 2024. *Deliberative Alignment: Reasoning Enables Safer Language Models*. [https://arxiv.org/abs/2412.16339](https://arxiv.org/abs/2412.16339)
+- Guan et al. 2024. *Deliberative Alignment: Reasoning Enables Safer Language Models*. [https://arxiv.org/abs/2412.16339](https://arxiv.org/abs/2412.16339)
 
 <a id="bib-bx-25-details"></a>
 
-- al., H. e.. 2024. *The N+ Implementation Details of RLHF with PPO: A Case Study on TL;DR Summarization*. [https://arxiv.org/abs/2403.17031](https://arxiv.org/abs/2403.17031)
+- Huang et al. 2024. *The N+ Implementation Details of RLHF with PPO: A Case Study on TL;DR Summarization*. [https://arxiv.org/abs/2403.17031](https://arxiv.org/abs/2403.17031)
 
 <a id="bib-bx-25-displace"></a>
 
-- al., R. e.. 2024. *Unintentional Unalignment: Likelihood Displacement in Direct Preference Optimization*. [https://arxiv.org/abs/2410.08847](https://arxiv.org/abs/2410.08847)
+- Razin et al. 2024. *Unintentional Unalignment: Likelihood Displacement in Direct Preference Optimization*. [https://arxiv.org/abs/2410.08847](https://arxiv.org/abs/2410.08847)
 
 <a id="bib-bx-25-dpo"></a>
 
-- al., R. e.. 2023. *Direct Preference Optimization: Your Language Model is Secretly a Reward Model*. [https://arxiv.org/abs/2305.18290](https://arxiv.org/abs/2305.18290)
+- Rafailov et al. 2023. *Direct Preference Optimization: Your Language Model is Secretly a Reward Model*. [https://arxiv.org/abs/2305.18290](https://arxiv.org/abs/2305.18290)
 
 <a id="bib-bx-25-drgrpo"></a>
 
-- al., L. e.. 2025. *Understanding R1-Zero-Like Training: A Critical Perspective*. [https://arxiv.org/abs/2503.20783](https://arxiv.org/abs/2503.20783)
+- Liu et al. 2025. *Understanding R1-Zero-Like Training: A Critical Perspective*. [https://arxiv.org/abs/2503.20783](https://arxiv.org/abs/2503.20783)
 
 <a id="bib-bx-25-ensemble"></a>
 
-- al., E. e.. 2023. *Helping or Herding? Reward Model Ensembles Mitigate but do not Eliminate Reward Hacking*. [https://arxiv.org/abs/2312.09244](https://arxiv.org/abs/2312.09244)
+- Eisenstein et al. 2023. *Helping or Herding? Reward Model Ensembles Mitigate but do not Eliminate Reward Hacking*. [https://arxiv.org/abs/2312.09244](https://arxiv.org/abs/2312.09244)
 
 <a id="bib-bx-25-entropy"></a>
 
-- al., C. e.. 2025. *The Entropy Mechanism of Reinforcement Learning for Reasoning Language Models*. [https://arxiv.org/abs/2505.22617](https://arxiv.org/abs/2505.22617)
+- Cui et al. 2025. *The Entropy Mechanism of Reinforcement Learning for Reasoning Language Models*. [https://arxiv.org/abs/2505.22617](https://arxiv.org/abs/2505.22617)
 
 <a id="bib-bx-25-gae"></a>
 
-- al., S. e.. 2015. *High-Dimensional Continuous Control Using Generalized Advantage Estimation*. [https://arxiv.org/abs/1506.02438](https://arxiv.org/abs/1506.02438)
+- Schulman et al. 2015. *High-Dimensional Continuous Control Using Generalized Advantage Estimation*. [https://arxiv.org/abs/1506.02438](https://arxiv.org/abs/1506.02438)
 
 <a id="bib-bx-25-gao"></a>
 
-- al., G. e.. 2022. *Scaling Laws for Reward Model Overoptimization*. [https://arxiv.org/abs/2210.10760](https://arxiv.org/abs/2210.10760)
+- Gao et al. 2022. *Scaling Laws for Reward Model Overoptimization*. [https://arxiv.org/abs/2210.10760](https://arxiv.org/abs/2210.10760)
 
 <a id="bib-bx-25-gspo"></a>
 
-- al., Z. e.. 2025. *Group Sequence Policy Optimization*. [https://arxiv.org/abs/2507.18071](https://arxiv.org/abs/2507.18071)
+- Zheng et al. 2025. *Group Sequence Policy Optimization*. [https://arxiv.org/abs/2507.18071](https://arxiv.org/abs/2507.18071)
 
 <a id="bib-bx-25-harm"></a>
 
-- al., M. e.. 2024. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal*. [https://arxiv.org/abs/2402.04249](https://arxiv.org/abs/2402.04249)
+- Mazeika et al. 2024. *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal*. [https://arxiv.org/abs/2402.04249](https://arxiv.org/abs/2402.04249)
 
 <a id="bib-bx-25-hh"></a>
 
-- al., B. e.. 2022. *Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback*. [https://arxiv.org/abs/2204.05862](https://arxiv.org/abs/2204.05862)
+- Bai et al. 2022. *Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback*. [https://arxiv.org/abs/2204.05862](https://arxiv.org/abs/2204.05862)
 
 <a id="bib-bx-25-hybrid"></a>
 
-- al., S. e.. 2024. *HybridFlow: A Flexible and Efficient RLHF Framework*. [https://arxiv.org/abs/2409.19256](https://arxiv.org/abs/2409.19256)
+- Sheng et al. 2024. *HybridFlow: A Flexible and Efficient RLHF Framework*. [https://arxiv.org/abs/2409.19256](https://arxiv.org/abs/2409.19256)
 
 <a id="bib-bx-25-instruct"></a>
 
-- al., O. e.. 2022. *Training language models to follow instructions with human feedback*. [https://arxiv.org/abs/2203.02155](https://arxiv.org/abs/2203.02155)
+- Ouyang et al. 2022. *Training language models to follow instructions with human feedback*. [https://arxiv.org/abs/2203.02155](https://arxiv.org/abs/2203.02155)
 
 <a id="bib-bx-25-ipo"></a>
 
-- al., A. e.. 2023. *A General Theoretical Paradigm to Understand Learning from Human Preferences*. [https://arxiv.org/abs/2310.12036](https://arxiv.org/abs/2310.12036)
+- Azar et al. 2023. *A General Theoretical Paradigm to Understand Learning from Human Preferences*. [https://arxiv.org/abs/2310.12036](https://arxiv.org/abs/2310.12036)
 
 <a id="bib-bx-25-kto"></a>
 
-- al., E. e.. 2024. *KTO: Model Alignment as Prospect Theoretic Optimization*. [https://arxiv.org/abs/2402.01306](https://arxiv.org/abs/2402.01306)
+- Ethayarajh et al. 2024. *KTO: Model Alignment as Prospect Theoretic Optimization*. [https://arxiv.org/abs/2402.01306](https://arxiv.org/abs/2402.01306)
 
 <a id="bib-bx-25-length"></a>
 
-- al., D. e.. 2024. *Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators*. [https://arxiv.org/abs/2404.04475](https://arxiv.org/abs/2404.04475)
+- Dubois et al. 2024. *Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators*. [https://arxiv.org/abs/2404.04475](https://arxiv.org/abs/2404.04475)
 
 <a id="bib-bx-25-mark"></a>
 
-- al., K. e.. 2023. *A Watermark for Large Language Models*. [https://arxiv.org/abs/2301.10226](https://arxiv.org/abs/2301.10226)
+- Kirchenbauer et al. 2023. *A Watermark for Large Language Models*. [https://arxiv.org/abs/2301.10226](https://arxiv.org/abs/2301.10226)
 
 <a id="bib-bx-25-memory"></a>
 
-- al., C. e.. 2022. *Quantifying Memorization Across Neural Language Models*. [https://arxiv.org/abs/2202.07646](https://arxiv.org/abs/2202.07646)
+- Carlini et al. 2022. *Quantifying Memorization Across Neural Language Models*. [https://arxiv.org/abs/2202.07646](https://arxiv.org/abs/2202.07646)
 
 <a id="bib-bx-25-oapl"></a>
 
-- al., R. e.. 2026. *LLMs Can Learn to Reason Via Off-Policy RL*. [https://arxiv.org/abs/2602.19362](https://arxiv.org/abs/2602.19362)
+- Ritter et al. 2026. *LLMs Can Learn to Reason Via Off-Policy RL*. [https://arxiv.org/abs/2602.19362](https://arxiv.org/abs/2602.19362)
 
 <a id="bib-bx-25-online"></a>
 
-- al., G. e.. 2024. *Direct Language Model Alignment from Online AI Feedback*. [https://arxiv.org/abs/2402.04792](https://arxiv.org/abs/2402.04792)
+- Guo et al. 2024. *Direct Language Model Alignment from Online AI Feedback*. [https://arxiv.org/abs/2402.04792](https://arxiv.org/abs/2402.04792)
 
 <a id="bib-bx-25-openrlhf"></a>
 
-- al., H. e.. 2024. *OpenRLHF: An Easy-to-use, Scalable and High-performance RLHF Framework*. [https://arxiv.org/abs/2405.11143](https://arxiv.org/abs/2405.11143)
+- Hu et al. 2024. *OpenRLHF: An Easy-to-use, Scalable and High-performance RLHF Framework*. [https://arxiv.org/abs/2405.11143](https://arxiv.org/abs/2405.11143)
 
 <a id="bib-bx-25-orpo"></a>
 
-- al., H. e.. 2024. *ORPO: Monolithic Preference Optimization without Reference Model*. [https://arxiv.org/abs/2403.07691](https://arxiv.org/abs/2403.07691)
+- Hong et al. 2024. *ORPO: Monolithic Preference Optimization without Reference Model*. [https://arxiv.org/abs/2403.07691](https://arxiv.org/abs/2403.07691)
 
 <a id="bib-bx-25-ppo"></a>
 
-- al., S. e.. 2017. *Proximal Policy Optimization Algorithms*. [https://arxiv.org/abs/1707.06347](https://arxiv.org/abs/1707.06347)
+- Schulman et al. 2017. *Proximal Policy Optimization Algorithms*. [https://arxiv.org/abs/1707.06347](https://arxiv.org/abs/1707.06347)
 
 <a id="bib-bx-25-ppobase"></a>
 
@@ -7120,27 +7120,27 @@
 
 <a id="bib-bx-25-reinforce"></a>
 
-- al., A. e.. 2024. *Back to Basics: Revisiting REINFORCE Style Optimization for Learning from Human Feedback in LLMs*. [https://arxiv.org/abs/2402.14740](https://arxiv.org/abs/2402.14740)
+- Ahmadian et al. 2024. *Back to Basics: Revisiting REINFORCE Style Optimization for Learning from Human Feedback in LLMs*. [https://arxiv.org/abs/2402.14740](https://arxiv.org/abs/2402.14740)
 
 <a id="bib-bx-25-rewardbench"></a>
 
-- al., L. e.. 2024. *RewardBench: Evaluating Reward Models for Language Modeling*. [https://arxiv.org/abs/2403.13787](https://arxiv.org/abs/2403.13787)
+- Lambert et al. 2024. *RewardBench: Evaluating Reward Models for Language Modeling*. [https://arxiv.org/abs/2403.13787](https://arxiv.org/abs/2403.13787)
 
 <a id="bib-bx-25-sao"></a>
 
-- al., H. e.. 2026. *Single-Rollout Asynchronous Optimization for Agentic Reinforcement Learning*. [https://arxiv.org/abs/2607.07508](https://arxiv.org/abs/2607.07508)
+- Hou et al. 2026. *Single-Rollout Asynchronous Optimization for Agentic Reinforcement Learning*. [https://arxiv.org/abs/2607.07508](https://arxiv.org/abs/2607.07508)
 
 <a id="bib-bx-25-scale"></a>
 
-- al., K. e.. 2025. *The Art of Scaling Reinforcement Learning Compute for LLMs*. [https://arxiv.org/abs/2510.13786](https://arxiv.org/abs/2510.13786)
+- Khatri et al. 2025. *The Art of Scaling Reinforcement Learning Compute for LLMs*. [https://arxiv.org/abs/2510.13786](https://arxiv.org/abs/2510.13786)
 
 <a id="bib-bx-25-simpo"></a>
 
-- al., M. e.. 2024. *SimPO: Simple Preference Optimization with a Reference-Free Reward*. [https://arxiv.org/abs/2405.14734](https://arxiv.org/abs/2405.14734)
+- Meng et al. 2024. *SimPO: Simple Preference Optimization with a Reference-Free Reward*. [https://arxiv.org/abs/2405.14734](https://arxiv.org/abs/2405.14734)
 
 <a id="bib-bx-25-syc"></a>
 
-- al., S. e.. 2023. *Towards Understanding Sycophancy in Language Models*. [https://arxiv.org/abs/2310.13548](https://arxiv.org/abs/2310.13548)
+- Sharma et al. 2023. *Towards Understanding Sycophancy in Language Models*. [https://arxiv.org/abs/2310.13548](https://arxiv.org/abs/2310.13548)
 
 <a id="bib-bx-25-tang"></a>
 
@@ -7148,7 +7148,7 @@
 
 <a id="bib-bx-25-uf"></a>
 
-- al., C. e.. 2023. *UltraFeedback: Boosting Language Models with Scaled AI Feedback*. [https://arxiv.org/abs/2310.01377](https://arxiv.org/abs/2310.01377)
+- Cui et al. 2023. *UltraFeedback: Boosting Language Models with Scaled AI Feedback*. [https://arxiv.org/abs/2310.01377](https://arxiv.org/abs/2310.01377)
 
 <a id="bib-bx-25-ufcard"></a>
 
@@ -7156,11 +7156,11 @@
 
 <a id="bib-bx-25-vcpo"></a>
 
-- al., H. e.. 2026. *Stable Asynchrony: Variance-Controlled Off-Policy RL for LLMs*. [https://arxiv.org/abs/2602.17616](https://arxiv.org/abs/2602.17616)
+- Huang et al. 2026. *Stable Asynchrony: Variance-Controlled Off-Policy RL for LLMs*. [https://arxiv.org/abs/2602.17616](https://arxiv.org/abs/2602.17616)
 
 <a id="bib-bx-25-xstest"></a>
 
-- al., R. e.. 2023. *XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models*. [https://arxiv.org/abs/2308.01263](https://arxiv.org/abs/2308.01263)
+- Röttger et al. 2023. *XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models*. [https://arxiv.org/abs/2308.01263](https://arxiv.org/abs/2308.01263)
 
 <a id="bib-bx-26-a"></a>
 
@@ -7172,15 +7172,15 @@
 
 <a id="bib-bx-26-bench"></a>
 
-- al., Z. e.. 2024. *ProcessBench: Identifying Process Errors in Mathematical Reasoning*. [https://arxiv.org/abs/2412.06559](https://arxiv.org/abs/2412.06559)
+- Zheng et al. 2024. *ProcessBench: Identifying Process Errors in Mathematical Reasoning*. [https://arxiv.org/abs/2412.06559](https://arxiv.org/abs/2412.06559)
 
 <a id="bib-bx-26-best"></a>
 
-- al., B. e.. 2024. *Theoretical guarantees on the best-of-n alignment policy*. [https://arxiv.org/abs/2401.01879](https://arxiv.org/abs/2401.01879)
+- Beirami et al. 2024. *Theoretical guarantees on the best-of-n alignment policy*. [https://arxiv.org/abs/2401.01879](https://arxiv.org/abs/2401.01879)
 
 <a id="bib-bx-26-brown"></a>
 
-- al., B. e.. 2024. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling*. [https://arxiv.org/abs/2407.21787](https://arxiv.org/abs/2407.21787)
+- Brown et al. 2024. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling*. [https://arxiv.org/abs/2407.21787](https://arxiv.org/abs/2407.21787)
 
 <a id="bib-bx-26-c15"></a>
 
@@ -7192,7 +7192,7 @@
 
 <a id="bib-bx-26-cobbe"></a>
 
-- al., C. e.. 2021. *Training Verifiers to Solve Math Word Problems*. [https://arxiv.org/abs/2110.14168](https://arxiv.org/abs/2110.14168)
+- Cobbe et al. 2021. *Training Verifiers to Solve Math Word Problems*. [https://arxiv.org/abs/2110.14168](https://arxiv.org/abs/2110.14168)
 
 <a id="bib-bx-26-conf"></a>
 
@@ -7204,11 +7204,11 @@
 
 <a id="bib-bx-26-dagger"></a>
 
-- al., R. e.. 2011. *A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning*. [https://proceedings.mlr.press/v15/ross11a.html](https://proceedings.mlr.press/v15/ross11a.html)
+- Ross et al. 2011. *A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning*. [https://proceedings.mlr.press/v15/ross11a.html](https://proceedings.mlr.press/v15/ross11a.html)
 
 <a id="bib-bx-26-dr"></a>
 
-- al., L. e.. 2025. *Understanding R1-Zero-Like Training: A Critical Perspective*. [https://arxiv.org/abs/2503.20783](https://arxiv.org/abs/2503.20783)
+- Liu et al. 2025. *Understanding R1-Zero-Like Training: A Critical Perspective*. [https://arxiv.org/abs/2503.20783](https://arxiv.org/abs/2503.20783)
 
 <a id="bib-bx-26-dse"></a>
 
@@ -7216,15 +7216,15 @@
 
 <a id="bib-bx-26-gen"></a>
 
-- al., Z. e.. 2024. *Generative Verifiers: Reward Modeling as Next-Token Prediction*. [https://arxiv.org/abs/2408.15240](https://arxiv.org/abs/2408.15240)
+- Zhang et al. 2024. *Generative Verifiers: Reward Modeling as Next-Token Prediction*. [https://arxiv.org/abs/2408.15240](https://arxiv.org/abs/2408.15240)
 
 <a id="bib-bx-26-gkd"></a>
 
-- al., A. e.. 2023. *On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes*. [https://arxiv.org/abs/2306.13649](https://arxiv.org/abs/2306.13649)
+- Agarwal et al. 2023. *On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes*. [https://arxiv.org/abs/2306.13649](https://arxiv.org/abs/2306.13649)
 
 <a id="bib-bx-26-gsm"></a>
 
-- al., M. e.. 2024. *GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models*. [https://arxiv.org/abs/2410.05229](https://arxiv.org/abs/2410.05229)
+- Mirzadeh et al. 2024. *GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models*. [https://arxiv.org/abs/2410.05229](https://arxiv.org/abs/2410.05229)
 
 <a id="bib-bx-26-kimi"></a>
 
@@ -7232,11 +7232,11 @@
 
 <a id="bib-bx-26-light"></a>
 
-- al., L. e.. 2023. *Let's Verify Step by Step*. [https://arxiv.org/abs/2305.20050](https://arxiv.org/abs/2305.20050)
+- Lightman et al. 2023. *Let's Verify Step by Step*. [https://arxiv.org/abs/2305.20050](https://arxiv.org/abs/2305.20050)
 
 <a id="bib-bx-26-mini"></a>
 
-- al., G. e.. 2023. *MiniLLM: On-Policy Distillation of Large Language Models*. [https://arxiv.org/abs/2306.08543](https://arxiv.org/abs/2306.08543)
+- Gu et al. 2023. *MiniLLM: On-Policy Distillation of Large Language Models*. [https://arxiv.org/abs/2306.08543](https://arxiv.org/abs/2306.08543)
 
 <a id="bib-bx-26-oss"></a>
 
@@ -7244,19 +7244,19 @@
 
 <a id="bib-bx-26-over"></a>
 
-- al., C. e.. 2024. *Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs*. [https://arxiv.org/abs/2412.21187](https://arxiv.org/abs/2412.21187)
+- Chen et al. 2024. *Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs*. [https://arxiv.org/abs/2412.21187](https://arxiv.org/abs/2412.21187)
 
 <a id="bib-bx-26-pass"></a>
 
-- al., C. e.. 2021. *Evaluating Large Language Models Trained on Code*. [https://arxiv.org/abs/2107.03374](https://arxiv.org/abs/2107.03374)
+- Chen et al. 2021. *Evaluating Large Language Models Trained on Code*. [https://arxiv.org/abs/2107.03374](https://arxiv.org/abs/2107.03374)
 
 <a id="bib-bx-26-power"></a>
 
-- al., S. e.. 2025. *How Do Large Language Monkeys Get Their Power (Laws)?*. [https://arxiv.org/abs/2502.17578](https://arxiv.org/abs/2502.17578)
+- Schaeffer et al. 2025. *How Do Large Language Monkeys Get Their Power (Laws)?*. [https://arxiv.org/abs/2502.17578](https://arxiv.org/abs/2502.17578)
 
 <a id="bib-bx-26-pro"></a>
 
-- al., L. e.. 2025. *ProRL: Prolonged Reinforcement Learning Expands Reasoning Boundaries in Large Language Models*. [https://arxiv.org/abs/2505.24864](https://arxiv.org/abs/2505.24864)
+- Liu et al. 2025. *ProRL: Prolonged Reinforcement Learning Expands Reasoning Boundaries in Large Language Models*. [https://arxiv.org/abs/2505.24864](https://arxiv.org/abs/2505.24864)
 
 <a id="bib-bx-26-q06"></a>
 
@@ -7276,7 +7276,7 @@
 
 <a id="bib-bx-26-qwen"></a>
 
-- al., Y. e.. 2025. *Qwen3 Technical Report*. [https://arxiv.org/abs/2505.09388](https://arxiv.org/abs/2505.09388)
+- Yang et al. 2025. *Qwen3 Technical Report*. [https://arxiv.org/abs/2505.09388](https://arxiv.org/abs/2505.09388)
 
 <a id="bib-bx-26-r1"></a>
 
@@ -7284,7 +7284,7 @@
 
 <a id="bib-bx-26-revise"></a>
 
-- al., H. e.. 2023. *Large Language Models Cannot Self-Correct Reasoning Yet*. [https://arxiv.org/abs/2310.01798](https://arxiv.org/abs/2310.01798)
+- Huang et al. 2023. *Large Language Models Cannot Self-Correct Reasoning Yet*. [https://arxiv.org/abs/2310.01798](https://arxiv.org/abs/2310.01798)
 
 <a id="bib-bx-26-router"></a>
 
@@ -7292,11 +7292,11 @@
 
 <a id="bib-bx-26-s1"></a>
 
-- al., M. e.. 2025. *s1: Simple test-time scaling*. [https://arxiv.org/abs/2501.19393](https://arxiv.org/abs/2501.19393)
+- Muennighoff et al. 2025. *s1: Simple test-time scaling*. [https://arxiv.org/abs/2501.19393](https://arxiv.org/abs/2501.19393)
 
 <a id="bib-bx-26-self"></a>
 
-- al., Z. e.. 2026. *Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models*. [https://arxiv.org/abs/2601.18734](https://arxiv.org/abs/2601.18734)
+- Zhao et al. 2026. *Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models*. [https://arxiv.org/abs/2601.18734](https://arxiv.org/abs/2601.18734)
 
 <a id="bib-bx-26-seq"></a>
 
@@ -7304,43 +7304,43 @@
 
 <a id="bib-bx-26-shepherd"></a>
 
-- al., W. e.. 2023. *Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations*. [https://arxiv.org/abs/2312.08935](https://arxiv.org/abs/2312.08935)
+- Wang et al. 2023. *Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations*. [https://arxiv.org/abs/2312.08935](https://arxiv.org/abs/2312.08935)
 
 <a id="bib-bx-26-snell"></a>
 
-- al., S. e.. 2024. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters*. [https://arxiv.org/abs/2408.03314](https://arxiv.org/abs/2408.03314)
+- Snell et al. 2024. *Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters*. [https://arxiv.org/abs/2408.03314](https://arxiv.org/abs/2408.03314)
 
 <a id="bib-bx-26-soft"></a>
 
-- al., H. e.. 2015. *Distilling the Knowledge in a Neural Network*. [https://arxiv.org/abs/1503.02531](https://arxiv.org/abs/1503.02531)
+- Hinton et al. 2015. *Distilling the Knowledge in a Neural Network*. [https://arxiv.org/abs/1503.02531](https://arxiv.org/abs/1503.02531)
 
 <a id="bib-bx-26-sparse"></a>
 
-- al., A. e.. 2025. *Sparse Logit Sampling: Accelerating Knowledge Distillation in LLMs*. [https://arxiv.org/abs/2503.16870](https://arxiv.org/abs/2503.16870)
+- Anshumann et al. 2025. *Sparse Logit Sampling: Accelerating Knowledge Distillation in LLMs*. [https://arxiv.org/abs/2503.16870](https://arxiv.org/abs/2503.16870)
 
 <a id="bib-bx-26-star"></a>
 
-- al., Z. e.. 2022. *STaR: Bootstrapping Reasoning With Reasoning*. [https://arxiv.org/abs/2203.14465](https://arxiv.org/abs/2203.14465)
+- Zelikman et al. 2022. *STaR: Bootstrapping Reasoning With Reasoning*. [https://arxiv.org/abs/2203.14465](https://arxiv.org/abs/2203.14465)
 
 <a id="bib-bx-26-uesato"></a>
 
-- al., U. e.. 2022. *Solving math word problems with process- and outcome-based feedback*. [https://arxiv.org/abs/2211.14275](https://arxiv.org/abs/2211.14275)
+- Uesato et al. 2022. *Solving math word problems with process- and outcome-based feedback*. [https://arxiv.org/abs/2211.14275](https://arxiv.org/abs/2211.14275)
 
 <a id="bib-bx-26-uld"></a>
 
-- al., B. e.. 2024. *Towards Cross-Tokenizer Distillation: the Universal Logit Distillation Loss for LLMs*. [https://arxiv.org/abs/2402.12030](https://arxiv.org/abs/2402.12030)
+- Boizard et al. 2024. *Towards Cross-Tokenizer Distillation: the Universal Logit Distillation Loss for LLMs*. [https://arxiv.org/abs/2402.12030](https://arxiv.org/abs/2402.12030)
 
 <a id="bib-bx-26-vote"></a>
 
-- al., W. e.. 2022. *Self-Consistency Improves Chain of Thought Reasoning in Language Models*. [https://arxiv.org/abs/2203.11171](https://arxiv.org/abs/2203.11171)
+- Wang et al. 2022. *Self-Consistency Improves Chain of Thought Reasoning in Language Models*. [https://arxiv.org/abs/2203.11171](https://arxiv.org/abs/2203.11171)
 
 <a id="bib-bx-26-wu"></a>
 
-- al., W. e.. 2024. *Inference Scaling Laws: An Empirical Analysis of Compute-Optimal Inference for Problem-Solving with Language Models*. [https://arxiv.org/abs/2408.00724](https://arxiv.org/abs/2408.00724)
+- Wu et al. 2024. *Inference Scaling Laws: An Empirical Analysis of Compute-Optimal Inference for Problem-Solving with Language Models*. [https://arxiv.org/abs/2408.00724](https://arxiv.org/abs/2408.00724)
 
 <a id="bib-bx-26-yue"></a>
 
-- al., Y. e.. 2025. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?*. [https://arxiv.org/abs/2504.13837](https://arxiv.org/abs/2504.13837)
+- Yue et al. 2025. *Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?*. [https://arxiv.org/abs/2504.13837](https://arxiv.org/abs/2504.13837)
 
 <a id="bib-bx-26-z2"></a>
 
@@ -7356,19 +7356,19 @@
 
 <a id="bib-bx-27-bfcl"></a>
 
-- al., P. e.. 2025. *The Berkeley Function Calling Leaderboard (BFCL): From Tool Use to Agentic Evaluation of Large Language Models*. [https://proceedings.mlr.press/v267/patil25a.html](https://proceedings.mlr.press/v267/patil25a.html)
+- Patil et al. 2025. *The Berkeley Function Calling Leaderboard (BFCL): From Tool Use to Agentic Evaluation of Large Language Models*. [https://proceedings.mlr.press/v267/patil25a.html](https://proceedings.mlr.press/v267/patil25a.html)
 
 <a id="bib-bx-27-camel"></a>
 
-- al., D. e.. 2025. *Defeating Prompt Injections by Design*. [https://arxiv.org/abs/2503.18813](https://arxiv.org/abs/2503.18813)
+- Debenedetti et al. 2025. *Defeating Prompt Injections by Design*. [https://arxiv.org/abs/2503.18813](https://arxiv.org/abs/2503.18813)
 
 <a id="bib-bx-27-codeact"></a>
 
-- al., W. e.. 2024. *Executable Code Actions Elicit Better LLM Agents*. [https://arxiv.org/abs/2402.01030](https://arxiv.org/abs/2402.01030)
+- Wang et al. 2024. *Executable Code Actions Elicit Better LLM Agents*. [https://arxiv.org/abs/2402.01030](https://arxiv.org/abs/2402.01030)
 
 <a id="bib-bx-27-cost"></a>
 
-- al., K. e.. 2024. *AI Agents That Matter*. [https://arxiv.org/abs/2407.01502](https://arxiv.org/abs/2407.01502)
+- Kapoor et al. 2024. *AI Agents That Matter*. [https://arxiv.org/abs/2407.01502](https://arxiv.org/abs/2407.01502)
 
 <a id="bib-bx-27-coursea"></a>
 
@@ -7376,11 +7376,11 @@
 
 <a id="bib-bx-27-dojo"></a>
 
-- al., D. e.. 2024. *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents*. [https://arxiv.org/abs/2406.13352](https://arxiv.org/abs/2406.13352)
+- Debenedetti et al. 2024. *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents*. [https://arxiv.org/abs/2406.13352](https://arxiv.org/abs/2406.13352)
 
 <a id="bib-bx-27-domino"></a>
 
-- al., B. K. e.. 2024. *Guiding LLMs The Right Way: Fast, Non-Invasive Constrained Generation*. [https://arxiv.org/abs/2403.06988](https://arxiv.org/abs/2403.06988)
+- Beurer-Kellner et al. 2024. *Guiding LLMs The Right Way: Fast, Non-Invasive Constrained Generation*. [https://arxiv.org/abs/2403.06988](https://arxiv.org/abs/2403.06988)
 
 <a id="bib-bx-27-errorbars"></a>
 
@@ -7392,15 +7392,15 @@
 
 <a id="bib-bx-27-format"></a>
 
-- al., T. e.. 2024. *Let Me Speak Freely? A Study on the Impact of Format Restrictions on Performance of Large Language Models*. [https://arxiv.org/abs/2408.02442](https://arxiv.org/abs/2408.02442)
+- Tam et al. 2024. *Let Me Speak Freely? A Study on the Impact of Format Restrictions on Performance of Large Language Models*. [https://arxiv.org/abs/2408.02442](https://arxiv.org/abs/2408.02442)
 
 <a id="bib-bx-27-gad"></a>
 
-- al., P. e.. 2024. *Grammar-Aligned Decoding*. [https://arxiv.org/abs/2405.21047](https://arxiv.org/abs/2405.21047)
+- Park et al. 2024. *Grammar-Aligned Decoding*. [https://arxiv.org/abs/2405.21047](https://arxiv.org/abs/2405.21047)
 
 <a id="bib-bx-27-gorilla"></a>
 
-- al., P. e.. 2023. *Gorilla: Large Language Model Connected with Massive APIs*. [https://arxiv.org/abs/2305.15334](https://arxiv.org/abs/2305.15334)
+- Patil et al. 2023. *Gorilla: Large Language Model Connected with Massive APIs*. [https://arxiv.org/abs/2305.15334](https://arxiv.org/abs/2305.15334)
 
 <a id="bib-bx-27-harness"></a>
 
@@ -7408,7 +7408,7 @@
 
 <a id="bib-bx-27-horizon"></a>
 
-- al., K. e.. 2025. *Measuring AI Ability to Complete Long Software Tasks*. [https://arxiv.org/abs/2503.14499](https://arxiv.org/abs/2503.14499)
+- Kwa et al. 2025. *Measuring AI Ability to Complete Long Software Tasks*. [https://arxiv.org/abs/2503.14499](https://arxiv.org/abs/2503.14499)
 
 <a id="bib-bx-27-hwtwo"></a>
 
@@ -7424,11 +7424,11 @@
 
 <a id="bib-bx-27-lats"></a>
 
-- al., Z. e.. 2023. *Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models*. [https://arxiv.org/abs/2310.04406](https://arxiv.org/abs/2310.04406)
+- Zhou et al. 2023. *Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models*. [https://arxiv.org/abs/2310.04406](https://arxiv.org/abs/2310.04406)
 
 <a id="bib-bx-27-lightning"></a>
 
-- al., L. e.. 2025. *Agent Lightning: Train ANY AI Agents with Reinforcement Learning*. [https://arxiv.org/abs/2508.03680](https://arxiv.org/abs/2508.03680)
+- Luo et al. 2025. *Agent Lightning: Train ANY AI Agents with Reinforcement Learning*. [https://arxiv.org/abs/2508.03680](https://arxiv.org/abs/2508.03680)
 
 <a id="bib-bx-27-loops"></a>
 
@@ -7436,7 +7436,7 @@
 
 <a id="bib-bx-27-mask"></a>
 
-- al., L. e.. 2025. *The Complexity Trap: Simple Observation Masking Is as Efficient as LLM Summarization for Agent Context Management*. [https://arxiv.org/abs/2508.21433](https://arxiv.org/abs/2508.21433)
+- Lindenbauer et al. 2025. *The Complexity Trap: Simple Observation Masking Is as Efficient as LLM Summarization for Agent Context Management*. [https://arxiv.org/abs/2508.21433](https://arxiv.org/abs/2508.21433)
 
 <a id="bib-bx-27-mcpinit"></a>
 
@@ -7448,7 +7448,7 @@
 
 <a id="bib-bx-27-memgpt"></a>
 
-- al., P. e.. 2023. *MemGPT: Towards LLMs as Operating Systems*. [https://arxiv.org/abs/2310.08560](https://arxiv.org/abs/2310.08560)
+- Packer et al. 2023. *MemGPT: Towards LLMs as Operating Systems*. [https://arxiv.org/abs/2310.08560](https://arxiv.org/abs/2310.08560)
 
 <a id="bib-bx-27-memory"></a>
 
@@ -7488,31 +7488,31 @@
 
 <a id="bib-bx-27-ragen"></a>
 
-- al., W. e.. 2025. *RAGEN: Understanding Self-Evolution in LLM Agents via Multi-Turn Reinforcement Learning*. [https://arxiv.org/abs/2504.20073](https://arxiv.org/abs/2504.20073)
+- Wang et al. 2025. *RAGEN: Understanding Self-Evolution in LLM Agents via Multi-Turn Reinforcement Learning*. [https://arxiv.org/abs/2504.20073](https://arxiv.org/abs/2504.20073)
 
 <a id="bib-bx-27-react"></a>
 
-- al., Y. e.. 2022. *ReAct: Synergizing Reasoning and Acting in Language Models*. [https://arxiv.org/abs/2210.03629](https://arxiv.org/abs/2210.03629)
+- Yao et al. 2022. *ReAct: Synergizing Reasoning and Acting in Language Models*. [https://arxiv.org/abs/2210.03629](https://arxiv.org/abs/2210.03629)
 
 <a id="bib-bx-27-reflex"></a>
 
-- al., S. e.. 2023. *Reflexion: Language Agents with Verbal Reinforcement Learning*. [https://arxiv.org/abs/2303.11366](https://arxiv.org/abs/2303.11366)
+- Shinn et al. 2023. *Reflexion: Language Agents with Verbal Reinforcement Learning*. [https://arxiv.org/abs/2303.11366](https://arxiv.org/abs/2303.11366)
 
 <a id="bib-bx-27-rigor"></a>
 
-- al., Z. e.. 2025. *Establishing Best Practices for Building Rigorous Agentic Benchmarks*. [https://arxiv.org/abs/2507.02825](https://arxiv.org/abs/2507.02825)
+- Zhu et al. 2025. *Establishing Best Practices for Building Rigorous Agentic Benchmarks*. [https://arxiv.org/abs/2507.02825](https://arxiv.org/abs/2507.02825)
 
 <a id="bib-bx-27-rlef"></a>
 
-- al., G. e.. 2024. *RLEF: Grounding Code LLMs in Execution Feedback with Reinforcement Learning*. [https://arxiv.org/abs/2410.02089](https://arxiv.org/abs/2410.02089)
+- Gehring et al. 2024. *RLEF: Grounding Code LLMs in Execution Feedback with Reinforcement Learning*. [https://arxiv.org/abs/2410.02089](https://arxiv.org/abs/2410.02089)
 
 <a id="bib-bx-27-search"></a>
 
-- al., J. e.. 2025. *Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning*. [https://arxiv.org/abs/2503.09516](https://arxiv.org/abs/2503.09516)
+- Jin et al. 2025. *Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning*. [https://arxiv.org/abs/2503.09516](https://arxiv.org/abs/2503.09516)
 
 <a id="bib-bx-27-sglang"></a>
 
-- al., Z. e.. 2023. *SGLang: Efficient Execution of Structured Language Model Programs*. [https://arxiv.org/abs/2312.07104](https://arxiv.org/abs/2312.07104)
+- Zheng et al. 2023. *SGLang: Efficient Execution of Structured Language Model Programs*. [https://arxiv.org/abs/2312.07104](https://arxiv.org/abs/2312.07104)
 
 <a id="bib-bx-27-skills"></a>
 
@@ -7520,31 +7520,31 @@
 
 <a id="bib-bx-27-smith"></a>
 
-- al., Y. e.. 2025. *SWE-smith: Scaling Data for Software Engineering Agents*. [https://arxiv.org/abs/2504.21798](https://arxiv.org/abs/2504.21798)
+- Yang et al. 2025. *SWE-smith: Scaling Data for Software Engineering Agents*. [https://arxiv.org/abs/2504.21798](https://arxiv.org/abs/2504.21798)
 
 <a id="bib-bx-27-spot"></a>
 
-- al., H. e.. 2024. *Defending Against Indirect Prompt Injection Attacks With Spotlighting*. [https://arxiv.org/abs/2403.14720](https://arxiv.org/abs/2403.14720)
+- Hines et al. 2024. *Defending Against Indirect Prompt Injection Attacks With Spotlighting*. [https://arxiv.org/abs/2403.14720](https://arxiv.org/abs/2403.14720)
 
 <a id="bib-bx-27-sweagent"></a>
 
-- al., Y. e.. 2024. *SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering*. [https://arxiv.org/abs/2405.15793](https://arxiv.org/abs/2405.15793)
+- Yang et al. 2024. *SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering*. [https://arxiv.org/abs/2405.15793](https://arxiv.org/abs/2405.15793)
 
 <a id="bib-bx-27-swepro"></a>
 
-- al., D. e.. 2025. *SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?*. [https://arxiv.org/abs/2509.16941](https://arxiv.org/abs/2509.16941)
+- Deng et al. 2025. *SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?*. [https://arxiv.org/abs/2509.16941](https://arxiv.org/abs/2509.16941)
 
 <a id="bib-bx-27-swerl"></a>
 
-- al., W. e.. 2025. *SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution*. [https://arxiv.org/abs/2502.18449](https://arxiv.org/abs/2502.18449)
+- Wei et al. 2025. *SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution*. [https://arxiv.org/abs/2502.18449](https://arxiv.org/abs/2502.18449)
 
 <a id="bib-bx-27-swirl"></a>
 
-- al., G. e.. 2025. *Synthetic Data Generation & Multi-Step RL for Reasoning & Tool Use*. [https://arxiv.org/abs/2504.04736](https://arxiv.org/abs/2504.04736)
+- Goldie et al. 2025. *Synthetic Data Generation & Multi-Step RL for Reasoning & Tool Use*. [https://arxiv.org/abs/2504.04736](https://arxiv.org/abs/2504.04736)
 
 <a id="bib-bx-27-tau"></a>
 
-- al., Y. e.. 2024. *tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains*. [https://arxiv.org/abs/2406.12045](https://arxiv.org/abs/2406.12045)
+- Yao et al. 2024. *tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains*. [https://arxiv.org/abs/2406.12045](https://arxiv.org/abs/2406.12045)
 
 <a id="bib-bx-27-taulog"></a>
 
@@ -7552,19 +7552,19 @@
 
 <a id="bib-bx-27-tautwo"></a>
 
-- al., B. e.. 2025. *tau2-Bench: Evaluating Conversational Agents in a Dual-Control Environment*. [https://arxiv.org/abs/2506.07982](https://arxiv.org/abs/2506.07982)
+- Barres et al. 2025. *tau2-Bench: Evaluating Conversational Agents in a Dual-Control Environment*. [https://arxiv.org/abs/2506.07982](https://arxiv.org/abs/2506.07982)
 
 <a id="bib-bx-27-terminal"></a>
 
-- al., M. e.. 2026. *Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces*. [https://arxiv.org/abs/2601.11868](https://arxiv.org/abs/2601.11868)
+- Merrill et al. 2026. *Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces*. [https://arxiv.org/abs/2601.11868](https://arxiv.org/abs/2601.11868)
 
 <a id="bib-bx-27-toolace"></a>
 
-- al., L. e.. 2024. *ToolACE: Winning the Points of LLM Function Calling*. [https://arxiv.org/abs/2409.00920](https://arxiv.org/abs/2409.00920)
+- Liu et al. 2024. *ToolACE: Winning the Points of LLM Function Calling*. [https://arxiv.org/abs/2409.00920](https://arxiv.org/abs/2409.00920)
 
 <a id="bib-bx-27-toolformer"></a>
 
-- al., S. e.. 2023. *Toolformer: Language Models Can Teach Themselves to Use Tools*. [https://arxiv.org/abs/2302.04761](https://arxiv.org/abs/2302.04761)
+- Schick et al. 2023. *Toolformer: Language Models Can Teach Themselves to Use Tools*. [https://arxiv.org/abs/2302.04761](https://arxiv.org/abs/2302.04761)
 
 <a id="bib-bx-27-tooluse"></a>
 
@@ -7576,11 +7576,11 @@
 
 <a id="bib-bx-27-xgrammar"></a>
 
-- al., D. e.. 2024. *XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models*. [https://arxiv.org/abs/2411.15100](https://arxiv.org/abs/2411.15100)
+- Dong et al. 2024. *XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models*. [https://arxiv.org/abs/2411.15100](https://arxiv.org/abs/2411.15100)
 
 <a id="bib-bx-28-aqlm"></a>
 
-- al., E. e.. 2024. *Extreme Compression of Large Language Models via Additive Quantization*. [https://arxiv.org/abs/2401.06118](https://arxiv.org/abs/2401.06118)
+- Egiazarian et al. 2024. *Extreme Compression of Large Language Models via Additive Quantization*. [https://arxiv.org/abs/2401.06118](https://arxiv.org/abs/2401.06118)
 
 <a id="bib-bx-28-arch"></a>
 
@@ -7588,11 +7588,11 @@
 
 <a id="bib-bx-28-awq"></a>
 
-- al., L. e.. 2023. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration*. [https://arxiv.org/abs/2306.00978](https://arxiv.org/abs/2306.00978)
+- Lin et al. 2023. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration*. [https://arxiv.org/abs/2306.00978](https://arxiv.org/abs/2306.00978)
 
 <a id="bib-bx-28-bitnet"></a>
 
-- al., M. e.. 2024. *The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits*. [https://arxiv.org/abs/2402.17764](https://arxiv.org/abs/2402.17764)
+- Ma et al. 2024. *The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits*. [https://arxiv.org/abs/2402.17764](https://arxiv.org/abs/2402.17764)
 
 <a id="bib-bx-28-cs"></a>
 
@@ -7600,11 +7600,11 @@
 
 <a id="bib-bx-28-depth"></a>
 
-- al., G. e.. 2024. *The Unreasonable Ineffectiveness of the Deeper Layers*. [https://arxiv.org/abs/2403.17887](https://arxiv.org/abs/2403.17887)
+- Gromov et al. 2024. *The Unreasonable Ineffectiveness of the Deeper Layers*. [https://arxiv.org/abs/2403.17887](https://arxiv.org/abs/2403.17887)
 
 <a id="bib-bx-28-dfloat"></a>
 
-- al., Z. e.. 2025. *70% Size, 100% Accuracy: Lossless LLM Compression for Efficient GPU Inference via Dynamic-Length Float (DFloat11)*. [https://arxiv.org/abs/2504.11651](https://arxiv.org/abs/2504.11651)
+- Zhang et al. 2025. *70% Size, 100% Accuracy: Lossless LLM Compression for Efficient GPU Inference via Dynamic-Length Float (DFloat11)*. [https://arxiv.org/abs/2504.11651](https://arxiv.org/abs/2504.11651)
 
 <a id="bib-bx-28-ggml"></a>
 
@@ -7616,7 +7616,7 @@
 
 <a id="bib-bx-28-gptq"></a>
 
-- al., F. e.. 2022. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers*. [https://arxiv.org/abs/2210.17323](https://arxiv.org/abs/2210.17323)
+- Frantar et al. 2022. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers*. [https://arxiv.org/abs/2210.17323](https://arxiv.org/abs/2210.17323)
 
 <a id="bib-bx-28-gptqcode"></a>
 
@@ -7628,31 +7628,31 @@
 
 <a id="bib-bx-28-jacob"></a>
 
-- al., J. e.. 2017. *Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference*. [https://arxiv.org/abs/1712.05877](https://arxiv.org/abs/1712.05877)
+- Jacob et al. 2017. *Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference*. [https://arxiv.org/abs/1712.05877](https://arxiv.org/abs/1712.05877)
 
 <a id="bib-bx-28-llmint"></a>
 
-- al., D. e.. 2022. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale*. [https://arxiv.org/abs/2208.07339](https://arxiv.org/abs/2208.07339)
+- Dettmers et al. 2022. *LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale*. [https://arxiv.org/abs/2208.07339](https://arxiv.org/abs/2208.07339)
 
 <a id="bib-bx-28-llmqat"></a>
 
-- al., L. e.. 2023. *LLM-QAT: Data-Free Quantization Aware Training for Large Language Models*. [https://arxiv.org/abs/2305.17888](https://arxiv.org/abs/2305.17888)
+- Liu et al. 2023. *LLM-QAT: Data-Free Quantization Aware Training for Large Language Models*. [https://arxiv.org/abs/2305.17888](https://arxiv.org/abs/2305.17888)
 
 <a id="bib-bx-28-lsq"></a>
 
-- al., E. e.. 2019. *Learned Step Size Quantization*. [https://arxiv.org/abs/1902.08153](https://arxiv.org/abs/1902.08153)
+- Esser et al. 2019. *Learned Step Size Quantization*. [https://arxiv.org/abs/1902.08153](https://arxiv.org/abs/1902.08153)
 
 <a id="bib-bx-28-marlin"></a>
 
-- al., F. e.. 2024. *MARLIN: Mixed-Precision Auto-Regressive Parallel Inference on Large Language Models*. [https://arxiv.org/abs/2408.11743](https://arxiv.org/abs/2408.11743)
+- Frantar et al. 2024. *MARLIN: Mixed-Precision Auto-Regressive Parallel Inference on Large Language Models*. [https://arxiv.org/abs/2408.11743](https://arxiv.org/abs/2408.11743)
 
 <a id="bib-bx-28-massive"></a>
 
-- al., S. e.. 2024. *Massive Activations in Large Language Models*. [https://arxiv.org/abs/2402.17762](https://arxiv.org/abs/2402.17762)
+- Sun et al. 2024. *Massive Activations in Large Language Models*. [https://arxiv.org/abs/2402.17762](https://arxiv.org/abs/2402.17762)
 
 <a id="bib-bx-28-mini"></a>
 
-- al., M. e.. 2024. *Compact Language Models via Pruning and Knowledge Distillation*. [https://arxiv.org/abs/2407.14679](https://arxiv.org/abs/2407.14679)
+- Muralidharan et al. 2024. *Compact Language Models via Pruning and Knowledge Distillation*. [https://arxiv.org/abs/2407.14679](https://arxiv.org/abs/2407.14679)
 
 <a id="bib-bx-28-mit"></a>
 
@@ -7660,15 +7660,15 @@
 
 <a id="bib-bx-28-mx"></a>
 
-- al., D. R. e.. 2023. *Microscaling Data Formats for Deep Learning*. [https://arxiv.org/abs/2310.10537](https://arxiv.org/abs/2310.10537)
+- Darvish Rouhani et al. 2023. *Microscaling Data Formats for Deep Learning*. [https://arxiv.org/abs/2310.10537](https://arxiv.org/abs/2310.10537)
 
 <a id="bib-bx-28-nv"></a>
 
-- al., A. e.. 2025. *Introducing NVFP4 for Efficient and Accurate Low-Precision Inference*. [https://developer.nvidia.com/blog/introducing-nvfp4-for-efficient-and-accurate-low-precision-inference/](https://developer.nvidia.com/blog/introducing-nvfp4-for-efficient-and-accurate-low-precision-inference/)
+- Alvarez et al. 2025. *Introducing NVFP4 for Efficient and Accurate Low-Precision Inference*. [https://developer.nvidia.com/blog/introducing-nvfp4-for-efficient-and-accurate-low-precision-inference/](https://developer.nvidia.com/blog/introducing-nvfp4-for-efficient-and-accurate-low-precision-inference/)
 
 <a id="bib-bx-28-obc"></a>
 
-- al., F. e.. 2022. *Optimal Brain Compression: A Framework for Accurate Post-Training Quantization and Pruning*. [https://arxiv.org/abs/2208.11580](https://arxiv.org/abs/2208.11580)
+- Frantar et al. 2022. *Optimal Brain Compression: A Framework for Accurate Post-Training Quantization and Pruning*. [https://arxiv.org/abs/2208.11580](https://arxiv.org/abs/2208.11580)
 
 <a id="bib-bx-28-obs"></a>
 
@@ -7684,7 +7684,7 @@
 
 <a id="bib-bx-28-pareto"></a>
 
-- al., L. e.. 2025. *ParetoQ: Improving Scaling Laws in Extremely Low-bit LLM Quantization*. [https://arxiv.org/abs/2502.02631](https://arxiv.org/abs/2502.02631)
+- Liu et al. 2025. *ParetoQ: Improving Scaling Laws in Extremely Low-bit LLM Quantization*. [https://arxiv.org/abs/2502.02631](https://arxiv.org/abs/2502.02631)
 
 <a id="bib-bx-28-q06"></a>
 
@@ -7704,23 +7704,23 @@
 
 <a id="bib-bx-28-qad"></a>
 
-- al., X. e.. 2026. *Quantization-Aware Distillation for NVFP4 Inference Accuracy Recovery*. [https://arxiv.org/abs/2601.20088](https://arxiv.org/abs/2601.20088)
+- Xin et al. 2026. *Quantization-Aware Distillation for NVFP4 Inference Accuracy Recovery*. [https://arxiv.org/abs/2601.20088](https://arxiv.org/abs/2601.20088)
 
 <a id="bib-bx-28-quarot"></a>
 
-- al., A. e.. 2024. *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs*. [https://arxiv.org/abs/2404.00456](https://arxiv.org/abs/2404.00456)
+- Ashkboos et al. 2024. *QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs*. [https://arxiv.org/abs/2404.00456](https://arxiv.org/abs/2404.00456)
 
 <a id="bib-bx-28-quip"></a>
 
-- al., C. e.. 2023. *QuIP: 2-Bit Quantization of Large Language Models With Guarantees*. [https://arxiv.org/abs/2307.13304](https://arxiv.org/abs/2307.13304)
+- Chee et al. 2023. *QuIP: 2-Bit Quantization of Large Language Models With Guarantees*. [https://arxiv.org/abs/2307.13304](https://arxiv.org/abs/2307.13304)
 
 <a id="bib-bx-28-quipsharp"></a>
 
-- al., T. e.. 2024. *QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks*. [https://arxiv.org/abs/2402.04396](https://arxiv.org/abs/2402.04396)
+- Tseng et al. 2024. *QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks*. [https://arxiv.org/abs/2402.04396](https://arxiv.org/abs/2402.04396)
 
 <a id="bib-bx-28-rd"></a>
 
-- al., C. e.. 2014. *Operational Rate-Distortion Performance of Single-source and Distributed Compressed Sensing*. [https://arxiv.org/abs/1404.1237](https://arxiv.org/abs/1404.1237)
+- Coluccia et al. 2014. *Operational Rate-Distortion Performance of Single-source and Distributed Compressed Sensing*. [https://arxiv.org/abs/1404.1237](https://arxiv.org/abs/1404.1237)
 
 <a id="bib-bx-28-scaling"></a>
 
@@ -7728,11 +7728,11 @@
 
 <a id="bib-bx-28-semi"></a>
 
-- al., M. e.. 2021. *Accelerating Sparse Deep Neural Networks*. [https://arxiv.org/abs/2104.08378](https://arxiv.org/abs/2104.08378)
+- Mishra et al. 2021. *Accelerating Sparse Deep Neural Networks*. [https://arxiv.org/abs/2104.08378](https://arxiv.org/abs/2104.08378)
 
 <a id="bib-bx-28-smooth"></a>
 
-- al., X. e.. 2022. *SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models*. [https://arxiv.org/abs/2211.10438](https://arxiv.org/abs/2211.10438)
+- Xiao et al. 2022. *SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models*. [https://arxiv.org/abs/2211.10438](https://arxiv.org/abs/2211.10438)
 
 <a id="bib-bx-28-sparsegpt"></a>
 
@@ -7740,11 +7740,11 @@
 
 <a id="bib-bx-28-spin"></a>
 
-- al., L. e.. 2024. *SpinQuant: LLM quantization with learned rotations*. [https://arxiv.org/abs/2405.16406](https://arxiv.org/abs/2405.16406)
+- Liu et al. 2024. *SpinQuant: LLM quantization with learned rotations*. [https://arxiv.org/abs/2405.16406](https://arxiv.org/abs/2405.16406)
 
 <a id="bib-bx-28-ste"></a>
 
-- al., B. e.. 2013. *Estimating or Propagating Gradients Through Stochastic Neurons for Conditional Computation*. [https://arxiv.org/abs/1308.3432](https://arxiv.org/abs/1308.3432)
+- Bengio et al. 2013. *Estimating or Propagating Gradients Through Stochastic Neurons for Conditional Computation*. [https://arxiv.org/abs/1308.3432](https://arxiv.org/abs/1308.3432)
 
 <a id="bib-bx-28-torch"></a>
 
@@ -7752,11 +7752,11 @@
 
 <a id="bib-bx-28-wanda"></a>
 
-- al., S. e.. 2023. *A Simple and Effective Pruning Approach for Large Language Models*. [https://arxiv.org/abs/2306.11695](https://arxiv.org/abs/2306.11695)
+- Sun et al. 2023. *A Simple and Effective Pruning Approach for Large Language Models*. [https://arxiv.org/abs/2306.11695](https://arxiv.org/abs/2306.11695)
 
 <a id="bib-bx-28-zip"></a>
 
-- al., H. e.. 2024. *ZipNN: Lossless Compression for AI Models*. [https://arxiv.org/abs/2411.05239](https://arxiv.org/abs/2411.05239)
+- Hershcovitch et al. 2024. *ZipNN: Lossless Compression for AI Models*. [https://arxiv.org/abs/2411.05239](https://arxiv.org/abs/2411.05239)
 
 <a id="bib-bx-29-arm"></a>
 
@@ -7780,19 +7780,19 @@
 
 <a id="bib-bx-29-dflash"></a>
 
-- al., C. e.. 2026. *DFlash: Block Diffusion for Flash Speculative Decoding*. [https://arxiv.org/abs/2602.06036](https://arxiv.org/abs/2602.06036)
+- Chen et al. 2026. *DFlash: Block Diffusion for Flash Speculative Decoding*. [https://arxiv.org/abs/2602.06036](https://arxiv.org/abs/2602.06036)
 
 <a id="bib-bx-29-eagle"></a>
 
-- al., L. e.. 2024. *EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty*. [https://arxiv.org/abs/2401.15077](https://arxiv.org/abs/2401.15077)
+- Li et al. 2024. *EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty*. [https://arxiv.org/abs/2401.15077](https://arxiv.org/abs/2401.15077)
 
 <a id="bib-bx-29-eagle2"></a>
 
-- al., L. e.. 2024. *EAGLE-2: Faster Inference of Language Models with Dynamic Draft Trees*. [https://arxiv.org/abs/2406.16858](https://arxiv.org/abs/2406.16858)
+- Li et al. 2024. *EAGLE-2: Faster Inference of Language Models with Dynamic Draft Trees*. [https://arxiv.org/abs/2406.16858](https://arxiv.org/abs/2406.16858)
 
 <a id="bib-bx-29-eagle3"></a>
 
-- al., L. e.. 2025. *EAGLE-3: Scaling up Inference Acceleration of Large Language Models via Training-Time Test*. [https://arxiv.org/abs/2503.01840](https://arxiv.org/abs/2503.01840)
+- Li et al. 2025. *EAGLE-3: Scaling up Inference Acceleration of Large Language Models via Training-Time Test*. [https://arxiv.org/abs/2503.01840](https://arxiv.org/abs/2503.01840)
 
 <a id="bib-bx-29-fast"></a>
 
@@ -7800,15 +7800,15 @@
 
 <a id="bib-bx-29-flashdecode"></a>
 
-- al., D. e.. 2023. *Flash-Decoding for long-context inference*. [https://pytorch.org/blog/flash-decoding/](https://pytorch.org/blog/flash-decoding/)
+- Dao et al. 2023. *Flash-Decoding for long-context inference*. [https://pytorch.org/blog/flash-decoding/](https://pytorch.org/blog/flash-decoding/)
 
 <a id="bib-bx-29-flashinfer"></a>
 
-- al., Y. e.. 2025. *FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving*. [https://arxiv.org/abs/2501.01005](https://arxiv.org/abs/2501.01005)
+- Ye et al. 2025. *FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving*. [https://arxiv.org/abs/2501.01005](https://arxiv.org/abs/2501.01005)
 
 <a id="bib-bx-29-flashmem"></a>
 
-- al., A. e.. 2023. *LLM in a flash: Efficient Large Language Model Inference with Limited Memory*. [https://arxiv.org/abs/2312.11514](https://arxiv.org/abs/2312.11514)
+- Alizadeh et al. 2023. *LLM in a flash: Efficient Large Language Model Inference with Limited Memory*. [https://arxiv.org/abs/2312.11514](https://arxiv.org/abs/2312.11514)
 
 <a id="bib-bx-29-fp8"></a>
 
@@ -7820,11 +7820,11 @@
 
 <a id="bib-bx-29-graphs"></a>
 
-- al., N. e.. 2021. *Accelerating PyTorch with CUDA Graphs*. [https://pytorch.org/blog/accelerating-pytorch-with-cuda-graphs/](https://pytorch.org/blog/accelerating-pytorch-with-cuda-graphs/)
+- Nguyen et al. 2021. *Accelerating PyTorch with CUDA Graphs*. [https://pytorch.org/blog/accelerating-pytorch-with-cuda-graphs/](https://pytorch.org/blog/accelerating-pytorch-with-cuda-graphs/)
 
 <a id="bib-bx-29-hho"></a>
 
-- al., Z. e.. 2023. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models*. [https://arxiv.org/abs/2306.14048](https://arxiv.org/abs/2306.14048)
+- Zhang et al. 2023. *H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models*. [https://arxiv.org/abs/2306.14048](https://arxiv.org/abs/2306.14048)
 
 <a id="bib-bx-29-invariant"></a>
 
@@ -7832,15 +7832,15 @@
 
 <a id="bib-bx-29-kivi"></a>
 
-- al., L. e.. 2024. *KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache*. [https://arxiv.org/abs/2402.02750](https://arxiv.org/abs/2402.02750)
+- Liu et al. 2024. *KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache*. [https://arxiv.org/abs/2402.02750](https://arxiv.org/abs/2402.02750)
 
 <a id="bib-bx-29-kvbench"></a>
 
-- al., Y. e.. 2024. *KV Cache Compression, But What Must We Give in Return? A Comprehensive Benchmark of Long Context Capable Approaches*. [https://arxiv.org/abs/2407.01527](https://arxiv.org/abs/2407.01527)
+- Yuan et al. 2024. *KV Cache Compression, But What Must We Give in Return? A Comprehensive Benchmark of Long Context Capable Approaches*. [https://arxiv.org/abs/2407.01527](https://arxiv.org/abs/2407.01527)
 
 <a id="bib-bx-29-kvq"></a>
 
-- al., H. e.. 2024. *KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization*. [https://arxiv.org/abs/2401.18079](https://arxiv.org/abs/2401.18079)
+- Hooper et al. 2024. *KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization*. [https://arxiv.org/abs/2401.18079](https://arxiv.org/abs/2401.18079)
 
 <a id="bib-bx-29-layout"></a>
 
@@ -7848,15 +7848,15 @@
 
 <a id="bib-bx-29-magic"></a>
 
-- al., S. e.. 2024. *MagicDec: Breaking the Latency-Throughput Tradeoff for Long Context Generation with Speculative Decoding*. [https://arxiv.org/abs/2408.11049](https://arxiv.org/abs/2408.11049)
+- Sadhukhan et al. 2024. *MagicDec: Breaking the Latency-Throughput Tradeoff for Long Context Generation with Speculative Decoding*. [https://arxiv.org/abs/2408.11049](https://arxiv.org/abs/2408.11049)
 
 <a id="bib-bx-29-marlin"></a>
 
-- al., F. e.. 2024. *MARLIN: Mixed-Precision Auto-Regressive Parallel Inference on Large Language Models*. [https://arxiv.org/abs/2408.11743](https://arxiv.org/abs/2408.11743)
+- Frantar et al. 2024. *MARLIN: Mixed-Precision Auto-Regressive Parallel Inference on Large Language Models*. [https://arxiv.org/abs/2408.11743](https://arxiv.org/abs/2408.11743)
 
 <a id="bib-bx-29-medusa"></a>
 
-- al., C. e.. 2024. *Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads*. [https://arxiv.org/abs/2401.10774](https://arxiv.org/abs/2401.10774)
+- Cai et al. 2024. *Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads*. [https://arxiv.org/abs/2401.10774](https://arxiv.org/abs/2401.10774)
 
 <a id="bib-bx-29-mix"></a>
 
@@ -7864,11 +7864,11 @@
 
 <a id="bib-bx-29-mlx"></a>
 
-- al., H. e.. 2023. *MLX: Efficient and flexible machine learning on Apple silicon*. [https://github.com/ml-explore/mlx](https://github.com/ml-explore/mlx)
+- Hannun et al. 2023. *MLX: Efficient and flexible machine learning on Apple silicon*. [https://github.com/ml-explore/mlx](https://github.com/ml-explore/mlx)
 
 <a id="bib-bx-29-mtp"></a>
 
-- al., G. e.. 2024. *Better & Faster Large Language Models via Multi-token Prediction*. [https://arxiv.org/abs/2404.19737](https://arxiv.org/abs/2404.19737)
+- Gloeckle et al. 2024. *Better & Faster Large Language Models via Multi-token Prediction*. [https://arxiv.org/abs/2404.19737](https://arxiv.org/abs/2404.19737)
 
 <a id="bib-bx-29-mtpindex"></a>
 
@@ -7880,19 +7880,19 @@
 
 <a id="bib-bx-29-numerics"></a>
 
-- al., Y. e.. 2025. *Understanding and Mitigating Numerical Sources of Nondeterminism in LLM Inference*. [https://arxiv.org/abs/2506.09501](https://arxiv.org/abs/2506.09501)
+- Yuan et al. 2025. *Understanding and Mitigating Numerical Sources of Nondeterminism in LLM Inference*. [https://arxiv.org/abs/2506.09501](https://arxiv.org/abs/2506.09501)
 
 <a id="bib-bx-29-paged"></a>
 
-- al., K. e.. 2023. *Efficient Memory Management for Large Language Model Serving with PagedAttention*. [https://arxiv.org/abs/2309.06180](https://arxiv.org/abs/2309.06180)
+- Kwon et al. 2023. *Efficient Memory Management for Large Language Model Serving with PagedAttention*. [https://arxiv.org/abs/2309.06180](https://arxiv.org/abs/2309.06180)
 
 <a id="bib-bx-29-peagle"></a>
 
-- al., H. e.. 2026. *P-EAGLE: Parallel-Drafting EAGLE with Scalable Training*. [https://arxiv.org/abs/2602.01469](https://arxiv.org/abs/2602.01469)
+- Hui et al. 2026. *P-EAGLE: Parallel-Drafting EAGLE with Scalable Training*. [https://arxiv.org/abs/2602.01469](https://arxiv.org/abs/2602.01469)
 
 <a id="bib-bx-29-pope"></a>
 
-- al., P. e.. 2022. *Efficiently Scaling Transformer Inference*. [https://arxiv.org/abs/2211.05102](https://arxiv.org/abs/2211.05102)
+- Pope et al. 2022. *Efficiently Scaling Transformer Inference*. [https://arxiv.org/abs/2211.05102](https://arxiv.org/abs/2211.05102)
 
 <a id="bib-bx-29-precision"></a>
 
@@ -7916,39 +7916,39 @@
 
 <a id="bib-bx-29-quest"></a>
 
-- al., T. e.. 2024. *Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference*. [https://arxiv.org/abs/2406.10774](https://arxiv.org/abs/2406.10774)
+- Tang et al. 2024. *Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference*. [https://arxiv.org/abs/2406.10774](https://arxiv.org/abs/2406.10774)
 
 <a id="bib-bx-29-ruler"></a>
 
-- al., H. e.. 2024. *RULER: What's the Real Context Size of Your Long-Context Language Models?*. [https://arxiv.org/abs/2404.06654](https://arxiv.org/abs/2404.06654)
+- Hsieh et al. 2024. *RULER: What's the Real Context Size of Your Long-Context Language Models?*. [https://arxiv.org/abs/2404.06654](https://arxiv.org/abs/2404.06654)
 
 <a id="bib-bx-29-sample"></a>
 
-- al., C. e.. 2023. *Accelerating Large Language Model Decoding with Speculative Sampling*. [https://arxiv.org/abs/2302.01318](https://arxiv.org/abs/2302.01318)
+- Chen et al. 2023. *Accelerating Large Language Model Decoding with Speculative Sampling*. [https://arxiv.org/abs/2302.01318](https://arxiv.org/abs/2302.01318)
 
 <a id="bib-bx-29-sc"></a>
 
-- al., L. e.. 2024. *SCBench: A KV Cache-Centric Analysis of Long-Context Methods*. [https://arxiv.org/abs/2412.10319](https://arxiv.org/abs/2412.10319)
+- Li et al. 2024. *SCBench: A KV Cache-Centric Analysis of Long-Context Methods*. [https://arxiv.org/abs/2412.10319](https://arxiv.org/abs/2412.10319)
 
 <a id="bib-bx-29-sequoia"></a>
 
-- al., C. e.. 2024. *Sequoia: Scalable, Robust, and Hardware-aware Speculative Decoding*. [https://arxiv.org/abs/2402.12374](https://arxiv.org/abs/2402.12374)
+- Chen et al. 2024. *Sequoia: Scalable, Robust, and Hardware-aware Speculative Decoding*. [https://arxiv.org/abs/2402.12374](https://arxiv.org/abs/2402.12374)
 
 <a id="bib-bx-29-sink"></a>
 
-- al., X. e.. 2023. *Efficient Streaming Language Models with Attention Sinks*. [https://arxiv.org/abs/2309.17453](https://arxiv.org/abs/2309.17453)
+- Xiao et al. 2023. *Efficient Streaming Language Models with Attention Sinks*. [https://arxiv.org/abs/2309.17453](https://arxiv.org/abs/2309.17453)
 
 <a id="bib-bx-29-snap"></a>
 
-- al., L. e.. 2024. *SnapKV: LLM Knows What You are Looking for Before Generation*. [https://arxiv.org/abs/2404.14469](https://arxiv.org/abs/2404.14469)
+- Li et al. 2024. *SnapKV: LLM Knows What You are Looking for Before Generation*. [https://arxiv.org/abs/2404.14469](https://arxiv.org/abs/2404.14469)
 
 <a id="bib-bx-29-spec"></a>
 
-- al., L. e.. 2022. *Fast Inference from Transformers via Speculative Decoding*. [https://arxiv.org/abs/2211.17192](https://arxiv.org/abs/2211.17192)
+- Leviathan et al. 2022. *Fast Inference from Transformers via Speculative Decoding*. [https://arxiv.org/abs/2211.17192](https://arxiv.org/abs/2211.17192)
 
 <a id="bib-bx-29-tree"></a>
 
-- al., M. e.. 2023. *SpecInfer: Accelerating Generative Large Language Model Serving with Tree-based Speculative Inference and Verification*. [https://arxiv.org/abs/2305.09781](https://arxiv.org/abs/2305.09781)
+- Miao et al. 2023. *SpecInfer: Accelerating Generative Large Language Model Serving with Tree-based Speculative Inference and Verification*. [https://arxiv.org/abs/2305.09781](https://arxiv.org/abs/2305.09781)
 
 <a id="bib-bx-29-unpack"></a>
 
@@ -7968,19 +7968,19 @@
 
 <a id="bib-bx-30-blend"></a>
 
-- al., Y. e.. 2024. *CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion*. [https://arxiv.org/abs/2405.16444](https://arxiv.org/abs/2405.16444)
+- Yao et al. 2024. *CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion*. [https://arxiv.org/abs/2405.16444](https://arxiv.org/abs/2405.16444)
 
 <a id="bib-bx-30-burst"></a>
 
-- al., W. e.. 2024. *BurstGPT: A Real-world Workload Dataset to Optimize LLM Serving Systems*. [https://arxiv.org/abs/2401.17644](https://arxiv.org/abs/2401.17644)
+- Wang et al. 2024. *BurstGPT: A Real-world Workload Dataset to Optimize LLM Serving Systems*. [https://arxiv.org/abs/2401.17644](https://arxiv.org/abs/2401.17644)
 
 <a id="bib-bx-30-cachegen"></a>
 
-- al., L. e.. 2023. *CacheGen: KV Cache Compression and Streaming for Fast Large Language Model Serving*. [https://arxiv.org/abs/2310.07240](https://arxiv.org/abs/2310.07240)
+- Liu et al. 2023. *CacheGen: KV Cache Compression and Streaming for Fast Large Language Model Serving*. [https://arxiv.org/abs/2310.07240](https://arxiv.org/abs/2310.07240)
 
 <a id="bib-bx-30-che"></a>
 
-- al., F. e.. 2012. *A versatile and accurate approximation for LRU cache performance*. [https://arxiv.org/abs/1202.3974](https://arxiv.org/abs/1202.3974)
+- Fricker et al. 2012. *A versatile and accurate approximation for LRU cache performance*. [https://arxiv.org/abs/1202.3974](https://arxiv.org/abs/1202.3974)
 
 <a id="bib-bx-30-cs10"></a>
 
@@ -8000,11 +8000,11 @@
 
 <a id="bib-bx-30-dist"></a>
 
-- al., Z. e.. 2024. *DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving*. [https://arxiv.org/abs/2401.09670](https://arxiv.org/abs/2401.09670)
+- Zhong et al. 2024. *DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving*. [https://arxiv.org/abs/2401.09670](https://arxiv.org/abs/2401.09670)
 
 <a id="bib-bx-30-energy"></a>
 
-- al., S. e.. 2023. *From Words to Watts: Benchmarking the Energy Costs of Large Language Model Inference*. [https://arxiv.org/abs/2310.03003](https://arxiv.org/abs/2310.03003)
+- Samsi et al. 2023. *From Words to Watts: Benchmarking the Energy Costs of Large Language Model Inference*. [https://arxiv.org/abs/2310.03003](https://arxiv.org/abs/2310.03003)
 
 <a id="bib-bx-30-ep"></a>
 
@@ -8016,15 +8016,15 @@
 
 <a id="bib-bx-30-flash"></a>
 
-- al., Y. e.. 2025. *FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving*. [https://arxiv.org/abs/2501.01005](https://arxiv.org/abs/2501.01005)
+- Ye et al. 2025. *FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving*. [https://arxiv.org/abs/2501.01005](https://arxiv.org/abs/2501.01005)
 
 <a id="bib-bx-30-frugal"></a>
 
-- al., C. e.. 2023. *FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance*. [https://arxiv.org/abs/2305.05176](https://arxiv.org/abs/2305.05176)
+- Chen et al. 2023. *FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance*. [https://arxiv.org/abs/2305.05176](https://arxiv.org/abs/2305.05176)
 
 <a id="bib-bx-30-grammar"></a>
 
-- al., D. e.. 2024. *XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models*. [https://arxiv.org/abs/2411.15100](https://arxiv.org/abs/2411.15100)
+- Dong et al. 2024. *XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models*. [https://arxiv.org/abs/2411.15100](https://arxiv.org/abs/2411.15100)
 
 <a id="bib-bx-30-harness"></a>
 
@@ -8032,11 +8032,11 @@
 
 <a id="bib-bx-30-hydra"></a>
 
-- al., J. e.. 2024. *Hydragen: High-Throughput LLM Inference with Shared Prefixes*. [https://arxiv.org/abs/2402.05099](https://arxiv.org/abs/2402.05099)
+- Juravsky et al. 2024. *Hydragen: High-Throughput LLM Inference with Shared Prefixes*. [https://arxiv.org/abs/2402.05099](https://arxiv.org/abs/2402.05099)
 
 <a id="bib-bx-30-llum"></a>
 
-- al., S. e.. 2024. *Llumnix: Dynamic Scheduling for Large Language Model Serving*. [https://arxiv.org/abs/2406.03243](https://arxiv.org/abs/2406.03243)
+- Sun et al. 2024. *Llumnix: Dynamic Scheduling for Large Language Model Serving*. [https://arxiv.org/abs/2406.03243](https://arxiv.org/abs/2406.03243)
 
 <a id="bib-bx-30-lmc"></a>
 
@@ -8044,11 +8044,11 @@
 
 <a id="bib-bx-30-mega"></a>
 
-- al., Z. e.. 2025. *MegaScale-Infer: Serving Mixture-of-Experts at Scale with Disaggregated Expert Parallelism*. [https://arxiv.org/abs/2504.02263](https://arxiv.org/abs/2504.02263)
+- Zhu et al. 2025. *MegaScale-Infer: Serving Mixture-of-Experts at Scale with Disaggregated Expert Parallelism*. [https://arxiv.org/abs/2504.02263](https://arxiv.org/abs/2504.02263)
 
 <a id="bib-bx-30-moon"></a>
 
-- al., Q. e.. 2024. *Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving*. [https://arxiv.org/abs/2407.00079](https://arxiv.org/abs/2407.00079)
+- Qin et al. 2024. *Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving*. [https://arxiv.org/abs/2407.00079](https://arxiv.org/abs/2407.00079)
 
 <a id="bib-bx-30-nixl"></a>
 
@@ -8060,23 +8060,23 @@
 
 <a id="bib-bx-30-orca"></a>
 
-- al., Y. e.. 2022. *Orca: A Distributed Serving System for Transformer-Based Generative Models*. [https://www.usenix.org/conference/osdi22/presentation/yu](https://www.usenix.org/conference/osdi22/presentation/yu)
+- Yu et al. 2022. *Orca: A Distributed Serving System for Transformer-Based Generative Models*. [https://www.usenix.org/conference/osdi22/presentation/yu](https://www.usenix.org/conference/osdi22/presentation/yu)
 
 <a id="bib-bx-30-paged"></a>
 
-- al., K. e.. 2023. *Efficient Memory Management for Large Language Model Serving with PagedAttention*. [https://arxiv.org/abs/2309.06180](https://arxiv.org/abs/2309.06180)
+- Kwon et al. 2023. *Efficient Memory Management for Large Language Model Serving with PagedAttention*. [https://arxiv.org/abs/2309.06180](https://arxiv.org/abs/2309.06180)
 
 <a id="bib-bx-30-pope"></a>
 
-- al., P. e.. 2022. *Efficiently Scaling Transformer Inference*. [https://arxiv.org/abs/2211.05102](https://arxiv.org/abs/2211.05102)
+- Pope et al. 2022. *Efficiently Scaling Transformer Inference*. [https://arxiv.org/abs/2211.05102](https://arxiv.org/abs/2211.05102)
 
 <a id="bib-bx-30-preble"></a>
 
-- al., S. e.. 2024. *Preble: Efficient Distributed Prompt Scheduling for LLM Serving*. [https://arxiv.org/abs/2407.00023](https://arxiv.org/abs/2407.00023)
+- Srivatsa et al. 2024. *Preble: Efficient Distributed Prompt Scheduling for LLM Serving*. [https://arxiv.org/abs/2407.00023](https://arxiv.org/abs/2407.00023)
 
 <a id="bib-bx-30-punica"></a>
 
-- al., C. e.. 2023. *Punica: Multi-Tenant LoRA Serving*. [https://arxiv.org/abs/2310.18547](https://arxiv.org/abs/2310.18547)
+- Chen et al. 2023. *Punica: Multi-Tenant LoRA Serving*. [https://arxiv.org/abs/2310.18547](https://arxiv.org/abs/2310.18547)
 
 <a id="bib-bx-30-q06"></a>
 
@@ -8100,27 +8100,27 @@
 
 <a id="bib-bx-30-route"></a>
 
-- al., O. e.. 2024. *RouteLLM: Learning to Route LLMs with Preference Data*. [https://arxiv.org/abs/2406.18665](https://arxiv.org/abs/2406.18665)
+- Ong et al. 2024. *RouteLLM: Learning to Route LLMs with Preference Data*. [https://arxiv.org/abs/2406.18665](https://arxiv.org/abs/2406.18665)
 
 <a id="bib-bx-30-sarathi"></a>
 
-- al., A. e.. 2023. *SARATHI: Efficient LLM Inference by Piggybacking Decodes with Chunked Prefills*. [https://arxiv.org/abs/2308.16369](https://arxiv.org/abs/2308.16369)
+- Agrawal et al. 2023. *SARATHI: Efficient LLM Inference by Piggybacking Decodes with Chunked Prefills*. [https://arxiv.org/abs/2308.16369](https://arxiv.org/abs/2308.16369)
 
 <a id="bib-bx-30-sarserve"></a>
 
-- al., A. e.. 2024. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve*. [https://arxiv.org/abs/2403.02310](https://arxiv.org/abs/2403.02310)
+- Agrawal et al. 2024. *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve*. [https://arxiv.org/abs/2403.02310](https://arxiv.org/abs/2403.02310)
 
 <a id="bib-bx-30-sgl"></a>
 
-- al., Z. e.. 2023. *SGLang: Efficient Execution of Structured Language Model Programs*. [https://arxiv.org/abs/2312.07104](https://arxiv.org/abs/2312.07104)
+- Zheng et al. 2023. *SGLang: Efficient Execution of Structured Language Model Programs*. [https://arxiv.org/abs/2312.07104](https://arxiv.org/abs/2312.07104)
 
 <a id="bib-bx-30-slo"></a>
 
-- al., S. e.. 2023. *S-LoRA: Serving Thousands of Concurrent LoRA Adapters*. [https://arxiv.org/abs/2311.03285](https://arxiv.org/abs/2311.03285)
+- Sheng et al. 2023. *S-LoRA: Serving Thousands of Concurrent LoRA Adapters*. [https://arxiv.org/abs/2311.03285](https://arxiv.org/abs/2311.03285)
 
 <a id="bib-bx-30-split"></a>
 
-- al., P. e.. 2023. *Splitwise: Efficient generative LLM inference using phase splitting*. [https://arxiv.org/abs/2311.18677](https://arxiv.org/abs/2311.18677)
+- Patel et al. 2023. *Splitwise: Efficient generative LLM inference using phase splitting*. [https://arxiv.org/abs/2311.18677](https://arxiv.org/abs/2311.18677)
 
 <a id="bib-bx-30-trt"></a>
 
@@ -8128,11 +8128,11 @@
 
 <a id="bib-bx-30-vatt"></a>
 
-- al., P. e.. 2024. *vAttention: Dynamic Memory Management for Serving LLMs without PagedAttention*. [https://arxiv.org/abs/2405.04437](https://arxiv.org/abs/2405.04437)
+- Prabhu et al. 2024. *vAttention: Dynamic Memory Management for Serving LLMs without PagedAttention*. [https://arxiv.org/abs/2405.04437](https://arxiv.org/abs/2405.04437)
 
 <a id="bib-bx-30-vidur"></a>
 
-- al., A. e.. 2024. *Vidur: A Large-Scale Simulation Framework For LLM Inference*. [https://arxiv.org/abs/2405.05465](https://arxiv.org/abs/2405.05465)
+- Agrawal et al. 2024. *Vidur: A Large-Scale Simulation Framework For LLM Inference*. [https://arxiv.org/abs/2405.05465](https://arxiv.org/abs/2405.05465)
 
 <a id="bib-bx-30-vllm"></a>
 
@@ -8140,7 +8140,7 @@
 
 <a id="bib-bx-30-vtc"></a>
 
-- al., S. e.. 2023. *Fairness in Serving Large Language Models*. [https://arxiv.org/abs/2401.00588](https://arxiv.org/abs/2401.00588)
+- Sheng et al. 2023. *Fairness in Serving Large Language Models*. [https://arxiv.org/abs/2401.00588](https://arxiv.org/abs/2401.00588)
 
 <a id="bib-bx-30-z1"></a>
 
@@ -8156,11 +8156,11 @@
 
 <a id="bib-bx-31-balance"></a>
 
-- al., W. e.. 2024. *Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts*. [https://arxiv.org/abs/2408.15664](https://arxiv.org/abs/2408.15664)
+- Wang et al. 2024. *Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts*. [https://arxiv.org/abs/2408.15664](https://arxiv.org/abs/2408.15664)
 
 <a id="bib-bx-31-blt"></a>
 
-- al., P. e.. 2024. *Byte Latent Transformer: Patches Scale Better Than Tokens*. [https://arxiv.org/abs/2412.09871](https://arxiv.org/abs/2412.09871)
+- Pagnoni et al. 2024. *Byte Latent Transformer: Patches Scale Better Than Tokens*. [https://arxiv.org/abs/2412.09871](https://arxiv.org/abs/2412.09871)
 
 <a id="bib-bx-31-builders"></a>
 
@@ -8168,7 +8168,7 @@
 
 <a id="bib-bx-31-cla"></a>
 
-- al., B. e.. 2024. *Reducing Transformer Key-Value Cache Size with Cross-Layer Attention*. [https://arxiv.org/abs/2405.12981](https://arxiv.org/abs/2405.12981)
+- Brandon et al. 2024. *Reducing Transformer Key-Value Cache Size with Cross-Layer Attention*. [https://arxiv.org/abs/2405.12981](https://arxiv.org/abs/2405.12981)
 
 <a id="bib-bx-31-course"></a>
 
@@ -8176,11 +8176,11 @@
 
 <a id="bib-bx-31-denseformer"></a>
 
-- al., P. e.. 2024. *DenseFormer: Enhancing Information Flow in Transformers via Depth Weighted Averaging*. [https://arxiv.org/abs/2402.02622](https://arxiv.org/abs/2402.02622)
+- Pagliardini et al. 2024. *DenseFormer: Enhancing Information Flow in Transformers via Depth Weighted Averaging*. [https://arxiv.org/abs/2402.02622](https://arxiv.org/abs/2402.02622)
 
 <a id="bib-bx-31-diff"></a>
 
-- al., Y. e.. 2024. *Differential Transformer*. [https://arxiv.org/abs/2410.05258](https://arxiv.org/abs/2410.05258)
+- Ye et al. 2024. *Differential Transformer*. [https://arxiv.org/abs/2410.05258](https://arxiv.org/abs/2410.05258)
 
 <a id="bib-bx-31-dsimpl"></a>
 
@@ -8188,19 +8188,19 @@
 
 <a id="bib-bx-31-dsmoe"></a>
 
-- al., D. e.. 2024. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models*. [https://arxiv.org/abs/2401.06066](https://arxiv.org/abs/2401.06066)
+- Dai et al. 2024. *DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models*. [https://arxiv.org/abs/2401.06066](https://arxiv.org/abs/2401.06066)
 
 <a id="bib-bx-31-engram"></a>
 
-- al., C. e.. 2026. *Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models*. [https://arxiv.org/abs/2601.07372](https://arxiv.org/abs/2601.07372)
+- Cheng et al. 2026. *Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models*. [https://arxiv.org/abs/2601.07372](https://arxiv.org/abs/2601.07372)
 
 <a id="bib-bx-31-gated"></a>
 
-- al., Q. e.. 2025. *Gated Attention for Large Language Models: Non-linearity, Sparsity, and Attention-Sink-Free*. [https://arxiv.org/abs/2505.06708](https://arxiv.org/abs/2505.06708)
+- Qiu et al. 2025. *Gated Attention for Large Language Models: Non-linearity, Sparsity, and Attention-Sink-Free*. [https://arxiv.org/abs/2505.06708](https://arxiv.org/abs/2505.06708)
 
 <a id="bib-bx-31-gdn"></a>
 
-- al., Y. e.. 2024. *Gated Delta Networks: Improving Mamba2 with Delta Rule*. [https://arxiv.org/abs/2412.06464](https://arxiv.org/abs/2412.06464)
+- Yang et al. 2024. *Gated Delta Networks: Improving Mamba2 with Delta Rule*. [https://arxiv.org/abs/2412.06464](https://arxiv.org/abs/2412.06464)
 
 <a id="bib-bx-31-gem"></a>
 
@@ -8212,11 +8212,11 @@
 
 <a id="bib-bx-31-grain"></a>
 
-- al., K. e.. 2024. *Scaling Laws for Fine-Grained Mixture of Experts*. [https://arxiv.org/abs/2402.07871](https://arxiv.org/abs/2402.07871)
+- Krajewski et al. 2024. *Scaling Laws for Fine-Grained Mixture of Experts*. [https://arxiv.org/abs/2402.07871](https://arxiv.org/abs/2402.07871)
 
 <a id="bib-bx-31-hc"></a>
 
-- al., Z. e.. 2024. *Hyper-Connections*. [https://arxiv.org/abs/2409.19606](https://arxiv.org/abs/2409.19606)
+- Zhu et al. 2024. *Hyper-Connections*. [https://arxiv.org/abs/2409.19606](https://arxiv.org/abs/2409.19606)
 
 <a id="bib-bx-31-header"></a>
 
@@ -8224,7 +8224,7 @@
 
 <a id="bib-bx-31-hnet"></a>
 
-- al., H. e.. 2025. *Dynamic Chunking for End-to-End Hierarchical Sequence Modeling*. [https://arxiv.org/abs/2507.07955](https://arxiv.org/abs/2507.07955)
+- Hwang et al. 2025. *Dynamic Chunking for End-to-End Hierarchical Sequence Modeling*. [https://arxiv.org/abs/2507.07955](https://arxiv.org/abs/2507.07955)
 
 <a id="bib-bx-31-hybridimpl"></a>
 
@@ -8252,15 +8252,15 @@
 
 <a id="bib-bx-31-latent"></a>
 
-- al., E. e.. 2026. *LatentMoE: Toward Optimal Accuracy per FLOP and Parameter in Mixture of Experts*. [https://arxiv.org/abs/2601.18089](https://arxiv.org/abs/2601.18089)
+- Elango et al. 2026. *LatentMoE: Toward Optimal Accuracy per FLOP and Parameter in Mixture of Experts*. [https://arxiv.org/abs/2601.18089](https://arxiv.org/abs/2601.18089)
 
 <a id="bib-bx-31-llada"></a>
 
-- al., N. e.. 2025. *Large Language Diffusion Models*. [https://arxiv.org/abs/2502.09992](https://arxiv.org/abs/2502.09992)
+- Nie et al. 2025. *Large Language Diffusion Models*. [https://arxiv.org/abs/2502.09992](https://arxiv.org/abs/2502.09992)
 
 <a id="bib-bx-31-llada2"></a>
 
-- al., B. e.. 2025. *LLaDA2.0: Scaling Up Diffusion Language Models to 100B*. [https://arxiv.org/abs/2512.15745](https://arxiv.org/abs/2512.15745)
+- Bie et al. 2025. *LLaDA2.0: Scaling Up Diffusion Language Models to 100B*. [https://arxiv.org/abs/2512.15745](https://arxiv.org/abs/2512.15745)
 
 <a id="bib-bx-31-longcat"></a>
 
@@ -8268,27 +8268,27 @@
 
 <a id="bib-bx-31-mamba"></a>
 
-- al., L. e.. 2026. *Mamba-3: Improved Sequence Modeling using State Space Principles*. [https://arxiv.org/abs/2603.15569](https://arxiv.org/abs/2603.15569)
+- Lahoti et al. 2026. *Mamba-3: Improved Sequence Modeling using State Space Principles*. [https://arxiv.org/abs/2603.15569](https://arxiv.org/abs/2603.15569)
 
 <a id="bib-bx-31-massive"></a>
 
-- al., S. e.. 2024. *Massive Activations in Large Language Models*. [https://arxiv.org/abs/2402.17762](https://arxiv.org/abs/2402.17762)
+- Sun et al. 2024. *Massive Activations in Large Language Models*. [https://arxiv.org/abs/2402.17762](https://arxiv.org/abs/2402.17762)
 
 <a id="bib-bx-31-mem"></a>
 
-- al., B. e.. 2024. *Memory Layers at Scale*. [https://arxiv.org/abs/2412.09764](https://arxiv.org/abs/2412.09764)
+- Berges et al. 2024. *Memory Layers at Scale*. [https://arxiv.org/abs/2412.09764](https://arxiv.org/abs/2412.09764)
 
 <a id="bib-bx-31-mha2mla"></a>
 
-- al., J. e.. 2025. *Towards Economical Inference: Enabling DeepSeek's Multi-Head Latent Attention in Any Transformer-based LLMs*. [https://arxiv.org/abs/2502.14837](https://arxiv.org/abs/2502.14837)
+- Ji et al. 2025. *Towards Economical Inference: Enabling DeepSeek's Multi-Head Latent Attention in Any Transformer-based LLMs*. [https://arxiv.org/abs/2502.14837](https://arxiv.org/abs/2502.14837)
 
 <a id="bib-bx-31-mhc"></a>
 
-- al., X. e.. 2025. *mHC: Manifold-Constrained Hyper-Connections*. [https://arxiv.org/abs/2512.24880](https://arxiv.org/abs/2512.24880)
+- Xie et al. 2025. *mHC: Manifold-Constrained Hyper-Connections*. [https://arxiv.org/abs/2512.24880](https://arxiv.org/abs/2512.24880)
 
 <a id="bib-bx-31-moba"></a>
 
-- al., L. e.. 2025. *MoBA: Mixture of Block Attention for Long-Context LLMs*. [https://arxiv.org/abs/2502.13189](https://arxiv.org/abs/2502.13189)
+- Lu et al. 2025. *MoBA: Mixture of Block Attention for Long-Context LLMs*. [https://arxiv.org/abs/2502.13189](https://arxiv.org/abs/2502.13189)
 
 <a id="bib-bx-31-nemotron"></a>
 
@@ -8296,15 +8296,15 @@
 
 <a id="bib-bx-31-nope"></a>
 
-- al., Y. e.. 2025. *Rope to Nope and Back Again: A New Hybrid Attention Strategy*. [https://arxiv.org/abs/2501.18795](https://arxiv.org/abs/2501.18795)
+- Yang et al. 2025. *Rope to Nope and Back Again: A New Hybrid Attention Strategy*. [https://arxiv.org/abs/2501.18795](https://arxiv.org/abs/2501.18795)
 
 <a id="bib-bx-31-nsa"></a>
 
-- al., Y. e.. 2025. *Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention*. [https://arxiv.org/abs/2502.11089](https://arxiv.org/abs/2502.11089)
+- Yuan et al. 2025. *Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention*. [https://arxiv.org/abs/2502.11089](https://arxiv.org/abs/2502.11089)
 
 <a id="bib-bx-31-olmoe"></a>
 
-- al., M. e.. 2024. *OLMoE: Open Mixture-of-Experts Language Models*. [https://arxiv.org/abs/2409.02060](https://arxiv.org/abs/2409.02060)
+- Muennighoff et al. 2024. *OLMoE: Open Mixture-of-Experts Language Models*. [https://arxiv.org/abs/2409.02060](https://arxiv.org/abs/2409.02060)
 
 <a id="bib-bx-31-oss"></a>
 
@@ -8356,11 +8356,11 @@
 
 <a id="bib-bx-31-qreport"></a>
 
-- al., Y. e.. 2025. *Qwen3 Technical Report*. [https://arxiv.org/abs/2505.09388](https://arxiv.org/abs/2505.09388)
+- Yang et al. 2025. *Qwen3 Technical Report*. [https://arxiv.org/abs/2505.09388](https://arxiv.org/abs/2505.09388)
 
 <a id="bib-bx-31-quest"></a>
 
-- al., T. e.. 2024. *Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference*. [https://arxiv.org/abs/2406.10774](https://arxiv.org/abs/2406.10774)
+- Tang et al. 2024. *Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference*. [https://arxiv.org/abs/2406.10774](https://arxiv.org/abs/2406.10774)
 
 <a id="bib-bx-31-small"></a>
 
@@ -8376,19 +8376,19 @@
 
 <a id="bib-bx-31-sparselaw"></a>
 
-- al., A. e.. 2025. *Parameters vs FLOPs: Scaling Laws for Optimal Sparsity for Mixture-of-Experts Language Models*. [https://arxiv.org/abs/2501.12370](https://arxiv.org/abs/2501.12370)
+- Abnar et al. 2025. *Parameters vs FLOPs: Scaling Laws for Optimal Sparsity for Mixture-of-Experts Language Models*. [https://arxiv.org/abs/2501.12370](https://arxiv.org/abs/2501.12370)
 
 <a id="bib-bx-31-stream"></a>
 
-- al., X. e.. 2023. *Efficient Streaming Language Models with Attention Sinks*. [https://arxiv.org/abs/2309.17453](https://arxiv.org/abs/2309.17453)
+- Xiao et al. 2023. *Efficient Streaming Language Models with Attention Sinks*. [https://arxiv.org/abs/2309.17453](https://arxiv.org/abs/2309.17453)
 
 <a id="bib-bx-31-titans"></a>
 
-- al., B. e.. 2024. *Titans: Learning to Memorize at Test Time*. [https://arxiv.org/abs/2501.00663](https://arxiv.org/abs/2501.00663)
+- Behrouz et al. 2024. *Titans: Learning to Memorize at Test Time*. [https://arxiv.org/abs/2501.00663](https://arxiv.org/abs/2501.00663)
 
 <a id="bib-bx-31-transmla"></a>
 
-- al., M. e.. 2025. *TransMLA: Multi-Head Latent Attention Is All You Need*. [https://arxiv.org/abs/2502.07864](https://arxiv.org/abs/2502.07864)
+- Meng et al. 2025. *TransMLA: Multi-Head Latent Attention Is All You Need*. [https://arxiv.org/abs/2502.07864](https://arxiv.org/abs/2502.07864)
 
 <a id="bib-bx-31-v2"></a>
 
@@ -8440,15 +8440,15 @@
 
 <a id="bib-bx-31-valres"></a>
 
-- al., Z. e.. 2024. *Value Residual Learning*. [https://arxiv.org/abs/2410.17897](https://arxiv.org/abs/2410.17897)
+- Zhou et al. 2024. *Value Residual Learning*. [https://arxiv.org/abs/2410.17897](https://arxiv.org/abs/2410.17897)
 
 <a id="bib-bx-35A-adagrad"></a>
 
-- al., D. e.. 2011. *Adaptive Subgradient Methods for Online Learning and Stochastic Optimization*. [https://www.jmlr.org/papers/v12/duchi11a.html](https://www.jmlr.org/papers/v12/duchi11a.html)
+- Duchi et al. 2011. *Adaptive Subgradient Methods for Online Learning and Stochastic Optimization*. [https://www.jmlr.org/papers/v12/duchi11a.html](https://www.jmlr.org/papers/v12/duchi11a.html)
 
 <a id="bib-bx-35A-bias"></a>
 
-- al., D. e.. 2026. *On MUON optimization: From non-convergence to an error analysis with Polar Express and the Newton-Schulz polynomial from implementations*. [https://arxiv.org/abs/2608.04607v1](https://arxiv.org/abs/2608.04607v1)
+- Do et al. 2026. *On MUON optimization: From non-convergence to an error analysis with Polar Express and the Newton-Schulz polynomial from implementations*. [https://arxiv.org/abs/2608.04607v1](https://arxiv.org/abs/2608.04607v1)
 
 <a id="bib-bx-35A-bjorck"></a>
 
@@ -8456,19 +8456,19 @@
 
 <a id="bib-bx-35A-carlson"></a>
 
-- al., C. e.. 2015. *Stochastic Spectral Descent for Restricted Boltzmann Machines*. [https://proceedings.mlr.press/v38/carlson15.html](https://proceedings.mlr.press/v38/carlson15.html)
+- Carlson et al. 2015. *Stochastic Spectral Descent for Restricted Boltzmann Machines*. [https://proceedings.mlr.press/v38/carlson15.html](https://proceedings.mlr.press/v38/carlson15.html)
 
 <a id="bib-bx-35A-dash"></a>
 
-- al., M. e.. 2026. *DASH: Faster Shampoo via Batched Block Preconditioning and Efficient Inverse-Root Solvers*. [https://arxiv.org/abs/2602.02016v2](https://arxiv.org/abs/2602.02016v2)
+- Modoranu et al. 2026. *DASH: Faster Shampoo via Batched Block Preconditioning and Efficient Inverse-Root Solvers*. [https://arxiv.org/abs/2602.02016v2](https://arxiv.org/abs/2602.02016v2)
 
 <a id="bib-bx-35A-edelman"></a>
 
-- al., E. e.. 1998. *The Geometry of Algorithms with Orthogonality Constraints*. [https://arxiv.org/abs/physics/9806030v1](https://arxiv.org/abs/physics/9806030v1)
+- Edelman et al. 1998. *The Geometry of Algorithms with Orthogonality Constraints*. [https://arxiv.org/abs/physics/9806030v1](https://arxiv.org/abs/physics/9806030v1)
 
 <a id="bib-bx-35A-gram"></a>
 
-- al., D. e.. 2023. *Efficient Bound of Lipschitz Constant for Convolutional Layers by Gram Iteration*. [https://arxiv.org/abs/2305.16173v3](https://arxiv.org/abs/2305.16173v3)
+- Delattre et al. 2023. *Efficient Bound of Lipschitz Constant for Convolutional Layers by Gram Iteration*. [https://arxiv.org/abs/2305.16173v3](https://arxiv.org/abs/2305.16173v3)
 
 <a id="bib-bx-35A-higham"></a>
 
@@ -8532,23 +8532,23 @@
 
 <a id="bib-bx-35A-lmo"></a>
 
-- al., P. e.. 2025. *Training Deep Learning Models with Norm-Constrained LMOs*. [https://arxiv.org/abs/2502.07529v2](https://arxiv.org/abs/2502.07529v2)
+- Pethick et al. 2025. *Training Deep Learning Models with Norm-Constrained LMOs*. [https://arxiv.org/abs/2502.07529v2](https://arxiv.org/abs/2502.07529v2)
 
 <a id="bib-bx-35A-local"></a>
 
-- al., B. e.. 2026. *Optimal higher order convergence rates for the MUON optimizer*. [https://arxiv.org/abs/2611.15825v2](https://arxiv.org/abs/2611.15825v2)
+- Beretti et al. 2026. *Optimal higher order convergence rates for the MUON optimizer*. [https://arxiv.org/abs/2611.15825v2](https://arxiv.org/abs/2611.15825v2)
 
 <a id="bib-bx-35A-mixed"></a>
 
-- al., M. e.. 2017. *Mixed Precision Training*. [https://arxiv.org/abs/1710.03740v3](https://arxiv.org/abs/1710.03740v3)
+- Micikevicius et al. 2017. *Mixed Precision Training*. [https://arxiv.org/abs/1710.03740v3](https://arxiv.org/abs/1710.03740v3)
 
 <a id="bib-bx-35A-miyato"></a>
 
-- al., M. e.. 2018. *Spectral Normalization for Generative Adversarial Networks*. [https://arxiv.org/abs/1802.05957v1](https://arxiv.org/abs/1802.05957v1)
+- Miyato et al. 2018. *Spectral Normalization for Generative Adversarial Networks*. [https://arxiv.org/abs/1802.05957v1](https://arxiv.org/abs/1802.05957v1)
 
 <a id="bib-bx-35A-moonlight"></a>
 
-- al., L. e.. 2025. *Muon is Scalable for LLM Training*. [https://arxiv.org/abs/2502.16982v1](https://arxiv.org/abs/2502.16982v1)
+- Liu et al. 2025. *Muon is Scalable for LLM Training*. [https://arxiv.org/abs/2502.16982v1](https://arxiv.org/abs/2502.16982v1)
 
 <a id="bib-bx-35A-norm"></a>
 
@@ -8556,15 +8556,15 @@
 
 <a id="bib-bx-35A-polar"></a>
 
-- al., A. e.. 2025. *The Polar Express: Optimal Matrix Sign Methods and Their Application to the Muon Algorithm*. [https://arxiv.org/abs/2505.16932v5](https://arxiv.org/abs/2505.16932v5)
+- Amsel et al. 2025. *The Polar Express: Optimal Matrix Sign Methods and Their Application to the Muon Algorithm*. [https://arxiv.org/abs/2505.16932v5](https://arxiv.org/abs/2505.16932v5)
 
 <a id="bib-bx-35A-quadratic"></a>
 
-- al., S. e.. 2026. *A Quadratic Lens on Muon's Polar Update: Benefits, Pitfalls, and the Role of Newton-Schulz*. [https://arxiv.org/abs/2610.30280v1](https://arxiv.org/abs/2610.30280v1)
+- Shulgin et al. 2026. *A Quadratic Lens on Muon's Polar Update: Benefits, Pitfalls, and the Role of Newton-Schulz*. [https://arxiv.org/abs/2610.30280v1](https://arxiv.org/abs/2610.30280v1)
 
 <a id="bib-bx-35A-scale"></a>
 
-- al., Y. e.. 2023. *A Spectral Condition for Feature Learning*. [https://arxiv.org/abs/2310.17813v2](https://arxiv.org/abs/2310.17813v2)
+- Yang et al. 2023. *A Spectral Condition for Feature Learning*. [https://arxiv.org/abs/2310.17813v2](https://arxiv.org/abs/2310.17813v2)
 
 <a id="bib-bx-35A-schreiber"></a>
 
@@ -8572,15 +8572,15 @@
 
 <a id="bib-bx-35A-shampoo"></a>
 
-- al., G. e.. 2018. *Shampoo: Preconditioned Stochastic Tensor Optimization*. [https://proceedings.mlr.press/v80/gupta18a.html](https://proceedings.mlr.press/v80/gupta18a.html)
+- Gupta et al. 2018. *Shampoo: Preconditioned Stochastic Tensor Optimization*. [https://proceedings.mlr.press/v80/gupta18a.html](https://proceedings.mlr.press/v80/gupta18a.html)
 
 <a id="bib-bx-35A-soap"></a>
 
-- al., V. e.. 2024. *SOAP: Improving and Stabilizing Shampoo using Adam*. [https://arxiv.org/abs/2409.11321v2](https://arxiv.org/abs/2409.11321v2)
+- Vyas et al. 2024. *SOAP: Improving and Stabilizing Shampoo using Adam*. [https://arxiv.org/abs/2409.11321v2](https://arxiv.org/abs/2409.11321v2)
 
 <a id="bib-bx-35A-stiefel"></a>
 
-- al., S. e.. 2026. *Muon on the Stiefel Manifold Admits an Exact Closed-Form Update*. [https://arxiv.org/abs/2608.06218v1](https://arxiv.org/abs/2608.06218v1)
+- Solonko et al. 2026. *Muon on the Stiefel Manifold Admits an Exact Closed-Form Update*. [https://arxiv.org/abs/2608.06218v1](https://arxiv.org/abs/2608.06218v1)
 
 <a id="bib-bx-35A-switch"></a>
 
@@ -8588,7 +8588,7 @@
 
 <a id="bib-bx-35A-transfer"></a>
 
-- al., Q. e.. 2025. *Hyperparameter Transfer Enables Consistent Gains of Matrix-Preconditioned Optimizers Across Scales*. [https://arxiv.org/abs/2512.05620v2](https://arxiv.org/abs/2512.05620v2)
+- Qiu et al. 2025. *Hyperparameter Transfer Enables Consistent Gains of Matrix-Preconditioned Optimizers Across Scales*. [https://arxiv.org/abs/2512.05620v2](https://arxiv.org/abs/2512.05620v2)
 
 <a id="bib-bx-35A-trust"></a>
 
@@ -8600,23 +8600,23 @@
 
 <a id="bib-bx-37A-alemi"></a>
 
-- al., A. e.. 2017. *Fixing a Broken ELBO*. [https://arxiv.org/abs/1711.00464v3](https://arxiv.org/abs/1711.00464v3)
+- Alemi et al. 2017. *Fixing a Broken ELBO*. [https://arxiv.org/abs/1711.00464v3](https://arxiv.org/abs/1711.00464v3)
 
 <a id="bib-bx-37A-arith"></a>
 
-- al., W. e.. 1987. *Arithmetic coding for data compression*. [https://doi.org/10.1145/214762.214771](https://doi.org/10.1145/214762.214771)
+- Witten et al. 1987. *Arithmetic coding for data compression*. [https://doi.org/10.1145/214762.214771](https://doi.org/10.1145/214762.214771)
 
 <a id="bib-bx-37A-balle"></a>
 
-- al., B. e.. 2016. *End-to-end Optimized Image Compression*. [https://arxiv.org/abs/1611.01704v3](https://arxiv.org/abs/1611.01704v3)
+- Ballé et al. 2016. *End-to-end Optimized Image Compression*. [https://arxiv.org/abs/1611.01704v3](https://arxiv.org/abs/1611.01704v3)
 
 <a id="bib-bx-37A-bits"></a>
 
-- al., T. e.. 2019. *Practical Lossless Compression with Latent Variables using Bits Back Coding*. [https://arxiv.org/abs/1901.04866v1](https://arxiv.org/abs/1901.04866v1)
+- Townsend et al. 2019. *Practical Lossless Compression with Latent Variables using Bits Back Coding*. [https://arxiv.org/abs/1901.04866v1](https://arxiv.org/abs/1901.04866v1)
 
 <a id="bib-bx-37A-bn"></a>
 
-- al., Z. e.. 2020. *A Batch Normalized Inference Network Keeps the KL Vanishing Away*. [https://arxiv.org/abs/2004.12585v2](https://arxiv.org/abs/2004.12585v2)
+- Zhu et al. 2020. *A Batch Normalized Inference Network Keeps the KL Vanishing Away*. [https://arxiv.org/abs/2004.12585v2](https://arxiv.org/abs/2004.12585v2)
 
 <a id="bib-bx-37A-cover"></a>
 
@@ -8624,19 +8624,19 @@
 
 <a id="bib-bx-37A-dreg"></a>
 
-- al., T. e.. 2018. *Doubly Reparameterized Gradient Estimators for Monte Carlo Objectives*. [https://arxiv.org/abs/1810.04152v2](https://arxiv.org/abs/1810.04152v2)
+- Tucker et al. 2018. *Doubly Reparameterized Gradient Estimators for Monte Carlo Objectives*. [https://arxiv.org/abs/1810.04152v2](https://arxiv.org/abs/1810.04152v2)
 
 <a id="bib-bx-37A-em"></a>
 
-- al., D. e.. 1977. *Maximum Likelihood from Incomplete Data Via the EM Algorithm*. [https://doi.org/10.1111/j.2517-6161.1977.tb01600.x](https://doi.org/10.1111/j.2517-6161.1977.tb01600.x)
+- Dempster et al. 1977. *Maximum Likelihood from Incomplete Data Via the EM Algorithm*. [https://doi.org/10.1111/j.2517-6161.1977.tb01600.x](https://doi.org/10.1111/j.2517-6161.1977.tb01600.x)
 
 <a id="bib-bx-37A-fang"></a>
 
-- al., F. e.. 2026. *A Unified Rate-Distortion Perspective on Vector, Product, and Scalar Quantization*. [https://arxiv.org/abs/2609.02107v1](https://arxiv.org/abs/2609.02107v1)
+- Fang et al. 2026. *A Unified Rate-Distortion Perspective on Vector, Product, and Scalar Quantization*. [https://arxiv.org/abs/2609.02107v1](https://arxiv.org/abs/2609.02107v1)
 
 <a id="bib-bx-37A-fid"></a>
 
-- al., H. e.. 2017. *GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium*. [https://arxiv.org/abs/1706.08500v6](https://arxiv.org/abs/1706.08500v6)
+- Heusel et al. 2017. *GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium*. [https://arxiv.org/abs/1706.08500v6](https://arxiv.org/abs/1706.08500v6)
 
 <a id="bib-bx-37A-finite"></a>
 
@@ -8644,23 +8644,23 @@
 
 <a id="bib-bx-37A-flowpp"></a>
 
-- al., H. e.. 2019. *Flow++: Improving Flow-Based Generative Models with Variational Dequantization and Architecture Design*. [https://arxiv.org/abs/1902.00275v2](https://arxiv.org/abs/1902.00275v2)
+- Ho et al. 2019. *Flow++: Improving Flow-Based Generative Models with Variational Dequantization and Architecture Design*. [https://arxiv.org/abs/1902.00275v2](https://arxiv.org/abs/1902.00275v2)
 
 <a id="bib-bx-37A-fsq"></a>
 
-- al., M. e.. 2023. *Finite Scalar Quantization: VQ-VAE Made Simple*. [https://arxiv.org/abs/2309.15505v2](https://arxiv.org/abs/2309.15505v2)
+- Mentzer et al. 2023. *Finite Scalar Quantization: VQ-VAE Made Simple*. [https://arxiv.org/abs/2309.15505v2](https://arxiv.org/abs/2309.15505v2)
 
 <a id="bib-bx-37A-gap"></a>
 
-- al., C. e.. 2018. *Inference Suboptimality in Variational Autoencoders*. [https://proceedings.mlr.press/v80/cremer18a.html](https://proceedings.mlr.press/v80/cremer18a.html)
+- Cremer et al. 2018. *Inference Suboptimality in Variational Autoencoders*. [https://proceedings.mlr.press/v80/cremer18a.html](https://proceedings.mlr.press/v80/cremer18a.html)
 
 <a id="bib-bx-37A-gib"></a>
 
-- al., C. e.. 2005. *Information Bottleneck for Gaussian Variables*. [https://www.jmlr.org/papers/v6/chechik05a.html](https://www.jmlr.org/papers/v6/chechik05a.html)
+- Chechik et al. 2005. *Information Bottleneck for Gaussian Variables*. [https://www.jmlr.org/papers/v6/chechik05a.html](https://www.jmlr.org/papers/v6/chechik05a.html)
 
 <a id="bib-bx-37A-hyper"></a>
 
-- al., B. e.. 2018. *Variational image compression with a scale hyperprior*. [https://arxiv.org/abs/1802.01436v2](https://arxiv.org/abs/1802.01436v2)
+- Ballé et al. 2018. *Variational image compression with a scale hyperprior*. [https://arxiv.org/abs/1802.01436v2](https://arxiv.org/abs/1802.01436v2)
 
 <a id="bib-bx-37A-ib"></a>
 
@@ -8668,11 +8668,11 @@
 
 <a id="bib-bx-37A-ires"></a>
 
-- al., B. e.. 2018. *Invertible Residual Networks*. [https://arxiv.org/abs/1811.00995v3](https://arxiv.org/abs/1811.00995v3)
+- Behrmann et al. 2018. *Invertible Residual Networks*. [https://arxiv.org/abs/1811.00995v3](https://arxiv.org/abs/1811.00995v3)
 
 <a id="bib-bx-37A-iwae"></a>
 
-- al., B. e.. 2015. *Importance Weighted Autoencoders*. [https://arxiv.org/abs/1509.00519v4](https://arxiv.org/abs/1509.00519v4)
+- Burda et al. 2015. *Importance Weighted Autoencoders*. [https://arxiv.org/abs/1509.00519v4](https://arxiv.org/abs/1509.00519v4)
 
 <a id="bib-bx-37A-k5253"></a>
 
@@ -8708,11 +8708,11 @@
 
 <a id="bib-bx-37A-lag"></a>
 
-- al., H. e.. 2019. *Lagging Inference Networks and Posterior Collapse in Variational Autoencoders*. [https://arxiv.org/abs/1901.05534v2](https://arxiv.org/abs/1901.05534v2)
+- He et al. 2019. *Lagging Inference Networks and Posterior Collapse in Variational Autoencoders*. [https://arxiv.org/abs/1901.05534v2](https://arxiv.org/abs/1901.05534v2)
 
 <a id="bib-bx-37A-linear"></a>
 
-- al., L. e.. 2019. *Don't Blame the ELBO! A Linear VAE Perspective on Posterior Collapse*. [https://arxiv.org/abs/1911.02469v1](https://arxiv.org/abs/1911.02469v1)
+- Lucas et al. 2019. *Don't Blame the ELBO! A Linear VAE Perspective on Posterior Collapse*. [https://arxiv.org/abs/1911.02469v1](https://arxiv.org/abs/1911.02469v1)
 
 <a id="bib-bx-37A-lloyd"></a>
 
@@ -8728,23 +8728,23 @@
 
 <a id="bib-bx-37A-rain"></a>
 
-- al., R. e.. 2018. *Tighter Variational Bounds are Not Necessarily Better*. [https://proceedings.mlr.press/v80/rainforth18b.html](https://proceedings.mlr.press/v80/rainforth18b.html)
+- Rainforth et al. 2018. *Tighter Variational Bounds are Not Necessarily Better*. [https://proceedings.mlr.press/v80/rainforth18b.html](https://proceedings.mlr.press/v80/rainforth18b.html)
 
 <a id="bib-bx-37A-real"></a>
 
-- al., D. e.. 2016. *Density estimation using Real NVP*. [https://arxiv.org/abs/1605.08803v3](https://arxiv.org/abs/1605.08803v3)
+- Dinh et al. 2016. *Density estimation using Real NVP*. [https://arxiv.org/abs/1605.08803v3](https://arxiv.org/abs/1605.08803v3)
 
 <a id="bib-bx-37A-resflow"></a>
 
-- al., C. e.. 2019. *Residual Flows for Invertible Generative Modeling*. [https://arxiv.org/abs/1906.02735v6](https://arxiv.org/abs/1906.02735v6)
+- Chen et al. 2019. *Residual Flows for Invertible Generative Modeling*. [https://arxiv.org/abs/1906.02735v6](https://arxiv.org/abs/1906.02735v6)
 
 <a id="bib-bx-37A-rezende"></a>
 
-- al., R. e.. 2014. *Stochastic Backpropagation and Approximate Inference in Deep Generative Models*. [https://proceedings.mlr.press/v32/rezende14.html](https://proceedings.mlr.press/v32/rezende14.html)
+- Rezende et al. 2014. *Stochastic Backpropagation and Approximate Inference in Deep Generative Models*. [https://proceedings.mlr.press/v32/rezende14.html](https://proceedings.mlr.press/v32/rezende14.html)
 
 <a id="bib-bx-37A-rot"></a>
 
-- al., F. e.. 2024. *Restructuring Vector Quantization with the Rotation Trick*. [https://arxiv.org/abs/2410.06424v2](https://arxiv.org/abs/2410.06424v2)
+- Fifty et al. 2024. *Restructuring Vector Quantization with the Rotation Trick*. [https://arxiv.org/abs/2410.06424v2](https://arxiv.org/abs/2410.06424v2)
 
 <a id="bib-bx-37A-shannon"></a>
 
@@ -8752,15 +8752,15 @@
 
 <a id="bib-bx-37A-src"></a>
 
-- al., J. e.. 2026. *SRC-Flow: Compact Semantic Representations Enable Normalizing Flows for Image Generation*. [https://arxiv.org/abs/2605.18267v7](https://arxiv.org/abs/2605.18267v7)
+- Jiang et al. 2026. *SRC-Flow: Compact Semantic Representations Enable Normalizing Flows for Image Generation*. [https://arxiv.org/abs/2605.18267v7](https://arxiv.org/abs/2605.18267v7)
 
 <a id="bib-bx-37A-star"></a>
 
-- al., G. e.. 2025. *STARFlow: Scaling Latent Normalizing Flows for High-resolution Image Synthesis*. [https://arxiv.org/abs/2506.06276v1](https://arxiv.org/abs/2506.06276v1)
+- Gu et al. 2025. *STARFlow: Scaling Latent Normalizing Flows for High-resolution Image Synthesis*. [https://arxiv.org/abs/2506.06276v1](https://arxiv.org/abs/2506.06276v1)
 
 <a id="bib-bx-37A-ste"></a>
 
-- al., B. e.. 2013. *Estimating or Propagating Gradients Through Stochastic Neurons for Conditional Computation*. [https://arxiv.org/abs/1308.3432v1](https://arxiv.org/abs/1308.3432v1)
+- Bengio et al. 2013. *Estimating or Propagating Gradients Through Stochastic Neurons for Conditional Computation*. [https://arxiv.org/abs/1308.3432v1](https://arxiv.org/abs/1308.3432v1)
 
 <a id="bib-bx-37A-surgery"></a>
 
@@ -8772,15 +8772,15 @@
 
 <a id="bib-bx-37A-vq"></a>
 
-- al., v. d. O. e.. 2017. *Neural Discrete Representation Learning*. [https://arxiv.org/abs/1711.00937v2](https://arxiv.org/abs/1711.00937v2)
+- van den Oord et al. 2017. *Neural Discrete Representation Learning*. [https://arxiv.org/abs/1711.00937v2](https://arxiv.org/abs/1711.00937v2)
 
 <a id="bib-bx-3A-ambig"></a>
 
-- al., T. e.. 2026. *Confidence Calibration under Ambiguous Ground Truth*. [https://arxiv.org/abs/2603.22879v1](https://arxiv.org/abs/2603.22879v1)
+- Tao et al. 2026. *Confidence Calibration under Ambiguous Ground Truth*. [https://arxiv.org/abs/2603.22879v1](https://arxiv.org/abs/2603.22879v1)
 
 <a id="bib-bx-3A-barron"></a>
 
-- al., B. e.. 2026. *A Fix for Softmax and Cross-Entropy*. [https://arxiv.org/abs/2610.31642v1](https://arxiv.org/abs/2610.31642v1)
+- Barron et al. 2026. *A Fix for Softmax and Cross-Entropy*. [https://arxiv.org/abs/2610.31642v1](https://arxiv.org/abs/2610.31642v1)
 
 <a id="bib-bx-3A-brier"></a>
 
@@ -8788,23 +8788,23 @@
 
 <a id="bib-bx-3A-collapse"></a>
 
-- al., P. e.. 2025. *Grokking at the Edge of Numerical Stability*. [https://arxiv.org/abs/2501.04697v2](https://arxiv.org/abs/2501.04697v2)
+- Prieto et al. 2025. *Grokking at the Edge of Numerical Stability*. [https://arxiv.org/abs/2501.04697v2](https://arxiv.org/abs/2501.04697v2)
 
 <a id="bib-bx-3A-dawid"></a>
 
-- al., D. e.. 2012. *Proper local scoring rules on discrete sample spaces*. [https://doi.org/10.1214/12-AOS972](https://doi.org/10.1214/12-AOS972)
+- Dawid et al. 2012. *Proper local scoring rules on discrete sample spaces*. [https://doi.org/10.1214/12-AOS972](https://doi.org/10.1214/12-AOS972)
 
 <a id="bib-bx-3A-ent"></a>
 
-- al., P. e.. 2019. *Sparse Sequence-to-Sequence Models*. [https://aclanthology.org/P19-1146/](https://aclanthology.org/P19-1146/)
+- Peters et al. 2019. *Sparse Sequence-to-Sequence Models*. [https://aclanthology.org/P19-1146/](https://aclanthology.org/P19-1146/)
 
 <a id="bib-bx-3A-forecast"></a>
 
-- al., T. e.. 2026. *How Proper Scoring Rules Shape LLM Forecasting*. [https://arxiv.org/abs/2608.28482v1](https://arxiv.org/abs/2608.28482v1)
+- Turtel et al. 2026. *How Proper Scoring Rules Shape LLM Forecasting*. [https://arxiv.org/abs/2608.28482v1](https://arxiv.org/abs/2608.28482v1)
 
 <a id="bib-bx-3A-fy"></a>
 
-- al., B. e.. 2020. *Learning with Fenchel-Young Losses*. [https://jmlr.org/papers/v21/19-021.html](https://jmlr.org/papers/v21/19-021.html)
+- Blondel et al. 2020. *Learning with Fenchel-Young Losses*. [https://jmlr.org/papers/v21/19-021.html](https://jmlr.org/papers/v21/19-021.html)
 
 <a id="bib-bx-3A-gneiting"></a>
 
@@ -8812,11 +8812,11 @@
 
 <a id="bib-bx-3A-guo"></a>
 
-- al., G. e.. 2017. *On Calibration of Modern Neural Networks*. [https://proceedings.mlr.press/v70/guo17a.html](https://proceedings.mlr.press/v70/guo17a.html)
+- Guo et al. 2017. *On Calibration of Modern Neural Networks*. [https://proceedings.mlr.press/v70/guo17a.html](https://proceedings.mlr.press/v70/guo17a.html)
 
 <a id="bib-bx-3A-higham"></a>
 
-- al., B. e.. 2019. *Accurate Computation of the Log-Sum-Exp and Softmax Functions*. [https://arxiv.org/abs/1909.03469v1](https://arxiv.org/abs/1909.03469v1)
+- Blanchard et al. 2019. *Accurate Computation of the Log-Sum-Exp and Softmax Functions*. [https://arxiv.org/abs/1909.03469v1](https://arxiv.org/abs/1909.03469v1)
 
 <a id="bib-bx-3A-k10145"></a>
 
@@ -8848,7 +8848,7 @@
 
 <a id="bib-bx-3A-label"></a>
 
-- al., D. e.. 2012. *On label dependence and loss minimization in multi-label classification*. [https://doi.org/10.1007/s10994-012-5285-8](https://doi.org/10.1007/s10994-012-5285-8)
+- Dembczyński et al. 2012. *On label dependence and loss minimization in multi-label classification*. [https://doi.org/10.1007/s10994-012-5285-8](https://doi.org/10.1007/s10994-012-5285-8)
 
 <a id="bib-bx-3A-luce"></a>
 
@@ -8872,7 +8872,7 @@
 
 <a id="bib-bx-3A-roelofs"></a>
 
-- al., R. e.. 2022. *Mitigating Bias in Calibration Error Estimation*. [https://proceedings.mlr.press/v151/roelofs22a.html](https://proceedings.mlr.press/v151/roelofs22a.html)
+- Roelofs et al. 2022. *Mitigating Bias in Calibration Error Estimation*. [https://proceedings.mlr.press/v151/roelofs22a.html](https://proceedings.mlr.press/v151/roelofs22a.html)
 
 <a id="bib-bx-3A-shannon"></a>
 
@@ -8880,15 +8880,15 @@
 
 <a id="bib-bx-3A-simple"></a>
 
-- al., A. e.. 2022. *SIMPLE: A Gradient Estimator for k-Subset Sampling*. [https://arxiv.org/abs/2210.01941v2](https://arxiv.org/abs/2210.01941v2)
+- Ahmed et al. 2022. *SIMPLE: A Gradient Estimator for k-Subset Sampling*. [https://arxiv.org/abs/2210.01941v2](https://arxiv.org/abs/2210.01941v2)
 
 <a id="bib-bx-3A-smooth"></a>
 
-- al., S. e.. 2015. *Rethinking the Inception Architecture for Computer Vision*. [https://arxiv.org/abs/1512.00567v3](https://arxiv.org/abs/1512.00567v3)
+- Szegedy et al. 2015. *Rethinking the Inception Architecture for Computer Vision*. [https://arxiv.org/abs/1512.00567v3](https://arxiv.org/abs/1512.00567v3)
 
 <a id="bib-bx-3A-soudry"></a>
 
-- al., S. e.. 2018. *The Implicit Bias of Gradient Descent on Separable Data*. [https://jmlr.org/papers/v19/18-188.html](https://jmlr.org/papers/v19/18-188.html)
+- Soudry et al. 2018. *The Implicit Bias of Gradient Descent on Separable Data*. [https://jmlr.org/papers/v19/18-188.html](https://jmlr.org/papers/v19/18-188.html)
 
 <a id="bib-bx-3A-sparse"></a>
 
@@ -8896,15 +8896,15 @@
 
 <a id="bib-bx-3A-splash"></a>
 
-- al., G. e.. 2026. *AdaSplash-2: Faster Differentiable Sparse Attention*. [https://proceedings.mlr.press/v306/goncalves26a.html](https://proceedings.mlr.press/v306/goncalves26a.html)
+- Gonçalves et al. 2026. *AdaSplash-2: Faster Differentiable Sparse Attention*. [https://proceedings.mlr.press/v306/goncalves26a.html](https://proceedings.mlr.press/v306/goncalves26a.html)
 
 <a id="bib-bx-3A-tailr"></a>
 
-- al., J. e.. 2023. *Tailoring Language Generation Models under Total Variation Distance*. [https://arxiv.org/abs/2302.13344v1](https://arxiv.org/abs/2302.13344v1)
+- Ji et al. 2023. *Tailoring Language Generation Models under Total Variation Distance*. [https://arxiv.org/abs/2302.13344v1](https://arxiv.org/abs/2302.13344v1)
 
 <a id="bib-bx-3A-vaice"></a>
 
-- al., V. e.. 2019. *Evaluating model calibration in classification*. [https://proceedings.mlr.press/v89/vaicenavicius19a.html](https://proceedings.mlr.press/v89/vaicenavicius19a.html)
+- Vaicenavicius et al. 2019. *Evaluating model calibration in classification*. [https://proceedings.mlr.press/v89/vaicenavicius19a.html](https://proceedings.mlr.press/v89/vaicenavicius19a.html)
 
 <a id="bib-bx-3A-vote"></a>
 
@@ -8916,19 +8916,19 @@
 
 <a id="bib-bx-3A-zlpr"></a>
 
-- al., S. e.. 2022. *ZLPR: A Novel Loss for Multi-label Classification*. [https://arxiv.org/abs/2208.02955v1](https://arxiv.org/abs/2208.02955v1)
+- Su et al. 2022. *ZLPR: A Novel Loss for Multi-label Classification*. [https://arxiv.org/abs/2208.02955v1](https://arxiv.org/abs/2208.02955v1)
 
 <a id="bib-bx-43-alce"></a>
 
-- al., G. e.. 2023. *Enabling Large Language Models to Generate Text with Citations*. [https://arxiv.org/abs/2305.14627](https://arxiv.org/abs/2305.14627)
+- Gao et al. 2023. *Enabling Large Language Models to Generate Text with Citations*. [https://arxiv.org/abs/2305.14627](https://arxiv.org/abs/2305.14627)
 
 <a id="bib-bx-43-arena"></a>
 
-- al., H. e.. 2026. *MemoryArena: Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks*. [https://arxiv.org/abs/2602.16313](https://arxiv.org/abs/2602.16313)
+- He et al. 2026. *MemoryArena: Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks*. [https://arxiv.org/abs/2602.16313](https://arxiv.org/abs/2602.16313)
 
 <a id="bib-bx-43-awm"></a>
 
-- al., W. e.. 2024. *Agent Workflow Memory*. [https://arxiv.org/abs/2409.07429](https://arxiv.org/abs/2409.07429)
+- Wang et al. 2024. *Agent Workflow Memory*. [https://arxiv.org/abs/2409.07429](https://arxiv.org/abs/2409.07429)
 
 <a id="bib-bx-43-bert"></a>
 
@@ -8936,11 +8936,11 @@
 
 <a id="bib-bx-43-blend"></a>
 
-- al., Y. e.. 2024. *CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion*. [https://arxiv.org/abs/2405.16444](https://arxiv.org/abs/2405.16444)
+- Yao et al. 2024. *CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion*. [https://arxiv.org/abs/2405.16444](https://arxiv.org/abs/2405.16444)
 
 <a id="bib-bx-43-cart"></a>
 
-- al., E. e.. 2025. *Cartridges: Lightweight and general-purpose long context representations via self-study*. [https://arxiv.org/abs/2506.06266](https://arxiv.org/abs/2506.06266)
+- Eyuboglu et al. 2025. *Cartridges: Lightweight and general-purpose long context representations via self-study*. [https://arxiv.org/abs/2506.06266](https://arxiv.org/abs/2506.06266)
 
 <a id="bib-bx-43-colbert"></a>
 
@@ -8956,11 +8956,11 @@
 
 <a id="bib-bx-43-dpr"></a>
 
-- al., K. e.. 2020. *Dense Passage Retrieval for Open-Domain Question Answering*. [https://arxiv.org/abs/2004.04906](https://arxiv.org/abs/2004.04906)
+- Karpukhin et al. 2020. *Dense Passage Retrieval for Open-Domain Question Answering*. [https://arxiv.org/abs/2004.04906](https://arxiv.org/abs/2004.04906)
 
 <a id="bib-bx-43-gen"></a>
 
-- al., P. e.. 2023. *Generative Agents: Interactive Simulacra of Human Behavior*. [https://arxiv.org/abs/2304.03442](https://arxiv.org/abs/2304.03442)
+- Park et al. 2023. *Generative Agents: Interactive Simulacra of Human Behavior*. [https://arxiv.org/abs/2304.03442](https://arxiv.org/abs/2304.03442)
 
 <a id="bib-bx-43-hnsw"></a>
 
@@ -8968,7 +8968,7 @@
 
 <a id="bib-bx-43-hotpot"></a>
 
-- al., Y. e.. 2018. *HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering*. [https://arxiv.org/abs/1809.09600](https://arxiv.org/abs/1809.09600)
+- Yang et al. 2018. *HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering*. [https://arxiv.org/abs/1809.09600](https://arxiv.org/abs/1809.09600)
 
 <a id="bib-bx-43-hw"></a>
 
@@ -8976,67 +8976,67 @@
 
 <a id="bib-bx-43-ircot"></a>
 
-- al., T. e.. 2022. *Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions*. [https://arxiv.org/abs/2212.10509](https://arxiv.org/abs/2212.10509)
+- Trivedi et al. 2022. *Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions*. [https://arxiv.org/abs/2212.10509](https://arxiv.org/abs/2212.10509)
 
 <a id="bib-bx-43-late"></a>
 
-- al., G. e.. 2024. *Late Chunking: Contextual Chunk Embeddings Using Long-Context Embedding Models*. [https://arxiv.org/abs/2409.04701](https://arxiv.org/abs/2409.04701)
+- Günther et al. 2024. *Late Chunking: Contextual Chunk Embeddings Using Long-Context Embedding Models*. [https://arxiv.org/abs/2409.04701](https://arxiv.org/abs/2409.04701)
 
 <a id="bib-bx-43-long"></a>
 
-- al., W. e.. 2024. *LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory*. [https://arxiv.org/abs/2410.10813](https://arxiv.org/abs/2410.10813)
+- Wu et al. 2024. *LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory*. [https://arxiv.org/abs/2410.10813](https://arxiv.org/abs/2410.10813)
 
 <a id="bib-bx-43-longtwo"></a>
 
-- al., W. e.. 2026. *LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues*. [https://arxiv.org/abs/2605.12493](https://arxiv.org/abs/2605.12493)
+- Wu et al. 2026. *LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues*. [https://arxiv.org/abs/2605.12493](https://arxiv.org/abs/2605.12493)
 
 <a id="bib-bx-43-memgpt"></a>
 
-- al., P. e.. 2023. *MemGPT: Towards LLMs as Operating Systems*. [https://arxiv.org/abs/2310.08560](https://arxiv.org/abs/2310.08560)
+- Packer et al. 2023. *MemGPT: Towards LLMs as Operating Systems*. [https://arxiv.org/abs/2310.08560](https://arxiv.org/abs/2310.08560)
 
 <a id="bib-bx-43-memzero"></a>
 
-- al., C. e.. 2025. *Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory*. [https://arxiv.org/abs/2504.19413](https://arxiv.org/abs/2504.19413)
+- Chhikara et al. 2025. *Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory*. [https://arxiv.org/abs/2504.19413](https://arxiv.org/abs/2504.19413)
 
 <a id="bib-bx-43-middle"></a>
 
-- al., L. e.. 2023. *Lost in the Middle: How Language Models Use Long Contexts*. [https://arxiv.org/abs/2307.03172](https://arxiv.org/abs/2307.03172)
+- Liu et al. 2023. *Lost in the Middle: How Language Models Use Long Contexts*. [https://arxiv.org/abs/2307.03172](https://arxiv.org/abs/2307.03172)
 
 <a id="bib-bx-43-o1"></a>
 
-- al., L. e.. 2025. *Search-o1: Agentic Search-Enhanced Large Reasoning Models*. [https://arxiv.org/abs/2501.05366](https://arxiv.org/abs/2501.05366)
+- Li et al. 2025. *Search-o1: Agentic Search-Enhanced Large Reasoning Models*. [https://arxiv.org/abs/2501.05366](https://arxiv.org/abs/2501.05366)
 
 <a id="bib-bx-43-okapi"></a>
 
-- al., R. e.. 1995. *Okapi at TREC-3*. [https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/okapi_trec3.pdf](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/okapi_trec3.pdf)
+- Robertson et al. 1995. *Okapi at TREC-3*. [https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/okapi_trec3.pdf](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/okapi_trec3.pdf)
 
 <a id="bib-bx-43-rag"></a>
 
-- al., L. e.. 2020. *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks*. [https://arxiv.org/abs/2005.11401](https://arxiv.org/abs/2005.11401)
+- Lewis et al. 2020. *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks*. [https://arxiv.org/abs/2005.11401](https://arxiv.org/abs/2005.11401)
 
 <a id="bib-bx-43-raptor"></a>
 
-- al., S. e.. 2024. *RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval*. [https://arxiv.org/abs/2401.18059](https://arxiv.org/abs/2401.18059)
+- Sarthi et al. 2024. *RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval*. [https://arxiv.org/abs/2401.18059](https://arxiv.org/abs/2401.18059)
 
 <a id="bib-bx-43-rrf"></a>
 
-- al., C. e.. 2009. *Reciprocal Rank Fusion outperforms Condorcet and individual Rank Learning Methods*. [https://cormack.uwaterloo.ca/cormack/cormacksigir09-rrf.pdf](https://cormack.uwaterloo.ca/cormack/cormacksigir09-rrf.pdf)
+- Cormack et al. 2009. *Reciprocal Rank Fusion outperforms Condorcet and individual Rank Learning Methods*. [https://cormack.uwaterloo.ca/cormack/cormacksigir09-rrf.pdf](https://cormack.uwaterloo.ca/cormack/cormacksigir09-rrf.pdf)
 
 <a id="bib-bx-43-scholar"></a>
 
-- al., P. e.. 2025. *DeepScholar-Bench: A Live Benchmark and Automated Evaluation for Generative Research Synthesis*. [https://arxiv.org/abs/2508.20033](https://arxiv.org/abs/2508.20033)
+- Patel et al. 2025. *DeepScholar-Bench: A Live Benchmark and Automated Evaluation for Generative Research Synthesis*. [https://arxiv.org/abs/2508.20033](https://arxiv.org/abs/2508.20033)
 
 <a id="bib-bx-43-searchr"></a>
 
-- al., J. e.. 2025. *Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning*. [https://arxiv.org/abs/2503.09516](https://arxiv.org/abs/2503.09516)
+- Jin et al. 2025. *Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning*. [https://arxiv.org/abs/2503.09516](https://arxiv.org/abs/2503.09516)
 
 <a id="bib-bx-43-selfrag"></a>
 
-- al., A. e.. 2023. *Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection*. [https://arxiv.org/abs/2310.11511](https://arxiv.org/abs/2310.11511)
+- Asai et al. 2023. *Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection*. [https://arxiv.org/abs/2310.11511](https://arxiv.org/abs/2310.11511)
 
 <a id="bib-bx-43-zep"></a>
 
-- al., R. e.. 2025. *Zep: A Temporal Knowledge Graph Architecture for Agent Memory*. [https://arxiv.org/abs/2501.13956](https://arxiv.org/abs/2501.13956)
+- Rasmussen et al. 2025. *Zep: A Temporal Knowledge Graph Architecture for Agent Memory*. [https://arxiv.org/abs/2501.13956](https://arxiv.org/abs/2501.13956)
 
 <a id="bib-bx-43-zmem"></a>
 
@@ -9048,7 +9048,7 @@
 
 <a id="bib-bx-43A-adapt"></a>
 
-- al., J. e.. 2024. *Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity*. [https://arxiv.org/abs/2403.14403v2](https://arxiv.org/abs/2403.14403v2)
+- Jeong et al. 2024. *Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity*. [https://arxiv.org/abs/2403.14403v2](https://arxiv.org/abs/2403.14403v2)
 
 <a id="bib-bx-43A-ai"></a>
 
@@ -9056,7 +9056,7 @@
 
 <a id="bib-bx-43A-budget"></a>
 
-- al., F. e.. 2026. *Inference-Time Budget Control for LLM Search Agents*. [https://arxiv.org/abs/2605.05701v1](https://arxiv.org/abs/2605.05701v1)
+- Fang et al. 2026. *Inference-Time Budget Control for LLM Search Agents*. [https://arxiv.org/abs/2605.05701v1](https://arxiv.org/abs/2605.05701v1)
 
 <a id="bib-bx-43A-conf"></a>
 
@@ -9064,19 +9064,19 @@
 
 <a id="bib-bx-43A-cost"></a>
 
-- al., E. e.. 2025. *Cost-of-Pass: An Economic Framework for Evaluating Language Models*. [https://arxiv.org/abs/2504.13359v2](https://arxiv.org/abs/2504.13359v2)
+- Erol et al. 2025. *Cost-of-Pass: An Economic Framework for Evaluating Language Models*. [https://arxiv.org/abs/2504.13359v2](https://arxiv.org/abs/2504.13359v2)
 
 <a id="bib-bx-43A-dong"></a>
 
-- al., D. e.. 2026. *Know Before You Fetch: When Does Confidence-Based Retrieval-Budget Allocation Pay Off?*. [https://arxiv.org/abs/2606.29959v2](https://arxiv.org/abs/2606.29959v2)
+- Dong et al. 2026. *Know Before You Fetch: When Does Confidence-Based Retrieval-Budget Allocation Pay Off?*. [https://arxiv.org/abs/2606.29959v2](https://arxiv.org/abs/2606.29959v2)
 
 <a id="bib-bx-43A-dr"></a>
 
-- al., D. e.. 2011. *Doubly Robust Policy Evaluation and Learning*. [https://arxiv.org/abs/1103.4601v2](https://arxiv.org/abs/1103.4601v2)
+- Dudík et al. 2011. *Doubly Robust Policy Evaluation and Learning*. [https://arxiv.org/abs/1103.4601v2](https://arxiv.org/abs/1103.4601v2)
 
 <a id="bib-bx-43A-genre"></a>
 
-- al., D. C. e.. 2020. *Autoregressive Entity Retrieval*. [https://arxiv.org/abs/2010.00904v3](https://arxiv.org/abs/2010.00904v3)
+- De Cao et al. 2020. *Autoregressive Entity Retrieval*. [https://arxiv.org/abs/2010.00904v3](https://arxiv.org/abs/2010.00904v3)
 
 <a id="bib-bx-43A-halt"></a>
 
@@ -9084,7 +9084,7 @@
 
 <a id="bib-bx-43A-judge"></a>
 
-- al., Z. e.. 2026. *Judged Useless, Queried Anyway: Tool-Using Agents Rarely Turn Their Own Evidence Judgments into Stopping Decisions*. [https://arxiv.org/abs/2610.06191v1](https://arxiv.org/abs/2610.06191v1)
+- Zhang et al. 2026. *Judged Useless, Queried Anyway: Tool-Using Agents Rarely Turn Their Own Evidence Judgments into Stopping Decisions*. [https://arxiv.org/abs/2610.06191v1](https://arxiv.org/abs/2610.06191v1)
 
 <a id="bib-bx-43A-k10088"></a>
 
@@ -9104,11 +9104,11 @@
 
 <a id="bib-bx-43A-pae"></a>
 
-- al., C. e.. 2026. *Beyond Task Completion: Revealing Corrupt Success in LLM Agents through Procedure-Aware Evaluation*. [https://arxiv.org/abs/2603.03116v1](https://arxiv.org/abs/2603.03116v1)
+- Cao et al. 2026. *Beyond Task Completion: Revealing Corrupt Success in LLM Agents through Procedure-Aware Evaluation*. [https://arxiv.org/abs/2603.03116v1](https://arxiv.org/abs/2603.03116v1)
 
 <a id="bib-bx-43A-pass"></a>
 
-- al., C. e.. 2021. *Evaluating Large Language Models Trained on Code*. [https://arxiv.org/abs/2107.03374v2](https://arxiv.org/abs/2107.03374v2)
+- Chen et al. 2021. *Evaluating Large Language Models Trained on Code*. [https://arxiv.org/abs/2107.03374v2](https://arxiv.org/abs/2107.03374v2)
 
 <a id="bib-bx-43A-pom"></a>
 
@@ -9116,15 +9116,15 @@
 
 <a id="bib-bx-43A-prefix"></a>
 
-- al., F. e.. 2026. *Scores Are Not Decisions: Cost-Aware Stopping for Tool Acquisition in LLM Agents*. [https://arxiv.org/abs/2607.27083v1](https://arxiv.org/abs/2607.27083v1)
+- Feng et al. 2026. *Scores Are Not Decisions: Cost-Aware Stopping for Tool Acquisition in LLM Agents*. [https://arxiv.org/abs/2607.27083v1](https://arxiv.org/abs/2607.27083v1)
 
 <a id="bib-bx-43A-rag"></a>
 
-- al., L. e.. 2020. *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks*. [https://arxiv.org/abs/2005.11401v4](https://arxiv.org/abs/2005.11401v4)
+- Lewis et al. 2020. *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks*. [https://arxiv.org/abs/2005.11401v4](https://arxiv.org/abs/2005.11401v4)
 
 <a id="bib-bx-43A-react"></a>
 
-- al., Y. e.. 2022. *ReAct: Synergizing Reasoning and Acting in Language Models*. [https://arxiv.org/abs/2210.03629v3](https://arxiv.org/abs/2210.03629v3)
+- Yao et al. 2022. *ReAct: Synergizing Reasoning and Acting in Language Models*. [https://arxiv.org/abs/2210.03629v3](https://arxiv.org/abs/2210.03629v3)
 
 <a id="bib-bx-43A-seq"></a>
 
@@ -9132,11 +9132,11 @@
 
 <a id="bib-bx-43A-skill"></a>
 
-- al., J. e.. 2026. *From Availability to Utility: Auditing Skill Uptake and Conversion in LLM Agents*. [https://arxiv.org/abs/2612.01715v1](https://arxiv.org/abs/2612.01715v1)
+- Jiang et al. 2026. *From Availability to Utility: Auditing Skill Uptake and Conversion in LLM Agents*. [https://arxiv.org/abs/2612.01715v1](https://arxiv.org/abs/2612.01715v1)
 
 <a id="bib-bx-43A-tau"></a>
 
-- al., Y. e.. 2024. *τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains*. [https://arxiv.org/abs/2406.12045v1](https://arxiv.org/abs/2406.12045v1)
+- Yao et al. 2024. *τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains*. [https://arxiv.org/abs/2406.12045v1](https://arxiv.org/abs/2406.12045v1)
 
 <a id="bib-bx-44-a2a"></a>
 
@@ -9144,11 +9144,11 @@
 
 <a id="bib-bx-44-adapt"></a>
 
-- al., P. e.. 2023. *ADaPT: As-Needed Decomposition and Planning with Language Models*. [https://arxiv.org/abs/2311.05772](https://arxiv.org/abs/2311.05772)
+- Prasad et al. 2023. *ADaPT: As-Needed Decomposition and Planning with Language Models*. [https://arxiv.org/abs/2311.05772](https://arxiv.org/abs/2311.05772)
 
 <a id="bib-bx-44-autogen"></a>
 
-- al., W. e.. 2023. *AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation*. [https://arxiv.org/abs/2308.08155](https://arxiv.org/abs/2308.08155)
+- Wu et al. 2023. *AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation*. [https://arxiv.org/abs/2308.08155](https://arxiv.org/abs/2308.08155)
 
 <a id="bib-bx-44-clock"></a>
 
@@ -9156,23 +9156,23 @@
 
 <a id="bib-bx-44-code"></a>
 
-- al., E. e.. 2025. *CodeMonkeys: Scaling Test-Time Compute for Software Engineering*. [https://arxiv.org/abs/2501.14723](https://arxiv.org/abs/2501.14723)
+- Ehrlich et al. 2025. *CodeMonkeys: Scaling Test-Time Compute for Software Engineering*. [https://arxiv.org/abs/2501.14723](https://arxiv.org/abs/2501.14723)
 
 <a id="bib-bx-44-compiler"></a>
 
-- al., S. K. e.. 2023. *An LLM Compiler for Parallel Function Calling*. [https://arxiv.org/abs/2312.04511](https://arxiv.org/abs/2312.04511)
+- S. Kim et al. 2023. *An LLM Compiler for Parallel Function Calling*. [https://arxiv.org/abs/2312.04511](https://arxiv.org/abs/2312.04511)
 
 <a id="bib-bx-44-cooper"></a>
 
-- al., K. e.. 2026. *CooperBench: Why Coding Agents Cannot be Your Teammates Yet*. [https://arxiv.org/abs/2601.13295](https://arxiv.org/abs/2601.13295)
+- Khatua et al. 2026. *CooperBench: Why Coding Agents Cannot be Your Teammates Yet*. [https://arxiv.org/abs/2601.13295](https://arxiv.org/abs/2601.13295)
 
 <a id="bib-bx-44-corr"></a>
 
-- al., E. K. e.. 2025. *Correlated Errors in Large Language Models*. [https://arxiv.org/abs/2506.07962](https://arxiv.org/abs/2506.07962)
+- E. Kim et al. 2025. *Correlated Errors in Large Language Models*. [https://arxiv.org/abs/2506.07962](https://arxiv.org/abs/2506.07962)
 
 <a id="bib-bx-44-cost"></a>
 
-- al., K. e.. 2024. *AI Agents That Matter*. [https://arxiv.org/abs/2407.01502](https://arxiv.org/abs/2407.01502)
+- Kapoor et al. 2024. *AI Agents That Matter*. [https://arxiv.org/abs/2407.01502](https://arxiv.org/abs/2407.01502)
 
 <a id="bib-bx-44-csa"></a>
 
@@ -9180,11 +9180,11 @@
 
 <a id="bib-bx-44-debate"></a>
 
-- al., D. e.. 2023. *Improving Factuality and Reasoning in Language Models through Multiagent Debate*. [https://arxiv.org/abs/2305.14325](https://arxiv.org/abs/2305.14325)
+- Du et al. 2023. *Improving Factuality and Reasoning in Language Models through Multiagent Debate*. [https://arxiv.org/abs/2305.14325](https://arxiv.org/abs/2305.14325)
 
 <a id="bib-bx-44-dylan"></a>
 
-- al., L. e.. 2023. *A Dynamic LLM-Powered Agent Network for Task-Oriented Agent Collaboration*. [https://arxiv.org/abs/2310.02170](https://arxiv.org/abs/2310.02170)
+- Liu et al. 2023. *A Dynamic LLM-Powered Agent Network for Task-Oriented Agent Collaboration*. [https://arxiv.org/abs/2310.02170](https://arxiv.org/abs/2310.02170)
 
 <a id="bib-bx-44-evals"></a>
 
@@ -9192,7 +9192,7 @@
 
 <a id="bib-bx-44-frugal"></a>
 
-- al., C. e.. 2023. *FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance*. [https://arxiv.org/abs/2305.05176](https://arxiv.org/abs/2305.05176)
+- Chen et al. 2023. *FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance*. [https://arxiv.org/abs/2305.05176](https://arxiv.org/abs/2305.05176)
 
 <a id="bib-bx-44-harness"></a>
 
@@ -9204,7 +9204,7 @@
 
 <a id="bib-bx-44-magentic"></a>
 
-- al., F. e.. 2024. *Magentic-One: A Generalist Multi-Agent System for Solving Complex Tasks*. [https://arxiv.org/abs/2411.04468](https://arxiv.org/abs/2411.04468)
+- Fourney et al. 2024. *Magentic-One: A Generalist Multi-Agent System for Solving Complex Tasks*. [https://arxiv.org/abs/2411.04468](https://arxiv.org/abs/2411.04468)
 
 <a id="bib-bx-44-mas"></a>
 
@@ -9212,47 +9212,47 @@
 
 <a id="bib-bx-44-mast"></a>
 
-- al., C. e.. 2025. *Why Do Multi-Agent LLM Systems Fail?*. [https://arxiv.org/abs/2503.13657](https://arxiv.org/abs/2503.13657)
+- Cemri et al. 2025. *Why Do Multi-Agent LLM Systems Fail?*. [https://arxiv.org/abs/2503.13657](https://arxiv.org/abs/2503.13657)
 
 <a id="bib-bx-44-memory"></a>
 
-- al., G. Z. e.. 2025. *G-Memory: Tracing Hierarchical Memory for Multi-Agent Systems*. [https://arxiv.org/abs/2506.07398](https://arxiv.org/abs/2506.07398)
+- G. Zhang et al. 2025. *G-Memory: Tracing Hierarchical Memory for Multi-Agent Systems*. [https://arxiv.org/abs/2506.07398](https://arxiv.org/abs/2506.07398)
 
 <a id="bib-bx-44-meta"></a>
 
-- al., H. e.. 2023. *MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework*. [https://arxiv.org/abs/2308.00352](https://arxiv.org/abs/2308.00352)
+- Hong et al. 2023. *MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework*. [https://arxiv.org/abs/2308.00352](https://arxiv.org/abs/2308.00352)
 
 <a id="bib-bx-44-monkeys"></a>
 
-- al., B. e.. 2024. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling*. [https://arxiv.org/abs/2407.21787](https://arxiv.org/abs/2407.21787)
+- Brown et al. 2024. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling*. [https://arxiv.org/abs/2407.21787](https://arxiv.org/abs/2407.21787)
 
 <a id="bib-bx-44-pro"></a>
 
-- al., J. L. e.. 2026. *Who&When Pro: Can LLMs Really Attribute Failures in AI Agents?*. [https://arxiv.org/abs/2607.09996](https://arxiv.org/abs/2607.09996)
+- J. Liu et al. 2026. *Who&When Pro: Can LLMs Really Attribute Failures in AI Agents?*. [https://arxiv.org/abs/2607.09996](https://arxiv.org/abs/2607.09996)
 
 <a id="bib-bx-44-rifl"></a>
 
-- al., L. e.. 2015. *Implementing Linearizability at Large Scale and Low Latency*. [https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf](https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf)
+- Lee et al. 2015. *Implementing Linearizability at Large Scale and Low Latency*. [https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf](https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf)
 
 <a id="bib-bx-44-route"></a>
 
-- al., O. e.. 2024. *RouteLLM: Learning to Route LLMs with Preference Data*. [https://arxiv.org/abs/2406.18665](https://arxiv.org/abs/2406.18665)
+- Ong et al. 2024. *RouteLLM: Learning to Route LLMs with Preference Data*. [https://arxiv.org/abs/2406.18665](https://arxiv.org/abs/2406.18665)
 
 <a id="bib-bx-44-scale"></a>
 
-- al., Y. K. e.. 2026. *Towards a Science of Scaling Agent Systems*. [https://arxiv.org/abs/2512.08296v3](https://arxiv.org/abs/2512.08296v3)
+- Y. Kim et al. 2026. *Towards a Science of Scaling Agent Systems*. [https://arxiv.org/abs/2512.08296v3](https://arxiv.org/abs/2512.08296v3)
 
 <a id="bib-bx-44-self"></a>
 
-- al., W. e.. 2022. *Self-Consistency Improves Chain of Thought Reasoning in Language Models*. [https://arxiv.org/abs/2203.11171](https://arxiv.org/abs/2203.11171)
+- Wang et al. 2022. *Self-Consistency Improves Chain of Thought Reasoning in Language Models*. [https://arxiv.org/abs/2203.11171](https://arxiv.org/abs/2203.11171)
 
 <a id="bib-bx-44-skew"></a>
 
-- al., B. e.. 1995. *A Critique of ANSI SQL Isolation Levels*. [https://www.microsoft.com/en-us/research/publication/a-critique-of-ansi-sql-isolation-levels/](https://www.microsoft.com/en-us/research/publication/a-critique-of-ansi-sql-isolation-levels/)
+- Berenson et al. 1995. *A Critique of ANSI SQL Isolation Levels*. [https://www.microsoft.com/en-us/research/publication/a-critique-of-ansi-sql-isolation-levels/](https://www.microsoft.com/en-us/research/publication/a-critique-of-ansi-sql-isolation-levels/)
 
 <a id="bib-bx-44-sprint"></a>
 
-- al., B. e.. 2025. *SPRINT: Enabling Interleaved Planning and Parallelized Execution in Reasoning Models*. [https://arxiv.org/abs/2506.05745](https://arxiv.org/abs/2506.05745)
+- Biju et al. 2025. *SPRINT: Enabling Interleaved Planning and Parallelized Execution in Reasoning Models*. [https://arxiv.org/abs/2506.05745](https://arxiv.org/abs/2506.05745)
 
 <a id="bib-bx-44-tail"></a>
 
@@ -9260,11 +9260,11 @@
 
 <a id="bib-bx-44-vote"></a>
 
-- al., C. e.. 2025. *Debate or Vote: Which Yields Better Decisions in Multi-Agent Large Language Models?*. [https://arxiv.org/abs/2508.17536](https://arxiv.org/abs/2508.17536)
+- Choi et al. 2025. *Debate or Vote: Which Yields Better Decisions in Multi-Agent Large Language Models?*. [https://arxiv.org/abs/2508.17536](https://arxiv.org/abs/2508.17536)
 
 <a id="bib-bx-44-who"></a>
 
-- al., S. Z. e.. 2025. *Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems*. [https://arxiv.org/abs/2505.00212](https://arxiv.org/abs/2505.00212)
+- S. Zhang et al. 2025. *Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems*. [https://arxiv.org/abs/2505.00212](https://arxiv.org/abs/2505.00212)
 
 <a id="bib-bx-45-336"></a>
 
@@ -9276,31 +9276,31 @@
 
 <a id="bib-bx-45-ab"></a>
 
-- al., I. e.. 2025. *Wider or Deeper? Scaling LLM Inference-Time Compute with Adaptive Branching Tree Search*. [https://arxiv.org/abs/2503.04412](https://arxiv.org/abs/2503.04412)
+- Inoue et al. 2025. *Wider or Deeper? Scaling LLM Inference-Time Compute with Adaptive Branching Tree Search*. [https://arxiv.org/abs/2503.04412](https://arxiv.org/abs/2503.04412)
 
 <a id="bib-bx-45-adapt"></a>
 
-- al., P. e.. 2023. *ADaPT: As-Needed Decomposition and Planning with Language Models*. [https://arxiv.org/abs/2311.05772](https://arxiv.org/abs/2311.05772)
+- Prasad et al. 2023. *ADaPT: As-Needed Decomposition and Planning with Language Models*. [https://arxiv.org/abs/2311.05772](https://arxiv.org/abs/2311.05772)
 
 <a id="bib-bx-45-adas"></a>
 
-- al., H. e.. 2024. *Automated Design of Agentic Systems*. [https://arxiv.org/abs/2408.08435](https://arxiv.org/abs/2408.08435)
+- Hu et al. 2024. *Automated Design of Agentic Systems*. [https://arxiv.org/abs/2408.08435](https://arxiv.org/abs/2408.08435)
 
 <a id="bib-bx-45-agentless"></a>
 
-- al., X. e.. 2024. *Agentless: Demystifying LLM-based Software Engineering Agents*. [https://arxiv.org/abs/2407.01489](https://arxiv.org/abs/2407.01489)
+- Xia et al. 2024. *Agentless: Demystifying LLM-based Software Engineering Agents*. [https://arxiv.org/abs/2407.01489](https://arxiv.org/abs/2407.01489)
 
 <a id="bib-bx-45-alpha"></a>
 
-- al., N. e.. 2025. *AlphaEvolve: A coding agent for scientific and algorithmic discovery*. [https://arxiv.org/abs/2506.13131](https://arxiv.org/abs/2506.13131)
+- Novikov et al. 2025. *AlphaEvolve: A coding agent for scientific and algorithmic discovery*. [https://arxiv.org/abs/2506.13131](https://arxiv.org/abs/2506.13131)
 
 <a id="bib-bx-45-alphacode"></a>
 
-- al., L. e.. 2022. *Competition-Level Code Generation with AlphaCode*. [https://arxiv.org/abs/2203.07814](https://arxiv.org/abs/2203.07814)
+- Li et al. 2022. *Competition-Level Code Generation with AlphaCode*. [https://arxiv.org/abs/2203.07814](https://arxiv.org/abs/2203.07814)
 
 <a id="bib-bx-45-cobbe"></a>
 
-- al., C. e.. 2021. *Training Verifiers to Solve Math Word Problems*. [https://arxiv.org/abs/2110.14168](https://arxiv.org/abs/2110.14168)
+- Cobbe et al. 2021. *Training Verifiers to Solve Math Word Problems*. [https://arxiv.org/abs/2110.14168](https://arxiv.org/abs/2110.14168)
 
 <a id="bib-bx-45-coursea"></a>
 
@@ -9308,35 +9308,35 @@
 
 <a id="bib-bx-45-critic"></a>
 
-- al., G. e.. 2023. *CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing*. [https://arxiv.org/abs/2305.11738](https://arxiv.org/abs/2305.11738)
+- Gou et al. 2023. *CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing*. [https://arxiv.org/abs/2305.11738](https://arxiv.org/abs/2305.11738)
 
 <a id="bib-bx-45-dagger"></a>
 
-- al., R. e.. 2010. *A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning*. [https://arxiv.org/abs/1011.0686](https://arxiv.org/abs/1011.0686)
+- Ross et al. 2010. *A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning*. [https://arxiv.org/abs/1011.0686](https://arxiv.org/abs/1011.0686)
 
 <a id="bib-bx-45-dapo"></a>
 
-- al., Y. e.. 2025. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale*. [https://arxiv.org/abs/2503.14476](https://arxiv.org/abs/2503.14476)
+- Yu et al. 2025. *DAPO: An Open-Source LLM Reinforcement Learning System at Scale*. [https://arxiv.org/abs/2503.14476](https://arxiv.org/abs/2503.14476)
 
 <a id="bib-bx-45-dgm"></a>
 
-- al., Z. e.. 2025. *Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents*. [https://arxiv.org/abs/2505.22954](https://arxiv.org/abs/2505.22954)
+- Zhang et al. 2025. *Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents*. [https://arxiv.org/abs/2505.22954](https://arxiv.org/abs/2505.22954)
 
 <a id="bib-bx-45-dpo"></a>
 
-- al., R. e.. 2023. *Direct Preference Optimization: Your Language Model is Secretly a Reward Model*. [https://arxiv.org/abs/2305.18290](https://arxiv.org/abs/2305.18290)
+- Rafailov et al. 2023. *Direct Preference Optimization: Your Language Model is Secretly a Reward Model*. [https://arxiv.org/abs/2305.18290](https://arxiv.org/abs/2305.18290)
 
 <a id="bib-bx-45-dspy"></a>
 
-- al., K. e.. 2023. *DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines*. [https://arxiv.org/abs/2310.03714](https://arxiv.org/abs/2310.03714)
+- Khattab et al. 2023. *DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines*. [https://arxiv.org/abs/2310.03714](https://arxiv.org/abs/2310.03714)
 
 <a id="bib-bx-45-fun"></a>
 
-- al., R. P. e.. 2023. *Mathematical discoveries from program search with large language models*. [https://pmc.ncbi.nlm.nih.gov/articles/PMC10794145/](https://pmc.ncbi.nlm.nih.gov/articles/PMC10794145/)
+- Romera-Paredes et al. 2023. *Mathematical discoveries from program search with large language models*. [https://pmc.ncbi.nlm.nih.gov/articles/PMC10794145/](https://pmc.ncbi.nlm.nih.gov/articles/PMC10794145/)
 
 <a id="bib-bx-45-gepa"></a>
 
-- al., A. e.. 2025. *GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning*. [https://arxiv.org/abs/2507.19457](https://arxiv.org/abs/2507.19457)
+- Agrawal et al. 2025. *GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning*. [https://arxiv.org/abs/2507.19457](https://arxiv.org/abs/2507.19457)
 
 <a id="bib-bx-45-hoeffding"></a>
 
@@ -9344,7 +9344,7 @@
 
 <a id="bib-bx-45-holdout"></a>
 
-- al., D. e.. 2015. *Generalization in Adaptive Data Analysis and Holdout Reuse*. [https://arxiv.org/abs/1506.02629](https://arxiv.org/abs/1506.02629)
+- Dwork et al. 2015. *Generalization in Adaptive Data Analysis and Holdout Reuse*. [https://arxiv.org/abs/1506.02629](https://arxiv.org/abs/1506.02629)
 
 <a id="bib-bx-45-hw"></a>
 
@@ -9352,19 +9352,19 @@
 
 <a id="bib-bx-45-intrinsic"></a>
 
-- al., H. e.. 2023. *Large Language Models Cannot Self-Correct Reasoning Yet*. [https://arxiv.org/abs/2310.01798](https://arxiv.org/abs/2310.01798)
+- Huang et al. 2023. *Large Language Models Cannot Self-Correct Reasoning Yet*. [https://arxiv.org/abs/2310.01798](https://arxiv.org/abs/2310.01798)
 
 <a id="bib-bx-45-kernelbench"></a>
 
-- al., O. e.. 2025. *KernelBench: Can LLMs Write Efficient GPU Kernels?*. [https://arxiv.org/abs/2502.10517](https://arxiv.org/abs/2502.10517)
+- Ouyang et al. 2025. *KernelBench: Can LLMs Write Efficient GPU Kernels?*. [https://arxiv.org/abs/2502.10517](https://arxiv.org/abs/2502.10517)
 
 <a id="bib-bx-45-lats"></a>
 
-- al., Z. e.. 2023. *Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models*. [https://arxiv.org/abs/2310.04406](https://arxiv.org/abs/2310.04406)
+- Zhou et al. 2023. *Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models*. [https://arxiv.org/abs/2310.04406](https://arxiv.org/abs/2310.04406)
 
 <a id="bib-bx-45-lightman"></a>
 
-- al., L. e.. 2023. *Let's Verify Step by Step*. [https://arxiv.org/abs/2305.20050](https://arxiv.org/abs/2305.20050)
+- Lightman et al. 2023. *Let's Verify Step by Step*. [https://arxiv.org/abs/2305.20050](https://arxiv.org/abs/2305.20050)
 
 <a id="bib-bx-45-map"></a>
 
@@ -9372,15 +9372,15 @@
 
 <a id="bib-bx-45-mipro"></a>
 
-- al., O. O. e.. 2024. *Optimizing Instructions and Demonstrations for Multi-Stage Language Model Programs*. [https://aclanthology.org/2024.emnlp-main.525/](https://aclanthology.org/2024.emnlp-main.525/)
+- Opsahl-Ong et al. 2024. *Optimizing Instructions and Demonstrations for Multi-Stage Language Model Programs*. [https://aclanthology.org/2024.emnlp-main.525/](https://aclanthology.org/2024.emnlp-main.525/)
 
 <a id="bib-bx-45-monkeys"></a>
 
-- al., B. e.. 2024. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling*. [https://arxiv.org/abs/2407.21787](https://arxiv.org/abs/2407.21787)
+- Brown et al. 2024. *Large Language Monkeys: Scaling Inference Compute with Repeated Sampling*. [https://arxiv.org/abs/2407.21787](https://arxiv.org/abs/2407.21787)
 
 <a id="bib-bx-45-opro"></a>
 
-- al., Y. e.. 2023. *Large Language Models as Optimizers*. [https://arxiv.org/abs/2309.03409](https://arxiv.org/abs/2309.03409)
+- Yang et al. 2023. *Large Language Models as Optimizers*. [https://arxiv.org/abs/2309.03409](https://arxiv.org/abs/2309.03409)
 
 <a id="bib-bx-45-optim"></a>
 
@@ -9388,47 +9388,47 @@
 
 <a id="bib-bx-45-overopt"></a>
 
-- al., G. e.. 2022. *Scaling Laws for Reward Model Overoptimization*. [https://arxiv.org/abs/2210.10760](https://arxiv.org/abs/2210.10760)
+- Gao et al. 2022. *Scaling Laws for Reward Model Overoptimization*. [https://arxiv.org/abs/2210.10760](https://arxiv.org/abs/2210.10760)
 
 <a id="bib-bx-45-reflex"></a>
 
-- al., S. e.. 2023. *Reflexion: Language Agents with Verbal Reinforcement Learning*. [https://arxiv.org/abs/2303.11366](https://arxiv.org/abs/2303.11366)
+- Shinn et al. 2023. *Reflexion: Language Agents with Verbal Reinforcement Learning*. [https://arxiv.org/abs/2303.11366](https://arxiv.org/abs/2303.11366)
 
 <a id="bib-bx-45-rlef"></a>
 
-- al., G. e.. 2024. *RLEF: Grounding Code LLMs in Execution Feedback with Reinforcement Learning*. [https://arxiv.org/abs/2410.02089](https://arxiv.org/abs/2410.02089)
+- Gehring et al. 2024. *RLEF: Grounding Code LLMs in Execution Feedback with Reinforcement Learning*. [https://arxiv.org/abs/2410.02089](https://arxiv.org/abs/2410.02089)
 
 <a id="bib-bx-45-selfref"></a>
 
-- al., M. e.. 2023. *Self-Refine: Iterative Refinement with Self-Feedback*. [https://arxiv.org/abs/2303.17651](https://arxiv.org/abs/2303.17651)
+- Madaan et al. 2023. *Self-Refine: Iterative Refinement with Self-Feedback*. [https://arxiv.org/abs/2303.17651](https://arxiv.org/abs/2303.17651)
 
 <a id="bib-bx-45-shepherd"></a>
 
-- al., W. e.. 2023. *Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations*. [https://arxiv.org/abs/2312.08935](https://arxiv.org/abs/2312.08935)
+- Wang et al. 2023. *Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations*. [https://arxiv.org/abs/2312.08935](https://arxiv.org/abs/2312.08935)
 
 <a id="bib-bx-45-star"></a>
 
-- al., Z. e.. 2022. *STaR: Bootstrapping Reasoning With Reasoning*. [https://arxiv.org/abs/2203.14465](https://arxiv.org/abs/2203.14465)
+- Zelikman et al. 2022. *STaR: Bootstrapping Reasoning With Reasoning*. [https://arxiv.org/abs/2203.14465](https://arxiv.org/abs/2203.14465)
 
 <a id="bib-bx-45-sweb"></a>
 
-- al., J. e.. 2023. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?*. [https://arxiv.org/abs/2310.06770](https://arxiv.org/abs/2310.06770)
+- Jimenez et al. 2023. *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?*. [https://arxiv.org/abs/2310.06770](https://arxiv.org/abs/2310.06770)
 
 <a id="bib-bx-45-swesearch"></a>
 
-- al., A. e.. 2024. *SWE-Search: Enhancing Software Agents with Monte Carlo Tree Search and Iterative Refinement*. [https://arxiv.org/abs/2410.20285](https://arxiv.org/abs/2410.20285)
+- Antoniades et al. 2024. *SWE-Search: Enhancing Software Agents with Monte Carlo Tree Search and Iterative Refinement*. [https://arxiv.org/abs/2410.20285](https://arxiv.org/abs/2410.20285)
 
 <a id="bib-bx-45-swesmith"></a>
 
-- al., Y. e.. 2025. *SWE-smith: Scaling Data for Software Engineering Agents*. [https://arxiv.org/abs/2504.21798](https://arxiv.org/abs/2504.21798)
+- Yang et al. 2025. *SWE-smith: Scaling Data for Software Engineering Agents*. [https://arxiv.org/abs/2504.21798](https://arxiv.org/abs/2504.21798)
 
 <a id="bib-bx-45-swirl"></a>
 
-- al., G. e.. 2025. *Synthetic Data Generation & Multi-Step RL for Reasoning & Tool Use*. [https://arxiv.org/abs/2504.04736](https://arxiv.org/abs/2504.04736)
+- Goldie et al. 2025. *Synthetic Data Generation & Multi-Step RL for Reasoning & Tool Use*. [https://arxiv.org/abs/2504.04736](https://arxiv.org/abs/2504.04736)
 
 <a id="bib-bx-45-together"></a>
 
-- al., S. e.. 2024. *Fine-Tuning and Prompt Optimization: Two Great Steps that Work Better Together*. [https://aclanthology.org/2024.emnlp-main.597/](https://aclanthology.org/2024.emnlp-main.597/)
+- Soylu et al. 2024. *Fine-Tuning and Prompt Optimization: Two Great Steps that Work Better Together*. [https://aclanthology.org/2024.emnlp-main.597/](https://aclanthology.org/2024.emnlp-main.597/)
 
 <a id="bib-bx-45-uct"></a>
 
@@ -9456,7 +9456,7 @@
 
 <a id="bib-bx-46-abench"></a>
 
-- al., L. e.. 2023. *AgentBench: Evaluating LLMs as Agents*. [https://arxiv.org/abs/2308.03688](https://arxiv.org/abs/2308.03688)
+- Liu et al. 2023. *AgentBench: Evaluating LLMs as Agents*. [https://arxiv.org/abs/2308.03688](https://arxiv.org/abs/2308.03688)
 
 <a id="bib-bx-46-ai"></a>
 
@@ -9464,7 +9464,7 @@
 
 <a id="bib-bx-46-ares"></a>
 
-- al., S. F. e.. 2023. *ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems*. [https://arxiv.org/abs/2311.09476](https://arxiv.org/abs/2311.09476)
+- Saad-Falcon et al. 2023. *ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems*. [https://arxiv.org/abs/2311.09476](https://arxiv.org/abs/2311.09476)
 
 <a id="bib-bx-46-aws"></a>
 
@@ -9472,23 +9472,23 @@
 
 <a id="bib-bx-46-bias"></a>
 
-- al., S. e.. 2024. *Judging the Judges: A Systematic Study of Position Bias in LLM-as-a-Judge*. [https://arxiv.org/abs/2406.07791](https://arxiv.org/abs/2406.07791)
+- Shi et al. 2024. *Judging the Judges: A Systematic Study of Position Bias in LLM-as-a-Judge*. [https://arxiv.org/abs/2406.07791](https://arxiv.org/abs/2406.07791)
 
 <a id="bib-bx-46-camel"></a>
 
-- al., D. e.. 2025. *Defeating Prompt Injections by Design*. [https://arxiv.org/abs/2503.18813](https://arxiv.org/abs/2503.18813)
+- Debenedetti et al. 2025. *Defeating Prompt Injections by Design*. [https://arxiv.org/abs/2503.18813](https://arxiv.org/abs/2503.18813)
 
 <a id="bib-bx-46-contam"></a>
 
-- al., O. e.. 2023. *Proving Test Set Contamination in Black Box Language Models*. [https://arxiv.org/abs/2310.17623](https://arxiv.org/abs/2310.17623)
+- Oren et al. 2023. *Proving Test Set Contamination in Black Box Language Models*. [https://arxiv.org/abs/2310.17623](https://arxiv.org/abs/2310.17623)
 
 <a id="bib-bx-46-context"></a>
 
-- al., W. e.. 2026. *Contextualized Privacy Defense for LLM Agents*. [https://arxiv.org/abs/2603.02983](https://arxiv.org/abs/2603.02983)
+- Wen et al. 2026. *Contextualized Privacy Defense for LLM Agents*. [https://arxiv.org/abs/2603.02983](https://arxiv.org/abs/2603.02983)
 
 <a id="bib-bx-46-cost"></a>
 
-- al., K. e.. 2024. *AI Agents That Matter*. [https://arxiv.org/abs/2407.01502](https://arxiv.org/abs/2407.01502)
+- Kapoor et al. 2024. *AI Agents That Matter*. [https://arxiv.org/abs/2407.01502](https://arxiv.org/abs/2407.01502)
 
 <a id="bib-bx-46-desk"></a>
 
@@ -9496,43 +9496,43 @@
 
 <a id="bib-bx-46-dojo"></a>
 
-- al., D. e.. 2024. *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents*. [https://arxiv.org/abs/2406.13352](https://arxiv.org/abs/2406.13352)
+- Debenedetti et al. 2024. *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents*. [https://arxiv.org/abs/2406.13352](https://arxiv.org/abs/2406.13352)
 
 <a id="bib-bx-46-dr"></a>
 
-- al., D. e.. 2018. *The Hitchhiker’s Guide to Testing Statistical Significance in Natural Language Processing*. [https://aclanthology.org/P18-1128/](https://aclanthology.org/P18-1128/)
+- Dror et al. 2018. *The Hitchhiker’s Guide to Testing Statistical Significance in Natural Language Processing*. [https://aclanthology.org/P18-1128/](https://aclanthology.org/P18-1128/)
 
 <a id="bib-bx-46-evals"></a>
 
-- al., G. e.. 2026. *Demystifying evals for AI agents*. [https://www.anthropic.com/research/demystifying-evals-for-ai-agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)
+- Grace et al. 2026. *Demystifying evals for AI agents*. [https://www.anthropic.com/research/demystifying-evals-for-ai-agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)
 
 <a id="bib-bx-46-fact"></a>
 
-- al., M. e.. 2023. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation*. [https://arxiv.org/abs/2305.14251](https://arxiv.org/abs/2305.14251)
+- Min et al. 2023. *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation*. [https://arxiv.org/abs/2305.14251](https://arxiv.org/abs/2305.14251)
 
 <a id="bib-bx-46-human"></a>
 
-- al., C. e.. 2021. *Evaluating Large Language Models Trained on Code*. [https://arxiv.org/abs/2107.03374](https://arxiv.org/abs/2107.03374)
+- Chen et al. 2021. *Evaluating Large Language Models Trained on Code*. [https://arxiv.org/abs/2107.03374](https://arxiv.org/abs/2107.03374)
 
 <a id="bib-bx-46-judge"></a>
 
-- al., Z. e.. 2023. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena*. [https://arxiv.org/abs/2306.05685](https://arxiv.org/abs/2306.05685)
+- Zheng et al. 2023. *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena*. [https://arxiv.org/abs/2306.05685](https://arxiv.org/abs/2306.05685)
 
 <a id="bib-bx-46-live"></a>
 
-- al., W. e.. 2024. *LiveBench: A Challenging, Contamination-Limited LLM Benchmark*. [https://arxiv.org/abs/2406.19314](https://arxiv.org/abs/2406.19314)
+- White et al. 2024. *LiveBench: A Challenging, Contamination-Limited LLM Benchmark*. [https://arxiv.org/abs/2406.19314](https://arxiv.org/abs/2406.19314)
 
 <a id="bib-bx-46-mcnemar"></a>
 
-- al., F. e.. 2013. *The McNemar test for binary matched-pairs data: mid-p and asymptotic are better than exact conditional*. [https://doi.org/10.1186/1471-2288-13-91](https://doi.org/10.1186/1471-2288-13-91)
+- Fagerland et al. 2013. *The McNemar test for binary matched-pairs data: mid-p and asymptotic are better than exact conditional*. [https://doi.org/10.1186/1471-2288-13-91](https://doi.org/10.1186/1471-2288-13-91)
 
 <a id="bib-bx-46-next"></a>
 
-- al., S. e.. 2026. *Learning Next Action Predictors from Human-Computer Interaction*. [https://arxiv.org/abs/2603.05923](https://arxiv.org/abs/2603.05923)
+- Shaikh et al. 2026. *Learning Next Action Predictors from Human-Computer Interaction*. [https://arxiv.org/abs/2603.05923](https://arxiv.org/abs/2603.05923)
 
 <a id="bib-bx-46-ppi"></a>
 
-- al., A. e.. 2023. *Prediction-Powered Inference*. [https://arxiv.org/abs/2301.09633](https://arxiv.org/abs/2301.09633)
+- Angelopoulos et al. 2023. *Prediction-Powered Inference*. [https://arxiv.org/abs/2301.09633](https://arxiv.org/abs/2301.09633)
 
 <a id="bib-bx-46-proactive"></a>
 
@@ -9544,15 +9544,15 @@
 
 <a id="bib-bx-46-rel"></a>
 
-- al., R. e.. 2026. *Towards a Science of AI Agent Reliability*. [https://arxiv.org/abs/2602.16666](https://arxiv.org/abs/2602.16666)
+- Rabanser et al. 2026. *Towards a Science of AI Agent Reliability*. [https://arxiv.org/abs/2602.16666](https://arxiv.org/abs/2602.16666)
 
 <a id="bib-bx-46-reuse"></a>
 
-- al., D. e.. 2015. *Generalization in Adaptive Data Analysis and Holdout Reuse*. [https://arxiv.org/abs/1506.02629](https://arxiv.org/abs/1506.02629)
+- Dwork et al. 2015. *Generalization in Adaptive Data Analysis and Holdout Reuse*. [https://arxiv.org/abs/1506.02629](https://arxiv.org/abs/1506.02629)
 
 <a id="bib-bx-46-rigorous"></a>
 
-- al., Z. e.. 2025. *Establishing Best Practices for Building Rigorous Agentic Benchmarks*. [https://arxiv.org/abs/2507.02825](https://arxiv.org/abs/2507.02825)
+- Zhu et al. 2025. *Establishing Best Practices for Building Rigorous Agentic Benchmarks*. [https://arxiv.org/abs/2507.02825](https://arxiv.org/abs/2507.02825)
 
 <a id="bib-bx-46-select"></a>
 
@@ -9564,15 +9564,15 @@
 
 <a id="bib-bx-46-tau"></a>
 
-- al., Y. e.. 2024. *τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains*. [https://arxiv.org/abs/2406.12045](https://arxiv.org/abs/2406.12045)
+- Yao et al. 2024. *τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains*. [https://arxiv.org/abs/2406.12045](https://arxiv.org/abs/2406.12045)
 
 <a id="bib-bx-46-tau2"></a>
 
-- al., B. e.. 2025. *τ2-Bench: Evaluating Conversational Agents in a Dual-Control Environment*. [https://arxiv.org/abs/2506.07982](https://arxiv.org/abs/2506.07982)
+- Barres et al. 2025. *τ2-Bench: Evaluating Conversational Agents in a Dual-Control Environment*. [https://arxiv.org/abs/2506.07982](https://arxiv.org/abs/2506.07982)
 
 <a id="bib-bx-46-time"></a>
 
-- al., K. e.. 2025. *Measuring AI Ability to Complete Long Software Tasks*. [https://arxiv.org/abs/2503.14499](https://arxiv.org/abs/2503.14499)
+- Kwa et al. 2025. *Measuring AI Ability to Complete Long Software Tasks*. [https://arxiv.org/abs/2503.14499](https://arxiv.org/abs/2503.14499)
 
 <a id="bib-bx-46-time2"></a>
 
@@ -9580,11 +9580,11 @@
 
 <a id="bib-bx-46-users"></a>
 
-- al., S. e.. 2025. *Creating General User Models from Computer Use*. [https://arxiv.org/abs/2505.10831](https://arxiv.org/abs/2505.10831)
+- Shaikh et al. 2025. *Creating General User Models from Computer Use*. [https://arxiv.org/abs/2505.10831](https://arxiv.org/abs/2505.10831)
 
 <a id="bib-bx-46-webarena"></a>
 
-- al., Z. e.. 2023. *WebArena: A Realistic Web Environment for Building Autonomous Agents*. [https://arxiv.org/abs/2307.13854](https://arxiv.org/abs/2307.13854)
+- Zhou et al. 2023. *WebArena: A Realistic Web Environment for Building Autonomous Agents*. [https://arxiv.org/abs/2307.13854](https://arxiv.org/abs/2307.13854)
 
 <a id="bib-bx-46-z13"></a>
 
@@ -9604,15 +9604,15 @@
 
 <a id="bib-bx-47-bert"></a>
 
-- al., D. e.. 2019. *BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding*. [https://aclanthology.org/N19-1423/](https://aclanthology.org/N19-1423/)
+- Devlin et al. 2019. *BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding*. [https://aclanthology.org/N19-1423/](https://aclanthology.org/N19-1423/)
 
 <a id="bib-bx-47-cas"></a>
 
-- al., W. e.. 2020. *A Novel Cascade Binary Tagging Framework for Relational Triple Extraction*. [https://aclanthology.org/2020.acl-main.136/](https://aclanthology.org/2020.acl-main.136/)
+- Wei et al. 2020. *A Novel Cascade Binary Tagging Framework for Relational Triple Extraction*. [https://aclanthology.org/2020.acl-main.136/](https://aclanthology.org/2020.acl-main.136/)
 
 <a id="bib-bx-47-clique"></a>
 
-- al., W. e.. 2023. *Joint Document-Level Event Extraction via Token-Token Bidirectional Event Completed Graph*. [https://aclanthology.org/2023.acl-long.584/](https://aclanthology.org/2023.acl-long.584/)
+- Wan et al. 2023. *Joint Document-Level Event Extraction via Token-Token Bidirectional Event Completed Graph*. [https://aclanthology.org/2023.acl-long.584/](https://aclanthology.org/2023.acl-long.584/)
 
 <a id="bib-bx-47-conll"></a>
 
@@ -9620,11 +9620,11 @@
 
 <a id="bib-bx-47-crf"></a>
 
-- al., L. e.. 2001. *Conditional Random Fields: Probabilistic Models for Segmenting and Labeling Sequence Data*. [https://repository.upenn.edu/bitstreams/4905e2c0-e9d5-4961-804b-973de8bdfc7c/download](https://repository.upenn.edu/bitstreams/4905e2c0-e9d5-4961-804b-973de8bdfc7c/download)
+- Lafferty et al. 2001. *Conditional Random Fields: Probabilistic Models for Segmenting and Labeling Sequence Data*. [https://repository.upenn.edu/bitstreams/4905e2c0-e9d5-4961-804b-973de8bdfc7c/download](https://repository.upenn.edu/bitstreams/4905e2c0-e9d5-4961-804b-973de8bdfc7c/download)
 
 <a id="bib-bx-47-decode"></a>
 
-- al., L. e.. 2020. *Constrained Decoding for Computationally Efficient Named Entity Recognition Taggers*. [https://aclanthology.org/2020.findings-emnlp.166/](https://aclanthology.org/2020.findings-emnlp.166/)
+- Lester et al. 2020. *Constrained Decoding for Computationally Efficient Named Entity Recognition Taggers*. [https://aclanthology.org/2020.findings-emnlp.166/](https://aclanthology.org/2020.findings-emnlp.166/)
 
 <a id="bib-bx-47-dizi"></a>
 
@@ -9632,15 +9632,15 @@
 
 <a id="bib-bx-47-docred"></a>
 
-- al., Y. e.. 2019. *DocRED: A Large-Scale Document-Level Relation Extraction Dataset*. [https://aclanthology.org/P19-1074/](https://aclanthology.org/P19-1074/)
+- Yao et al. 2019. *DocRED: A Large-Scale Document-Level Relation Extraction Dataset*. [https://aclanthology.org/P19-1074/](https://aclanthology.org/P19-1074/)
 
 <a id="bib-bx-47-dygie"></a>
 
-- al., W. e.. 2019. *Entity, Relation, and Event Extraction with Contextualized Span Representations*. [https://aclanthology.org/D19-1585/](https://aclanthology.org/D19-1585/)
+- Wadden et al. 2019. *Entity, Relation, and Event Extraction with Contextualized Span Representations*. [https://aclanthology.org/D19-1585/](https://aclanthology.org/D19-1585/)
 
 <a id="bib-bx-47-edag"></a>
 
-- al., Z. e.. 2019. *Doc2EDAG: An End-to-End Document-level Framework for Chinese Financial Event Extraction*. [https://aclanthology.org/D19-1032/](https://aclanthology.org/D19-1032/)
+- Zheng et al. 2019. *Doc2EDAG: An End-to-End Document-level Framework for Chinese Financial Event Extraction*. [https://aclanthology.org/D19-1032/](https://aclanthology.org/D19-1032/)
 
 <a id="bib-bx-47-eer"></a>
 
@@ -9648,19 +9648,19 @@
 
 <a id="bib-bx-47-f1"></a>
 
-- al., L. e.. 2014. *Thresholding Classifiers to Maximize F1 Score*. [https://arxiv.org/abs/1402.1892v2](https://arxiv.org/abs/1402.1892v2)
+- Lipton et al. 2014. *Thresholding Classifiers to Maximize F1 Score*. [https://arxiv.org/abs/1402.1892v2](https://arxiv.org/abs/1402.1892v2)
 
 <a id="bib-bx-47-gliner"></a>
 
-- al., Z. e.. 2024. *GLiNER: Generalist Model for Named Entity Recognition using Bidirectional Transformer*. [https://aclanthology.org/2024.naacl-long.300/](https://aclanthology.org/2024.naacl-long.300/)
+- Zaratiana et al. 2024. *GLiNER: Generalist Model for Named Entity Recognition using Bidirectional Transformer*. [https://aclanthology.org/2024.naacl-long.300/](https://aclanthology.org/2024.naacl-long.300/)
 
 <a id="bib-bx-47-gliner2"></a>
 
-- al., Z. e.. 2025. *GLiNER2: Schema-Driven Multi-Task Learning for Structured Information Extraction*. [https://aclanthology.org/2025.emnlp-demos.10/](https://aclanthology.org/2025.emnlp-demos.10/)
+- Zaratiana et al. 2025. *GLiNER2: Schema-Driven Multi-Task Learning for Structured Information Extraction*. [https://aclanthology.org/2025.emnlp-demos.10/](https://aclanthology.org/2025.emnlp-demos.10/)
 
 <a id="bib-bx-47-gp"></a>
 
-- al., S. e.. 2022. *Global Pointer: Novel Efficient Span-based Approach for Named Entity Recognition*. [https://arxiv.org/abs/2208.03054v1](https://arxiv.org/abs/2208.03054v1)
+- Su et al. 2022. *Global Pointer: Novel Efficient Span-based Approach for Named Entity Recognition*. [https://arxiv.org/abs/2208.03054v1](https://arxiv.org/abs/2208.03054v1)
 
 <a id="bib-bx-47-guide"></a>
 
@@ -9708,11 +9708,11 @@
 
 <a id="bib-bx-47-large"></a>
 
-- al., S. e.. 2026. *The Million-Label NER: Breaking Scale Barriers with GLiNER bi-encoder*. [https://arxiv.org/abs/2602.18487v1](https://arxiv.org/abs/2602.18487v1)
+- Stepanov et al. 2026. *The Million-Label NER: Breaking Scale Barriers with GLiNER bi-encoder*. [https://arxiv.org/abs/2602.18487v1](https://arxiv.org/abs/2602.18487v1)
 
 <a id="bib-bx-47-mask"></a>
 
-- al., W. e.. 2021. *Masked Conditional Random Fields for Sequence Labeling*. [https://aclanthology.org/2021.naacl-main.163/](https://aclanthology.org/2021.naacl-main.163/)
+- Wei et al. 2021. *Masked Conditional Random Fields for Sequence Labeling*. [https://aclanthology.org/2021.naacl-main.163/](https://aclanthology.org/2021.naacl-main.163/)
 
 <a id="bib-bx-47-nested"></a>
 
@@ -9724,11 +9724,11 @@
 
 <a id="bib-bx-47-oneie"></a>
 
-- al., L. e.. 2020. *A Joint Neural Model for Information Extraction with Global Features*. [https://aclanthology.org/2020.acl-main.713/](https://aclanthology.org/2020.acl-main.713/)
+- Lin et al. 2020. *A Joint Neural Model for Information Extraction with Global Features*. [https://aclanthology.org/2020.acl-main.713/](https://aclanthology.org/2020.acl-main.713/)
 
 <a id="bib-bx-47-partial"></a>
 
-- al., M. e.. 2019. *Named Entity Recognition with Partially Annotated Training Data*. [https://aclanthology.org/K19-1060/](https://aclanthology.org/K19-1060/)
+- Mayhew et al. 2019. *Named Entity Recognition with Partially Annotated Training Data*. [https://aclanthology.org/K19-1060/](https://aclanthology.org/K19-1060/)
 
 <a id="bib-bx-47-qual"></a>
 
@@ -9736,11 +9736,11 @@
 
 <a id="bib-bx-47-redoc"></a>
 
-- al., T. e.. 2022. *Revisiting DocRED - Addressing the False Negative Problem in Relation Extraction*. [https://aclanthology.org/2022.emnlp-main.580/](https://aclanthology.org/2022.emnlp-main.580/)
+- Tan et al. 2022. *Revisiting DocRED - Addressing the False Negative Problem in Relation Extraction*. [https://aclanthology.org/2022.emnlp-main.580/](https://aclanthology.org/2022.emnlp-main.580/)
 
 <a id="bib-bx-47-relex"></a>
 
-- al., S. e.. 2026. *GLiNER-Relex: A Unified Framework for Joint Named Entity Recognition and Relation Extraction*. [https://arxiv.org/abs/2605.10108v1](https://arxiv.org/abs/2605.10108v1)
+- Stepanov et al. 2026. *GLiNER-Relex: A Unified Framework for Joint Named Entity Recognition and Relation Extraction*. [https://arxiv.org/abs/2605.10108v1](https://arxiv.org/abs/2605.10108v1)
 
 <a id="bib-bx-47-semi"></a>
 
@@ -9748,7 +9748,7 @@
 
 <a id="bib-bx-47-span"></a>
 
-- al., W. e.. 2022. *Nested Named Entity Recognition with Span-level Graphs*. [https://aclanthology.org/2022.acl-long.63/](https://aclanthology.org/2022.acl-long.63/)
+- Wan et al. 2022. *Nested Named Entity Recognition with Span-level Graphs*. [https://aclanthology.org/2022.acl-long.63/](https://aclanthology.org/2022.acl-long.63/)
 
 <a id="bib-bx-47-spert"></a>
 
@@ -9756,23 +9756,23 @@
 
 <a id="bib-bx-47-tp"></a>
 
-- al., W. e.. 2020. *TPLinker: Single-stage Joint Extraction of Entities and Relations Through Token Pair Linking*. [https://aclanthology.org/2020.coling-main.138/](https://aclanthology.org/2020.coling-main.138/)
+- Wang et al. 2020. *TPLinker: Single-stage Joint Extraction of Entities and Relations Through Token Pair Linking*. [https://aclanthology.org/2020.coling-main.138/](https://aclanthology.org/2020.coling-main.138/)
 
 <a id="bib-bx-47-tsuboi"></a>
 
-- al., T. e.. 2008. *Training Conditional Random Fields Using Incomplete Annotations*. [https://aclanthology.org/C08-1113/](https://aclanthology.org/C08-1113/)
+- Tsuboi et al. 2008. *Training Conditional Random Fields Using Incomplete Annotations*. [https://aclanthology.org/C08-1113/](https://aclanthology.org/C08-1113/)
 
 <a id="bib-bx-47-txtspan"></a>
 
-- al., M. e.. 2026. *Decoding Text Spans for Efficient and Accurate Named-Entity Recognition*. [https://arxiv.org/abs/2604.20447v1](https://arxiv.org/abs/2604.20447v1)
+- Maracani et al. 2026. *Decoding Text Spans for Efficient and Accurate Named-Entity Recognition*. [https://arxiv.org/abs/2604.20447v1](https://arxiv.org/abs/2604.20447v1)
 
 <a id="bib-bx-47-w2"></a>
 
-- al., L. e.. 2021. *Unified Named Entity Recognition as Word-Word Relation Classification*. [https://arxiv.org/abs/2112.10070v1](https://arxiv.org/abs/2112.10070v1)
+- Li et al. 2021. *Unified Named Entity Recognition as Word-Word Relation Classification*. [https://arxiv.org/abs/2112.10070v1](https://arxiv.org/abs/2112.10070v1)
 
 <a id="bib-bx-4A-admin"></a>
 
-- al., L. e.. 2020. *Understanding the Difficulty of Training Transformers*. [https://arxiv.org/abs/2004.08249v3](https://arxiv.org/abs/2004.08249v3)
+- Liu et al. 2020. *Understanding the Difficulty of Training Transformers*. [https://arxiv.org/abs/2004.08249v3](https://arxiv.org/abs/2004.08249v3)
 
 <a id="bib-bx-4A-attn"></a>
 
@@ -9780,35 +9780,35 @@
 
 <a id="bib-bx-4A-auto"></a>
 
-- al., A. e.. 2018. *Theoretical Analysis of Auto Rate-Tuning by Batch Normalization*. [https://arxiv.org/abs/1812.03981v1](https://arxiv.org/abs/1812.03981v1)
+- Arora et al. 2018. *Theoretical Analysis of Auto Rate-Tuning by Batch Normalization*. [https://arxiv.org/abs/1812.03981v1](https://arxiv.org/abs/1812.03981v1)
 
 <a id="bib-bx-4A-bench"></a>
 
-- al., W. e.. 2026. *DepthBench: Measuring How Residual Connections Enable More Computational Depth*. [https://arxiv.org/abs/2609.32534v1](https://arxiv.org/abs/2609.32534v1)
+- Wang et al. 2026. *DepthBench: Measuring How Residual Connections Enable More Computational Depth*. [https://arxiv.org/abs/2609.32534v1](https://arxiv.org/abs/2609.32534v1)
 
 <a id="bib-bx-4A-complete"></a>
 
-- al., D. e.. 2025. *Don't be lazy: CompleteP enables compute-efficient deep transformers*. [https://arxiv.org/abs/2505.01618v4](https://arxiv.org/abs/2505.01618v4)
+- Dey et al. 2025. *Don't be lazy: CompleteP enables compute-efficient deep transformers*. [https://arxiv.org/abs/2505.01618v4](https://arxiv.org/abs/2505.01618v4)
 
 <a id="bib-bx-4A-completed"></a>
 
-- al., M. e.. 2025. *Completed Hyperparameter Transfer across Modules, Width, Depth, Batch and Duration*. [https://arxiv.org/abs/2512.22382v1](https://arxiv.org/abs/2512.22382v1)
+- Mlodozeniec et al. 2025. *Completed Hyperparameter Transfer across Modules, Width, Depth, Batch and Duration*. [https://arxiv.org/abs/2512.22382v1](https://arxiv.org/abs/2512.22382v1)
 
 <a id="bib-bx-4A-deepnet"></a>
 
-- al., W. e.. 2022. *DeepNet: Scaling Transformers to 1,000 Layers*. [https://arxiv.org/abs/2203.00555v1](https://arxiv.org/abs/2203.00555v1)
+- Wang et al. 2022. *DeepNet: Scaling Transformers to 1,000 Layers*. [https://arxiv.org/abs/2203.00555v1](https://arxiv.org/abs/2203.00555v1)
 
 <a id="bib-bx-4A-dense"></a>
 
-- al., P. e.. 2024. *DenseFormer: Enhancing Information Flow in Transformers via Depth Weighted Averaging*. [https://arxiv.org/abs/2402.02622v2](https://arxiv.org/abs/2402.02622v2)
+- Pagliardini et al. 2024. *DenseFormer: Enhancing Information Flow in Transformers via Depth Weighted Averaging*. [https://arxiv.org/abs/2402.02622v2](https://arxiv.org/abs/2402.02622v2)
 
 <a id="bib-bx-4A-depth"></a>
 
-- al., Y. e.. 2023. *Tensor Programs VI: Feature Learning in Infinite-Depth Neural Networks*. [https://arxiv.org/abs/2310.02244v5](https://arxiv.org/abs/2310.02244v5)
+- Yang et al. 2023. *Tensor Programs VI: Feature Learning in Infinite-Depth Neural Networks*. [https://arxiv.org/abs/2310.02244v5](https://arxiv.org/abs/2310.02244v5)
 
 <a id="bib-bx-4A-dyt"></a>
 
-- al., Z. e.. 2025. *Transformers without Normalization*. [https://arxiv.org/abs/2503.10622v2](https://arxiv.org/abs/2503.10622v2)
+- Zhu et al. 2025. *Transformers without Normalization*. [https://arxiv.org/abs/2503.10622v2](https://arxiv.org/abs/2503.10622v2)
 
 <a id="bib-bx-4A-feature"></a>
 
@@ -9824,19 +9824,19 @@
 
 <a id="bib-bx-4A-he"></a>
 
-- al., H. e.. 2015. *Delving Deep into Rectifiers: Surpassing Human-Level Performance on ImageNet Classification*. [https://arxiv.org/abs/1502.01852v1](https://arxiv.org/abs/1502.01852v1)
+- He et al. 2015. *Delving Deep into Rectifiers: Surpassing Human-Level Performance on ImageNet Classification*. [https://arxiv.org/abs/1502.01852v1](https://arxiv.org/abs/1502.01852v1)
 
 <a id="bib-bx-4A-hyper"></a>
 
-- al., W. e.. 2026. *Fantastic Pretraining Optimizers and Where to Find Them II: Hyperball Optimization*. [https://arxiv.org/abs/2606.16899v2](https://arxiv.org/abs/2606.16899v2)
+- Wen et al. 2026. *Fantastic Pretraining Optimizers and Where to Find Them II: Hyperball Optimization*. [https://arxiv.org/abs/2606.16899v2](https://arxiv.org/abs/2606.16899v2)
 
 <a id="bib-bx-4A-id"></a>
 
-- al., H. e.. 2016. *Identity Mappings in Deep Residual Networks*. [https://arxiv.org/abs/1603.05027v3](https://arxiv.org/abs/1603.05027v3)
+- He et al. 2016. *Identity Mappings in Deep Residual Networks*. [https://arxiv.org/abs/1603.05027v3](https://arxiv.org/abs/1603.05027v3)
 
 <a id="bib-bx-4A-iso"></a>
 
-- al., P. e.. 2017. *Resurrecting the sigmoid in deep learning through dynamical isometry: theory and practice*. [https://arxiv.org/abs/1711.04735v1](https://arxiv.org/abs/1711.04735v1)
+- Pennington et al. 2017. *Resurrecting the sigmoid in deep learning through dynamical isometry: theory and practice*. [https://arxiv.org/abs/1711.04735v1](https://arxiv.org/abs/1711.04735v1)
 
 <a id="bib-bx-4A-k10831"></a>
 
@@ -9880,27 +9880,27 @@
 
 <a id="bib-bx-4A-ln"></a>
 
-- al., B. e.. 2016. *Layer Normalization*. [https://arxiv.org/abs/1607.06450v1](https://arxiv.org/abs/1607.06450v1)
+- Ba et al. 2016. *Layer Normalization*. [https://arxiv.org/abs/1607.06450v1](https://arxiv.org/abs/1607.06450v1)
 
 <a id="bib-bx-4A-mhar"></a>
 
-- al., L. e.. 2026. *Multi-Head Attention Residuals*. [https://arxiv.org/abs/2607.27230v2](https://arxiv.org/abs/2607.27230v2)
+- Luo et al. 2026. *Multi-Head Attention Residuals*. [https://arxiv.org/abs/2607.27230v2](https://arxiv.org/abs/2607.27230v2)
 
 <a id="bib-bx-4A-mhc"></a>
 
-- al., X. e.. 2025. *mHC: Manifold-Constrained Hyper-Connections*. [https://arxiv.org/abs/2512.24880v2](https://arxiv.org/abs/2512.24880v2)
+- Xie et al. 2025. *mHC: Manifold-Constrained Hyper-Connections*. [https://arxiv.org/abs/2512.24880v2](https://arxiv.org/abs/2512.24880v2)
 
 <a id="bib-bx-4A-mup"></a>
 
-- al., Y. e.. 2022. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer*. [https://arxiv.org/abs/2203.03466v2](https://arxiv.org/abs/2203.03466v2)
+- Yang et al. 2022. *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer*. [https://arxiv.org/abs/2203.03466v2](https://arxiv.org/abs/2203.03466v2)
 
 <a id="bib-bx-4A-ntk"></a>
 
-- al., J. e.. 2018. *Neural Tangent Kernel: Convergence and Generalization in Neural Networks*. [https://arxiv.org/abs/1806.07572v4](https://arxiv.org/abs/1806.07572v4)
+- Jacot et al. 2018. *Neural Tangent Kernel: Convergence and Generalization in Neural Networks*. [https://arxiv.org/abs/1806.07572v4](https://arxiv.org/abs/1806.07572v4)
 
 <a id="bib-bx-4A-resnet"></a>
 
-- al., H. e.. 2015. *Deep Residual Learning for Image Recognition*. [https://arxiv.org/abs/1512.03385v1](https://arxiv.org/abs/1512.03385v1)
+- He et al. 2015. *Deep Residual Learning for Image Recognition*. [https://arxiv.org/abs/1512.03385v1](https://arxiv.org/abs/1512.03385v1)
 
 <a id="bib-bx-4A-rms"></a>
 
@@ -9912,55 +9912,55 @@
 
 <a id="bib-bx-4A-spectral"></a>
 
-- al., Y. e.. 2023. *A Spectral Condition for Feature Learning*. [https://arxiv.org/abs/2310.17813v2](https://arxiv.org/abs/2310.17813v2)
+- Yang et al. 2023. *A Spectral Condition for Feature Learning*. [https://arxiv.org/abs/2310.17813v2](https://arxiv.org/abs/2310.17813v2)
 
 <a id="bib-bx-4A-transfer"></a>
 
-- al., Y. e.. 2026. *HyperTransfer: Understanding the Equivalence between Base Optimizer and Hyperball*. [https://arxiv.org/abs/2609.07017v1](https://arxiv.org/abs/2609.07017v1)
+- Yuan et al. 2026. *HyperTransfer: Understanding the Equivalence between Base Optimizer and Hyperball*. [https://arxiv.org/abs/2609.07017v1](https://arxiv.org/abs/2609.07017v1)
 
 <a id="bib-bx-4A-xiong"></a>
 
-- al., X. e.. 2020. *On Layer Normalization in the Transformer Architecture*. [https://arxiv.org/abs/2002.04745v2](https://arxiv.org/abs/2002.04745v2)
+- Xiong et al. 2020. *On Layer Normalization in the Transformer Architecture*. [https://arxiv.org/abs/2002.04745v2](https://arxiv.org/abs/2002.04745v2)
 
 <a id="bib-bx-8A-blt"></a>
 
-- al., P. e.. 2025. *Byte Latent Transformer: Patches Scale Better Than Tokens*. [https://aclanthology.org/2025.acl-long.453/](https://aclanthology.org/2025.acl-long.453/)
+- Pagnoni et al. 2025. *Byte Latent Transformer: Patches Scale Better Than Tokens*. [https://aclanthology.org/2025.acl-long.453/](https://aclanthology.org/2025.acl-long.453/)
 
 <a id="bib-bx-8A-bpe"></a>
 
-- al., S. e.. 2016. *Neural Machine Translation of Rare Words with Subword Units*. [https://aclanthology.org/P16-1162/](https://aclanthology.org/P16-1162/)
+- Sennrich et al. 2016. *Neural Machine Translation of Rare Words with Subword Units*. [https://aclanthology.org/P16-1162/](https://aclanthology.org/P16-1162/)
 
 <a id="bib-bx-8A-byt"></a>
 
-- al., X. e.. 2022. *ByT5: Towards a Token-Free Future with Pre-trained Byte-to-Byte Models*. [https://aclanthology.org/2022.tacl-1.17/](https://aclanthology.org/2022.tacl-1.17/)
+- Xue et al. 2022. *ByT5: Towards a Token-Free Future with Pre-trained Byte-to-Byte Models*. [https://aclanthology.org/2022.tacl-1.17/](https://aclanthology.org/2022.tacl-1.17/)
 
 <a id="bib-bx-8A-canon"></a>
 
-- al., V. e.. 2025. *Language Models over Canonical Byte-Pair Encodings*. [https://arxiv.org/abs/2506.07956v1](https://arxiv.org/abs/2506.07956v1)
+- Vieira et al. 2025. *Language Models over Canonical Byte-Pair Encodings*. [https://arxiv.org/abs/2506.07956v1](https://arxiv.org/abs/2506.07956v1)
 
 <a id="bib-bx-8A-chir"></a>
 
-- al., C. e.. 2023. *Should you marginalize over possible tokenizations?*. [https://arxiv.org/abs/2306.17757v1](https://arxiv.org/abs/2306.17757v1)
+- Chirkova et al. 2023. *Should you marginalize over possible tokenizations?*. [https://arxiv.org/abs/2306.17757v1](https://arxiv.org/abs/2306.17757v1)
 
 <a id="bib-bx-8A-convex"></a>
 
-- al., T. e.. 2026. *Tokenisation via Convex Relaxations*. [https://arxiv.org/abs/2605.22821v1](https://arxiv.org/abs/2605.22821v1)
+- Tempus et al. 2026. *Tokenisation via Convex Relaxations*. [https://arxiv.org/abs/2605.22821v1](https://arxiv.org/abs/2605.22821v1)
 
 <a id="bib-bx-8A-cover"></a>
 
-- al., V. e.. 2025. *From Language Models over Tokens to Language Models over Characters*. [https://proceedings.mlr.press/v267/vieira25a.html](https://proceedings.mlr.press/v267/vieira25a.html)
+- Vieira et al. 2025. *From Language Models over Tokens to Language Models over Characters*. [https://proceedings.mlr.press/v267/vieira25a.html](https://proceedings.mlr.press/v267/vieira25a.html)
 
 <a id="bib-bx-8A-ctw"></a>
 
-- al., W. e.. 1995. *The context-tree weighting method: basic properties*. [https://doi.org/10.1109/18.382012](https://doi.org/10.1109/18.382012)
+- Willems et al. 1995. *The context-tree weighting method: basic properties*. [https://doi.org/10.1109/18.382012](https://doi.org/10.1109/18.382012)
 
 <a id="bib-bx-8A-drop"></a>
 
-- al., P. e.. 2020. *BPE-Dropout: Simple and Effective Subword Regularization*. [https://aclanthology.org/2020.acl-main.170/](https://aclanthology.org/2020.acl-main.170/)
+- Provilkov et al. 2020. *BPE-Dropout: Simple and Effective Subword Regularization*. [https://aclanthology.org/2020.acl-main.170/](https://aclanthology.org/2020.acl-main.170/)
 
 <a id="bib-bx-8A-em"></a>
 
-- al., D. e.. 1977. *Maximum Likelihood from Incomplete Data Via the EM Algorithm*. [https://doi.org/10.1111/j.2517-6161.1977.tb01600.x](https://doi.org/10.1111/j.2517-6161.1977.tb01600.x)
+- Dempster et al. 1977. *Maximum Likelihood from Incomplete Data Via the EM Algorithm*. [https://doi.org/10.1111/j.2517-6161.1977.tb01600.x](https://doi.org/10.1111/j.2517-6161.1977.tb01600.x)
 
 <a id="bib-bx-8A-entropy"></a>
 
@@ -9968,7 +9968,7 @@
 
 <a id="bib-bx-8A-fm"></a>
 
-- al., X. e.. 2025. *Infini-gram mini: Exact n-gram Search at the Internet Scale with FM-Index*. [https://aclanthology.org/2025.emnlp-main.1268/](https://aclanthology.org/2025.emnlp-main.1268/)
+- Xu et al. 2025. *Infini-gram mini: Exact n-gram Search at the Internet Scale with FM-Index*. [https://aclanthology.org/2025.emnlp-main.1268/](https://aclanthology.org/2025.emnlp-main.1268/)
 
 <a id="bib-bx-8A-forget"></a>
 
@@ -9976,27 +9976,27 @@
 
 <a id="bib-bx-8A-formal"></a>
 
-- al., Z. e.. 2023. *A Formal Perspective on Byte-Pair Encoding*. [https://aclanthology.org/2023.findings-acl.38/](https://aclanthology.org/2023.findings-acl.38/)
+- Zouhar et al. 2023. *A Formal Perspective on Byte-Pair Encoding*. [https://aclanthology.org/2023.findings-acl.38/](https://aclanthology.org/2023.findings-acl.38/)
 
 <a id="bib-bx-8A-geh"></a>
 
-- al., G. e.. 2024. *Where is the signal in tokenization space?*. [https://arxiv.org/abs/2408.08541v2](https://arxiv.org/abs/2408.08541v2)
+- Geh et al. 2024. *Where is the signal in tokenization space?*. [https://arxiv.org/abs/2408.08541v2](https://arxiv.org/abs/2408.08541v2)
 
 <a id="bib-bx-8A-gold"></a>
 
-- al., G. e.. 2006. *Contextual Dependencies in Unsupervised Word Segmentation*. [https://aclanthology.org/P06-1085/](https://aclanthology.org/P06-1085/)
+- Goldwater et al. 2006. *Contextual Dependencies in Unsupervised Word Segmentation*. [https://aclanthology.org/P06-1085/](https://aclanthology.org/P06-1085/)
 
 <a id="bib-bx-8A-heal"></a>
 
-- al., H. e.. 2025. *Sampling from Your Language Model One Byte at a Time*. [https://arxiv.org/abs/2506.14123v3](https://arxiv.org/abs/2506.14123v3)
+- Hayase et al. 2025. *Sampling from Your Language Model One Byte at a Time*. [https://arxiv.org/abs/2506.14123v3](https://arxiv.org/abs/2506.14123v3)
 
 <a id="bib-bx-8A-heap"></a>
 
-- al., H. e.. 2013. *Scalable Modified Kneser-Ney Language Model Estimation*. [https://aclanthology.org/P13-2121/](https://aclanthology.org/P13-2121/)
+- Heafield et al. 2013. *Scalable Modified Kneser-Ney Language Model Estimation*. [https://aclanthology.org/P13-2121/](https://aclanthology.org/P13-2121/)
 
 <a id="bib-bx-8A-infty"></a>
 
-- al., L. e.. 2024. *Infini-gram: Scaling Unbounded n-gram Language Models to a Trillion Tokens*. [https://arxiv.org/abs/2401.17377v4](https://arxiv.org/abs/2401.17377v4)
+- Liu et al. 2024. *Infini-gram: Scaling Unbounded n-gram Language Models to a Trillion Tokens*. [https://arxiv.org/abs/2401.17377v4](https://arxiv.org/abs/2401.17377v4)
 
 <a id="bib-bx-8A-k12024"></a>
 
@@ -10048,19 +10048,19 @@
 
 <a id="bib-bx-8A-obj"></a>
 
-- al., Y. e.. 2026. *Objective vs. Search: Decomposing What Makes a Good Tokeniser*. [https://aclanthology.org/2026.emnlp-main.2307/](https://aclanthology.org/2026.emnlp-main.2307/)
+- Yavuz et al. 2026. *Objective vs. Search: Decomposing What Makes a Good Tokeniser*. [https://aclanthology.org/2026.emnlp-main.2307/](https://aclanthology.org/2026.emnlp-main.2307/)
 
 <a id="bib-bx-8A-phon"></a>
 
-- al., P. e.. 2024. *Understanding and Mitigating Tokenization Bias in Language Models*. [https://arxiv.org/abs/2406.16829v2](https://arxiv.org/abs/2406.16829v2)
+- Phan et al. 2024. *Understanding and Mitigating Tokenization Bias in Language Models*. [https://arxiv.org/abs/2406.16829v2](https://arxiv.org/abs/2406.16829v2)
 
 <a id="bib-bx-8A-regular"></a>
 
-- al., C. e.. 2024. *Distributional Properties of Subword Regularization*. [https://aclanthology.org/2024.emnlp-main.600/](https://aclanthology.org/2024.emnlp-main.600/)
+- Cognetta et al. 2024. *Distributional Properties of Subword Regularization*. [https://aclanthology.org/2024.emnlp-main.600/](https://aclanthology.org/2024.emnlp-main.600/)
 
 <a id="bib-bx-8A-scratch"></a>
 
-- al., Z. e.. 2026. *Scratchpad Patching: Decoupling Compute from Patch Size in Byte-Level Language Models*. [https://arxiv.org/abs/2605.09630v2](https://arxiv.org/abs/2605.09630v2)
+- Zheng et al. 2026. *Scratchpad Patching: Decoupling Compute from Patch Size in Byte-Level Language Models*. [https://arxiv.org/abs/2605.09630v2](https://arxiv.org/abs/2605.09630v2)
 
 <a id="bib-bx-8A-sp"></a>
 
@@ -10068,7 +10068,7 @@
 
 <a id="bib-bx-8A-trans"></a>
 
-- al., S. e.. 2026. *Stochastic Estimation of Transduced Language Models*. [https://arxiv.org/abs/2608.27428v1](https://arxiv.org/abs/2608.27428v1)
+- Snæbjarnarson et al. 2026. *Stochastic Estimation of Transduced Language Models*. [https://arxiv.org/abs/2608.27428v1](https://arxiv.org/abs/2608.27428v1)
 
 <a id="bib-bx-8A-utf"></a>
 
@@ -10080,7 +10080,7 @@
 
 <a id="bib-bx-9A-adagrad"></a>
 
-- al., D. e.. 2011. *Adaptive Subgradient Methods for Online Learning and Stochastic Optimization*. [https://jmlr.org/papers/v12/duchi11a.html](https://jmlr.org/papers/v12/duchi11a.html)
+- Duchi et al. 2011. *Adaptive Subgradient Methods for Online Learning and Stochastic Optimization*. [https://jmlr.org/papers/v12/duchi11a.html](https://jmlr.org/papers/v12/duchi11a.html)
 
 <a id="bib-bx-9A-adam"></a>
 
@@ -10096,11 +10096,11 @@
 
 <a id="bib-bx-9A-cone"></a>
 
-- al., G. C. e.. 2026. *Conic-Lifting for Learning-rate-free Convex Optimization*. [https://arxiv.org/abs/2610.39531v1](https://arxiv.org/abs/2610.39531v1)
+- Grand-Clément et al. 2026. *Conic-Lifting for Learning-rate-free Convex Optimization*. [https://arxiv.org/abs/2610.39531v1](https://arxiv.org/abs/2610.39531v1)
 
 <a id="bib-bx-9A-discrete"></a>
 
-- al., L. e.. 2020. *Noise and Fluctuation of Finite Learning Rate Stochastic Gradient Descent*. [https://arxiv.org/abs/2012.03636v4](https://arxiv.org/abs/2012.03636v4)
+- Liu et al. 2020. *Noise and Fluctuation of Finite Learning Rate Stochastic Gradient Descent*. [https://arxiv.org/abs/2012.03636v4](https://arxiv.org/abs/2012.03636v4)
 
 <a id="bib-bx-9A-doc"></a>
 
@@ -10108,7 +10108,7 @@
 
 <a id="bib-bx-9A-edge"></a>
 
-- al., C. e.. 2021. *Gradient Descent on Neural Networks Typically Occurs at the Edge of Stability*. [https://arxiv.org/abs/2103.00065v3](https://arxiv.org/abs/2103.00065v3)
+- Cohen et al. 2021. *Gradient Descent on Neural Networks Typically Occurs at the Edge of Stability*. [https://arxiv.org/abs/2103.00065v3](https://arxiv.org/abs/2103.00065v3)
 
 <a id="bib-bx-9A-epoch"></a>
 
@@ -10116,7 +10116,7 @@
 
 <a id="bib-bx-9A-free"></a>
 
-- al., D. e.. 2024. *The Road Less Scheduled*. [https://arxiv.org/abs/2405.15682v4](https://arxiv.org/abs/2405.15682v4)
+- Defazio et al. 2024. *The Road Less Scheduled*. [https://arxiv.org/abs/2405.15682v4](https://arxiv.org/abs/2405.15682v4)
 
 <a id="bib-bx-9A-freeplus"></a>
 
@@ -10128,15 +10128,15 @@
 
 <a id="bib-bx-9A-goyal"></a>
 
-- al., G. e.. 2017. *Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour*. [https://arxiv.org/abs/1706.02677v2](https://arxiv.org/abs/1706.02677v2)
+- Goyal et al. 2017. *Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour*. [https://arxiv.org/abs/1706.02677v2](https://arxiv.org/abs/1706.02677v2)
 
 <a id="bib-bx-9A-harvey"></a>
 
-- al., H. e.. 2018. *Tight Analyses for Non-Smooth Stochastic Gradient Descent*. [https://arxiv.org/abs/1812.05217v1](https://arxiv.org/abs/1812.05217v1)
+- Harvey et al. 2018. *Tight Analyses for Non-Smooth Stochastic Gradient Descent*. [https://arxiv.org/abs/1812.05217v1](https://arxiv.org/abs/1812.05217v1)
 
 <a id="bib-bx-9A-jain"></a>
 
-- al., J. e.. 2019. *Making the Last Iterate of SGD Information Theoretically Optimal*. [https://arxiv.org/abs/1904.12443v2](https://arxiv.org/abs/1904.12443v2)
+- Jain et al. 2019. *Making the Last Iterate of SGD Information Theoretically Optimal*. [https://arxiv.org/abs/1904.12443v2](https://arxiv.org/abs/1904.12443v2)
 
 <a id="bib-bx-9A-k10563"></a>
 
@@ -10188,19 +10188,19 @@
 
 <a id="bib-bx-9A-linear"></a>
 
-- al., D. e.. 2023. *Optimal Linear Decay Learning Rate Schedules and Further Refinements*. [https://arxiv.org/abs/2310.07831v2](https://arxiv.org/abs/2310.07831v2)
+- Defazio et al. 2023. *Optimal Linear Decay Learning Rate Schedules and Further Refinements*. [https://arxiv.org/abs/2310.07831v2](https://arxiv.org/abs/2310.07831v2)
 
 <a id="bib-bx-9A-merge"></a>
 
-- al., T. e.. 2025. *WSM: Decay-Free Learning Rate Schedule via Checkpoint Merging for LLM Pre-training*. [https://arxiv.org/abs/2507.17634v2](https://arxiv.org/abs/2507.17634v2)
+- Tian et al. 2025. *WSM: Decay-Free Learning Rate Schedule via Checkpoint Merging for LLM Pre-training*. [https://arxiv.org/abs/2507.17634v2](https://arxiv.org/abs/2507.17634v2)
 
 <a id="bib-bx-9A-minicpm"></a>
 
-- al., H. e.. 2024. *MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies*. [https://arxiv.org/abs/2404.06395v3](https://arxiv.org/abs/2404.06395v3)
+- Hu et al. 2024. *MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies*. [https://arxiv.org/abs/2404.06395v3](https://arxiv.org/abs/2404.06395v3)
 
 <a id="bib-bx-9A-noise"></a>
 
-- al., M. e.. 2018. *An Empirical Model of Large-Batch Training*. [https://arxiv.org/abs/1812.06162v1](https://arxiv.org/abs/1812.06162v1)
+- McCandlish et al. 2018. *An Empirical Model of Large-Batch Training*. [https://arxiv.org/abs/1812.06162v1](https://arxiv.org/abs/1812.06162v1)
 
 <a id="bib-bx-9A-pj"></a>
 
@@ -10212,11 +10212,11 @@
 
 <a id="bib-bx-9A-power"></a>
 
-- al., B. e.. 2025. *Power Lines: Scaling Laws for Weight Decay and Batch Size in LLM Pre-training*. [https://arxiv.org/abs/2505.13738v2](https://arxiv.org/abs/2505.13738v2)
+- Bergsma et al. 2025. *Power Lines: Scaling Laws for Weight Decay and Batch Size in LLM Pre-training*. [https://arxiv.org/abs/2505.13738v2](https://arxiv.org/abs/2505.13738v2)
 
 <a id="bib-bx-9A-reddi"></a>
 
-- al., R. e.. 2019. *On the Convergence of Adam and Beyond*. [https://arxiv.org/abs/1904.09237v1](https://arxiv.org/abs/1904.09237v1)
+- Reddi et al. 2019. *On the Convergence of Adam and Beyond*. [https://arxiv.org/abs/1904.09237v1](https://arxiv.org/abs/1904.09237v1)
 
 <a id="bib-bx-9A-rm"></a>
 
@@ -10224,7 +10224,7 @@
 
 <a id="bib-bx-9A-rotation"></a>
 
-- al., Y. e.. 2026. *Your LR Schedule May Not Be Principled: Effective Learning Rate Scheduling in Weight-Normalized Training*. [https://arxiv.org/abs/2610.40362v2](https://arxiv.org/abs/2610.40362v2)
+- Yu et al. 2026. *Your LR Schedule May Not Be Principled: Effective Learning Rate Scheduling in Weight-Normalized Training*. [https://arxiv.org/abs/2610.40362v2](https://arxiv.org/abs/2610.40362v2)
 
 <a id="bib-bx-9A-sauce"></a>
 
@@ -10232,7 +10232,7 @@
 
 <a id="bib-bx-9A-sde"></a>
 
-- al., M. e.. 2022. *On the SDEs and Scaling Rules for Adaptive Gradient Algorithms*. [https://arxiv.org/abs/2205.10287v3](https://arxiv.org/abs/2205.10287v3)
+- Malladi et al. 2022. *On the SDEs and Scaling Rules for Adaptive Gradient Algorithms*. [https://arxiv.org/abs/2205.10287v3](https://arxiv.org/abs/2205.10287v3)
 
 <a id="bib-bx-9A-sgdr"></a>
 
@@ -10244,23 +10244,23 @@
 
 <a id="bib-bx-9A-shuffle"></a>
 
-- al., N. e.. 2019. *SGD without Replacement: Sharper Rates for General Smooth Convex Functions*. [https://proceedings.mlr.press/v97/nagaraj19a.html](https://proceedings.mlr.press/v97/nagaraj19a.html)
+- Nagaraj et al. 2019. *SGD without Replacement: Sharper Rates for General Smooth Convex Functions*. [https://proceedings.mlr.press/v97/nagaraj19a.html](https://proceedings.mlr.press/v97/nagaraj19a.html)
 
 <a id="bib-bx-9A-smith"></a>
 
-- al., S. e.. 2017. *Don't Decay the Learning Rate, Increase the Batch Size*. [https://arxiv.org/abs/1711.00489v2](https://arxiv.org/abs/1711.00489v2)
+- Smith et al. 2017. *Don't Decay the Learning Rate, Increase the Batch Size*. [https://arxiv.org/abs/1711.00489v2](https://arxiv.org/abs/1711.00489v2)
 
 <a id="bib-bx-9A-strength"></a>
 
-- al., Z. e.. 2021. *Strength of Minibatch Noise in SGD*. [https://arxiv.org/abs/2102.05375v3](https://arxiv.org/abs/2102.05375v3)
+- Ziyin et al. 2021. *Strength of Minibatch Noise in SGD*. [https://arxiv.org/abs/2102.05375v3](https://arxiv.org/abs/2102.05375v3)
 
 <a id="bib-bx-9A-swa"></a>
 
-- al., I. e.. 2018. *Averaging Weights Leads to Wider Optima and Better Generalization*. [https://arxiv.org/abs/1803.05407v3](https://arxiv.org/abs/1803.05407v3)
+- Izmailov et al. 2018. *Averaging Weights Leads to Wider Optima and Better Generalization*. [https://arxiv.org/abs/1803.05407v3](https://arxiv.org/abs/1803.05407v3)
 
 <a id="bib-bx-9A-tie"></a>
 
-- al., F. H. e.. 2026. *Why β1=β2 Is Dynamically Special in Adam*. [https://arxiv.org/abs/2601.21739v4](https://arxiv.org/abs/2601.21739v4)
+- Fernández-Hernández et al. 2026. *Why β1=β2 Is Dynamically Special in Adam*. [https://arxiv.org/abs/2601.21739v4](https://arxiv.org/abs/2601.21739v4)
 
 <a id="bib-bx-9A-wang"></a>
 
@@ -10268,7 +10268,7 @@
 
 <a id="bib-bx-9A-wsd"></a>
 
-- al., W. e.. 2024. *Understanding Warmup-Stable-Decay Learning Rates: A River Valley Loss Landscape Perspective*. [https://arxiv.org/abs/2410.05192v3](https://arxiv.org/abs/2410.05192v3)
+- Wen et al. 2024. *Understanding Warmup-Stable-Decay Learning Rates: A River Valley Loss Landscape Perspective*. [https://arxiv.org/abs/2410.05192v3](https://arxiv.org/abs/2410.05192v3)
 
 <a id="bib-bx-9A-wsqd"></a>
 

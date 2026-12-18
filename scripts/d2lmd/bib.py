@@ -178,14 +178,31 @@ def split_authors(author):
     return out
 
 
+def literal_author(raw):
+    """Return the display-ready name of a brace-wrapped author field.
+
+    Entries such as `author = {{Chechik et al.}}` or `{{OpenAI}}` already
+    contain the name exactly as it should be printed; parsing them as
+    "Last, First" yields the bogus label "al." instead of "Chechik et al.".
+    """
+    m = re.match(r"^\{(.*)\}$", raw.strip(), re.S)
+    if not m:
+        return ""
+    return latex_to_text(m.group(1)).strip()
+
+
 def cite_entry(entry):
     f = entry["fields"]
-    auth = split_authors(f.get("author", "") or f.get("editor", ""))
+    raw_author = f.get("author", "") or f.get("editor", "")
+    auth = split_authors(raw_author)
     year = latex_to_text(f.get("year", "n.d."))
-    if not auth:
+    literal = literal_author(raw_author)
+    if literal:
+        who = literal
+    elif not auth:
         who = latex_to_text(f.get("title", entry["key"]))[:28]
         return "%s %s" % (who, year)
-    if len(auth) == 1:
+    elif len(auth) == 1:
         who = auth[0][0]
     elif len(auth) == 2:
         who = "%s and %s" % (auth[0][0], auth[1][0])
@@ -196,11 +213,16 @@ def cite_entry(entry):
 
 def format_reference(entry):
     f = entry["fields"]
-    auth = split_authors(f.get("author", "") or f.get("editor", ""))
+    raw_author = f.get("author", "") or f.get("editor", "")
+    auth = split_authors(raw_author)
+    literal = literal_author(raw_author)
     names = []
-    for last, first in auth:
-        inits = " ".join(pt[0] + "." for pt in re.split(r"[\s\-]+", first) if pt and pt[0].isalpha())
-        names.append(("%s, %s" % (last, inits)).strip(", "))
+    if literal:
+        names.append(literal.rstrip("."))
+    else:
+        for last, first in auth:
+            inits = " ".join(pt[0] + "." for pt in re.split(r"[\s\-]+", first) if pt and pt[0].isalpha())
+            names.append(("%s, %s" % (last, inits)).strip(", "))
     if names:
         if len(names) > 1:
             author_s = ", ".join(names[:-1]) + ", and " + names[-1]
