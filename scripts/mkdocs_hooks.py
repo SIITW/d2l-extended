@@ -47,8 +47,10 @@ _MODULE_TABS: list[tuple[str, range]] = [
 
 # Study & reference pages grouped under the "导读与索引" tab.
 _GUIDE_PAGES: list[tuple[str, str]] = [
+    ("快速上手与环境准备", "getting-started.md"),
     ("完整目录", "contents.md"),
     ("学习路线", "learning-paths.md"),
+    ("前沿工程专题", "frontier-engineering.md"),
     ("知识图谱与先修关系", "knowledge-graph.md"),
     ("数学公式速查", "math-cheatsheet.md"),
     ("经典论文与章节对应表", "classic-papers.md"),

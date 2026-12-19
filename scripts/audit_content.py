@@ -120,7 +120,7 @@ def main() -> int:
 
     # ---- docs count / index table ------------------------------------
     all_md = list(md_files())
-    check(len(all_md) == 1188, "docs markdown count: expected 1188, got %d" % len(all_md))
+    check(len(all_md) == 1190, "docs markdown count: expected 1190, got %d" % len(all_md))
     idx = (DOCS / "index.md").read_text(encoding="utf-8")
     idx_nums = []
     for m in re.finditer(r"\[([^\]]+)\]\((part\d+-[^/]+/chapter(\d+)/README\.md)\)", idx):
@@ -296,11 +296,41 @@ def main() -> int:
     check(len(routes) == 7, "learning-paths: %d routes" % len(routes))
     papers = cp.get("papers") if isinstance(cp, dict) else cp
     check(len(papers) == 613, "classic-papers: %d entries" % len(papers))
-    for name in ("learning-paths.md", "knowledge-graph.md", "architecture-index.md", "classic-papers.md",
-                 "math-cheatsheet.md", "errata.md", "downloads.md", "references.md", "robots.txt"):
+    for name in ("getting-started.md", "frontier-engineering.md", "learning-paths.md", "knowledge-graph.md",
+                 "architecture-index.md", "classic-papers.md", "math-cheatsheet.md", "errata.md",
+                 "downloads.md", "references.md", "robots.txt", "llms.txt"):
         check((DOCS / name).is_file(), "missing docs page: " + name)
     robots = (DOCS / "robots.txt").read_text(encoding="utf-8")
     check("Sitemap: https://siitw.github.io/d2l-extended/sitemap.xml" in robots, "robots.txt missing sitemap line")
+
+    # ---- GitHub chapter footers --------------------------------------
+    footer_re = re.compile(
+        r"^(?:\[(?:上一章|下一章)：[^\n]+?\]\([^\n]+?\)\s*·\s*)+(?:\[返回目录\]\([^)]+\)\s*·\s*)?\[文档首页\]\([^)]+\)\s*$"
+    )
+    bad_footers = []
+    for p in sorted(DOCS.glob("part*/chapter*/*.md")):
+        ch_num = int(re.search(r"chapter(\d+)/", str(p)).group(1))
+        ls = p.read_text(encoding="utf-8").splitlines()
+        last = next((l.strip() for l in reversed(ls) if l.strip()), "")
+        if footer_re.match(last):
+            mp = re.search(r"\[上一章：第\s*(\d+)\s*章", last)
+            mn = re.search(r"\[下一章：第\s*(\d+)\s*章", last)
+            if ch_num > 1 and (not mp or int(mp.group(1)) != ch_num - 1):
+                bad_footers.append(str(p.relative_to(DOCS)))
+            elif ch_num < 87 and (not mn or int(mn.group(1)) != ch_num + 1):
+                bad_footers.append(str(p.relative_to(DOCS)))
+    check(not bad_footers, "wrong chapter footer links: %d (%s)" % (len(bad_footers), bad_footers[:5]))
+
+    # ---- runnable white-box labs -------------------------------------
+    for lab_name in (
+        "README.md",
+        "01_mini_bpe_and_attention.py",
+        "02_grpo_rlvr_verifier.py",
+        "03_radix_kv_scheduler.py",
+        "04_hybrid_rag_pipeline.py",
+        "05_context_agent_harness.py",
+    ):
+        check((REPO / "labs" / lab_name).is_file(), "missing lab file: labs/" + lab_name)
 
     # ---- report ------------------------------------------------------
     for n in NOTES:

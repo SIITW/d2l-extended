@@ -13,8 +13,8 @@
 
 <div class="d2l-actions" markdown="1">
 [开始阅读第 1 章](part01-foundations/chapter01/README.md){ .md-button .md-button--primary }
-[选择学习路线](learning-paths.md){ .md-button }
-[完整目录](contents.md){ .md-button }
+[快速上手指南](getting-started.md){ .md-button }
+[前沿工程专题](frontier-engineering.md){ .md-button }
 [下载整书 PDF (v1.0.0)](https://github.com/SIITW/d2l-extended/releases/tag/v1.0.0){ .md-button }
 </div>
 
@@ -27,6 +27,30 @@
 ## 导读与学习工具
 
 <div class="grid cards" markdown="1">
+
+-   **快速上手与环境准备**
+
+    ---
+
+    12 章核心主线、Python / PyTorch 分层安装、国内镜像配置、按硬件分级建议与数学符号速查表。
+
+    [打开快速上手指南 →](getting-started.md)
+
+-   **前沿工程专题**
+
+    ---
+
+    串联上下文工程、Agent Harness / MCP / Skills、GRPO / DAPO / OPD、vLLM / SGLang 与全栈 RAG。
+
+    [查看前沿工程专题 →](frontier-engineering.md)
+
+-   **零 GPU 白盒子实验（labs/）**
+
+    ---
+
+    5 个纯 Python 标准库可跑实验：BPE+GQA、RLVR/DAPO、RadixAttention、混合 RAG、MCP Agent。
+
+    [前往 labs/ 运行实验 →](https://github.com/SIITW/d2l-extended/tree/main/labs)
 
 -   **按方向选学习路线**
 
@@ -354,4 +378,4 @@
 
 - **非官方中文增订版**：改编自 `smolix/d2l-neu` 与 Alexander J. Smola《动手学深度学习》第二版，教材许可遵循 [CC BY-SA 4.0](../LICENSE)，完整署名与修改说明见 [NOTICE.md](../NOTICE.md) 与 [项目主页](../README.md)。
 - **在线版覆盖范围**：本站收录全书 **87 章正文**（含 15 个数学专题、课后习题与 [参考文献](references.md)）；整书 PDF 另含卷首说明、安装指南、符号表与后置附录/索引。
-- **反馈与勘误**：如发现公式、翻译或链接问题，欢迎前往 [勘误与反馈](errata.md) 提交 Issue。
+- **反馈与勘误**：如发现公式、翻译或链接问题，欢迎前往 [勘误与反馈](errata.md) 提交 Issue；AI 编程工具可直接读取站点根目录的 [llms.txt](llms.txt)。

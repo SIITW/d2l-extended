@@ -21,7 +21,7 @@
 ## 已知范围与使用说明
 
 - **在线版覆盖范围**：在线阅读站点收录全部 **87 章正文**（含数学专题、习题与参考文献）；整书 PDF 另含卷首说明、安装指南、符号表及后置附录与索引。
-- **配套 Notebook**：全书 87 章共抽取 5089 个代码单元（12066 个 Markdown 单元），尚未在 CI 中自动执行；其中 958 个为依赖上下文的教学片段，无法单独解析，详见 [notebooks/README.md](https://github.com/SIITW/d2l-extended/blob/main/notebooks/README.md)。
+- **配套 Notebook**：全书 87 章共抽取 4762 个代码单元（12066 个 Markdown 单元），尚未在 CI 中自动执行；其中 452 个为依赖上下文的教学片段，无法单独解析，详见 [notebooks/README.md](https://github.com/SIITW/d2l-extended/blob/main/notebooks/README.md)。
 - **导读材料**：学习路线、知识图谱、经典论文表、模型架构图索引与公式速查均为编者整理的导读工具，如发现遗漏或偏差欢迎指正。
 - **历史引用与页码**：少数指向 PDF 卷首前言或纸质页码的交叉引用，以及正文中的 `[Sxx]`/`[Bxx]`/`[Txx]` 扩展文献编号（对应 PDF 后置专题文献表，在线版未收录），在网页版保留为纯文本；原始 LaTeX 源码不随仓库分发。
 

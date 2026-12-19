@@ -1,0 +1,179 @@
+# 动手学深度学习：拓展与前沿 (Dive into Deep Learning: Extended Edition)
+
+> 非官方中文增订版，改编自 smolix/d2l-neu 与《动手学深度学习》第二版（CC BY-SA 4.0）。
+> 全书共 21 篇、87 章、807 节（含 15 个数学专题），涵盖基础深度学习、大模型、智能体、多模态、世界模型与科学智能。
+
+## 核心导读与工具
+
+- [快速上手、环境准备与符号速查](https://siitw.github.io/d2l-extended/getting-started/): 12 章核心主线、国内镜像、硬件分级与核心数学符号表
+- [前沿工程专题与实践对照](https://siitw.github.io/d2l-extended/frontier-engineering/): 上下文工程、Agent Harness/MCP/Skills、GRPO/DAPO/OPD、RadixAttention/PD 分离、混合 RAG 与具身智能工具链
+- [完整目录（21 篇 / 87 章 / 807 节）](https://siitw.github.io/d2l-extended/contents/): 按篇直达全书全部章节与单元
+- [按研究方向划分的学习路线](https://siitw.github.io/d2l-extended/learning-paths/): 7 条专题学习路线
+- [全书知识图谱与先修关系](https://siitw.github.io/d2l-extended/knowledge-graph/): 87 章先修关系图与查询表
+- [数学公式速查](https://siitw.github.io/d2l-extended/math-cheatsheet/): 线性代数、微积分、优化、概率、信息论与深度学习核心公式
+- [经典论文与章节对应表](https://siitw.github.io/d2l-extended/classic-papers/): 613 篇/项代表性论文按篇索引
+- [模型架构图索引](https://siitw.github.io/d2l-extended/architecture-index/): 280 幅核心 TikZ 架构与计算流程图
+- [离线阅读与下载](https://siitw.github.io/d2l-extended/downloads/): v1.0.0 整书 PDF、配套 Notebook 与按章导出
+- [参考文献](https://siitw.github.io/d2l-extended/references/): 全书文献总表
+- [勘误与反馈](https://siitw.github.io/d2l-extended/errata/): 问题提交与已知覆盖范围说明
+
+## 零 GPU 纯 Python 白盒子实验（labs/）
+
+- [labs/README.md](https://github.com/SIITW/d2l-extended/blob/main/labs/README.md): 全部实验说明与一键运行命令
+- [01 字节级 BPE 与因果 GQA KV 缓存](https://github.com/SIITW/d2l-extended/blob/main/labs/01_mini_bpe_and_attention.py)
+- [02 严格 RLVR 验证器与 GRPO / LOO / DAPO 损失](https://github.com/SIITW/d2l-extended/blob/main/labs/02_grpo_rlvr_verifier.py)
+- [03 RadixAttention 前缀树与分页 KV 连续批处理调度](https://github.com/SIITW/d2l-extended/blob/main/labs/03_radix_kv_scheduler.py)
+- [04 混合检索 RAG（BM25 + 哈希稠密 + RRF + 评测）](https://github.com/SIITW/d2l-extended/blob/main/labs/04_hybrid_rag_pipeline.py)
+- [05 上下文工程与 Agent Harness（模拟 MCP + 窄接口 + 观察掩码）](https://github.com/SIITW/d2l-extended/blob/main/labs/05_context_agent_harness.py)
+
+## 全书 87 章目录
+
+### 第 1 篇　从数据到神经网络
+
+- [第 1 章　预备知识](https://siitw.github.io/d2l-extended/part01-foundations/chapter01/)
+- [第 2 章　线性回归](https://siitw.github.io/d2l-extended/part01-foundations/chapter02/)
+- [第 3 章　线性分类](https://siitw.github.io/d2l-extended/part01-foundations/chapter03/)
+- [第 4 章　多层感知机](https://siitw.github.io/d2l-extended/part01-foundations/chapter04/)
+- [第 5 章　计算](https://siitw.github.io/d2l-extended/part01-foundations/chapter05/)
+
+### 第 2 篇　从像素到物体
+
+- [第 6 章　卷积神经网络](https://siitw.github.io/d2l-extended/part02-vision/chapter06/)
+- [第 7 章　现代卷积神经网络](https://siitw.github.io/d2l-extended/part02-vision/chapter07/)
+- [第 8 章　计算机视觉](https://siitw.github.io/d2l-extended/part02-vision/chapter08/)
+
+### 第 3 篇　序列、注意力与状态
+
+- [第 9 章　序列模型](https://siitw.github.io/d2l-extended/part03-sequences-attention/chapter09/)
+- [第 10 章　注意力](https://siitw.github.io/d2l-extended/part03-sequences-attention/chapter10/)
+- [第 11 章　Transformer](https://siitw.github.io/d2l-extended/part03-sequences-attention/chapter11/)
+- [第 12 章　状态空间模型](https://siitw.github.io/d2l-extended/part03-sequences-attention/chapter12/)
+
+### 第 4 篇　训练算法与计算性能
+
+- [第 13 章　优化算法](https://siitw.github.io/d2l-extended/part04-training-performance/chapter13/)
+- [第 14 章　计算性能](https://siitw.github.io/d2l-extended/part04-training-performance/chapter14/)
+- [第 15 章　深度学习工具](https://siitw.github.io/d2l-extended/part04-training-performance/chapter15/)
+- [第 16 章　超参数优化](https://siitw.github.io/d2l-extended/part04-training-performance/chapter16/)
+
+### 第 5 篇　从线性代数到优化理论
+
+- [第 17 章　线性代数](https://siitw.github.io/d2l-extended/part05-optimization-math/chapter17/)
+- [第 18 章　微积分与自动微分](https://siitw.github.io/d2l-extended/part05-optimization-math/chapter18/)
+- [第 19 章　优化](https://siitw.github.io/d2l-extended/part05-optimization-math/chapter19/)
+
+### 第 6 篇　概率、信息与统计学习
+
+- [第 20 章　概率与统计学习](https://siitw.github.io/d2l-extended/part06-probability-statistics/chapter20/)
+- [第 21 章　信息论与散度](https://siitw.github.io/d2l-extended/part06-probability-statistics/chapter21/)
+- [第 22 章　深度网络的表达、优化与泛化](https://siitw.github.io/d2l-extended/part06-probability-statistics/chapter22/)
+
+### 第 7 篇　结构化推断与不确定性
+
+- [第 23 章　概率图模型与结构化推断](https://siitw.github.io/d2l-extended/part07-structured-inference/chapter23/)
+- [第 24 章　高斯过程](https://siitw.github.io/d2l-extended/part07-structured-inference/chapter24/)
+- [第 25 章　预测不确定性与风险决策](https://siitw.github.io/d2l-extended/part07-structured-inference/chapter25/)
+
+### 第 8 篇　强化学习与控制
+
+- [第 26 章　强化学习](https://siitw.github.io/d2l-extended/part08-reinforcement-control/chapter26/)
+- [第 27 章　深度强化学习](https://siitw.github.io/d2l-extended/part08-reinforcement-control/chapter27/)
+
+### 第 9 篇　从使用语言模型到预训练
+
+- [第 28 章　使用预训练语言模型](https://siitw.github.io/d2l-extended/part09-language-models/chapter28/)
+- [第 29 章　编码器、嵌入与检索](https://siitw.github.io/d2l-extended/part09-language-models/chapter29/)
+- [第 30 章　语言模型的数据](https://siitw.github.io/d2l-extended/part09-language-models/chapter30/)
+- [第 31 章　预训练](https://siitw.github.io/d2l-extended/part09-language-models/chapter31/)
+
+### 第 10 篇　训练硬件与分布式并行
+
+- [第 32 章　训练与推理硬件](https://siitw.github.io/d2l-extended/part10-hardware-parallel/chapter32/)
+- [第 33 章　超越单节点的并行](https://siitw.github.io/d2l-extended/part10-hardware-parallel/chapter33/)
+
+### 第 11 篇　从示范、偏好与验证中学习
+
+- [第 34 章　微调](https://siitw.github.io/d2l-extended/part11-preference-verification/chapter34/)
+- [第 35 章　偏好优化与强化学习](https://siitw.github.io/d2l-extended/part11-preference-verification/chapter35/)
+- [第 36 章　蒸馏与推理](https://siitw.github.io/d2l-extended/part11-preference-verification/chapter36/)
+
+### 第 12 篇　压缩、推理与架构权衡
+
+- [第 37 章　模型压缩](https://siitw.github.io/d2l-extended/part12-compression-inference/chapter37/)
+- [第 38 章　高效推理](https://siitw.github.io/d2l-extended/part12-compression-inference/chapter38/)
+- [第 39 章　推理服务系统](https://siitw.github.io/d2l-extended/part12-compression-inference/chapter39/)
+- [第 40 章　进阶架构](https://siitw.github.io/d2l-extended/part12-compression-inference/chapter40/)
+
+### 第 13 篇　智能体与可验证推理
+
+- [第 41 章　智能体与工具使用](https://siitw.github.io/d2l-extended/part13-agents-reasoning/chapter41/)
+- [第 42 章　检索、上下文与长期记忆](https://siitw.github.io/d2l-extended/part13-agents-reasoning/chapter42/)
+- [第 43 章　多智能体协作](https://siitw.github.io/d2l-extended/part13-agents-reasoning/chapter43/)
+- [第 44 章　智能体的搜索与自改进](https://siitw.github.io/d2l-extended/part13-agents-reasoning/chapter44/)
+- [第 45 章　智能体的评估与安全](https://siitw.github.io/d2l-extended/part13-agents-reasoning/chapter45/)
+- [第 46 章　数学推理、形式验证与算法发现](https://siitw.github.io/d2l-extended/part13-agents-reasoning/chapter46/)
+
+### 第 14 篇　表示学习、迁移与语言应用
+
+- [第 47 章　自编码器与表示学习](https://siitw.github.io/d2l-extended/part14-representation-transfer/chapter47/)
+- [第 48 章　自监督预训练与半监督学习](https://siitw.github.io/d2l-extended/part14-representation-transfer/chapter48/)
+- [第 49 章　迁移学习、领域自适应与领域泛化](https://siitw.github.io/d2l-extended/part14-representation-transfer/chapter49/)
+- [第 50 章　多任务、少样本与元学习](https://siitw.github.io/d2l-extended/part14-representation-transfer/chapter50/)
+- [第 51 章　持续学习、能力保持与数据遗忘](https://siitw.github.io/d2l-extended/part14-representation-transfer/chapter51/)
+- [第 52 章　神经机器翻译与多语学习](https://siitw.github.io/d2l-extended/part14-representation-transfer/chapter52/)
+- [第 53 章　结构化预测与信息抽取](https://siitw.github.io/d2l-extended/part14-representation-transfer/chapter53/)
+
+### 第 15 篇　图、推荐与结构化数据
+
+- [第 54 章　图神经网络与关系学习](https://siitw.github.io/d2l-extended/part15-graph-recommendation/chapter54/)
+- [第 55 章　几何深度学习与等变网络](https://siitw.github.io/d2l-extended/part15-graph-recommendation/chapter55/)
+- [第 56 章　推荐系统](https://siitw.github.io/d2l-extended/part15-graph-recommendation/chapter56/)
+- [第 57 章　现代推荐、排序与生成式检索](https://siitw.github.io/d2l-extended/part15-graph-recommendation/chapter57/)
+- [第 58 章　表格数据、不平衡分类与稀有事件](https://siitw.github.io/d2l-extended/part15-graph-recommendation/chapter58/)
+- [第 59 章　时间序列预测、插补与异常检测](https://siitw.github.io/d2l-extended/part15-graph-recommendation/chapter59/)
+
+### 第 16 篇　连续动力学与生成机制
+
+- [第 60 章　动力学：微分方程与生成流](https://siitw.github.io/d2l-extended/part16-dynamics-generation/chapter60/)
+- [第 61 章　隐变量生成模型、可逆流与能量模型](https://siitw.github.io/d2l-extended/part16-dynamics-generation/chapter61/)
+- [第 62 章　联想记忆、玻尔兹曼机与深度信念网络](https://siitw.github.io/d2l-extended/part16-dynamics-generation/chapter62/)
+- [第 63 章　生成对抗网络](https://siitw.github.io/d2l-extended/part16-dynamics-generation/chapter63/)
+- [第 64 章　扩散模型](https://siitw.github.io/d2l-extended/part16-dynamics-generation/chapter64/)
+- [第 65 章　图像与声音的自回归生成](https://siitw.github.io/d2l-extended/part16-dynamics-generation/chapter65/)
+- [第 66 章　自回归扩散与分块生成](https://siitw.github.io/d2l-extended/part16-dynamics-generation/chapter66/)
+
+### 第 17 篇　视觉、语音与多模态学习
+
+- [第 67 章　现代目标检测与可提示分割](https://siitw.github.io/d2l-extended/part17-multimodal/chapter67/)
+- [第 68 章　三维视觉与神经渲染](https://siitw.github.io/d2l-extended/part17-multimodal/chapter68/)
+- [第 69 章　视频理解与视频生成](https://siitw.github.io/d2l-extended/part17-multimodal/chapter69/)
+- [第 70 章　语音识别、音频表示与合成](https://siitw.github.io/d2l-extended/part17-multimodal/chapter70/)
+- [第 71 章　视觉语言模型与跨模态对齐](https://siitw.github.io/d2l-extended/part17-multimodal/chapter71/)
+- [第 72 章　多模态融合、生成与交互](https://siitw.github.io/d2l-extended/part17-multimodal/chapter72/)
+
+### 第 18 篇　解释、干预与模型失效
+
+- [第 73 章　可解释性、特征归因与机制分析](https://siitw.github.io/d2l-extended/part18-interpretability-failure/chapter73/)
+- [第 74 章　因果推断与因果表示学习](https://siitw.github.io/d2l-extended/part18-interpretability-failure/chapter74/)
+- [第 75 章　对抗鲁棒性与模型失效分析](https://siitw.github.io/d2l-extended/part18-interpretability-failure/chapter75/)
+
+### 第 19 篇　世界模型、博弈与具身智能
+
+- [第 76 章　世界模型（一）从观测学习潜在动力学](https://siitw.github.io/d2l-extended/part19-world-models-embodied/chapter76/)
+- [第 77 章　世界模型（二）想象、搜索与长程决策](https://siitw.github.io/d2l-extended/part19-world-models-embodied/chapter77/)
+- [第 78 章　世界模型（三）可交互视频与模拟环境](https://siitw.github.io/d2l-extended/part19-world-models-embodied/chapter78/)
+- [第 79 章　具身智能与视觉语言动作模型](https://siitw.github.io/d2l-extended/part19-world-models-embodied/chapter79/)
+- [第 80 章　从 AlphaGo 到隐藏信息博弈](https://siitw.github.io/d2l-extended/part19-world-models-embodied/chapter80/)
+
+### 第 20 篇　科学计算与结构预测
+
+- [第 81 章　科学机器学习与神经算子](https://siitw.github.io/d2l-extended/part20-science/chapter81/)
+- [第 82 章　分子与材料的几何表示学习](https://siitw.github.io/d2l-extended/part20-science/chapter82/)
+- [第 83 章　AlphaFold 与蛋白质结构预测](https://siitw.github.io/d2l-extended/part20-science/chapter83/)
+- [第 84 章　全球天气预报与地球系统建模](https://siitw.github.io/d2l-extended/part20-science/chapter84/)
+- [第 85 章　成像逆问题与学习重建](https://siitw.github.io/d2l-extended/part20-science/chapter85/)
+
+### 第 21 篇　隐私、公平与上线维护
+
+- [第 86 章　隐私、联邦学习与群体公平](https://siitw.github.io/d2l-extended/part21-privacy-fairness/chapter86/)
+- [第 87 章　从数据质量到上线后的模型维护](https://siitw.github.io/d2l-extended/part21-privacy-fairness/chapter87/)

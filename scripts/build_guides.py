@@ -1487,6 +1487,61 @@ def build_downloads():
     return len(ORDER)
 
 
+def build_llms_txt():
+    base = "https://siitw.github.io/d2l-extended/"
+    repo = "https://github.com/SIITW/d2l-extended/blob/main/"
+    lines = [
+        "# 动手学深度学习：拓展与前沿 (Dive into Deep Learning: Extended Edition)",
+        "",
+        "> 非官方中文增订版，改编自 smolix/d2l-neu 与《动手学深度学习》第二版（CC BY-SA 4.0）。",
+        "> 全书共 21 篇、87 章、807 节（含 15 个数学专题），涵盖基础深度学习、大模型、智能体、多模态、世界模型与科学智能。",
+        "",
+        "## 核心导读与工具",
+        "",
+        "- [快速上手、环境准备与符号速查](%sgetting-started/): 12 章核心主线、国内镜像、硬件分级与核心数学符号表" % base,
+        "- [前沿工程专题与实践对照](%sfrontier-engineering/): 上下文工程、Agent Harness/MCP/Skills、GRPO/DAPO/OPD、RadixAttention/PD 分离、混合 RAG 与具身智能工具链" % base,
+        "- [完整目录（21 篇 / 87 章 / 807 节）](%scontents/): 按篇直达全书全部章节与单元" % base,
+        "- [按研究方向划分的学习路线](%slearning-paths/): 7 条专题学习路线" % base,
+        "- [全书知识图谱与先修关系](%sknowledge-graph/): 87 章先修关系图与查询表" % base,
+        "- [数学公式速查](%smath-cheatsheet/): 线性代数、微积分、优化、概率、信息论与深度学习核心公式" % base,
+        "- [经典论文与章节对应表](%sclassic-papers/): 613 篇/项代表性论文按篇索引" % base,
+        "- [模型架构图索引](%sarchitecture-index/): 280 幅核心 TikZ 架构与计算流程图" % base,
+        "- [离线阅读与下载](%sdownloads/): v1.0.0 整书 PDF、配套 Notebook 与按章导出" % base,
+        "- [参考文献](%sreferences/): 全书文献总表" % base,
+        "- [勘误与反馈](%serrata/): 问题提交与已知覆盖范围说明" % base,
+        "",
+        "## 零 GPU 纯 Python 白盒子实验（labs/）",
+        "",
+        "- [labs/README.md](%slabs/README.md): 全部实验说明与一键运行命令" % repo,
+        "- [01 字节级 BPE 与因果 GQA KV 缓存](%slabs/01_mini_bpe_and_attention.py)" % repo,
+        "- [02 严格 RLVR 验证器与 GRPO / LOO / DAPO 损失](%slabs/02_grpo_rlvr_verifier.py)" % repo,
+        "- [03 RadixAttention 前缀树与分页 KV 连续批处理调度](%slabs/03_radix_kv_scheduler.py)" % repo,
+        "- [04 混合检索 RAG（BM25 + 哈希稠密 + RRF + 评测）](%slabs/04_hybrid_rag_pipeline.py)" % repo,
+        "- [05 上下文工程与 Agent Harness（模拟 MCP + 窄接口 + 观察掩码）](%slabs/05_context_agent_harness.py)" % repo,
+        "",
+        "## 全书 87 章目录",
+        "",
+    ]
+    by_part = {}
+    part_order = []
+    for n in ORDER:
+        p = CHAPTERS[n]["part"]
+        if p not in by_part:
+            by_part[p] = []
+            part_order.append(p)
+        by_part[p].append(n)
+    for p in part_order:
+        lines.append("### " + p)
+        lines.append("")
+        for n in by_part[p]:
+            c = CHAPTERS[n]
+            lines.append("- [%s](%s%s/)" % (c["title"], base, c["dir"]))
+        lines.append("")
+    with open(os.path.join(DOCS, "llms.txt"), "w", encoding="utf-8") as fh:
+        fh.write("\n".join(lines))
+    return len(ORDER)
+
+
 def main():
     os.makedirs(REF, exist_ok=True)
     build_learning_paths()
@@ -1496,10 +1551,12 @@ def main():
     build_math_cheatsheet()
     build_errata()
     n_dl = build_downloads()
+    n_llms = build_llms_txt()
     print("learning_paths: %d routes" % len(ROUTES))
     print("knowledge_graph: %d nodes, %d edges" % (len(CHAPTERS), sum(len(v) for v in PREREQS.values())))
     print("classic_papers: %d entries, cover %d chapters" % (n_papers, n_ch))
     print("downloads: %d chapters" % n_dl)
+    print("llms.txt: %d chapters" % n_llms)
     print("done")
 
 

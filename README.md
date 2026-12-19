@@ -40,7 +40,8 @@
 |---|---|---|
 | **在线阅读站点（推荐）** | MkDocs Material 网页版，支持全书搜索、深浅色主题、MathJax 公式复制与分模块导航 | [siitw.github.io/d2l-extended](https://siitw.github.io/d2l-extended/) |
 | **整书 PDF（v1.0.0）** | 9,203 页完整排版版（151.3 MiB），含卷首说明、符号表与后置附录/索引，附 `SHA256SUMS` | [下载 v1.0.0 PDF](https://github.com/SIITW/d2l-extended/releases/tag/v1.0.0) |
-| **配套 Jupyter Notebook** | 87 章各一份 `.ipynb`（共 5,089 个代码单元，由正文自动抽取、尚未执行，部分为上下文片段） | [notebooks/](notebooks/README.md) |
+| **零 GPU 白盒子实验（`labs/`）** | 5 个纯 Python 标准库可跑实验（BPE+GQA、GRPO/DAPO、RadixAttention、混合 RAG、MCP Agent Harness），内置自测断言 | [运行 `labs/` 实验](labs/README.md) |
+| **配套 Jupyter Notebook** | 87 章各一份 `.ipynb`（共 4,762 个代码单元，由正文自动抽取、尚未执行；已合并跨页断裂代码块，语法告警由 958 降至 452） | [notebooks/](notebooks/README.md) |
 | **离线 Markdown / 按章导出** | 浅克隆本仓库即可离线阅读，或用 `scripts/export_chapter.py` 按章打包 ZIP | [离线阅读说明](https://siitw.github.io/d2l-extended/downloads/) |
 
 > **版本覆盖说明**：在线版与 `docs/` 收录全部 **87 章正文**（含数学专题、习题与参考文献）；PDF 另含卷首说明、安装指南、符号表及后置附录与索引。原始 LaTeX 工程不随仓库分发。
@@ -49,12 +50,14 @@
 
 | 页面 | 内容简介 |
 |---|---|
+| [快速上手、环境准备与符号速查](https://siitw.github.io/d2l-extended/getting-started/) | 12 章核心主线、Python/PyTorch 安装与国内镜像、按硬件分级建议及核心数学符号表 |
+| [前沿工程专题与实践对照](https://siitw.github.io/d2l-extended/frontier-engineering/) | 上下文工程、Agent Harness/MCP/Skills、GRPO/DAPO/OPD、vLLM/SGLang、全栈 RAG 与具身智能工具链 |
 | [按研究方向划分的学习路线](https://siitw.github.io/d2l-extended/learning-paths/) | 7 条专题学习路线（大模型、视觉多模态、RL/世界模型、系统推理、数学理论、科学智能、可信运维） |
 | [全书知识图谱与先修关系](https://siitw.github.io/d2l-extended/knowledge-graph/) | 87 章、201 条推荐先修边的 Mermaid 关系图与逐章查询表（数据见 [`references/`](references/README.md)） |
 | [数学公式速查](https://siitw.github.io/d2l-extended/math-cheatsheet/) | 线性代数、微积分、优化、概率统计、信息论与深度学习核心公式 |
 | [经典论文与章节对应表](https://siitw.github.io/d2l-extended/classic-papers/) | 613 篇/项代表性论文按篇归类，直达原始文献与对应章节 |
 | [模型架构图索引](https://siitw.github.io/d2l-extended/architecture-index/) | 按篇整理的 280 幅核心 TikZ 架构与计算流程图索引 |
-| [完整目录](https://siitw.github.io/d2l-extended/contents/) · [参考文献](https://siitw.github.io/d2l-extended/references/) · [勘误与反馈](https://siitw.github.io/d2l-extended/errata/) | 全书 807 节直达目录、参考文献汇总与社区勘误入口 |
+| [完整目录](https://siitw.github.io/d2l-extended/contents/) · [参考文献](https://siitw.github.io/d2l-extended/references/) · [勘误与反馈](https://siitw.github.io/d2l-extended/errata/) · [llms.txt](https://siitw.github.io/d2l-extended/llms.txt) | 全书 807 节直达目录、参考文献汇总、社区勘误与 AI 编程工具索引 |
 
 ## 署名与许可
 
@@ -77,6 +80,7 @@
 d2l-extended/
 ├── docs/          # 87 章 Markdown 正文、导读页与站点样式/脚本
 ├── assets/        # 横向封面 Banner、WebP 原书插图（1,119）、TikZ SVG（1,459）
+├── labs/          # 5 个零 GPU 纯 Python 标准库白盒子实验（内置自测断言）
 ├── notebooks/     # 87 章自动抽取的 Jupyter Notebook
 ├── references/    # 知识图谱、学习路线与经典论文的 JSON 数据
 ├── scripts/       # 转换、导读/Notebook 生成、章节导出、MkDocs 钩子与审计脚本
