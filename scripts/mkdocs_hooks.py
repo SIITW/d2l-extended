@@ -45,12 +45,24 @@ _MODULE_TABS: list[tuple[str, range]] = [
     ("前沿与科学智能", range(18, 22)),
 ]
 
+# Deep-dive frontier engineering chapters nested under "前沿工程专题".
+_FRONTIER_PAGES: list[tuple[str, str]] = [
+    ("专题总览", "frontier-engineering.md"),
+    ("专题一：上下文工程与记忆治理", "frontier/context-engineering.md"),
+    ("专题二：Agent Harness 与协议生态", "frontier/agent-harness-protocols.md"),
+    ("专题三：Agentic RL 与在线策略蒸馏", "frontier/agentic-rl-opd.md"),
+    ("专题四：推理引擎与低门槛微调部署", "frontier/inference-and-finetuning.md"),
+    ("专题五：生产级全栈 RAG 与评测闭环", "frontier/fullstack-rag.md"),
+    ("专题六：具身智能与世界模型工具链", "frontier/embodied-vla-toolchain.md"),
+]
+
 # Study & reference pages grouped under the "导读与索引" tab.
-_GUIDE_PAGES: list[tuple[str, str]] = [
+_GUIDE_PAGES: list[tuple[str, str | list[tuple[str, str]]]] = [
     ("快速上手与环境准备", "getting-started.md"),
+    ("白盒子实战实验", "labs-guide.md"),
+    ("前沿工程专题", _FRONTIER_PAGES),
     ("完整目录", "contents.md"),
     ("学习路线", "learning-paths.md"),
-    ("前沿工程专题", "frontier-engineering.md"),
     ("知识图谱与先修关系", "knowledge-graph.md"),
     ("数学公式速查", "math-cheatsheet.md"),
     ("经典论文与章节对应表", "classic-papers.md"),
@@ -153,11 +165,19 @@ def _build_nav(config: dict[str, Any]) -> list[Any]:
             p_title, p_chapters = parts_by_num[num]
             nav.append({p_title: p_chapters})
 
-    guides = [
-        {title: path}
-        for title, path in _GUIDE_PAGES
-        if os.path.isfile(os.path.join(docs_dir, path))
-    ]
+    guides: list[Any] = []
+    for title, entry in _GUIDE_PAGES:
+        if isinstance(entry, str):
+            if os.path.isfile(os.path.join(docs_dir, entry)):
+                guides.append({title: entry})
+        else:
+            children = [
+                {child_title: child_path}
+                for child_title, child_path in entry
+                if os.path.isfile(os.path.join(docs_dir, child_path))
+            ]
+            if children:
+                guides.append({title: children})
     if guides:
         nav.append({"导读与索引": guides})
 

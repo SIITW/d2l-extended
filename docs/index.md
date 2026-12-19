@@ -14,6 +14,7 @@
 <div class="d2l-actions" markdown="1">
 [开始阅读第 1 章](part01-foundations/chapter01/README.md){ .md-button .md-button--primary }
 [快速上手指南](getting-started.md){ .md-button }
+[白盒子实战实验](labs-guide.md){ .md-button }
 [前沿工程专题](frontier-engineering.md){ .md-button }
 [下载整书 PDF (v1.0.0)](https://github.com/SIITW/d2l-extended/releases/tag/v1.0.0){ .md-button }
 </div>
@@ -36,21 +37,21 @@
 
     [打开快速上手指南 →](getting-started.md)
 
--   **前沿工程专题**
+-   **前沿工程专题（6 篇深度章）**
 
     ---
 
-    串联上下文工程、Agent Harness / MCP / Skills、GRPO / DAPO / OPD、vLLM / SGLang 与全栈 RAG。
+    6 篇独立增订章覆盖 [上下文工程](frontier/context-engineering.md)、[Agent Harness/MCP/A2A](frontier/agent-harness-protocols.md)、[Agentic RL/OPD](frontier/agentic-rl-opd.md)、[推理引擎与微调](frontier/inference-and-finetuning.md)、[全栈 RAG](frontier/fullstack-rag.md) 与 [具身 VLA](frontier/embodied-vla-toolchain.md)。
 
-    [查看前沿工程专题 →](frontier-engineering.md)
+    [进入前沿工程专题总览 →](frontier-engineering.md)
 
--   **零 GPU 白盒子实验（labs/）**
+-   **零 GPU 白盒子实战实验（8 个脚本）**
 
     ---
 
-    5 个纯 Python 标准库可跑实验：BPE+GQA、RLVR/DAPO、RadixAttention、混合 RAG、MCP Agent。
+    把黑盒框架外壳拧开看齿轮：8 个纯 Python 标准库可跑脚本（BPE+GQA、GRPO/DAPO、RadixAttention、混合 RAG、MCP Harness、LoRA+量化、工具掩码+OPD、2D 具身 ACT），内置数学不变量断言。
 
-    [前往 labs/ 运行实验 →](https://github.com/SIITW/d2l-extended/tree/main/labs)
+    [阅读白盒子实验指南 →](labs-guide.md)
 
 -   **按方向选学习路线**
 
@@ -96,7 +97,7 @@
 
     ---
 
-    获取 9,203 页整书 PDF（v1.0.0）、87 章配套 Jupyter Notebook 以及单章离线 ZIP 导出命令。
+    获取 9,203 页整书 PDF（v1.0.0）、87 章配套 Jupyter Notebook（4,529 代码单元，语法告警已压降至 12）及单章 ZIP 导出命令。
 
     [获取离线资源 →](downloads.md)
 

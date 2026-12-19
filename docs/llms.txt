@@ -5,8 +5,9 @@
 
 ## 核心导读与工具
 
-- [快速上手、环境准备与符号速查](https://siitw.github.io/d2l-extended/getting-started/): 12 章核心主线、国内镜像、硬件分级与核心数学符号表
-- [前沿工程专题与实践对照](https://siitw.github.io/d2l-extended/frontier-engineering/): 上下文工程、Agent Harness/MCP/Skills、GRPO/DAPO/OPD、RadixAttention/PD 分离、混合 RAG 与具身智能工具链
+- [快速上手、环境准备与符号速查](https://siitw.github.io/d2l-extended/getting-started/): 12 章核心主线、8 个白盒子实验、国内镜像、硬件分级与核心数学符号表
+- [白盒子实战实验指南](https://siitw.github.io/d2l-extended/labs-guide/): 什么是白盒子实验、零 GPU 机制验证方法论与全部 8 个纯 Python 实验精讲
+- [前沿工程专题总览](https://siitw.github.io/d2l-extended/frontier-engineering/): 6 篇前沿工程深度专题总览与教材章节/白盒子实验对照地图
 - [完整目录（21 篇 / 87 章 / 807 节）](https://siitw.github.io/d2l-extended/contents/): 按篇直达全书全部章节与单元
 - [按研究方向划分的学习路线](https://siitw.github.io/d2l-extended/learning-paths/): 7 条专题学习路线
 - [全书知识图谱与先修关系](https://siitw.github.io/d2l-extended/knowledge-graph/): 87 章先修关系图与查询表
@@ -17,14 +18,27 @@
 - [参考文献](https://siitw.github.io/d2l-extended/references/): 全书文献总表
 - [勘误与反馈](https://siitw.github.io/d2l-extended/errata/): 问题提交与已知覆盖范围说明
 
+## 前沿工程深度专题（docs/frontier/）
+
+- [专题一：上下文工程、Prompt Caching 与长程记忆治理](https://siitw.github.io/d2l-extended/frontier/context-engineering/): L1–L5 前缀分层、缓存经济学、Context Rot、观察掩码/纪元压实与外置记忆治理
+- [专题二：Agent Harness、MCP/A2A 协议、Agent Skills 与 Coding/GUI Agent](https://siitw.github.io/d2l-extended/frontier/agent-harness-protocols/): 窄接口校验、权限交集、MCP JSON-RPC 2.0、A2A、SKILL.md 渐进披露与 Coding/GUI Agent 护栏
+- [专题三：Agentic RL、多轮工具强化学习与在线策略蒸馏](https://siitw.github.io/d2l-extended/frontier/agentic-rl-opd/): PPO/GRPO/DAPO/GSPO/CISPO 数学对照、OPD/OPSD 逆向 KL 稠密信号、工具观察 Loss Masking 与防作弊
+- [专题四：现代推理引擎架构与低门槛微调部署](https://siitw.github.io/d2l-extended/frontier/inference-and-finetuning/): Roofline Prefill/Decode、PagedAttention/RadixAttention、Chunked Prefill、PD 分离、FP8/INT4/NVFP4 与微调/部署选型
+- [专题五：生产级全栈 RAG 架构与评测闭环](https://siitw.github.io/d2l-extended/frontier/fullstack-rag/): 版面解析、父子分块、Contextual Retrieval、BM25+稠密+RRF、Cross-Encoder/晚交互重排、五代 RAG 对比与量化评测
+- [专题六：具身智能与世界模型工程工具链](https://siitw.github.io/d2l-extended/frontier/embodied-vla-toolchain/): SE(3) 运动学、ROS 2 多频控制环、LeRobot/LIBERO/SimplerEnv、ACT/Diffusion/OpenVLA/SmolVLA/π0/世界模型对比与 Sim2Real
+
 ## 零 GPU 纯 Python 白盒子实验（labs/）
 
-- [labs/README.md](https://github.com/SIITW/d2l-extended/blob/main/labs/README.md): 全部实验说明与一键运行命令
+- [白盒子实战实验指南（网页版）](https://siitw.github.io/d2l-extended/labs-guide/): 拆开黑盒看齿轮的方法论、8 个实验源码思路、实测输出逐项解读与改参数实验
+- [labs/README.md](https://github.com/SIITW/d2l-extended/blob/main/labs/README.md): 全部 8 个实验清单与一键运行命令
 - [01 字节级 BPE 与因果 GQA KV 缓存](https://github.com/SIITW/d2l-extended/blob/main/labs/01_mini_bpe_and_attention.py)
 - [02 严格 RLVR 验证器与 GRPO / LOO / DAPO 损失](https://github.com/SIITW/d2l-extended/blob/main/labs/02_grpo_rlvr_verifier.py)
 - [03 RadixAttention 前缀树与分页 KV 连续批处理调度](https://github.com/SIITW/d2l-extended/blob/main/labs/03_radix_kv_scheduler.py)
 - [04 混合检索 RAG（BM25 + 哈希稠密 + RRF + 评测）](https://github.com/SIITW/d2l-extended/blob/main/labs/04_hybrid_rag_pipeline.py)
 - [05 上下文工程与 Agent Harness（模拟 MCP + 窄接口 + 观察掩码）](https://github.com/SIITW/d2l-extended/blob/main/labs/05_context_agent_harness.py)
+- [06 纯 Python LoRA 低秩适应与 INT8/INT4 分组/非对称量化](https://github.com/SIITW/d2l-extended/blob/main/labs/06_lora_and_quantization.py)
+- [07 Agentic RL 多轮工具 Loss Masking 与在线策略蒸馏（OPD）](https://github.com/SIITW/d2l-extended/blob/main/labs/07_opd_and_tool_rl_masking.py)
+- [08 2D 具身控制闭环、延迟补偿与动作分块（ACT 时序集成）](https://github.com/SIITW/d2l-extended/blob/main/labs/08_embodied_vla_control_loop.py)
 
 ## 全书 87 章目录
 

@@ -120,7 +120,7 @@ def main() -> int:
 
     # ---- docs count / index table ------------------------------------
     all_md = list(md_files())
-    check(len(all_md) == 1190, "docs markdown count: expected 1190, got %d" % len(all_md))
+    check(len(all_md) == 1197, "docs markdown count: expected 1197, got %d" % len(all_md))
     idx = (DOCS / "index.md").read_text(encoding="utf-8")
     idx_nums = []
     for m in re.finditer(r"\[([^\]]+)\]\((part\d+-[^/]+/chapter(\d+)/README\.md)\)", idx):
@@ -296,9 +296,27 @@ def main() -> int:
     check(len(routes) == 7, "learning-paths: %d routes" % len(routes))
     papers = cp.get("papers") if isinstance(cp, dict) else cp
     check(len(papers) == 613, "classic-papers: %d entries" % len(papers))
-    for name in ("getting-started.md", "frontier-engineering.md", "learning-paths.md", "knowledge-graph.md",
-                 "architecture-index.md", "classic-papers.md", "math-cheatsheet.md", "errata.md",
-                 "downloads.md", "references.md", "robots.txt", "llms.txt"):
+    for name in (
+        "getting-started.md",
+        "labs-guide.md",
+        "frontier-engineering.md",
+        "frontier/context-engineering.md",
+        "frontier/agent-harness-protocols.md",
+        "frontier/agentic-rl-opd.md",
+        "frontier/inference-and-finetuning.md",
+        "frontier/fullstack-rag.md",
+        "frontier/embodied-vla-toolchain.md",
+        "learning-paths.md",
+        "knowledge-graph.md",
+        "architecture-index.md",
+        "classic-papers.md",
+        "math-cheatsheet.md",
+        "errata.md",
+        "downloads.md",
+        "references.md",
+        "robots.txt",
+        "llms.txt",
+    ):
         check((DOCS / name).is_file(), "missing docs page: " + name)
     robots = (DOCS / "robots.txt").read_text(encoding="utf-8")
     check("Sitemap: https://siitw.github.io/d2l-extended/sitemap.xml" in robots, "robots.txt missing sitemap line")
@@ -329,6 +347,9 @@ def main() -> int:
         "03_radix_kv_scheduler.py",
         "04_hybrid_rag_pipeline.py",
         "05_context_agent_harness.py",
+        "06_lora_and_quantization.py",
+        "07_opd_and_tool_rl_masking.py",
+        "08_embodied_vla_control_loop.py",
     ):
         check((REPO / "labs" / lab_name).is_file(), "missing lab file: labs/" + lab_name)
 
@@ -340,7 +361,7 @@ def main() -> int:
             print("FAIL:", f)
         print("audit_content: %d failure(s)" % len(FAILS))
         return 1
-    print("audit_content: OK (21 parts, 87 chapters, 1188 docs, 1091 units, 816 redirects)")
+    print("audit_content: OK (21 parts, 87 chapters, %d docs, 1091 units, 816 redirects)" % len(all_md))
     return 0
 
 
