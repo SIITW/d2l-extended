@@ -114,4 +114,4 @@ $$
 
 ---
 
-[上一章：第 50 章 多任务、少样本与元学习](../chapter50/README.md) · [下一章：第 86 章 隐私、联邦学习与群体公平](../../part21-privacy-fairness/chapter86/README.md) · [返回目录](../../contents.md) · [文档首页](../../index.md)
+[上一章：第 50 章 多任务、少样本与元学习](../chapter50/README.md) · [下一章：第 52 章 神经机器翻译与多语学习](../chapter52/README.md) · [返回目录](../../contents.md) · [文档首页](../../index.md)

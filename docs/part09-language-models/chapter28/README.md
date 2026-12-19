@@ -60,4 +60,4 @@ $$
 
 ---
 
-[上一章：第 26 章 强化学习](../../part08-reinforcement-control/chapter26/README.md) · [下一章：第 29 章 编码器、嵌入与检索](../chapter29/README.md) · [返回目录](../../contents.md) · [文档首页](../../index.md)
+[上一章：第 27 章 深度强化学习](../../part08-reinforcement-control/chapter27/README.md) · [下一章：第 29 章 编码器、嵌入与检索](../chapter29/README.md) · [返回目录](../../contents.md) · [文档首页](../../index.md)

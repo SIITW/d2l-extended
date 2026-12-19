@@ -26,4 +26,4 @@
 
 ---
 
-[上一章：第 14 章 计算性能](../chapter14/README.md) · [下一章：第 18 章 微积分与自动微分](../../part05-optimization-math/chapter18/README.md) · [返回目录](../../contents.md) · [文档首页](../../index.md)
+[上一章：第 14 章 计算性能](../chapter14/README.md) · [下一章：第 16 章 超参数优化](../chapter16/README.md) · [返回目录](../../contents.md) · [文档首页](../../index.md)

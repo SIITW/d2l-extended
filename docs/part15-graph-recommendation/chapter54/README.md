@@ -61,4 +61,4 @@
 
 ---
 
-[上一章：第 40 章 进阶架构](../../part12-compression-inference/chapter40/README.md) · [下一章：第 14 章 计算性能](../../part04-training-performance/chapter14/README.md) · [返回目录](../../contents.md) · [文档首页](../../index.md)
+[上一章：第 53 章 结构化预测与信息抽取](../../part14-representation-transfer/chapter53/README.md) · [下一章：第 55 章 几何深度学习与等变网络](../chapter55/README.md) · [返回目录](../../contents.md) · [文档首页](../../index.md)

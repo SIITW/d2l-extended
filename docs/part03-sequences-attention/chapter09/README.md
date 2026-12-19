@@ -55,4 +55,4 @@ Claude Shannon 将这个问题表述为猜词游戏：让读者逐字符猜测�
 
 ---
 
-[上一章：第 12 章 状态空间模型](../chapter12/README.md) · [下一章：第 13 章 优化算法](../../part04-training-performance/chapter13/README.md) · [返回目录](../../contents.md) · [文档首页](../../index.md)
+[上一章：第 8 章 计算机视觉](../../part02-vision/chapter08/README.md) · [下一章：第 10 章 注意力](../chapter10/README.md) · [返回目录](../../contents.md) · [文档首页](../../index.md)

@@ -68,4 +68,4 @@ $u_i$ 是读完第 $i$ 行的状态，所有历史行共享 $f_\theta$. 读出�
 
 ---
 
-[上一章：第 52 章 神经机器翻译与多语学习](../../part14-representation-transfer/chapter52/README.md) · [下一章：第 53 章 结构化预测与信息抽取](../../part14-representation-transfer/chapter53/README.md) · [返回目录](../../contents.md) · [文档首页](../../index.md)
+[上一章：第 58 章 表格数据、不平衡分类与稀有事件](../chapter58/README.md) · [下一章：第 60 章 动力学：微分方程与生成流](../../part16-dynamics-generation/chapter60/README.md) · [返回目录](../../contents.md) · [文档首页](../../index.md)

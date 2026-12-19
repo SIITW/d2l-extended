@@ -25,4 +25,4 @@
 
 ---
 
-[上一章：第 15 章 深度学习工具](../../part04-training-performance/chapter15/README.md) · [下一章：第 19 章 优化](../chapter19/README.md) · [返回目录](../../contents.md) · [文档首页](../../index.md)
+[上一章：第 17 章 线性代数](../chapter17/README.md) · [下一章：第 19 章 优化](../chapter19/README.md) · [返回目录](../../contents.md) · [文档首页](../../index.md)

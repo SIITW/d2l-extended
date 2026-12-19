@@ -90,4 +90,4 @@ $\mathcal V_{\mathrm E}$ 可以是取东谷站所在格子的值，也可以是�
 
 ---
 
-[上一章：第 46 章 数学推理、形式验证与算法发现](../../part13-agents-reasoning/chapter46/README.md) · [下一章：第 47 章 自编码器与表示学习](../../part14-representation-transfer/chapter47/README.md) · [返回目录](../../contents.md) · [文档首页](../../index.md)
+[上一章：第 83 章 AlphaFold 与蛋白质结构预测](../chapter83/README.md) · [下一章：第 85 章 成像逆问题与学习重建](../chapter85/README.md) · [返回目录](../../contents.md) · [文档首页](../../index.md)
