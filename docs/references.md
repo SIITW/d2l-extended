@@ -656,7 +656,7 @@
 
 <a id="bib-Cencov-1982"></a>
 
-- N. N.. 1982. *Statistical Decision Rules and Optimal Inference*. American Mathematical Society, 53.
+- Čencov, N. N. 1982. *Statistical Decision Rules and Optimal Inference*. American Mathematical Society, 53.
 
 <a id="bib-Cesista-You-Jordan-2025"></a>
 

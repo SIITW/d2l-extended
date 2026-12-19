@@ -40,7 +40,7 @@
 |---|---|---|
 | **在线阅读站点（推荐）** | MkDocs Material 网页版，支持全书搜索、深浅色主题、MathJax 公式复制与分模块导航 | [siitw.github.io/d2l-extended](https://siitw.github.io/d2l-extended/) |
 | **整书 PDF（v1.0.0）** | 9,203 页完整排版版（151.3 MiB），含卷首说明、符号表与后置附录/索引，附 `SHA256SUMS` | [下载 v1.0.0 PDF](https://github.com/SIITW/d2l-extended/releases/tag/v1.0.0) |
-| **配套 Jupyter Notebook** | 87 章各一份 `.ipynb`（共 5,131 个代码单元，由正文自动抽取、尚未执行，部分为上下文片段） | [notebooks/](notebooks/README.md) |
+| **配套 Jupyter Notebook** | 87 章各一份 `.ipynb`（共 5,089 个代码单元，由正文自动抽取、尚未执行，部分为上下文片段） | [notebooks/](notebooks/README.md) |
 | **离线 Markdown / 按章导出** | 浅克隆本仓库即可离线阅读，或用 `scripts/export_chapter.py` 按章打包 ZIP | [离线阅读说明](https://siitw.github.io/d2l-extended/downloads/) |
 
 > **版本覆盖说明**：在线版与 `docs/` 收录全部 **87 章正文**（含数学专题、习题与参考文献）；PDF 另含卷首说明、安装指南、符号表及后置附录与索引。原始 LaTeX 工程不随仓库分发。

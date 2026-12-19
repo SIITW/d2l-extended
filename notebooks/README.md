@@ -3,7 +3,7 @@
 本目录提供全书 **21 篇 · 87 章** 的逐章 Notebook：每章一个 `.ipynb`，由
 `scripts/build_notebooks.py` 从 `docs/` 下的 Markdown 正文自动提取标题与 Python 代码块生成。
 
-- **覆盖范围**：全部 87 章（每章一个 Notebook），共 **87** 个 Notebook、**5131** 个代码单元。
+- **覆盖范围**：全部 87 章（每章一个 Notebook），共 **87** 个 Notebook、**5089** 个代码单元。
 - **内容**：每个 Notebook 顶部给出处、许可与运行状态；随后按正文单元给出小节标题与 python 代码块。
 - **运行状态：未执行（not executed）**。代码取自教材正文，需要 PyTorch 与本书配套的 `d2l` 包，
   以及相应章节的数据集/GPU；本仓库不附带运行输出。代码块中形如 `d2l.*` 的接口与数据集下载
@@ -27,15 +27,15 @@
 | 篇 | 章 | Notebook | 代码单元 | Markdown 单元 | 语法告警 |
 |---|---|---|---:|---:|---:|
 | 第 1 篇　从数据到神经网络 | 第 1 章　预备知识 | [part01-foundations/chapter01.ipynb](part01-foundations/chapter01.ipynb) | 124 | 110 | 2 |
-| 第 1 篇　从数据到神经网络 | 第 2 章　线性回归 | [part01-foundations/chapter02.ipynb](part01-foundations/chapter02.ipynb) | 94 | 108 | 0 |
+| 第 1 篇　从数据到神经网络 | 第 2 章　线性回归 | [part01-foundations/chapter02.ipynb](part01-foundations/chapter02.ipynb) | 88 | 108 | 0 |
 | 第 1 篇　从数据到神经网络 | 第 3 章　线性分类 | [part01-foundations/chapter03.ipynb](part01-foundations/chapter03.ipynb) | 78 | 206 | 7 |
 | 第 1 篇　从数据到神经网络 | 第 4 章　多层感知机 | [part01-foundations/chapter04.ipynb](part01-foundations/chapter04.ipynb) | 79 | 209 | 15 |
-| 第 1 篇　从数据到神经网络 | 第 5 章　计算 | [part01-foundations/chapter05.ipynb](part01-foundations/chapter05.ipynb) | 170 | 142 | 4 |
+| 第 1 篇　从数据到神经网络 | 第 5 章　计算 | [part01-foundations/chapter05.ipynb](part01-foundations/chapter05.ipynb) | 151 | 142 | 4 |
 | 第 2 篇　从像素到物体 | 第 6 章　卷积神经网络 | [part02-vision/chapter06.ipynb](part02-vision/chapter06.ipynb) | 52 | 95 | 1 |
 | 第 2 篇　从像素到物体 | 第 7 章　现代卷积神经网络 | [part02-vision/chapter07.ipynb](part02-vision/chapter07.ipynb) | 127 | 128 | 21 |
 | 第 2 篇　从像素到物体 | 第 8 章　计算机视觉 | [part02-vision/chapter08.ipynb](part02-vision/chapter08.ipynb) | 207 | 149 | 24 |
 | 第 3 篇　序列、注意力与状态 | 第 9 章　序列模型 | [part03-sequences-attention/chapter09.ipynb](part03-sequences-attention/chapter09.ipynb) | 146 | 207 | 24 |
-| 第 3 篇　序列、注意力与状态 | 第 10 章　注意力 | [part03-sequences-attention/chapter10.ipynb](part03-sequences-attention/chapter10.ipynb) | 105 | 244 | 0 |
+| 第 3 篇　序列、注意力与状态 | 第 10 章　注意力 | [part03-sequences-attention/chapter10.ipynb](part03-sequences-attention/chapter10.ipynb) | 88 | 244 | 0 |
 | 第 3 篇　序列、注意力与状态 | 第 11 章　Transformer | [part03-sequences-attention/chapter11.ipynb](part03-sequences-attention/chapter11.ipynb) | 152 | 390 | 64 |
 | 第 3 篇　序列、注意力与状态 | 第 12 章　状态空间模型 | [part03-sequences-attention/chapter12.ipynb](part03-sequences-attention/chapter12.ipynb) | 190 | 283 | 20 |
 | 第 4 篇　训练算法与计算性能 | 第 13 章　优化算法 | [part04-training-performance/chapter13.ipynb](part04-training-performance/chapter13.ipynb) | 152 | 244 | 43 |

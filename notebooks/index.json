@@ -17,7 +17,7 @@
      "chapter": 2,
      "title": "第 2 章　线性回归",
      "notebook": "part01-foundations/chapter02.ipynb",
-     "code_cells": 94,
+     "code_cells": 88,
      "markdown_cells": 108,
      "syntax_errors": 0
     },
@@ -41,7 +41,7 @@
      "chapter": 5,
      "title": "第 5 章　计算",
      "notebook": "part01-foundations/chapter05.ipynb",
-     "code_cells": 170,
+     "code_cells": 151,
      "markdown_cells": 142,
      "syntax_errors": 4
     }
@@ -91,7 +91,7 @@
      "chapter": 10,
      "title": "第 10 章　注意力",
      "notebook": "part03-sequences-attention/chapter10.ipynb",
-     "code_cells": 105,
+     "code_cells": 88,
      "markdown_cells": 244,
      "syntax_errors": 0
     },
@@ -807,7 +807,7 @@
  "totals": {
   "parts": 21,
   "notebooks": 87,
-  "code_cells": 5131,
+  "code_cells": 5089,
   "markdown_cells": 12066,
   "syntax_errors": 958
  }

@@ -14,13 +14,13 @@ $$\langle x, y\rangle = x^\top y, \qquad \|x\|_2 = \sqrt{x^\top x}, \qquad \|x\|
 
 $$\|A\|_2 = \sigma_{\max}(A) = \sqrt{\lambda_{\max}(A^\top A)}, \qquad |\langle x, y\rangle| \le \|x\|_2 \|y\|_2$$
 
-**矩阵与迹**（第 17.3–17.5 节）
+**矩阵与迹**（第 17.2–17.3 节）
 
 $$(AB)^\top = B^\top A^\top, \qquad (AB)^{-1} = B^{-1} A^{-1}, \qquad \operatorname{tr}(AB) = \operatorname{tr}(BA)$$
 
 $$\operatorname{tr}(A) = \sum_i \lambda_i, \qquad \det(A) = \prod_i \lambda_i, \qquad \|A\|_F^2 = \operatorname{tr}(A^\top A) = \sum_i \sigma_i^2$$
 
-**谱分解与 SVD**（第 17.6–17.8 节）
+**谱分解与 SVD**（第 17.3–17.5 节）
 
 $$A = Q \Lambda Q^\top \quad (A = A^\top), \qquad A = U \Sigma V^\top, \qquad A^{+} = V \Sigma^{+} U^\top$$
 
@@ -40,7 +40,7 @@ $$\frac{d}{dx} f(g(x)) = f'(g(x))\, g'(x), \qquad J_{ij} = \frac{\partial y_i}{\
 
 $$f(x + \epsilon) = f(x) + \epsilon^\top \nabla f(x) + \tfrac{1}{2} \epsilon^\top H(x) \epsilon + o(\|\epsilon\|^2), \qquad H_{ij} = \frac{\partial^2 f}{\partial x_i \partial x_j}$$
 
-**反向传播**（第 5 章、第 18.5 节）
+**反向传播**（第 4.3 节、第 18.3 / 18.5 节）
 
 $$z^l = W^l h^{l-1} + b^l, \qquad h^l = \phi(z^l), \qquad \delta^L = \frac{\partial \ell}{\partial z^L}$$
 
@@ -70,7 +70,7 @@ $$x_{t+1} = x_t - \eta \nabla f(x_t)$$
 
 $$g_t = \nabla f_i(x_t), \qquad \mathbb{E}[g_t \mid x_t] = \nabla f(x_t), \qquad x_{t+1} = x_t - \eta_t g_t$$
 
-**动量与自适应方法**（第 13.5–13.11 节）
+**动量与自适应方法**（第 13.4–13.6 节）
 
 $$v_t = \beta v_{t-1} + g_t, \qquad x_{t+1} = x_t - \eta v_t$$
 
